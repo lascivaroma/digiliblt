@@ -32,7 +32,9 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="book">
+        <citeStructure match="./div" use="@n" unit="chapter" delim="."/>
+      </citeStructure>
       </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -82,7 +84,7 @@
 
 
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0058.stoa018.digilibLT-lat1">
-         <div type="lib" n="I">
+         <div type="lib" n="1">
             <head>LIBER PRIMVS.</head>
     
             <div type="cap" n="1">
@@ -299,7 +301,7 @@
             </div>
          </div>
    
-         <div type="lib" n="I">
+         <div type="lib" n="2">
             <head>LIBER SECVNDVS.</head>
     
             <div type="cap" n="1">
@@ -387,24 +389,24 @@
             </div>
     
             <div type="cap" n="10">
-               <p> 
-                  <del>DE COMMVNIBVS GENERIS, DIFFERENTIAE, SPECIEI, ACCIDENTIS PROPRIIQVE.</del>
+               <head><del>DE COMMVNIBVS GENERIS, DIFFERENTIAE, SPECIEI, ACCIDENTIS PROPRIIQVE.</del></head>
+               <p>
                   <lb/>
      Explicitis igitur atque expeditis his quae proposuit, id est genere, specie, propriis, differentiis accidentibusque, tractare nunc exequitur illa quae inter haec communia omnia uel quae differentiae sint. Et primo omnium simul inter se communiones explicat, post etiam singulorum, et dicit <hi rend="expanded">omnium esse commune de pluribus praedicari.</hi> Namque genus praedicatur de speciebus et de indiuiduis, eodem modo praedicatur et differentia de speciebus et de indiuiduis, etiam proprium et de speciebus et de indiuiduis praedicatur, at uero species de solis tantum indiuiduis appellatur. Genus enim praedicatur de equis, hominibus, bobus et canibus, id est speciebus, praedicatur item et de his quae sub ipsis speciebus indiuidua continentur; nam sicut species ipsae canis uel equi uel hominis animalia sunt, sic et unus quisque equus uel homo animalia praedicantur. Differentiae uero praedicantur de speciebus et de indiuiduis hoc modo. Namque homo et equus species sunt, sed rationalis dicitur et ad speciem hominis differentia pruedicatur. Eodem modo et ad Ciceronem. Nam cum sub hominis specie indiuiduum sit, et ipse rationalis appellatur. Proprium autem de specie praedicatur. Cum dicitur species, quod est homo, risibilis et cum dicitur Cicero risibilis, quod est indiuiduum, monstratur proprium de indiuiduis praedicari. Species uero de suis tantum solis indiuiduis praedicatur. Interrogatur enim: quid est Cicero? Et homo respondetur. Accidens uero ante praedicatur de indiuiduis et postea de speciebus. Nam si quis dicat: homo sedet, quod est accidens separabile, cum quicumque singulum hominem, id est indiuiduum, sedere uiderit, tunc id et de specie praedicat, ut dicat: quoniam Cicero sedet, Cicero autem homo est, homo sedet. Eodem modo inseparabile de speciebus et de indiuiduis praedicatur.
     </p>
             </div>
     
             <div type="cap" n="11">
-               <p> 
-                  <del>DE COMMVNIBVS GENERIS ET DIFFERENTIAE.</del>
+               <head><del>DE COMMVNIBVS GENERIS ET DIFFERENTIAE.</del></head>
+               <p>
                   <lb/>
      Expeditis ergo omnium communionibus, generis et differentiae primum communiones differentiasque declarat. Et primum dicit <hi rend="expanded">generi cum differentia esse commune quod ab utrisque species continentur.</hi> Nam genus, quod est animal, continet speciem hominis atque equi. Porro autem rationale, quod est differentia, continet et hominem et deum, et inrationale, quod est differentia, continet equum, bouem atque auem, sed ita continet, ut genus semper plures species contineat quam continet differentia. Namque genus et ipsas differentias continet. Genus enim, id est animal, rationale atque inrationale continet illasque species quae sunt sub rationali; etiam eas <supplied>quae sunt sub</supplied> inrationali, continet genus, id est animal. At uero differentia, id est rationale, inrationale non continet, sed tantum hominem atque deum. Plus igitur genus continet quam differentia. Est autem et alia communio. Si quid enim ad quodlibet genus ita praedicatur, ut eius genus sit, et de illis speciebus quae sunt sub illo genere ad quod praedicatur, illud genus appellatur et de indiuiduis quae sub illis speciebus sunt. Namque animal genus est hominis, et de animali praedicatur ut genus substantia; genus enim substantia animalis est. Ergo illa substantia quae ad hominis genus, id est animal, ita praedicatur ut genus, praedicatur etiam et ad ipsum hominem; dicitur enim homo substantia. Praedicatur item illud generis genus etiam de his quae sunt sub specie indiuiduis; dicitur enim Cicero, quod est sub hominis specie indiuiduum, substantia. Differentia eodem modo. Nam si qua differentia dicta fuerit de alia differentia, ut differentia intellegatur, praedicabitur et ad speciem quae sub illa differentia est ad quam praedicatur, et de illis indiuiduis quae sub eadem specie sunt. Nam ‘ratione uti’ differentia ad rationalem differentiam ueluti cognata differentia praedicatur, rationabile autem praedicatur ad hominem: ergo et ratione uti praedicatur ad hominem. Idem etiam ratione uti praedicatur ad Ciceronem, quod est indiuiduum sub illa specie ad quam speciem illa differentia, id est rationalis, praedicabatur, de qua praedicabatur ut cognata illa differentia, id est ratione uti. Igitur est ista generis differentiaeque communitas, quod ea quae de genere speciei praedicantur ut genus, et de sub eodem genere specie praedicantur et de indiuiduis, et illa quae de differentia praedicatur ut differentia, et de sub eadem differentia specie praedicatur et de indiuiduis. Est autem alia communio, quod quemadmodum interempto genere species interimuntur, sic interempta differentia species sub eadem differentia interimuntur. Nam si interierit animal, homo atque equus continuo periturus est, sin uero differentia, id est rationale, dii atque homines interibunt et nihil eorum erit quod uti ratione possit.
     </p>
             </div>
     
             <div type="cap" n="12">
-               <p> 
-                  <del>DE PROPRIIS GENERIS ET DIFFERENTIAE.</del>
+               <head><del>DE PROPRIIS GENERIS ET DIFFERENTIAE.</del></head>
+               <p>
                   <lb/>
      Post demonstrationem igitur communium proprietates eorum differentiasque designat et dicit differentiam primam eam qua genus non solum <supplied>a</supplied> differentiis, sed etiam speciebus uel propriis uel accidentibus differat. Namque dicit <hi rend="expanded">genus multo de pluribus praedicari quam praedicetur differentia uel species uel accidens uel proprium.</hi> Namque genus dicitur, id est animal, de quadrupede, de bipede, <supplied>de</supplied> reptili, id est de serpentibus, uel de natabili, id est de pisce. Quadrupes autem, quod est a bipede differentia, de solis illis dicitur quae quattuor pedes habent, id est equus uel bos, de ceteris autem aliis, id est bipede uel reptili uel natabili, unde genus aequaliter praedicatur, appellari non potest. Plus autem genus ab speciebus praedicatur, quod, cum hominis species sit et de solis indiuiduis praedicetur, idem tamen homo de equo uel boue uel cane non praedicatur. At uero animal, quod est genus, de pluribus speciebus praedicatur, id est de homine et de equo et cane et boue et de omnibus quae sunt sub ipsis posita indiuiduis. Genus autem a proprio praedicationibus abundat, quod proprium unius speciei semper est et de sub eadem indiuiduis, genus uero de multis speciebus et propriis praedicatur et de sub eisdem indiuiduis. Ab accidentibus uero genus magis de plurimis praedicatur, quod, cum unius cygni inseparabile fortasse accidens sit album, animal non solum de cygno praedicatur, sed de omnibus animalibus, etiam non albis, at uero accidens de solis tantum illis quibus inseparabiliter continetur uel quibus separabiliter; nam principaliter de indiuiduis dicitur. Quare constat multo de pluribus praedicari genus quam accidentia praedicantur, quod accidentia principaliter de indiuiduis, genera uero de indiuiduis et de speciebus et de differentiis praedicantur.</p>
                <p>
@@ -415,16 +417,16 @@
             </div>
     
             <div type="cap" n="13">
-               <p> 
-                  <del>DE COMMVNIBVS GENERIS ET SPECIEI.</del>
+               <head><del>DE COMMVNIBVS GENERIS ET SPECIEI.</del></head>
+               <p>
                   <lb/>
      Nunc autem de generis uel speciei communitatibus proprietatibusque tractatur. Et dicit <hi rend="expanded">genus et speciem commune habere de pluribus praedicari, sicut dictum est.</hi> Nam genus et de speciebus pluribus praedicatur et earum indiuiduis et item species de sub se plurimis indiuiduis appellatur. Et hic quoque illae species accipiuntur quae magis species sunt. Nam si subalternae accipiuntur, non magis species quam genera uidebuntur. Nam quae subalternae species sunt, etiam genera sunt, et erit absurdum et huic propositioni inconueniens de generum inter se differentiis communibusque tractare. Accipiantur illae tantum species quae uere species et magis species appellantur. Est etiam alia eorum communio, quod sicut genus ab specie primum est, sic species ah indiuiduis primae sunt. Nam si genus auferas, species abstulisti, si species abstuleris. Genera non peribunt. Porro si species abstuleris, indiuidua morientur, si indiuidua interierint, species manent. Est etiam his alia communio, quod quemadmodum genus quid sit totum declarat, sic etiam species. Nam totum quod est rationale atque inrationale, a genere declaratum est; dicitur enim quicquid fuerit rationale uel inrationale, id esse animal. Sic igitur totum quid sit, a genere declaratur. Porro autem quid sit tota hominum diuersitas, id est indiuiduorum, a sola specie declaratur, cum dicitur homo. Nam et Scytha et Indus et totum quicquid in indiuiduis est, uno solo hominis, id est speciei nomine continetur. 
     </p>
             </div>
     
             <div type="cap" n="14">
-               <p> 
-                  <del>DE PROPRIIS GENERIS ET SPECIEI.</del>
+               <head><del>DE PROPRIIS GENERIS ET SPECIEI.</del></head>
+               <p>
                   <lb/>
      Dissertis igitur generis specieique communibus ad proprietates eorum uel differentias transitum fecit dicens <hi rend="expanded">differre inter se genus et species, quod genera species continent, numquam rursus genera ab speciebus propriis continentur.</hi> Oportet autem, ut dictum est, in hoc tractatu non subalternas, sed magis species considerari. Genus enim plurimarum specierum est continens et unum omnium et totum et omnibus et singulis. Quod si ita est et genus a suis speciebus singulis maius est atque ideo eas dicitur continere, non est dubium quin ea ipsa genera quae continent species, ab his ipsis contineri non possint. Insuper omnia genera praeiacent. Hoc uidetur dicere quod omnia genera prius sint ab his speciebus quae sub ipsis positae continentur. Nam sicuti materies prima est ab illa re quae ueniens in materiem formam constituerit atque figurauerit, sic etiam prius est genus ab illa specie quam ueniens differentia formabit atque constituet. Nisi enim in generibus differentia uenerit, species numquam constituentur. Quare praeiacent, id est praesunt et antiquiora sunt genera speciebus suis. Atque ideo si genera interimantur, species quoque peribunt; nam si animal sustuleris, nomine pecudemque sustulisti. Si uero species interimantur, non continuo genus interibit; nam si homo perierit, animal continuo non interemptum est, alia enim remanebit species de qua ipsum animal, id est genus praedicetur. Atque ideo genera ab speciebus suis priora dicuntur. <hi rend="expanded">Et quod omnia genera uniuoce de speciebus praedicentur, species ipsae de generibus numquam.</hi> Hoc, ut arbitror, in hesterna lucubratione iam dictum est. Nam genera semper de speciebus uniuoce praedicantur. Homo enim et homo est et animal. Porro autem animal genus est hominis et praedicatur animal de homine. Quoniam ergo animal de homine praedicatur et dicitur homo animal, animal et homo uno animalis nomine nuncupantur. Sed his ipsis definitio una conueniet. Est enim animal substantia animata sensibilis, quod non absurdum est in homine dici. Nam si homo ipse animal dicatur, non erit absurdum dici de homine ‘substantia animata sensibilis’. Igitur genus de speciebus suis uniuoce praedicatur, quod eodem nomine et eadem definitione conueniat. At uero species non modo uniuoce non praedicantur de generibus suis, sed nec omnino praedicantur; nulla enim res minor de maiore poterit praedicari. Atque ideo, quoniam species minores sunt suis generibus, de generibus suis neque uniuoce neque aliquo modo poterunt appellari.</p>
                <p>
@@ -440,8 +442,8 @@
             </div>
     
             <div type="cap" n="15">
-               <p> 
-                  <del>DE COMMVNIBVS GENERIS ET PROPRII.</del>
+               <head><del>DE COMMVNIBVS GENERIS ET PROPRII.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Generis et proprii commune hoc est, adhaerere speciebus et amplecti.</hi>
                </p>
@@ -455,24 +457,24 @@
             </div>
     
             <div type="cap" n="16">
-               <p> 
-                  <del>DE PROPRIIS GENERIS ET PROPRII.</del>
+               <head><del>DE PROPRIIS GENERIS ET PROPRII.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Differt autem utrumque, quod genus primum et secundum est proprium.</hi> Genus enim si ab specie primum est, proprium autem uni tantum speciei adhaeret et eidem aequale est, non est dubium quoniam genus, quod specie maius est, proprio etiam speciei maius sit. Nam ut sit risibile, animal prius est. Namque ut aliqua species informetur, propriis et differentiis primo erit genus, ubi illa conueniant, sicut frequentius inculcatum est. Accedit etiam <hi rend="expanded">quod genus de plurimis speciebus praedicatur.</hi> Namque genus, id est animal, de pluribus, at uero proprium, id est risibile, de sola tantum hominis specie praedicatur. Vnde fit ut semper propria de speciebus suis conuersim praedicari possint, species autem de generibus numquam. Neque enim omne quod animal est, homo est neque omne quod animal est, risibile est. Potest enim esse et equus et hinnibile id quod animal nominatur. Porro autem omne quod est homo, id risibile est et omne quod risibile est, id homo est. Possunt autem propria et species sibi ipsa conuerti et conuersim ad se inuicem praedicari. <hi rend="expanded">Praeterea omni speciei quicquid fuerit proprium, omni et soli est.</hi> Namque risibile et omnibus hominibus est et solius hominis speciei euenit. At uero animal, quod genus est, etsi uni speciei inest, non tamen soli. Namque animal omni homini inest, non soli tamen homini, quia inest etiam pecudi et ceteris animantibus. Oportet autem hic illa propria intellegere quae magis propria sunt, id est quae integre propria nominantur; quae sunt huiusmodi, ut et uni speciei et omnibus insint. Differunt ergo in hoc quoque genera et propria, quod propria et uni speciei et omnibus indiuiduis in ea specie sunt, genera uero omnibus quidem indiuiduis in ea specie sunt sub eodem genere, non tamen uni soli speciei, quoniam genus semper de plurimis praedicatur. Vnde fit <hi rend="expanded">ut sublata propria non auferant genus, sublatis uero generibus ipsa quoque propria auferantur.</hi> Nam si sustuleris proprium, id est risibile, remanet hinnibile, remanet natabile. Si uero genus sustuleris, simul quoque species sustulisti, si species sustuleris, propria etiam quae sunt speciebus, simul interibunt. Itaque sublatis generibus propria sustuleris, sublatis propriis simul genera non auferuntur.
     </p>
             </div>
     
             <div type="cap" n="17">
-               <p> 
-                  <del>DE COMMVNIBVS GENERIS ET ACCIDENTIS.</del>
+               <head><del>DE COMMVNIBVS GENERIS ET ACCIDENTIS.</del></head>
+               <p>
                   <lb/>
      Peractis igitur generum propriorumque differentiis ad generum accidentiumque communitates uel proprietates transitum fecit et unam eorum praedicat <hi rend="expanded">communitatem, quae est quod de pluribus praedicantur.</hi> Namque sicut genus de plurimis speciebus praedicantur, ita enim separabile accidens uel inseparabile de plurimis speciebus appellatur. Dicitur enim et de coruo et de homine Aethiope nigrum et de equo et de homine moueri, quod illud est inseparabile accidens, illud uero separabile. Et quoniam longius a se distant, idcirco unam eorum solam communionem dixit et alias si quae forte essent quaerere supersedit.
     </p>
             </div>
     
             <div type="cap" n="18">
-               <p> 
-                  <del>QVID INTER GENVS ET ACCIDENS SIT.</del>
+               <head><del>QVID INTER GENVS ET ACCIDENS SIT.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Differt autem genus ab accidenti, quod genus ante species est, accidentia uero speciebus posteriora sunt.</hi> Semper genera super species et his praeiacere et esse maiora superius demonstratum est. Namque prius est animal ab homine, atque ideo consumptum animal species quoque consumit, consumptae species non interimunt genera. At uero accidens postea necesse est ut sit, quam sunt ipsae species. Erit enim prius aliquid cui possit accidere. Omne enim accidens praeter illud cui accidit, esse non potest. Atque ideo prius erit aliqua res ubi accidat, quam est ipsum accidens. Necesse est igitur omne accidens post species inueniatur et magis post indiuidua, quibus principaliter possit accidere. Huc accedit <hi rend="expanded">quod generis participantia aequaliter participant.</hi> Sicut omne genus speciebus suis aequaliter genus est, ut saepius dictum est, et species omnes aequaliter suo generi participant. Namque equus et homo aequaliter animalia sunt neque equus homine plus neque homo equo. <hi rend="expanded">At uero accidentia non aequaliter participant.</hi> Nam cum separabile accidens sit moueri, possunt aliae inter se species eodem accidenti participantes tardius uelociusque moueri. Et de inseparabili accidenti eodem modo. Est enim ut aliquis nigrioribus oculis sit et alius quamuis nigris, tamen purpureis. <hi rend="expanded">Atque ideo et intentionem et remissionem recipit accidens.</hi> Nam et candidum quod dicitur, et magis et minus dicitur et alia huiusmodi. Quare distant haec duo, quod genere quae participant. Aequaliter participant, accidenti fortasse non aequaliter. Huc accedit quod genera non modo ante indiuidua, sed ante species sunt, accidentia uero non modo post species, sed etiam post indiuidua sunt; ipsis enim principaliter accidunt. Vt dictum est. Est etiam differentia quae iam superius dicta est. <hi rend="expanded">Nam genus in eo quod quid sit praedicatur, accidens uero in eo quod quale sit aut quomodo se habeat.</hi> Nam si quid sit Socrates interroges, ‘homo’ atque ‘animal’ respondetur, si uero qualis sit, fortasse ‘caluus’ aut ‘simus’, quae accidentia sunt inseparabilia. Sin uero quomodo se habeat, aut ‘iacet’ respondetur aut ‘sedet’ aut quod aliud faciens contigerit.
     </p>
@@ -485,48 +487,48 @@
             </div>
     
             <div type="cap" n="20">
-               <p> 
-                  <del>DE COMMVNIBVS DIFFERENTIAE ET SPECIEI.</del>
+               <head><del>DE COMMVNIBVS DIFFERENTIAE ET SPECIEI.</del></head>
+               <p>
                   <lb/>
      Et est communio differentiae et speciei quod aequaliter species sub se indiuiduis se permittit et aequaliter indiuidua specie ipsa participant; namque omnes homines aequaliter homines sunt et hominis participatione aeque participant. Eodem modo etiam differentia; namque omnes homines aequaliter rationales sunt et rationabilitate, quae est differentia, omnes qui ratione participant, aeque participant. Est etiam alia communitas. Quod quemadmodum species numquam deserit ea quorum species est et quibus superest, sic et differentia numquam ea deserit quae distare ab aliis facit. Namque Socrates quoniam sub specie hominis est, numquam ab hominis specie deseritur; semper enim Socrates rationale animal est.
     </p>
             </div>
     
             <div type="cap" n="21">
-               <p> 
-                  <del>DE PROPRIIS DIFFERENTIAE ET SPECIEI.</del>
+               <head><del>DE PROPRIIS DIFFERENTIAE ET SPECIEI.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Differenunt autem inter se species et differentia. Quod differentia semper in eo quod quale sit praedicatur</hi> – nam dicitur quale animal sit <supplied>Socrates</supplied>, ut rationale respondeatur -. <hi rend="expanded">Species uero in eo quod quid sit praedicatur</hi>; nam dicitur quid sit Socrates, ut homo respondeatur. Namque hominis qualitas rationale est, sed non simpliciter. Illa enim qualitas pro differentia accipitur, quae ueniens in genere speciem constituit et de qualitate substantiali facta est substantialis et specifica differentia. Ista igitur talis qualitas differentia nominatur et ea in eo quod quale sit ad hominem praedicatur. Hoc etiam est in eorum differentiis. Namque <hi rend="expanded">differentia frequenter in pluribus speciebus consideratur</hi>. Differentia enim quadrupes in bouis et in equi et in canis specie est et differentia rationalis hominis et dei. Species uero numquam aliis nisi solis sub se indiuiduis praeest. Numquam enim alia res homo est nisi quod est indiuiduum, ut est Socrates et Plato et Cicero. Vnde fit ut sublata differentia species quoque tollatur. Nam si sustuleris rationale, hominem sustuleris, si uero sustuleris speciem, differentia manet. Nam si sustuleris hominem, rationalis dei differentia remanebit. Est uero etiam haec differentia, quod <hi rend="expanded">differentia cum alia differentia iungi potest</hi>. Vt aliqua ex his species informetur. Namque rationalis differentia et mortalis differentia iunctae hominis unius speciem reddiderunt, iunctae uero species numquam aliquam ex se speciem constituent. Si enim iungas hominem boui, nulla ex his species informabitur. Sed fortasse dicat quis: asini atque equi coniunctione natum est aliquid indiuiduum. Si autem sic simpliciter speciem ipsam asini atque equi coniungas, nulla ex his umquam species constituitur. Neque enim si se possunt indiuidua commiscere, idcirco etiam species indiuiduorum in alterutram substantiam transeunt. Atque ideo constat iunctas species unam speciem non posse componere, quod differentiae iunctae unius speciei constitutiuae sint. His itaque transactis ad differentiae et proprii communia ueniamus.
     </p>
             </div>
     
             <div type="cap" n="22">
-               <p> 
-                  <del>DE COMMVNIBVS DIFFERENTIAE ET PROPRII.</del>
+               <head><del>DE COMMVNIBVS DIFFERENTIAE ET PROPRII.</del></head>
+               <p>
                   <lb/>
      Differentia et proprium commune habent quod quibus differentia est et a quibus ipsa differentia participatur, aequaliter participatur, sicut etiam et quibus proprium est, proprium ipsum participatur. Nam rationalis differentia quoniam est hominibus et omnes homines rationali differentia participant, non est dubium quia omnes homines aequaliter sint rationales atque aequaliter rationabilitate participent. At uero proprium, quod risibile est, aequaliter risibiles sunt. Est etiam haec eorum communitas, quod sicut potestate risibile dicitur, etiamsi non rideat, ita etiam potestate bipes dicitur, etiamsi quis uno pede minuatur Non enim quod est dicitur, sed quod esse possit; nam quoniam ille ridere potest, risibilis nominatur, quod ille duos pedes habere possit, bipes. Atque ideo numquam ab illis in quibus sederint, proprium differentiaque discedunt. Semper enim homo risibilis est, etiamsi non rideat, semper bipes, etiamsi uno pede minuatur. In his enim differentiis et propriis, et dictum est, quod potestate esse possit, non quod uere sit consideratur.
     </p>
             </div>
     
             <div type="cap" n="23">
-               <p> 
-                  <del>DE PROPRIIS DIFFERENTIAE ET PROPRII.</del>
+               <head><del>DE PROPRIIS DIFFERENTIAE ET PROPRII.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Differunt autem inter se, quod differentia de pluribus speciebus praedicatur, proprium uero de una</hi>. Namque differentia quae est mortalis, praedicatur de homine et de boue et equo et ceteris animantibus et rationale praedicatur et de deo et de homine, at uero risibile de sola tantum specie hominis praedicatur. Vnde euenit ut omnis differentia, quoniam plurimarum continens est specierum, a suis speciebus maior sit, atque ideo ipsa de speciebus praedicari potest. Porro autem de ipsa species praedicari non possunt, neque conuersim dici potest. Nam quoniam homo dicitur rationalis, non contra dicitur ‘quod rationale est, id homo est’; potest enim esse etiam non homo, sed deus. At uero proprium, quoniam aequaliter et ad unam speciem semper aptatur, aequa uice atque appellatione conuertitur. Dicitur enim: quid est homo? Risibile; quid est risibile? Homo. Quibus pertractatis ad differentiam et accidens transgressa disputatio est.
     </p>
             </div>
     
             <div type="cap" n="24">
-               <p> 
-                  <del>DE COMMVNIBVS DIFFERENTIAE ET ACCIDENTIS.</del>
+               <head><del>DE COMMVNIBVS DIFFERENTIAE ET ACCIDENTIS.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Differentia et accidens commune habent de pluribus praedicari</hi>. Namque differentia dicitur et de homine et de deo, quoniam utrique rationales sunt, et accidens dicitur de homine et de equo, ut homo Aethiops niger et equus niger. Est etiam ista communio, quod inseparabile accidens, cuicumque speciei fuerit, inseparabiliter et omnibus inest ut differentia. Namque inseparabile accidens quod est nigrum coruo, inseparabiliter accidit coruo et omnibus coruis. Eodem modo etiam differentia. Nam quoniamo accidit homini ut bipes sit, semper et omnibus hominibus est esse bipedibus.
     </p>
             </div>
     
             <div type="cap" n="25">
-               <p> 
-                  <del>DE PROPRIIS DIFFERENTIAE ET ACCIDENTIS.</del>
+               <head><del>DE PROPRIIS DIFFERENTIAE ET ACCIDENTIS.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Differunt autem inter se, quod omnis differentia</hi> species <hi rend="expanded">continet, non contra ipsa ab speciebus continetur</hi>. Nam si differentia plures sub se species habet, ut dictum est, maior erit sub se positis speciebus, si maior erit, numquam eam quaelibet species continet; maior enim a minori numquam continetur. Namque quod est rationale, continet hominem et deum, homo uero rationale non continet. Accidentia uero aliquotiens continent, aliquotiens continentur. Namque continent, quoniam frequenter unum accidens duas sub se species habet. Vt nigrum habet Aethiopem, habet et coruum, continentur uero. Quoniam species una habet duo uel tria uel quamlibet plurima accidentia. Si quis enim sit glaucus uel crispus uel candidus uel procerus, haec omnia accidentia ille unus cui accesserunt complectitur et continet. Atque ideo species illa quae illud indiuiduum continet quod indiuiduum plura in se accidentia suscepit. Accidentis illius complexiua est <hi rend="expanded">Dehinc differentia numquam intenditur neque relaxatur</hi>.</p>
                <p>Quod dicit hoc est. Rationale in una quaque specie neque plus neque minus est. Nullus enim homo alio homine ad substantiam plus rationalis est neque minus. <hi rend="expanded">At uero accidens et intenditur et relaxatur</hi>. Dicitur enim quicumque procerior, dicitur quicumque uelocior, dicitur quicumque crispior, quae omnia accidentia esse non dubium est.</p>
@@ -538,16 +540,16 @@
             </div>
     
             <div type="cap" n="26">
-               <p> 
-                  <del>DE COMMVNIBVS SPECIEI ET PROPRII.</del>
+               <head><del>DE COMMVNIBVS SPECIEI ET PROPRII.</del></head>
+               <p>
                   <lb/>
      Et est una <hi rend="expanded">eorum communio, quod de se ipsa inuicem praedicantur</hi>. Nam quoniam aequa sibi sunt, neque species hominis alii proprio conuenit nisi risibili neque risibile alii conuenit speciei nisi homini, atque ideo dicitur: quid homo ? Quod risibile; quid risibile? Quod homo. Commune est etiam illud, quod omne proprium aequaliter risibiles sunt, et species aequaliter ad sub se posita praedicatur, namque omnes homines indiuidui aequaliter uno nomine homines nuncupantur.
     </p>
             </div>
     
             <div type="cap" n="27">
-               <p> 
-                  <del>DE PROPRIIS SPECIEI ET PROPRII.</del>
+               <head><del>DE PROPRIIS SPECIEI ET PROPRII.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Differunt autem a se, quoniam species potest etiam genus alteri esse, proprium esse non potest</hi>. Sed hic illam speciem intellegamus quae subalterna est, non illam quae magis species est et genus esse numquam potest. Atque ideo nos illam modo solam quae subalterna species est intellegamus, quae scilicet poterit esse et genus: namque mortale cum rationalis generis species sit, hominis genus est, at uero risibile de nulla umquam specie alia poterit praedicari neque alii esse proprium, sicut est hominis. Illa enim semper, ut dictum est. Propria sunt quae nulli alii nisi ad unam speciem semper aptantur.</p>
                <p>
@@ -560,16 +562,16 @@
             </div>
     
             <div type="cap" n="28">
-               <p> 
-                  <del>DE COMMVNIBVS SPECIEI ET ACCIDENTIS.</del>
+               <head><del>DE COMMVNIBVS SPECIEI ET ACCIDENTIS.</del></head>
+               <p>
                   <lb/>
      Post haec ad communitates speciei et accidentis disputationem transtulit et dicit <hi rend="expanded">eorum raras esse alias communitates nisi has solas, quod de pluribus praedicantur</hi>. Longe enim a se distare uidentur in substantia sui et in potestate patiendi atque faciendi id quod alicui accidit et id cui accidit. Namque illud cui accidit. Quasi quoddam accidentis est fundamentum, illud uero quod accidit, praeter id cui accidit, esse in sui substantia non potest.
     </p>
             </div>
     
             <div type="cap" n="29">
-               <p> 
-                  <del>DE PROPRIIS SPECIEI ET ACCIDENTIS.</del>
+               <head><del>DE PROPRIIS SPECIEI ET ACCIDENTIS.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Propria uero singulorum sunt haec, quod species in eo quod quid sit praedicatur, accidens uero in eo quod quale sit et quodammodo se habens</hi>. Nam si quis dicat: quid Socrates est? Homo dicitur; si quis dicat, qualis sit, caluus uel simus appellatur, si quis uero, quomodo se habens, sedens aut iacens appellabitur. <hi rend="expanded">Item quod una quaeque substantia unam speciem habet</hi>. Namque hominis substantia unam solam hominis speciem habet, substantia uero equi unam solius equi speciem habet. <hi rend="expanded">At uero una substantia plura frequenter accidentia continebit</hi>. Nam et in eodem equo quaedam pars frequenter nigra, quaedam alba et est in eo proceritas, est altitudo, est aquilum caput et alia huiusmodi. Habet etiam <hi rend="expanded">non solum inseparabile accidens</hi> eadem substantia, <hi rend="expanded">sed etiam separabile</hi>. Nam fortasse quidam uelox est et idem etiam corpore ualidus est, idem etiam sagittator et cetera. Huc accedit quod <hi rend="expanded">species praenoscuntur</hi>, id est praeintelleguntur, hoc est ante esse cognoscuntur quam accidentia. <hi rend="expanded">Et prius erit aliqua res ubi accidat, quam illa quae accidat</hi>. Et quoniam species est subiectum accidentis ubi accidens accidat, ideoque ante species intellegitur esse quam accidens. <hi rend="expanded">Accidentia uero postnatiua sunt, id est a foris uenientia</hi> et extranea a qualibet illa substantia, <hi rend="expanded">etiamsi inseparabilia sunt</hi>. Haec quoque est eorum separatio, quod <hi rend="expanded">semper omnia quae participant specie, aequaliter participant</hi>; aequaliter enim et Socrates et Cicero et Plato homines sunt. <hi rend="expanded">At uero illa quae participant accidenti, etiamsi inseparabile accidens sit, tamen non aequaliter participant</hi>. Namque quamuis inseparabile sit accidens <hi rend="expanded">Aethiopibus</hi> nigros esse, tamen est <hi rend="expanded">aliquis inter ipsos nigrior nec omnes illa nigredine aequaliter participant.</hi>
                </p>
@@ -579,16 +581,16 @@
             </div>
     
             <div type="cap" n="30">
-               <p> 
-                  <del>DE COMMVNIBVS PROPRII ET ACCIDENTIS.</del>
+               <head><del>DE COMMVNIBVS PROPRII ET ACCIDENTIS.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Proprium autem et inseparabile accidens commune habent, quod sine his numquam consistunt</hi> ea quae eorum participant et <hi rend="expanded">in quibus ipsa considerantur</hi>. Nam <hi rend="expanded">neque homo amittit risibile esse nec Aethiops</hi> aut coruus nigrum. Atque ideo sine his ipsis, id est propriis et accidentibus, quae eorum participant, constare non possunt, ne forte contra superiorem definitionem accidentis uenire uideatur ista communio – est enim ita definitum : accidens est quod infertur et aufertur sine eius in quo est interitu -, quod nunc diciuidetur sine his constare non posse, cum superius sine eorum interitu posse dicerentur auferri. Sed hoc modo dicitur, non quod, si auferatur hoc accidens inseparabile, intereat illud cui accidit, sed quoniam separari non potest, idcirco sine hoc constare non possit. Est etiam inseparabilis accidentis et proprii alia communio, quod <hi rend="expanded">sicut et omni et semper inest proprium</hi> cui inest, id est homini – semper enim et omnis homo risibile est -, <hi rend="expanded">sic etiam</hi> quodlibet <hi rend="expanded">accidens inseparabile</hi> et semper et omni est accidens inseparabile ; namque et omnis coruus et semper niger est. Sola autem separabilibus accidentibus illa communio est, quod quemadmodum de multis indiuiduis potest praedicari. Plures etiam currunt, plures ambulant, quae scilicet accidentia separabilia sunt, quemadmodum plures possunt esse risibiles.
     </p>
             </div>
     
             <div type="cap" n="31">
-               <p> 
-                  <del>DE PROPRIIS ACCIDENTIS ET PROPRII.</del>
+               <head><del>DE PROPRIIS ACCIDENTIS ET PROPRII.</del></head>
+               <p>
                   <lb/>
                   <hi rend="expanded">Differunt autem ista, quod proprium semper uni speciei inest, accidens uero et pluribus.</hi> Namque dens pluribus speciebus et animatis et inanimatis euenit, ut est <hi rend="expanded">hebeno nigrum, coruo nigrum, homini Aethiopi nigrum, risibile uero nulli nisi soli homini. Atque ideo conuersim proprium praedicatur</hi>, quia unius speciei continens est et <hi rend="expanded">illi speciei soli aequalis est, at uero accidens conuersim praedicari non potest</hi>, quia plures sub se species habet. non enim potes dicere id esse nigrum quod hebenum, cum dicas hoc esse hebenum quod nigrum; potest enim esse nigrum et non esse hebenum. <hi rend="expanded">Deinde omne proprium aequaliter</hi> se his rebus quae sub se fuerint dat et ab his aequaliter <hi rend="expanded">participatur</hi> - Socrates enim et Cicero et Vergilius aequaliter et risibili participant et aequaliter risibiles sunt -, <hi rend="expanded">at uero accidens non semper aequaliter</hi>; potest enim quicumque esse procerior et alius esse uelocior, quod scilicet illud separabile est accidens, illud inseparabile.</p>
                <p>Et fortasse aliae eorum quaedam proprietates uel communiones esse uideantur, sed nunc quantum introductioni sat est, ista sufficiant.
