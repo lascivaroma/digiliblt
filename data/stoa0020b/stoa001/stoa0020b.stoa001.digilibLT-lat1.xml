@@ -32,12 +32,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="paragraph" matchPattern="(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])">
-               <p>This pointer pattern extracts paragraph</p>
-            </cRefPattern>
-         </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div//p" use="@n" unit="paragraph" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -107,7 +104,7 @@
                SITV INDIAE</head>
 
             <p n="1">
-               <milestone unit="page" n="K. 190"/> Semper memor tui, etiam inter dubia bellorumque
+               <milestone unit="page" n="K.190"/> Semper memor tui, etiam inter dubia bellorumque
                nostrorum pericula, carissime praeceptor ac secundum matrem meam sororesque meas
                acceptissime, et quoniam te deditum philosophiae noveram, scribendum tibi de
                regionibus Indiae ac de statu caeli innumerisque serpentium et hominum ferarumque
@@ -117,7 +114,7 @@
                mea gesta cognosceres quae diligis et ne quid inusitatum haberes, ea quae in India
                vidi per summos labores ac pericula Macedonum scribenda tibi putavi. Etenim sunt
                digna memoriae singula ac multis modis coacervata, quem ad modum inspexi: non
-               crediderim <milestone unit="page" n="K. 191"/> cuiquam esse tot prodigia, nisi
+               crediderim <milestone unit="page" n="K.191"/> cuiquam esse tot prodigia, nisi
                subiecta meis oculis ipse prius cuncta ponderavissem. Mirandum est terra quantum aut
                bonarum rerum pariat aut malarum, conceptrix et parens publica ferarum ac fructuum
                metallorumque atque animalium. Quae si omnia liceat intueri homini, vix suffectura
@@ -135,7 +132,7 @@
                simpliciter iudicare videberis.</p>
             <p n="3">Prioribus litteris significaveram tibi de solis lunaeque eclipsi et de constantia
                siderum aerisque indiciis, quae non sine magna cura ordinata tibi misi et has novas
-               implicaturus historias omnia cartis <milestone unit="page" n="K. 192"/> commendabo.
+               implicaturus historias omnia cartis <milestone unit="page" n="K.192"/> commendabo.
                Quae cum relegis, scito esse talia quae cura Alexandri tui complecti decuerant.</p>
             <p n="4">Mense Maio rege Persarum Dario apud Gangem amnem superato acceptaque in condicionem
                omni eius regione ordinarios praeparatoresque nostros praeposuimus orientis
@@ -151,7 +148,7 @@
                gestaverant, ipsam urbem regiam Pori domumque armis invasimus, in qua columnas aureas
                solidasque ingenti grossitudine atque altitudine cum suis capitellis admodum
                quadringentas enumeravimus auratosque parietes laminarum digitalium grossitudine.
-               Quos cum aestimare vellem, aliquibus <milestone unit="page" n="K. 193"/> locis
+               Quos cum aestimare vellem, aliquibus <milestone unit="page" n="K.193"/> locis
                intercidi. Vineam quoque solidam auro argentoque inter columnas pendentem miratus
                sum, in qua folia aurea racemique crystallini erant interpositi distinguentibus
                smaragdis. Thalami cubiliaque margaritis unionibus et carbunculis exornata erant,
@@ -166,7 +163,7 @@
                Caspias portas perveneram exercitu. Vbi cum fertilissimarum regionum admirarer
                felicitatem, quodam gaudio digna cognoveram loca, quamquam praedixerant nobis incolae
                regionis eius, ne serpentes et rabida ferarum genera incideremus quae plurima in his
-               vallibus et campis <milestone unit="page" n="K. 194"/> silvisque ac montibus
+               vallibus et campis <milestone unit="page" n="K.194"/> silvisque ac montibus
                habitabant, nemorum saxorumque latebris occulta. Sed ego, ut fugientem ex proelio
                Porum primum adsequerer, antequam in desertas orbis terrarum abiret solitudines,
                compendiosa magis quam tuta itinera eligere rnalui. Acceptis igitur centum
@@ -184,7 +181,7 @@
                auri ex rapina margaritarumque non parvam secum praedam veherent, timendum esset, ne
                occulto hostes sua ablaturi victoribus insidiarentur. Et sane miles ita locupletatus
                erat, ut vix ferre pondus auri posset. Accedebat quoque armorum non parva gravitas,
-                  <milestone unit="page" n="K. 195"/> quia omnia ego aureis incluseram laminis. Ita
+                  <milestone unit="page" n="K.195"/> quia omnia ego aureis incluseram laminis. Ita
                totum agmen me veluti sidere aut fulgore clarum radiantibus auro insignibusque
                sequebatur cum signis et vexillis. Eratque inter varietates spectaculum in
                conspiciendo talem exercitum, quia ornatu pariter ac viribus inter gentes ceteras
@@ -201,7 +198,7 @@
                constituenda aedificia utebantur. Tum ego, quoniam quadrupedia et exercitus
                sitiebant, iussi continuo castra poni a metatoribus. Quae dum ponuntur, ipse sitim
                levare cupiens amariorem elleboro fluminis aquam gustavi, quam neque homo bibere
-               neque ullum pecus haurire sine tormento potuit. <milestone unit="page" n="K. 196"/>
+               neque ullum pecus haurire sine tormento potuit. <milestone unit="page" n="K.196"/>
                Angebar autem magis pro mutis animalibus quam pro nostra necessitate, durabiliorem
                hominem cunctis in rebus recognoscens quam pecudem; quippe qui aurum vehebant
                elephanti ingentis magnitudinis admodum mille, quadringentae quadrigae equorum, omnes
@@ -218,7 +215,7 @@
                tamen, ut armati agmen sequerentur; legem dixi me in eum animadversurum qui non
                legitimis indutus insignibus in acie deprehensus esset. Quod ipsi quoque mirabantur,
                quod ita, ubi nullus appareret hostis, necesse esset in tanta siti armatos ingredi.
-               Sed ego sciebam per bestiosa serpentiosaque loca <milestone unit="page" n="K. 197"/>
+               Sed ego sciebam per bestiosa serpentiosaque loca <milestone unit="page" n="K.197"/>
                nobis iter esse, ne opposito periculo frangeremur ac ne imprudentes circumveniremur
                nec inopinato periculo feriremur. </p>
             <p n="8">Ripam igitur fluminis sequentes ad horam diei octavam ad oppidum pervenimus quod in
@@ -235,7 +232,7 @@
                Iratus tum ego ducibus qui nos in insidias deduxerant, iubeo ex his centum in flumen
                mitti. Quibus propulsis natantibusque invicti rursum hippotami dignos iusta poena
                affecere; sed maior explicatus numerus beluarum quam prius <milestone unit="page"
-                  n="K. 198"/> affuit. Ad spem inde contingentis cibi cum apparerent, veluti
+                  n="K.198"/> affuit. Ad spem inde contingentis cibi cum apparerent, veluti
                formicae efferbuere. Et ne qua noctu cum aquarum prodigiis bella gereremus, iussi
                dato signo bucinae ad iter militem aptari. Quid enim manere in tali sitientibus
                proderat loco ?</p>
@@ -251,7 +248,7 @@
                defecissemus, ad praedictum nobis stagnum pervenimus quod erat coronatum vetustissima
                abundantique silva, mille passus tamen patens. Cum ergo dulci aqua potata gaudio
                alacer pecora et impedimenta cum exercitu pariter et lassa quadrupedia militum
-               refecissem, <milestone unit="page" n="K. 199"/> castra in longum stadia viginti duo
+               refecissem, <milestone unit="page" n="K.199"/> castra in longum stadia viginti duo
                totidemque in latum collocari iussi. Quibus celeriter erectis iubeo caedi nemus, ut
                facilior aquatoribus esset accessus ad stagnum, quia unicum in illis regionibus erat.
                Igitur inter ipsa tentoria aggerebantur impedimenta, et elephanti in media castrorum
@@ -270,7 +267,7 @@
                acutissimis spiculis malas pestes configebamus et ignibus plures aliquando necabamus.
                Quae res nos prope duas horas in eo opere sollicitos tenuit. Potata aqua minores
                abire coeperunt serpentes, maiores cum ingenti gaudio nostro latebras petierunt,
-                  <milestone unit="page" n="K. 200"/> cum ad horam noctis tertiam aliquam
+                  <milestone unit="page" n="K.200"/> cum ad horam noctis tertiam aliquam
                sperantibus nobis requiem binorum ternorumque capitum cristati serpentes Indici
                columnarum grossitudine, aliquantulum proceriores, ad potandum aquam ex vicinis
                montium speluncis processere oribus squamisque suis humum atterentes; quorum pectora
@@ -287,7 +284,7 @@
                venabulis ruunt. Tantus repentinus oriebatur tumultus cumulante caeca nocte; nec
                minus apri ingentis formae, setis veluti vallo horrentibus metuendi, mixti maculosis
                lyncibus tigridibusque et horribilibus pantheris, miscebant proelia nulli iam pesti
-                  <milestone unit="page" n="K. 201"/> comparanda. Sed et vespertilionum vis ingens
+                  <milestone unit="page" n="K.201"/> comparanda. Sed et vespertilionum vis ingens
                columbinis corporibus aequales in ora vultusque nostros ferebatur, habentes dentes in
                morem hominum quibus artus militum violabant.</p>
             <p n="12">Vna praeterea novi generis bestia maior elephanto affuit, tribus armata in fronte
@@ -303,7 +300,7 @@
             <p n="14">Appropinquante luce nocticoraces venere aves vulturibus similes, corporum immanitate
                superabant, colore fulvo, rostro pedibusque nigris. Totam stagni complevere ripam non
                nobis perniciem ferentes, sed solitos pisces consumebant. Quas nos aves neque fugare
-                  <milestone unit="page" n="K. 202"/> neque abigere ausi eramus; cunctae vero
+                  <milestone unit="page" n="K.202"/> neque abigere ausi eramus; cunctae vero
                siccatis unguibus de conspectu nostro abiere. Tunc ego locorum demonstratores qui nos
                semper in insidias deducebant, pessime meritos, crurifragio puniri iussi ut et nocte
                vivi spirantesque a serpentibus consumerentur, ut nos consumi voluerunt. Manus quoque
@@ -318,7 +315,7 @@
                otio facto. Mox dierum quattuor itinere pervenimus ubi cum collecto consederat
                exercitu Porus propriae deditioni magis quam proelio se commissurus. Nam et commeatus
                nobis palam non ut hostis dedit potestatem, cupidusque me nosse <milestone
-                  unit="page" n="K. 203"/> milites meos subinde commeantes interrogabat ubi ego
+                  unit="page" n="K.203"/> milites meos subinde commeantes interrogabat ubi ego
                essem quidve agerem. Qui cum incerta responderent, ipse auditis eius
                interrogationibus - omnia enim mihi regi magno Macedonum referebantur - sumpto habitu
                militari positoque meo cultu perveni in castra ut vini et carnis quidam emptor;
@@ -345,7 +342,7 @@
                   ne capitis tui damnum incurras.</hi>
             </p>
             <p n="17">
-               <milestone unit="page" n="K. 204"/> Mox contuli cum Indis manum superatisque his ita
+               <milestone unit="page" n="K.204"/> Mox contuli cum Indis manum superatisque his ita
                ut volebam erepta armis regna Poro restitui. Qui, ut ei insperatus honor donatus est,
                mihi thesauros suos manifestavit quos ignorabam; ex quibus me et comites meos et
                universum ditavit exercitum factusque amicus ex hoste Macedonibus in Herculis
@@ -359,7 +356,7 @@
                navigare oceanum. Quem <del>quoniam</del> tenebrosum vadosumque mihi locorum incolae
                affirmabant, quodque Herculis et Liberi ultra ausus nemini esset temptandum,
                praestantissimorum deorum, tanto maiorem me ipsis velle videri <milestone unit="page"
-                  n="K. 205"/> quam in patientia mortalium sacra praeterire vestigia. Quibus
+                  n="K.205"/> quam in patientia mortalium sacra praeterire vestigia. Quibus
                honoratis collaudatisque sinistram partem Indiae scrutari institui, ne quid mihi in
                ignotis subtraheretur locis, Poro rege non detrectante, ne qua abdita celare
                videretur regni sui bona.</p>
@@ -372,7 +369,7 @@
                longum et latum fere stadia collocavissemus iuxta amnem Buemar, coeperamus velle
                epulari sub nocte hora diei undecima, cum subito pabulatores lignatoresque exanimes
                omnes simul advenientes nuntiabant, ut celerius arma caperemus: venire <milestone
-                  unit="page" n="K. 206"/> e silvis elephantorum immensos greges ad expugnanda
+                  unit="page" n="K.206"/> e silvis elephantorum immensos greges ad expugnanda
                castra. Imperavi ergo Thessalicis equitibus, ut ascenderent equos secumque tollerent
                sues, quorum grunnitus timere bestias noveram, et occurrere quam primum elephantis
                iussi; deinde alios cum hastis armatos subsequi equites, et tubicines omnes in prima
@@ -388,7 +385,7 @@
                praecingi, ne quid iniuriae noctu elephantorum violentia ferarumque aliarum afferret.
                Quieta nox fuit usque ad lucem omnesque somno refecti. </p>
             <p n="21">
-               <milestone unit="page" n="K. 207"/> Primo deinde aurorae diluculo in alias Indiae
+               <milestone unit="page" n="K.207"/> Primo deinde aurorae diluculo in alias Indiae
                profecti regiones in campo patenti mulieres virosque pilosos in modum ferarum toto
                corpore vidimus, pedum altos novem. Hos Indi faunos appellant; hi assueti fluminibus
                nec non et stagno quam terris erant, crudo pisce tantummodo et aquarum haustu
@@ -403,7 +400,7 @@
                maiorem in modum stupentibus nobis. Quadrupedia multo vehementius vexabantur exituque
                scintillarum et titionum in terga venientium adurebantur. Tum hortor milites quia
                aequinoctiali tempore id accidisset, non deorum ira quod Octobri mense <milestone
-                  unit="page" n="K. 208"/> autumnoque urgeret. Vix tandem recollectis sarcinis ex
+                  unit="page" n="K.208"/> autumnoque urgeret. Vix tandem recollectis sarcinis ex
                integro in apriciore valle sedem castrorum inveni ordinatisque rebus omnibus cenare
                militem iussi. Nam et flatus Euri ceciderat et frigus ingens vespertino accrescebat
                tempore. Cadere mox in modum vellerum immensae coeperunt nives. Quarum aggerationem
@@ -419,7 +416,7 @@
                nubilo. </p>
             <p n="23">Et ego sepultis admodum quingentis militibus qui inter nives perierunt, castra inde
                mutari imperavi. Nam et edita caelo promunctoria ad oceanum in Aethiopia vidimus et
-               Enesios quoque vidimus montes <milestone unit="page" n="K. 209"/> et antrum Liberi,
+               Enesios quoque vidimus montes <milestone unit="page" n="K.209"/> et antrum Liberi,
                quo perditos immisimus, quia dicebantur tertia die febribus mori qui speluncam dei
                introissent. Quod fuisse manifestum mortibus eorum probavimus, quia intrari praeter
                religionem et sine muneribus non poterat specus. Supplex orabam numina, ut me regem
@@ -434,7 +431,7 @@
                accessus propter penuriam aquae tantisque impedimentis, si cum universo pergere
                vellem exercitu. Ceterum si commeatus quadraginta milium hominum proponerem propter
                angustas semitas et bestiosa loca, posse mihi contingere, ut aliquod incredibile
-               perspicerem negotium. Tum ego <milestone unit="page" n="K. 210"/> eo responso laetus
+               perspicerem negotium. Tum ego <milestone unit="page" n="K.210"/> eo responso laetus
                “Dicite mihi” inquam “duo senes” humanitatis lege eos mulcens “quid sit illud quod
                mihi tam illustre et tam magnificum pollicemini”. Tum unus exhilaratus blanda mea
                voce “Videbis” inquit “rex, quicumque es, duas solis et lunae arbores Indice et
@@ -449,7 +446,7 @@
                praefectis exercituque cuncto, elephantis et rege Poro et impedimentis omnibus. Mox
                lecto robore iuventutis admirabilia visuri spectacula ducentibus Indorum senibus iter
                arripuimus; qui nos, ut diximus, per immania et egentia plerumque aquarum plenaque
-               serpentium <milestone unit="page" n="K. 211"/> ferarumque loca deduxerunt in proximam
+               serpentium <milestone unit="page" n="K.211"/> ferarumque loca deduxerunt in proximam
                oraculi sedem. De quibus feris et serpentibus, quia innumerae et Indica lingua erant
                vocitatae, scibendum tibi non putavi. </p>
             <p n="24">Cum appropinquaremus regioni a nobis petitae, vidimus feminas virosque aliquos
@@ -464,7 +461,7 @@
                “si a coitu” inquit “puerili et femineo contactu vacas, scilicet intrabis divinum
                locum.” Astantibus amicis et commilitonibus meis circiter trecentis ponere anulos
                vestesque cunctas cum calciamentis imperavit. Parui per omnia homini, ut pareremus
-                  <milestone unit="page" n="K. 212"/> religioni. Vndecima diei hora exspectabat
+                  <milestone unit="page" n="K.212"/> religioni. Vndecima diei hora exspectabat
                sacerdos solis occasum: nam solis arborem loqui ac responsa dare ad primos iubaris
                ortus affirmabat. Item noctis eadem tempora custodire lunae enarrabat arborem. Quae
                res mihi mendacio magis quam veritati similis videbatur.</p>
@@ -479,7 +476,7 @@
                maioribus consecratos soli et lunae affirmatat easque in eclipsi solis et lunae
                uberrimis lacrimis commoveri de numinum suorum statu timentes. Et cum sacrificare
                instituerem et victimas immolare, prohibitus sum a sacerdote, qui negabat licere aut
-               tus in eo sacrario <milestone unit="page" n="K. 213"/> igni uri aut animal ullum
+               tus in eo sacrario <milestone unit="page" n="K.213"/> igni uri aut animal ullum
                interfici, sed volutos truncis arborum oscula dare orareque solem et lunam ut
                veridica mihi darent responsa. Quod ego cum facturus essem, interrogandum tamen
                sacerdotem existimavi. Indice an Graece mihi essent arbores responsurae. Tum ille
@@ -500,7 +497,7 @@
                mecum ad sacras arbores. Simul et amici mei et comites mei qui mecum venerant
                fleverunt valde et contristati sunt. Quos ego partim minis partim muneribus
                consolatus sum, praecepique eis ut nemini haec responsa dicerent. <milestone
-                  unit="page" n="K. 214"/> Rursum lunae oracula auditurus, quae media nocte posse
+                  unit="page" n="K.214"/> Rursum lunae oracula auditurus, quae media nocte posse
                fieri sacerdos affirmabat, quoniam tunc luna erat oritura, assumpsi mecum tres
                fidelissimos amicos, Perdicam et Ditoricam et Philotam, quia nullum metuebam in illo
                loco, nec a me quicquam erat metuendum, ubi neminem fas erat interfici. Iterumque
@@ -510,7 +507,7 @@
                finem habes. Sed sequente anno mense nono Babilonia morieris: a quo minime speras,
                decipieris”. Tum lacrimas effudi et amici mei circumsistentes flebant. Nullumque ab
                his dolum aut scelus resurrecturum sperabam sed magis pro mea salute mori paratos,
-               nec ego quicquam de fidelissimis mihi amicis <milestone unit="page" n="K. 215"/>
+               nec ego quicquam de fidelissimis mihi amicis <milestone unit="page" n="K.215"/>
                consulerem, ut illos cavendos esse Alexandro praemoneret oraculum.</p>
             <p n="28">Discessu deinde facto, cum iam ad epulas reverteremur, ego animo aeger ad requiem
                vado. Rogantibus amicis, ne me anxietate et ieiunio conficerem, paululum cibi contra
@@ -528,7 +525,7 @@
                prodidero, sublato eo facile instantia fata mutabis mihique tres irascentur sorores,
                quod veridico oraculo earum pensa impedierim, Clotho Lachesis Atropos. Igitur post
                annum et menses novem Babilonia morieris, non ferro, <milestone unit="page"
-                  n="K. 215"/> quod suspicaris, non auro neque argento neque ullo metallo, sed
+                  n="K.215"/> quod suspicaris, non auro neque argento neque ullo metallo, sed
                veneno. Mater tua miserando turpissimoque exitu sepultura carebit iacebitque in via,
                praeda avium ferarumque, sororesque tuae felices erunt fato diu. Tu autem, etsi breve
                superest tibi tempus, dominus tamen orbis terrarum eris. Nunc modo cave, ne nos
@@ -543,7 +540,7 @@
                Philotas et praefectus praetorii Coracdas, silentio ex sua fide et meo tegebant
                consilio. </p>
             <p n="29">
-               <milestone unit="page" n="K. 217"/> Iamque a sacris excesseramus arboribus. sed iam
+               <milestone unit="page" n="K.217"/> Iamque a sacris excesseramus arboribus. sed iam
                odore turis opobalsamique nares nostrae verberabantur. Indi enim sacra deorum ad
                oceanum colentes dicebant me quoque esse immortalem, qui usque eo penetrare
                potuissem. Quibus ego, quod de nobis opinarentur insinuans, gratias agebam.</p>
@@ -558,7 +555,7 @@
                leonum, caudas unguibus binis, latae ad mensuram sex pedum, quibus verberabantur
                homines, ut inutiles fierent. His erant intermixti grifi, rostra habentes aquilarum
                et alia parte corporis dissimiles. Qui mira velocitate <milestone unit="page"
-                  n="K. 218"/> in ora oculosque nostros resiliebant et scuta clipeosque nostros
+                  n="K.218"/> in ora oculosque nostros resiliebant et scuta clipeosque nostros
                caudis pedum binorum ternorumque crudelissime admodum verberabant. Qui partim
                sagittis, partim contis militaribus conficiebantur. Perdidi in eo certamine ducentos
                sex milites bestiarum utriusque generis morsu; occidimus admodum sedecim milia.</p>
@@ -573,7 +570,7 @@
                purpureasque in manus dedere cum bucinis et genere coclearum, capientes binos et
                ternos congios, et stragula mollesque tunicas ex vitulorum marinorum pellibus factas.
                Cocleas praeterea sextariales escae pulcherrimae, item vermes ex ipso flumine
-               extractos, <milestone unit="page" n="K. 219"/> femore humano grossiores, qui nobis
+               extractos, <milestone unit="page" n="K.219"/> femore humano grossiores, qui nobis
                omni generi piscium sapore praeferendi sunt et fungos immensos magnitudine vincentes,
                cocco rubriores, posuerunt nobis et murenas habentes pondera ducentena, affirmantes
                esse maiores in vicino ipsis oceano, qui erat ad miliarium tertium et vicesimum,
@@ -588,7 +585,7 @@
                scribendum non putavi nisi quod aquae fluminis et Euphratis Borea venientes solae ad
                Noti venti spiracula exeunt. Quorum fluminum ripae altera ab alia conspicuae non sunt
                earum aquarum latitudine.</p>
-            <p n="34">Inde ad castellum quod Indi colunt pervenimus, <milestone unit="page" n="K. 220"/>
+            <p n="34">Inde ad castellum quod Indi colunt pervenimus, <milestone unit="page" n="K.220"/>
                deinde ad Seres, quae gens iustissima omnium gentium esse perhibetur. Vbi nec
                homicidium nec adulterium neque periurium neque ebrietas committi dicitur. Pane
                tantum et oleribus et aqua vescuntur. Qui nos commeatibus optimis suscipiunt et
@@ -604,7 +601,7 @@
                ultra Liberi et Herculis trophea, quae centum erant, ego quinque mea aurea altiora
                denis pedibus statui imperavi, quae miraculo futura sunt, carissime praeceptor,
                posteris saeculis non parvo. Novum perpetuumque statuimus virtutibus monimentum
-               invidendum, <milestone unit="page" n="K. 221"/> ut immortalitas esset perpetua et
+               invidendum, <milestone unit="page" n="K.221"/> ut immortalitas esset perpetua et
                nobis opinio et animi industriae, optime Aristoteles, indicium.</p>
          </div>
 

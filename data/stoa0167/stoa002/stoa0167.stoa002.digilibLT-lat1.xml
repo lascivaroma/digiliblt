@@ -31,15 +31,13 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern unit="book" matchPattern="(\d+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
-                <p>I also like the fact that cRefPattern allows for paragraphs</p>
-                <cRefPattern unit="poem" matchPattern="(\d+).(\d+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/tei:div[@n='$2'])">
-                    <cRefPattern unit="line" matchPattern="(\d+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/tei:div[@n='$2']/tei:l[@n='$3'])">
-                    </cRefPattern>
-                </cRefPattern>
-            </cRefPattern>
-        </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="level1">
+        <citeStructure match="./div" use="@n" unit="level2" delim=".">
+          <citeStructure match="./l" use="@n" unit="level3" delim="." />
+        </citeStructure>
+      </citeStructure>
+      </refsDecl>
             <projectDesc>
                 <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
                 <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>

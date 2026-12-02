@@ -35,12 +35,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="book" matchPattern="(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
-               <p>This pointer pattern extracts books</p>
-            </cRefPattern>
-         </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="book" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -92,7 +89,7 @@
 
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0128b.stoa001.digilibLT-lat1">
          <div type="pr" n="pr">
-            <milestone unit="page" n="p. 129 Helm"/>
+            <milestone unit="page" n="p.129Helm"/>
             <p> Oportuit quidem, uirorum excellentior, hoc nostro quo nuper regimur temporis cursu
                perenni potius studere silentio et non dicendi studio, praesertim ubi nihil plus nisi
                de nummi quaestu res uertitur et conquirendi lucri perennis sollicitudo cotidie
@@ -107,7 +104,7 @@
                puto — iniunctum opus tuo non displicuerit legendum iudicio, poeticum felix gessi
                negotium, sin uero obscuro stultitiae nubilo tenebrescit inconditus sermo, in
                silentii cinerem sepultae migrentur necesse est tot lucernae peruigiles et sine
-               effectu honoris <milestone unit="page" n="p. 130 Helm"/> productae usque in
+               effectu honoris <milestone unit="page" n="p.130Helm"/> productae usque in
                crepusculum noctes. Ergo decuit, mi domine, cuius propter hoc nostrum ordiri libellum
                uideor uel quo inpellente opus durissimum subire cognoscor, in hoc excellenti
                superboque negotio, ubi ingenii potius exerceri debuit celsitudo, elementorum ut
@@ -127,7 +124,7 @@
                licet in litteris uertere, ubi quilibet necessitudinis constringitur forcipe, ut e in
                i et o in u, quod penes Libicos inuenitur inlicitum. Quid ergo ego in primi hominis
                nomine eiusque coniugis uel duorum filiorum perpessus sum quoue sudore usque in
-               internicione constrictus, <milestone unit="page" n="p. 131 Helm"/> ut, quos ordo
+               internicione constrictus, <milestone unit="page" n="p.131Helm"/> ut, quos ordo
                scripturae dicendos exigeret, illorum nominibus uti penitus non liceret. Sed dicetur
                mihi: mirum opus non esset, si districtio huius rei quaerendae non intercideret. Ergo
                praetermissis libelli principiis rerum nobis exhinc sumendus est tenor. Viginti
@@ -146,7 +143,7 @@
                dilucidos ordines et in litteris cursus sibi similiter congruentes et, quod his
                omnibus excellentius emireris, in singulis libris singulis litteris rite subductis,
                dum primus primum, secundus secundum, sic usque postremus <milestone unit="page"
-                  n="p. 132 Helm"/> postremum liber sibi diminuendo perdiderit elementum.
+                  n="p.132Helm"/> postremum liber sibi diminuendo perdiderit elementum.
                Congtringitur enim noster dicendi sermo huius interdictionis forcipe domitus, cui
                quidem solertissime seruiendum est, ne in id, quod fugiendum proposuimus, incurrisse
                quolibet modo legentium iudicio denotemur. Igitur si secundum Grecorum elementorum
@@ -166,7 +163,7 @@
                ut dictum est, libris et singulorum litterae obseruentur et mores uitaeque hominum
                picturentur et mundi ipsius res gestae lucidius demonstrentur.</p>
             <p>
-               <milestone unit="page" n="p. 133 Helm"/>
+               <milestone unit="page" n="p.133Helm"/>
             </p>
          </div>
 
@@ -191,7 +188,7 @@
                te, homo, quod uiuis; uentosum enim est quod extolleris; non enim diuitie morientem
                secuntur nec honores corporibus prosunt: nudus qui mundum ingreditur, nudus mundo
                egreditur. Sit solo inuisibili deo perennis honor in seculo, qui horret excelsum,
-               erigit deiectum et hominum semper <milestone unit="page" n="p. 134 Helm"/> destruens
+               erigit deiectum et hominum semper <milestone unit="page" n="p.134Helm"/> destruens
                in nihilum deducit consilium; sed uere iustus, uere pius; quid enim mundi presumtio
                uel efficeret uel conmitteret, si ei perenniter uiuere contigisset? Sed nunc
                perscrutemur quid sibi hoc mundi principium cum hominis ex utero prodientis concordet
@@ -210,7 +207,7 @@
                forcipe suggillati perdidimus, in quo mihi nec Adam nominare aliquatenus licuit nec
                eius coniugem disparesque germanos, unum zeli toxico de fratricidii crimine saucium,
                alium innocentium martyrem primicerium, designare fas <milestone unit="page"
-                  n="p. 135 Helm"/> fuit — nunc itaque secunda mundi aetas inquiritur, quae ex Enoch
+                  n="p.135Helm"/> fuit — nunc itaque secunda mundi aetas inquiritur, quae ex Enoch
                felici translatione et paradisi incola conquisito — in quo mors, licet omnia mundi
                genimina rapaci hiatu possederit, solius tamen praesentia fraudata discessit — usque
                in gigantei cataclysmi rugientes undas et ultrices scelerum expromtatas caelitus
@@ -230,7 +227,7 @@
                ex coitu et contra naturae foedera gigantea moles enormi admodum porrigitur statu;
                accipit ex materno semine humanae similitudinis formam, sumit ex paterno coitu
                extensae proceritatis miram potentiam. Dehinc inter excrescentia haminum angelorumque
-               peccata Noë solus <milestone unit="page" n="p. 136 Helm"/> iustior coram Deo
+               peccata Noë solus <milestone unit="page" n="p.136Helm"/> iustior coram Deo
                reppertus arcae pater eligitur, arca matre seruatur, fit sui operis incola, fit
                serpentum collega, hospes praepetum, comes pecudum ac ferarum; ludentes filios cum
                cerastas draconesque conspexit et adsidentes garruliter elefantis neptes non timuit.
@@ -249,7 +246,7 @@
                saeculum aquis purgatoriis enatat, hic unius Christi redemptione pugnantis rudis homo
                ecclesiae fontanis renascitur sacramentis: illic ex mundo in arcam transilit ut
                cataclismum fugiat, hic ex inmundo ad ecclesiae arcam confugit, ut catecizatus hostem
-               effugiat. Ille feras serpentesque <milestone unit="page" n="p. 137 Helm"/> innocuos
+               effugiat. Ille feras serpentesque <milestone unit="page" n="p.137Helm"/> innocuos
                arca concludit, iste leonum rugientia guttura draconumque cristas elato turgore
                surgentes ecclesiasticae arcae monumento conteruit. Ille legem accipit, ne comedat
                carnem in sanguine, iste legem suscipit, quo Christi carne saturetur et sanguine.
@@ -267,7 +264,7 @@
                siquidem inmodesta suae plantationis potatio patriarchae non fuisset scandalum.
                Didicit merulentus sanctitatem perdere, qua in medio undarum rugientium securior usus
                est adiutrice. Quid agimus, humana fragilitas. Pugnat sanctissimus patriarca cum
-               tumente pelago, <milestone unit="page" n="p. 138 Helm"/> cum minante caelo, cum
+               tumente pelago, <milestone unit="page" n="p.138Helm"/> cum minante caelo, cum
                rugiente profundo, cum aestuante cataclismo, et elementorum omnium uictor modico
                superatus turpiter prosternitur mero; aedificat arcam sapienter tricameram, quo unda
                expugnatrix non repperiat rimam, et tamen madidus merulentia nudata posteris monstrat
@@ -286,7 +283,7 @@
                propinquior et ipsam pene lunarem suis pulsans angulis orbitam —ibi etenim dispersa
                uniuersaliter linguarum uarietas medium interemit operis adsumpti negotium, ut, dum
                quis extruens quod uellet inquireret, aliud qui deorsum fuerat obtulisset et, dum una
-               esset adsumtio exurgentium, dispar fieret <milestone unit="page" n="p. 139 Helm"/>
+               esset adsumtio exurgentium, dispar fieret <milestone unit="page" n="p.139Helm"/>
                intentio operantium. O inmensa atque inaestimabilis diuina sententia. O profundi
                diuini sapientiae fontis. Vna uox, unus animus, unum etiam quod mortalitas adsumserat
                opus, et tamen in id quod gaudebat humanitas pluralitatem se repperisse ad implendum
@@ -302,7 +299,7 @@
                statum, quae quidem melius morum ordines pingeret quam murorum ambitus extendisset.
                Erat enim et suorum adulterorum mortifera <supplied>et</supplied> morientium
                adultera; libidinis summa: filii etiam in luxuriam feruens matris honore sepulto sibi
-               nurus effecta est. Sed non <milestone unit="page" n="p. 140 Helm"/> mirum ut, quem
+               nurus effecta est. Sed non <milestone unit="page" n="p.140Helm"/> mirum ut, quem
                adulterio genuerat talique patre pepererat natum, illum etiam sibi iungeret et
                maritum, ut, quem uuluae hiatu pariens gemendo produxerat, illius etiam semina
                libidinis ardoribus uaporata ingluuie inguinum transuorabat. Ninus etiam uxoris
@@ -319,7 +316,7 @@
                diuinitas linguas uerborum uarietate distinxit, istis sapientia ad ingenium
                prudentiae subleuauit. Mundo Babylonia instruitur regnandi primordium, homini
                sapientia tribuitur gubernationis ornamentum. Ibi Sameramis regnat aduersa iustitiae,
-               isto aetas inminet lena <milestone unit="page" n="p. 141 Helm"/> luxuriae. Illa et
+               isto aetas inminet lena <milestone unit="page" n="p.141Helm"/> luxuriae. Illa et
                libidinis amore torretur et sanguinis effusione polluitur, at uero aetas aut amando
                aestuat aut litigio fermentata uaporat. Illa alienum rapax regnum inuadit, iste
                externae aut uxoris aut filiae quaerit amplexum. Ibi murorum ambitus in distentione
@@ -337,7 +334,7 @@
                impleuit. Itaque iubetur relinquere subitanter quae habuit et erraneus quaeritare
                quae non nouit, praesertim cui et ignotus promiserat et incognitus imperabat.
                Probatur in remissione substantiae praecipiente quem non norat, probatur in poena
-               corporis circumcisione operante cuius <milestone unit="page" n="p. 142 Helm"/>
+               corporis circumcisione operante cuius <milestone unit="page" n="p.142Helm"/>
                gratiam nesciebat, probatur in filii repetitione quem gratuita largitate non
                supplicans promeruerat; et quia in his tribus temptationibus firmior inuenitur,
                primitiuus gratiae pater scribitur. Largitur omnipotens filium et gratanter suscepit,
@@ -355,7 +352,7 @@
                recipit, cum non luget quae amisit; in his quia patienter amissa non gemuit securior
                pluriora suscepit; et quamuis improperium coniugis sustineret incitamento peccati,
                tamen uictrix illa in omnibus iustitia et tolerantia et muliebris inproperii fermenta
-               contriuit et sataelicam <milestone unit="page" n="p. 143 Helm"/> uirtutem pugnans
+               contriuit et sataelicam <milestone unit="page" n="p.143Helm"/> uirtutem pugnans
                obteruit et caeleste testimonium quia promeruit meruit.</p>
             <p>Tamen quae sibi similia in his humana natiuitas quaerit, et enixius pertractemus.
                Postquam enim litteris mens inbuta quibuslibet ingeniis sensum in spem futurae
@@ -372,7 +369,7 @@
                paratus sit obseruare, sicut Salomon ait: ‘Initium sapientiae timor est maiestatis’.
                Igitur quam conueniens humanis moribus omnis saeculorum excursus, nota; aput
                iuuenales animos sapientia concupitur, <del>nota</del> aput Abraham caelestis
-               repromissio <milestone unit="page" n="p. 144 Helm"/> expectatur; illic caro gentilis
+               repromissio <milestone unit="page" n="p.144Helm"/> expectatur; illic caro gentilis
                praeputium accipit, hic aetas cum proficit circumcisionem malae uoluntatis inuenit;
                illic filius pro amore sacro spernitur qui est seminis paterna suauitas, hic luxuriae
                amor finitur quae est erroris grata malignitas.</p>
@@ -392,7 +389,7 @@
                diligitur. Nulla fuit minoris iustitia, nulla maioris constitit culpa, cur
                diuinitatis dispar sit gratia. An quia dicit apostolus: O homo, numquid tu dabis
                iudicium domino? Igitur paruum fuit quod adhuc uulua inclusus odium monstrat, nisi ut
-                  <milestone unit="page" n="p. 145 Helm"/> primatum fratris inuidus rapiat. Fatigato
+                  <milestone unit="page" n="p.145Helm"/> primatum fratris inuidus rapiat. Fatigato
                rubidam cocturam dum in muscipulum parat, commutat prandium cum primatu subtilis ac
                lassatos in agro cursus non doluit fratris. Paruum hoc fuit nisi ut alias amplius
                moliatur insidias. Oblato subtili prandio matris armatur consilio, fallit tactum
@@ -412,7 +409,7 @@
                opitulato suffragio sororium fallax corripit thorum, ac sic matutino sponsus
                conprobato muscipulo duplato matrimonium conparat famulatio. Paruum hoc fuit nisi
                quod mandragorio malo nocturnum liuida nundinatur concubitum. <milestone unit="page"
-                  n="p. 146 Helm"/> Aut quid pluribus: duarum coniugum litigantium scandalo duplas
+                  n="p.146Helm"/> Aut quid pluribus: duarum coniugum litigantium scandalo duplas
                matronarum rixa porrigit concubinas, quarum partus cum naturalibus filiis socius
                adoptatur. Quanto liuoris toxico humana constringitur captiua natura; ut soror sorori
                dum parat inuidiam, ancillam sibi sociam maluit quam matronam.</p>
@@ -433,7 +430,7 @@
             <p>Pone nunc sextam mundi aetatem libri delimationibus terminandam, quae et diuinitatis
                testimonio declaratur et humanitatis plenitudine pingitur. In hoc enim temporis
                scemate Christus noster apparere dignatus est monstrans <milestone unit="page"
-                  n="p. 147 Helm"/> in utraque substantia integram plenitudinem uirtute corporis et
+                  n="p.147Helm"/> in utraque substantia integram plenitudinem uirtute corporis et
                sapientia animi, ut, uere dei uirtus et sapientia, Christus sit homo plenissimus. In
                hac ergo aetate et Aegyptiaca cruciatio et Moiseica contritio, sed etiam legislatio
                declaratur. Primum itaque Israhelitica seruitus duro laterum ergastulo cruciatur et
@@ -450,7 +447,7 @@
                percussum ac sabulo obrutum inciuilis iniuriae ultione mactauit hoc primum gustum
                propinans Hebreis de interitu populi persequentis. Exhinc alienas timore exulatus
                adpetit regiones, pastorale mercimonium sustinet Madianiticus aduena, cuius imperiis
-               seruitura <milestone unit="page" n="p. 148 Helm"/> dependerant elementa. Igitur
+               seruitura <milestone unit="page" n="p.148Helm"/> dependerant elementa. Igitur
                postquam Deus et Aegiptiacam iniquitatem maturam inspexit et Hebraicos labores
                maturos agnouit, accedebat his Moisi probata iustitia diuinae gratiae praemiis
                muneranda. Extemplo Sinai montis caligantibus nebulis aestuans uapor et tonitruali
@@ -470,7 +467,7 @@
                dominantis; primum enim et in draconem commutata migrauit et magicos potentata
                dracones absorbuit, discit lignum contra naturam animatum inrepere, discit ligni
                materies animatas bestias transuorare. Desudat natura esse quod non erat, dum tamen
-               Moyses ostenderet quod <milestone unit="page" n="p. 149 Helm"/> iubebat. Vnda Niliaca
+               Moyses ostenderet quod <milestone unit="page" n="p.149Helm"/> iubebat. Vnda Niliaca
                rubratur in sanguine, pluuiales guttae durantur in lapide, terrae puluis ulceratur in
                uulnere, animatur limus in ranis, cinis caligatur in nebulis, uentus crassescit in
                cynomiis ac locustis, perdit apud Aegiptios sua iura lux perenni in nocte damnata;
@@ -490,7 +487,7 @@
                aut mensa; discit etiam uolucris pluuia non ut liquida poculis deseruire, sed
                dentibus mandenda succedere. Exaratur digito petra legalibus titulis mancipata.</p>
             <p>
-               <milestone unit="page" n="p. 150 Helm"/> Sed haec omnia humani similitudinem non
+               <milestone unit="page" n="p.150Helm"/> Sed haec omnia humani similitudinem non
                carent ordinis; quippe dum iam aetate plenissima matrurum hominum genus Aegyptiacae
                aetatis tenebras caruerit et primitiua peccata agni sanguine considerato necauerit,
                rubri maris aestu salsique animi tumore transacto dulcis sapientiae manna depascitur
@@ -510,7 +507,7 @@
                natura bonae fecunditatis exul<del>t</del>at fermentum, quod et marcidulis coeuntibus
                uulua folliculis seminum liquores despueret et pulchritudo sterilitatis fuscata
                nebulo maritalem adfectum in odium uerteret. Instabat etiam ex aduerso sororis aemula
-               creando fecunditas <milestone unit="page" n="p. 151 Helm"/> et frequentibus
+               creando fecunditas <milestone unit="page" n="p.151Helm"/> et frequentibus
                conceptrix tumida puerperiis animum tormentabat adflictae consortis; sed ecce diuina
                clementia tristitiarum medelatrix interuenit et adflictorum salutare antidotum Deus
                non cessat adesse propitius. Accipit namque sterilis unam de sacrificiis partem et
@@ -532,7 +529,7 @@
                loqui noluit, sacerdotis ore quod promiserat confirmauit. Itaque Annae uiceribus
                incubans uernacula olim sterilitas forinsecus pellitur et fertilitas uuluae
                domicilium ubi numquam interfuit habitare iubetur. Discit mater esse quod <milestone
-                  unit="page" n="p. 152 Helm"/> non nouit, et fecunditas cum sterilem nouum
+                  unit="page" n="p.152Helm"/> non nouit, et fecunditas cum sterilem nouum
                conmercium nundinauit. O fletus concipiens et oratio pariens obsecratione flebili
                maritante: in templo filium concipit, quod in lecto maritum amplexibus coiens non
                inuenit. Apparet itaque nihil esse de naturae munere praesumendum, ubi diuinitatis
@@ -551,7 +548,7 @@
                laboris non fuit incapandam uniuersitatem efficere, ita nulla detrimenti cura est
                unius culpae intercidente incursu mundi partem absumere; neque enim ut sibi utilem
                bonum quaerit aut <supplied>ut</supplied> suis utilitatibus aduersam malitiam punit;
-                  <milestone unit="page" n="p. 153 Helm"/> sed utique quaerit bonos pro se, punit
+                  <milestone unit="page" n="p.153Helm"/> sed utique quaerit bonos pro se, punit
                malos pro se; nam abest ut euidenti rerum manifestatione consideres, potens est in <supplied>
                   <gap/>
                </supplied> malorum finem secundae mortis punitione damnare et bonorum inmerentem
@@ -570,7 +567,7 @@
                nuntius praemandatur et sacerdos promittitur, ille accepto nuntio exanimis ex
                cathedra propellitur et eius posteritas perenni sacerdotio repulsatur. Huius itaque
                uniuersos temporis ordines sequi ualde prolixum est. Quid enim memorem tam flexuosam
-               rerum obuolutarum historiam, <milestone unit="page" n="p. 154 Helm"/> ubi excipit
+               rerum obuolutarum historiam, <milestone unit="page" n="p.154Helm"/> ubi excipit
                Samson inuincibilem criniti muneris palmam, dum leone fortior, ferro durior, solus
                etiam milleno hoste superior Dalilae superatus mollescit amplexu. Quos non uirtutum
                muros libido prosternat, quae Nazareo et diuini muneris comam abscidit et priuatum
@@ -594,7 +591,7 @@
                peperit, in quo regnorum status cursusque principum gradatim a nobis disponatur
                necesse est; illic namque solita callositatis duritia coturnata Iudea asperatas in
                proteruitatem ceruices erigit et Deum prouocare <milestone unit="page"
-                  n="p. 155 Helm"/> in suis malis operibus non desciscit; nam Samuelem adgressa
+                  n="p.155Helm"/> in suis malis operibus non desciscit; nam Samuelem adgressa
                regem sibi postulat adibendum et ab illis umanus quaeritur principatus, quibus turpe
                fuerat ut illis rex fieret Deus. Ergo postquam Samuel sacratus antistes Deo popularem
                perduxit adfectum — licet nulla sit internuntii indigentia qui abstrusa nouit rimari
@@ -613,7 +610,7 @@
                inormis status et quantum maiestas de regni qualitate succreuerat, tantum proceritas
                mensura omnibus eminebat. Denique donec diuinae praeceptionis norma seruata est, et
                regni eius maiestas effloruit et uictor de ostibus triumfauit. Sed ecce inobedientia,
-               totius <milestone unit="page" n="p. 156 Helm"/> bonitatis nouerca, quae cuncta
+               totius <milestone unit="page" n="p.156Helm"/> bonitatis nouerca, quae cuncta
                bonorum operum a mundi principio didicit exstirpare fundamina, sicut in alios, ita
                etiam Saulis inuida principatum obsedit et sicut primum caelesti regno exulauit
                diabolum, deinc mundi nouellum suo paradiso Adam efficit peregrinum, postea Faraonis
@@ -633,7 +630,7 @@
                   <del>erat</del>. Denique inspice quod Dauid Deo ultionem parcendo seruabat et Saul
                Dei ultionem male parcendo contemserat; Saulem enim Deus suae iniuriae elegerat
                uindicem, et Dauid Deum suae iniuriae quaerebat ultorem. Ideo ergo unus bene
-                  <milestone unit="page" n="p. 157 Helm"/> parcendo erigitur, alius male parcendo
+                  <milestone unit="page" n="p.157Helm"/> parcendo erigitur, alius male parcendo
                deicitur. Et quid pluribus: Surgit Dauid in regnum sui domini famulus, in principatum
                pastor uilissimus, patronus fratrum omnium minimus; ammonito pastoralem audaciam,
                erutam leonum mandibulis praedam; Goliae etiam aerata cassis fundae rotatu stridulo
@@ -650,7 +647,7 @@
                glandula libidinosi adulteri alieno grassatur in lecto; tot et tantarum non dicam
                maritus, sed admissarius coniugum unicum pauperi subripit matrimonium. Nullane animum
                libidinantis consideratio temperauit, non diuini ordinis augmentus aut praemium, non
-               regale propositum, <milestone unit="page" n="p. 158 Helm"/> non pluralitas coniugum,
+               regale propositum, <milestone unit="page" n="p.158Helm"/> non pluralitas coniugum,
                non uerecundiae quod maius est turpe fraumentum. Et tamen quanta in is omnibus diuina
                admiranda clementia, cuius modum nec dicendo explico nec amplexando saturor. Noluit
                ut iustus peccatum inultum dimittere; nouit ut pius in animam uindicare; admonendo
@@ -670,7 +667,7 @@
                quod decuit, gratuitam misericordiam contulit, peccantibus ueniam relaxauit,
                   <del>et</del> quia semper bonus est, etiam malis bona concessit. Sed uide quia
                criminis filius crimen incurrit et adulterinum germen non bono termino consummauit.
-                  <milestone unit="page" n="p. 159 Helm"/> Licet ab isopo usque in cedros Libani
+                  <milestone unit="page" n="p.159Helm"/> Licet ab isopo usque in cedros Libani
                disputet, licet austri reginam suam sapientiam admirantem exspectet, quamuis templum
                ineffabile construat, spiritibus iubeat, prudentia confluat, iudiciis calleat,
                diuitiis fulgeat, auro rutilet, gemmis ardescat, tamen caracteriauit in uita quidquid
@@ -687,7 +684,7 @@
                imperio et quidquid arida sterilitate exaustum siccauerat, imber regressus uiridanti
                germine reuestibat, — et tamen dum tot ac tantis manifestantibus testimoniis
                doceretur, Iezabelis tamen uirulentae persuasionis nocturna coniugis uenena sorbebat.
-               Sed ecce diuina uindex dextera in idolorum <milestone unit="page" n="p. 160 Helm"/>
+               Sed ecce diuina uindex dextera in idolorum <milestone unit="page" n="p.160Helm"/>
                cultricem reginam inueitur, et porcinis deuorata mandibulis in stabuli sterquilinio
                dispersa perspicitur.</p>
             <p>Ergo quia regum omnium subsequentum facinora libri modum excedunt, ex ac paruarum
@@ -709,7 +706,7 @@
                exprobramentum esset pugnae ac dedecus, ut sacer populus magnorum regnorum excelsus
                coquum pugnantem non posset ferre substratus, — hunc ergo Nabuchodonosor armato
                praeponens numero regem Hebreum oculorum decore fraudatum ferroque nexum cum
-                  <milestone unit="page" n="p. 161 Helm"/> suo exulat populo, deturpatum templum
+                  <milestone unit="page" n="p.161Helm"/> suo exulat populo, deturpatum templum
                depraedat, sacrum altare conmaculat, arcam quoque foederum uerendarum tabularum lege
                sacratam pagano lustramento profanat, uasa quoque aurea, quae, reuerendo pro usu
                sacrorum effecta, facta sunt merulento barbarorum potu polluta. Sed ecce sacrata
@@ -726,7 +723,7 @@
                Hebreorum urbem omne uastato terrarum excursu dux Holofernes obsederat et murorum
                temptans ascendere aggeres armato clausos terrore pressabat. Erat namque ante oculos
                populorum certa de morte captura et fames exesa conrodens corpora uacua monstrabat
-               ambulantum cadauera. Non fletus <milestone unit="page" n="p. 162 Helm"/> supererat
+               ambulantum cadauera. Non fletus <milestone unit="page" n="p.162Helm"/> supererat
                oculo, non humor palato, non succus membro; genua possederat tumor, ora conseruerat
                pallor et gressus catenauerat marcor, quo mortua membra tantum sepulchro fraudata
                solum loquendo mundanum crederentur habere mercatum. Fames domorum secreta
@@ -745,7 +742,7 @@
                nunc usque fabula saeculorum. Sed hoc proelio nulla uox ex aduerso pugnantum, nullus
                cruor emanat percussorum et tamen caput pera gestatur sola nocte adtestante sublatum.
                Decora namque forma tantum excellentum operum fuerat lena, quae caput a corpore
-               segregatum, salutem lugentum adtulerat <milestone unit="page" n="p. 163 Helm"/>
+               segregatum, salutem lugentum adtulerat <milestone unit="page" n="p.163Helm"/>
                populorum. Hoc quoque non duco transeundum quod Hebreorum pro salute captorum
                consolator deus erexerat Mardocheum. Nam Hester ad regnum exoptata Ebrea, suum
                populum saluatura, Mardocheum auunculum elatura, Aman quoque prostratura,
@@ -768,7 +765,7 @@
                Iudaici regni perduximus terminum. Postquam enim Babylonico captiua Hierusalem
                successit imperio et alienis deseruiens idolis a Deo suo fornicata alieno etiam
                captiua deducta est regno — pertulit enim sui poenas sceleris et male seminatos
-                  <milestone unit="page" n="p. 164 Helm"/> fructus amarissimos sui comedit erroris
+                  <milestone unit="page" n="p.164Helm"/> fructus amarissimos sui comedit erroris
                —, tamen tam diu Babylonia fermentum suae potentiae tenuit, donec diuini populi
                templique dominici saporem praedae toxic<supplied>at</supplied>um degustauit
                statimque cum propriis abortiuit quicquid ex sacratissima praeda auidior
@@ -788,7 +785,7 @@
                protelauit; non contentus in id quod pater crudeli tyrannide peruaserat, sed mundum
                sibi breuiorem aestimans ultra saeculum aliquid exquirebat. Et primum quidem
                Babilonicum regnum arripuit mille annorum dominatu fulcitum, tot triumphis ac totius
-                  <milestone unit="page" n="p. 165 Helm"/> orbis uictoriis enthecatum. Illuc etenim
+                  <milestone unit="page" n="p.165Helm"/> orbis uictoriis enthecatum. Illuc etenim
                et Israhelitica confluxerat gloria et Aegyptiaca olim famosa conmigrarat potentia,
                illuc Spartana, illuc Athtenaica atque insuperabilis uirtus deuoluta cesserat
                Scytica. De quo regno a uicies milies centum octoginta milia tribus proeliis cesa
@@ -809,7 +806,7 @@
                confluxerat dominatus, qui posset et uniuersas auaritiae saturare uoragines — et
                nihil ultra post hunc quaereret qui etiam aliquando saturari non posset —, tamen
                Indicos fines ante cuiquam inaccessos sollicitat et ignotos nostro saeculo fines
-               ardenti <milestone unit="page" n="p. 166 Helm"/> cupiditate penetrat. Et primum
+               ardenti <milestone unit="page" n="p.166Helm"/> cupiditate penetrat. Et primum
                quidem feras in aciem belli propositas statuarum aere succenso debilitat et ignitis
                amplexibus rabidas fugat. Post haec Poro Indico rege captiuo Fasiacas primus inuadit
                latebras. Illic aurum fastiduit Macedo qui saturari non potuit toto orbe possesso.
@@ -826,7 +823,7 @@
                Atlantei marginis aestu roriflua, quae non Alexandrum aut dominum timuit aut
                repentinum expauit aut praedonem inuenit. Quisnam est, domine Deus meus, hominum tam
                inconsideratus appetitus. Lassatur peragrando mundus, non erat iam quod humanis
-               ostenderet oculis, et auaritiae <milestone unit="page" n="p. 167 Helm"/> non
+               ostenderet oculis, et auaritiae <milestone unit="page" n="p.167Helm"/> non
                saturatur affectus. Paruum est uisu quaerenti Alexandro quod fecisse suffecerat Deo;
                posset et in caelum ascendere, si aut natura pinnarum concessisset aut semita. Et
                quia mundum peragrando paruum sibi esse credidit, ideo tribus contentus sepulchri
@@ -848,7 +845,7 @@
                addictione uniuersas uestiret criminum causas. Tamen quorum principatum Romanus ordo
                tripudiat et ad dedecus potius suae natiuitatis etiam historia currente scribere
                quoque non cessat, criminosa matre editi, criminosa nutrice producti, criminosae
-               etiam uitae operibus non destiterunt frui. <milestone unit="page" n="p. 168 Helm"/>
+               etiam uitae operibus non destiterunt frui. <milestone unit="page" n="p.168Helm"/>
                Denique ne a facinore coeptum primordium facinorosum caruisset augmentum, fraterno
                sanguine murorum prima rubuere fundamina, ut fratricidii cruore sancita magnificae
                urbis uerecundentur principia. Ecce etiam sacrarium criminibus uindicandis
@@ -867,7 +864,7 @@
                profuit saturasse armati incitamento decoris: nunquam terra sarciret quod ruperat,
                dum tamen uanus non omitteret quod uiuebat. Exurit Mucius inefficaciter dexteram et
                quia praeferri inaniter concupit, curtatus brachio inaniter uixit: quam fatua
-                  <milestone unit="page" n="p. 169 Helm"/> uanitas sacrificat uanae famae miseri sui
+                  <milestone unit="page" n="p.169Helm"/> uanitas sacrificat uanae famae miseri sui
                corporis poena et ut nomine tantum opinatus existeret, membrorum facta est turpata
                ruina. Quid referam Cannense interitum terno modio digitorum exuuiis diffamatum, dum
                Carthago Romanis potentatibus utitur et Cremera senatoriae mortis diffusionibus
@@ -887,7 +884,7 @@
                concupitis fruitur bibendo non uixit, — nouum, fateor, Persarum iudicium, ut
                cupiditas dum ex id quod desiderat fieret saturata, ipsa sibi saturitas facta est
                poena. Quid Caesar, qui fatigato tot triumphis succedentibus mundo ipse tantum
-               indefatigatus <milestone unit="page" n="p. 170 Helm"/> ciuico sanguine non pepercit,
+               indefatigatus <milestone unit="page" n="p.170Helm"/> ciuico sanguine non pepercit,
                quia iam exterum quem funderet non inuenit, paruum credens, si dimidio mundo
                regnasset, nisi etiam totum genero interfecto peruaderet. Romanum ergo imperium suo
                exteroque sanguine enutritum, cuius semper iniuriis aut dandis uacuat aut accipiendis
@@ -907,7 +904,7 @@
                est pudor. Indicit nuptias in quibus nec diuinitas patris polluitur nec genetricis
                integritas uiolatur; fit aure casta conceptus, fit plenitudo uteri et nullus est
                pondus; et sic intacto pudoris sigillo prosilit partus. Sed ecce quid in hac
-               desponsatione sacer pronubus <milestone unit="page" n="p. 171 Helm"/> edicat,
+               desponsatione sacer pronubus <milestone unit="page" n="p.171Helm"/> edicat,
                agnoscatur. ‘Aue’ inquit ‘gratia plena’, et illud quod sequitur. Fateor, tractans hoc
                ipsud obstipui, in desponsationibus suis quos ordines habeant caeli. Ecce ut uideo,
                nulla adhuc petendi fit enarratio, nulla de uocabulo sponsi cognitio, nulla de dotis
@@ -928,7 +925,7 @@
                adulterae uenia terrae conscribitur, leprae sordicula uerbo purgatur, latronis corona
                de cruciatu conquiritur. Et quid pluribus: suis cadauera pedibus gradiuntur, suis
                egrotis lectuli deportantur; praestat Petro piscis pecunias, cui nulla substantia, et
-               hic in prandiis decoctus crescere <milestone unit="page" n="p. 172 Helm"/> discit,
+               hic in prandiis decoctus crescere <milestone unit="page" n="p.172Helm"/> discit,
                ubi nulla est uita. Verbo expulsa egritudo discedit; uerbo reuocita salus adcurrit;
                uerbo uertigo tranquillata languescit, uerbo fluctuans unda liquescit; et ne plura
                persequar, non licuit naturae non esse quod ille uoluit, non reluctauit natura non
@@ -951,7 +948,7 @@
                exulata proicitur et eius loco pereger filius adoptatur. Statim itaque fidei doctores
                apostolos dirigit et sacrati spiritus flammeo coruscos adtactu uerbi caelestis
                praedicatores statuit et baptismatis dilutores elegit. Statim <milestone unit="page"
-                  n="p. 173 Helm"/> ergo caelesti horreo fruges certatim segregatis paleis
+                  n="p.173Helm"/> ergo caelesti horreo fruges certatim segregatis paleis
                successere; spargitur sectura cum lacrimis et pressurae <supplied>cum</supplied>
                gaudio colligitur messis. Mittitur retia, retrahitur perfecta, captura omisso maris
                liquore salsissimo, de qua Christus et exucatas peccato assas epulas comedat et
@@ -968,7 +965,7 @@
             <p>Rapitur ad apostolatum dum calcitrat Paulus et licet reluctet, percutitur beatissima
                cecitate uisurus; cadit ex oculis albigata lippido et efferata seueritas fit pacifica
                persuasio. Quam grata medici largitas, dum solo imperio et squamea cecitas pellitur
-               et cordis acerbitas dulcoratur. <milestone unit="page" n="p. 174 Helm"/> Fit ouis,
+               et cordis acerbitas dulcoratur. <milestone unit="page" n="p.174Helm"/> Fit ouis,
                magis ouicula lupus rapax et ubi exultauit malitia, superexuberat gratia et quos
                acceptis epistulis cruciaturus exquirit, illos exhortatoriis postmodum epistulis
                docuit. Vecte fullo deicit Iacobum et quamuis pro populo iam percussus orauerit, sic
@@ -986,7 +983,7 @@
                prohibita scelus esse putat si comedat, audit totum catholico purgatum esse quidquid
                Dei largitas gratialiter praerogaret. Christus igitur purgat semper epulas suis qui
                etiam corda lauacro purgauit baptismatis. Porrecta Petri dextera claudus recto gressu
-                  <milestone unit="page" n="p. 175 Helm"/> firmatur et qui solo quo sederat ex
+                  <milestone unit="page" n="p.175Helm"/> firmatur et qui solo quo sederat ex
                pueritia religatus fuerat loco iam aetate prouectus gressu pererrare didicit libero.
                Quo Iudeus ex liuore miraculi zeli toxico sufflammatur et qui gratias Deo proferre
                debuit, amum liuoris potius deuorauit. Expetitur Paulus ad mortem dum Apollo
@@ -1004,7 +1001,7 @@
                Medus, Elamites et Persus. Sed a quibusdam mera putabatur ebrietas et erat mira
                potius tributa maiestas.</p>
             <p>
-               <milestone unit="page" n="p. 176 Helm"/>
+               <milestone unit="page" n="p.176Helm"/>
             </p>
          </div>
 
@@ -1027,7 +1024,7 @@
                principium fieret mundi.</p>
             <p>Denique ut haec clarius manifestasset diuinitas, inspice quid deinceps sequitur.
                Videsne eneruatum in aliis ultra imperium et lasciuienti desidia in sequentibus
-               deinceps <milestone unit="page" n="p. 177 Helm"/> putrefactum? Da Calligulam aureis
+               deinceps <milestone unit="page" n="p.177Helm"/> putrefactum? Da Calligulam aureis
                piscantem retibus funibusque purpureis; da Caesareanae turpitudinem stirpis, ubi ille
                madidus princeps, entheca sceleris, qui uirum quem male acceperat perdidit
                   <del>et</del> mulierem quam iuste meruerat sumsit, regnum criminibus maculauit, et
@@ -1045,7 +1042,7 @@
                quae insensibilis suis catulis nequaquam ingerit fera, illud mater suis uisceribus
                faceret efferata. Quae sunt ista, Deus meus, te irascente permissa bellica crimina,
                ut fames naturae federa uinceret et mater de suis uisceribus ieiuna pranderet. Sed
-                  <milestone unit="page" n="p. 178 Helm"/> iusta haec diuinitatis in rebellibus
+                  <milestone unit="page" n="p.178Helm"/> iusta haec diuinitatis in rebellibus
                fuerat pena. Quam enim Iudea patientiam haberet in filiis, quae suam salutem usque ad
                patibulum perduxerat crucis; et quae carnem filii Dei accipere spreuit, sui carnes
                filii suis epulis praeparauit. Cerne enim quia quinque panibus saturata quinque milia

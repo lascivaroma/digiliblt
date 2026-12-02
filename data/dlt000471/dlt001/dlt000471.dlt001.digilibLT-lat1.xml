@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>De pedibus</title>
+            <respStmt>
+               <resp>transcodifica di base da rtf a xml-tei</resp>
+               <name>piero colombo - step srl</name>
+            </respStmt>
+            <respStmt>
+               <resp>Testo </resp>
+               <name>Marinone, GL-CD</name>
+            </respStmt>
+            <respStmt>
+               <resp>Controllo marcatura XML-TEI</resp>
+               <name>Beatrice Bersani</name>
+            </respStmt>
+            <respStmt xml:id="RES000008">
+               <resp xml:lang="it">progettazione e gestione del sito; preparazione elenco autori e opere</resp>
+               <resp xml:lang="en">Website project and management; preparation of the list of authors and works </resp>
+               <persName>
+                  <name>Andrea Balbo</name>
+                  <roleName xml:lang="en">Full professor</roleName>
+                  <roleName xml:lang="it">Professore ordinario</roleName>
+                  <orgName type="email">andrea.balbo@unito.it</orgName>
+                  <orgName type="inst">Dipartimento di Filologia classica "A. Rostagni" - Torino</orgName>
+                  <orgName type="web"> </orgName>
+               </persName>
+            </respStmt>
+            <author xml:id="AUT000180">
+               <persName type="usualname">Seuerus</persName>
+               <persName type="fullname"/>
+               <date from="-1" to="-1"/>
+               <note type="bio" xml:lang="it"/>
+               <note type="bio" xml:lang="en"/>
+               <ref type="geomap" source="#"/>
+               <ref type="resp" source="#RES000008"/>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2020</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000471</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>
+                  <hi rend="italic">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc</hi>., ex recensione H. Keilii, Hildesheim 1961, 641-645 (reprografischer  Nachdruck der Ausgabe Leipzig 1874).</p>
+               <p>Scheda in allestimento</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>
+                  <hi rend="italic">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc</hi>., ex recensione H. Keilii, Hildesheim 1961, 641-645 (reprografischer  Nachdruck der Ausgabe Leipzig 1874).</p>
+               <p>Work in progress</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus Maximus Victorinus Caesius Bassus etc. , ex recensione H. Keilii, Hildesheim 1961, 641-645 (reprografischer Nachdruck der Ausgabe, Leipzig 1874).</bibl>
+            <bibl xml:id="BIB000065" type="ED" subtype="_">
+               <title>Grammatici Latini vol. 6. Scriptores artis metricae</title>
+               <author>Keil, H.</author>
+               <publisher>Teubner</publisher>
+               <pubPlace>Lipsiae</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="671"> </biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
+         
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT</hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi> : grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici. <lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt; <lb/>
+               <hi rend="italic">loci desperati</hi> :  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo <lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...] <lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000020">
+                  <catDesc xml:lang="it">Grammatica</catDesc>
+                  <catDesc xml:lang="en">Grammar</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="-1" to="-1"/>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000471.dlt001.digilibLT-lat1">
+         <head>Seuerus de pedibus</head>
+         <div type="section">
+            <head>de arte metrica</head>
+            <p>de spondeo. spondeus anapaesto iunctus facit antibacchum et iambum ˉ ˉ ˘ , ˘ ˉ . spondeus dactylo iunctus facit molossum et pyrrichium ˉ ˉ ˉ,˘ ˘ . spondeus amphibrachi iunctus facit antibacchum et trochaeum ˉ ˉ ˘ , ˉ ˘ . spondeus amphimacro iunctus facit molossum et iambum ˉ ˉ ˉ, ˘ ˉ . spondeus bacchio iunctus facit antibacchum et spondeum ˉ ˉ ˘, ˉ ˉ . spondeus antibaccho iunctus facit molossum et trochaeum ˉ ˉ ˉ, ˉ ˘ .</p>
+            <p>de iambo. iambus tribrachi iunctus facit amphibrachyn et pyrrichium <milestone unit="page" n="p.642vol.VIKeil"/> ˘ ˉ ˘ , ˘ ˘ . iambus molosso iunctus facit bacchium et spondeum ˘ ˉ ˉ , ˉ ˉ . iambus anapaesto iunctus facit amphibrachyn et iambum ˘ ˉ ˘ , ˘ ˉ . iambus dactylo iunctus facit bacchium et pyrrichium ˘ ˉ ˉ , ˘ ˘ . iambus amphibrachi iunctus facit amphibrachyn et trochaeum ˘ ˉ ˘ , ˉ ˘ .</p>
+            <p>iambus amphimacro iunctus facit bacchium et iambum ˘ ˉ ˉ , ˘ ˉ . iambus bacchio iunctus facit amphibrachyn et spondeum ˘ ˉ ˘ , ˉ ˉ . iambus antibaccho iunctus facit bacchium et trochaeum ˘ ˉ ˉ , ˉ ˘ .</p>
+            <p>de trochaeo. trochaeus tribrachi iunctus facit dactylum et pyrrichium ˉ ˘ ˘ , ˘ ˘ . trochaeus molosso iunctus facit amphimacrum et spondeum ˉ ˘ ˉ , ˉ ˉ . trochaeus anapaesto iunctus facit dactylum et iambum ˉ ˘ ˘ , ˘ ˉ . trochaeus dactylo iunctus facit amphimacrum et pyrrichium ˉ ˘ ˉ , ˘ ˘ . trochaeus amphibrachi iunctus facit dactylum et trochaeum ˉ ˘ ˘ , ˉ ˘ . trochaeus amphimacro iunctus facit amphimacrum et iambum ˉ ˘ ˉ , ˘ ˉ . trochaeus bacchio iunctus facit dactylum et spondeum ˉ ˘ ˘ , ˉ ˉ . trochaeus antibaccho iunctus facit amphimacrum et trochaeum ˉ ˘ ˉ , ˉ ˘ .</p>
+            <p>item trisyllabi cum trisyllabis geminati faciunt sexaginta quattuor syzygias, pedes centum uiginti octo, id est: de tribrachi. tribrachys tribrachi iunctus facit proceleumaticum et pyrrichium ˘ ˘ ˘ ˘ , ˘ ˘ . tribrachys molosso iunctus facit paeonem quartum et spondeum ˘ ˘ ˘ ˉ , ˉ ˉ . tribrachys anapaesto iunctus facit proceleumaticum et iambum ˘ ˘ ˘ ˘ , ˘ ˉ . tribrachys dactylo iunctus facit paeonem quartum et pyrrichium ˘ ˘ ˘ ˉ , ˘ ˘ . tribrachys amphibrachi iunctus facit proceleumaticum et trochaeum ˘ ˘ ˘ ˘ , ˉ ˘ . tribrachys amphimacro iunctus facit paeonem quartum et iambum ˘ ˘ ˘ ˉ , ˘ ˉ .</p>
+            <p>tribrachys bacchio iunctus facit proceleumaticum et spondeum ˘ ˘ ˘ ˘ , ˉ ˉ .</p>
+            <p>tribrachys antibaccho iunctus facit paeonem quartum et trochaeum ˘ ˘ ˘ ˉ , ˉ ˘ .</p>
+            <p>de molosso. molossus tribrachi iunctus facit epitritum quartum et pyrrichium ˉ ˉ ˉ ˘ , ˘ ˘ . molossus molosso iunctus facit dispondeum et spondeum ˉ ˉ ˉ ˉ , ˉ ˉ . molossus anapaesto iunctus facit epitritum quartum et iambum ˉ ˉ ˉ ˘ , ˘ ˉ . molossus dactylo iunctus facit dispondeum et pyrrichium ˉ ˉ ˉ ˉ , ˘ ˘ . molossus amphibrachi iunctus facit epitritum quartum et trochaeum ˉ ˉ ˉ ˘ , ˉ ˘ . molossus amphimacro iunctus facit dispondeum et iambum ˉ ˉ ˉ ˉ , ˘ ˉ . molossus bacchio iunctus facit epitritum quartum et spondeum ˉ ˉ ˉ ˘ , ˉ ˉ . molossus antibaccho iunctus facit dispondeum et trochaeum ˉ ˉ ˉ ˉ , ˉ ˘ .</p>
+            <p>de anapaesto. anapaestus tribrachi iunctus facit paeonem tertium <milestone unit="page" n="p.643vol.VIKeil"/> et pyrrichium ˘ ˘ ˉ ˘ , ˘ ˘ . anapaestus molosso iunctus facit ionicum minorem et spondeum ˘ ˘ ˉ ˉ , ˉ ˉ . anapaestus anapaesto iunctus facit paeonem tertium et iambum ˘ ˘ ˉ ˘ , ˘ ˉ . anapaestus dactylo iunctus facit ionicum minorem et pyrrichium ˘ ˘ ˉ ˉ , ˘ ˘ . anapaestus amphibrachi iunctus facit paeonem tertium et trochaeum ˘ ˘ ˉ ˘ , ˉ ˘ .</p>
+            <p>anapaestus amphimacro iunctus facit ionicum minorem et iambum ˘ ˘ ˉ ˉ , ˘ ˉ . anapaestus bacchio iunctus facit paeonem tertium et spondeum ˘ ˘ ˉ ˘ , ˉ ˉ . anapaestus antibaccho iunctus facit ionicum minorem et trochaeum ˘ ˘ ˉ ˉ , ˉ ˘ .</p>
+            <p>de dactylo. dactylus tribrachi iunctus facit paeonem primum et pyrrichium ˉ ˘ ˘ ˘ , ˘ ˘ . dactylus molosso iunctus facit choriambum et spondeum ˉ ˘ ˘ ˉ , ˉ ˉ . dactylus anapaesto iunctus facit paeonem primum et iambum ˉ ˘ ˘ ˘ , ˘ ˉ . dactylus dactylo iunctus facit choriambum et pyrrichium ˉ ˘ ˘ ˉ , ˘ ˘ . dactylus amphibrachi iunctus facit paeonem primum et trochaeum ˉ ˘ ˘ ˘ , ˉ ˘ . dactylus amphimacro iunctus facit choriambum et iambum ˉ ˘ ˘ ˉ , ˘ ˉ . dactylus bacchio iunctus facit paeonem primum et spondeum ˉ ˘ ˘ ˘ , ˉ ˉ . dactylus antibaccho iunctus facit choriambum et trochaeum ˉ ˘ ˘ ˉ , ˉ ˘ .</p>
+            <p>de amphibracho. amphibrachys tribrachi iunctus facit paeonem secundum et pyrrichium ˘ ˉ ˘ ˘ , ˘ ˘ . amphibrachys molosso iunctus facit diiambum et spondeum ˘ ˉ ˘ ˉ , ˉ ˉ . amphibrachys anapaesto iunctus facit paeonem secundum et iambum ˘ ˉ ˘ ˘ , ˘ ˉ . amphibrachys dactylo iunctus facit diiambum et pyrrichium ˘ ˉ ˘ ˉ , ˘ ˘ . amphibrachys amphibrachi iunctus facit paeonem secundum et trochaeum ˘ ˉ ˘ ˘ , ˉ ˘ .</p>
+            <p>amphibrachys amphimacro iunctus facit diiambum et iambum ˘ ˉ ˘ ˉ , ˘ ˉ .</p>
+            <p>amphibrachys bacchio iunctus facit paeonem secundum et spondeum ˘ ˉ ˘ ˘ , ˉ ˉ . amphibrachys antibaccho iunctus facit diiambum et trochaeum ˘ ˉ ˘ ˉ , ˉ ˘ .</p>
+            <p>de amphimacro. amphimacrus tribrachi iunctus facit ditrochaeum et pyrrichium ˉ ˘ ˉ ˘ , ˘ ˘ . amphimacrus molosso iunctus facit epitritum secundum et spondeum ˉ ˘ ˉ ˉ , ˉ ˉ . amphimacrus anapaesto iunctus facit ditrochaeum et iambum ˉ ˘ ˉ ˘ , ˘ ˉ . amphimacrus dactylo iunctus facit epitritum secundum et pyrrichium ˉ ˘ ˉ ˉ , ˘ ˘ . amphimacrus amphibrachi iunctus facit ditrochaeum et trochaeum ˉ ˘ ˉ ˘ , ˉ ˘ .</p>
+            <p>amphimacrus amphimacro iunctus facit epitritum secundum et iambum ˉ ˘ ˉ ˉ , ˘ ˉ .</p>
+            <p>amphimacrus bacchio iunctus facit ditrochaeum et spondeum ˉ ˘ ˉ ˘ , ˉ ˉ .</p>
+            <p>amphimacrus antibaccho iunctus facit epitritum secundum et trochaeum ˉ ˘ ˉ ˉ , ˉ ˘ .</p>
+            <p>de bacchio. bacchius tribrachi iunctus facit antispastum et pyrrichium ˘ ˉ ˉ ˘ , ˘ ˘ . bacchius molosso iunctus facit epitritum primum et <milestone unit="page" n="p.644vol.VIKeil"/> spondeum ˘ ˉ ˉ ˉ , ˉ ˉ . bacchius anapaesto iunctus facit antispastum et iambum ˘ ˉ ˉ ˘ , ˘ ˉ . bacchius dactylo iunctus facit epitritum primum et pyrrichium ˘ ˉ ˉ ˉ , ˘ ˘ . bacchius amphibrachi iunctus facit antispastum et trochaeum ˘ ˉ ˉ ˘ , ˉ ˘ . bacchius amphimacro iunctus facit epitritum primum et iambum ˘ ˉ ˉ ˉ , ˘ ˉ . bacchius bacchio iunctus facit antispastum et spondeum ˘ ˉ ˉ ˘ , ˉ ˉ . bacchius antibaccho iunctus facit epitritum primum et trochaeum ˘ ˉ ˉ ˉ , ˉ ˘ .</p>
+            <p>de antibaccho. antibacchus tribrachi iunctus facit ionicum maiorem et pyrrichium ˉ ˉ ˘ ˘ , ˘ ˘ . antibacchus molosso iunctus facit epitritum tertium et spondeum ˉ ˉ ˘ ˉ , ˉ ˉ . antibacchus anapaesto iunctus facit ionicum maiorem et iambum ˉ ˉ ˘ ˘ , ˘ ˉ . antibacchus dactylo iunctus facit epitritum tertium et pyrrichium ˉ ˉ ˘ ˉ , ˘ ˘ . antibacchus amphibrachi iunctus facit ionicum maiorem et trochaeum ˉ ˉ ˘ ˘ , ˉ ˘ .</p>
+            <p>antibacchus amphimacro iunctus facit epitritum tertium et iambum ˉ ˉ ˘ ˉ , ˘ ˉ . antibacchus bacchio iunctus facit ionicum maiorem et spondeum ˉ ˉ ˘ ˘ , ˉ ˉ . antibacchus antibaccho iunctus facit epitritum tertium et trochaeum ˉ ˉ ˘ ˉ , ˉ ˘ .</p>
+            <p>requirendum nobis est etiam, quo modo pedes sint diuidendi.</p>
+            <p>omnium pedum trina diuisio est, excepto amphibrachi et epitrito. unius enim tripla diuisio est, id est amphibrachys, quia quattuor tempora habet, in uno et tribus diuiditur ˘ ˉ ˘ ; et ideo dicitur tripla, quia unus ad tres conparatus triplus est. epitritorum autem re uera epitrita diuisio est, quia epitritus septem tempora habet, et diuiditur in tribus et quattuor ˘ ˉ ˉ ˉ : quattuor enim in se tres <del>continet</del> habet et unum, qui trium tertia pars est. quos propter hoc Donatus excepit, quia in metris difficile poterunt inueniri.</p>
+            <p>prima ergo diuisio est disyllaborum, quae in aequis temporibus diuiditur, quae etiam dactylica nuncupatur, id est pyrrichius, qui constat ex breui et breui, habet tempora duo, diuiditur ita ˘ ˘ . spondeus, qui constat ex duabus longis, temporum quattuor, diuiditur ita ˉ ˉ .</p>
+            <p>dactylus, qui constat ex longa et duabus breuibus, diuiditur ita ˉ ˘ ˘ .</p>
+            <p>anapaestus, qui constat ex duabus breuibus et longa, habet tempora quattuor, diuiditur ita ˘ ˘ ˉ . dispondius, qui constat ex quattuor longis, habet tempora octo, diuiditur ita ˉ ˉ ˉ ˉ .</p>
+            <p>proceleumaticus, qui constat ex quattuor breuibus, habet tempora quattuor, diuiditur ita ˘ ˘ ˘ ˘ . diiambus, qui constat ex duobus iambis, habens tempora sex, diuiditur ita ˘ ˉ ˘ ˉ . ditrochaeus, qui constat ex duobus trochaeis, habet tempora sex, diuiditur ita ˉ ˘ ˉ ˘ . choriambus, qui constat ex longa, duabus breuibus et longa, <del>id est</del> habet tempora sex, <milestone unit="page" n="p.645vol.VIKeil"/> diuiditur ita ˉ ˘ ˘ ˉ . antispastus, qui constat ex breui, duabus longis et breui, habet tempora sex et diuiditur ita ˘ ˉ ˉ ˘ .</p>
+            <p>item secunda diuisio est dupla, quae etiam iambica nuncupatur, id est trochaeus, qui constat ex longa et breui, temporum trium, diuiditur ita ˉ ˘ . iambus, qui constat ex breui et longa, temporum trium, diuiditur ita ˘ ˉ . molossus, qui constat ex tribus longis, temporum sex, diuiditur ita ˉ ˉ ˉ . tribrachys, qui constat ex tribus breuibus, temporum trium, diuiditur ita ˘ ˘ ˘ . ionicus maior, qui constat ex duabus longis et duabus breuibus, temporum sex, diuiditur ita ˉ ˉ ˘ ˘ . ionicus minor, qui constat ex <supplied>duabus</supplied> breuibus et duabus longis, id est temporum sex, diuiditur ita ˘ ˘ ˉ ˉ .</p>
+            <p>tertia diuisio est, quae hemiolia siue paeonica nominatur, quotiens numerus ad numerum conparatus habet maior minorem numerum et medietatem eius, id est amphimacrus, qui constat ex longa, breui et longa, temporum quinque, diuiditur ita ˉ ˘ ˉ . bacchius ex breui et duabus longis, temporum quinque, diuiditur ita ˘ ˉ ˉ .</p>
+            <p>antibacchus ex duabus longis et breui, temporum quinque, diuiditur ita ˉ ˉ ˘ . paeon primus ex longa prima et tribus breuibus, temporum quinque, diuiditur ita ˉ ˘ ˘ ˘ . paeon secundus ex secunda longa et tribus breuibus, temporum quinque, diuiditur ita ˘ ˉ ˘ ˘ .</p>
+            <p>paeon tertius ex tertia longa et tribus breuibus, temporum quinque, diuiditur ita ˘ ˘ ˉ ˘ . paeon quartus ex quarta longa et tribus breuibus, temporum quinque, diuiditur ita ˘ ˘ ˘ ˉ .</p>
+            <p>conpleta est, sicut putamus, trina pedum diuisio.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

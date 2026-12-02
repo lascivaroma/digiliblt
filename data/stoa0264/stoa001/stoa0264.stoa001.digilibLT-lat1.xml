@@ -31,16 +31,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="chapter" matchPattern="(\w+).(\d+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/*[(self::tei:p or self::tei:div) and @n='$2'])">
-               <p>This pointer pattern extracts unknown</p>
-            </cRefPattern>
-            <cRefPattern n="chapter" matchPattern="(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
-               <p>This pointer pattern extracts unknown</p>
-            </cRefPattern>
-         </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
+        <citeStructure match="./p" use="@n" unit="chapter" delim="." />
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -3957,42 +3952,42 @@
                      bubulorum. Quantocumque tempore cursus tenebit, nauigantes escis
                      abstinent.</hi>
                </p>
-               <p n="9 (11)">Multae et aliae circa Brittaniam insulae, e quibus Thyle ultima, in qua
+               <p n="9(11)">Multae et aliae circa Brittaniam insulae, e quibus Thyle ultima, in qua
                   aestivo solstitio sole de cancri sidere faciente transitum nox <hi rend="bold"
                      >paene</hi> nulla: brumali solstitio perinde nullus dies. Vltra Thylen
                   accipimus pigrum et concretum mare.</p>
-               <p n="9 (12)">
+               <p n="9(12)">
                   <hi rend="bold">A Calidoniae promunturio Tylen petentibus bidui navigatio est.
                      Inde excipiunt Ebudes insulae quinque numero, quarum incolae nesciunt fruges,
                      piscibus tantum et lacte vivunt.</hi>
                </p>
-               <p n="9 (13)">
+               <p n="9(13)">
                   <hi rend="bold">Rex unus est universis, nam quotquot sunt, omnes angusta
                      interluvie dividuntur. Rex nihil suum habet, omnia universorum.</hi>
                </p>
-               <p n="9 (14)">
+               <p n="9(14)">
                   <hi rend="bold">Ad aequitatem certis legibus stringitur ac ne avaritia devertat a
                      vero, discit paupertate iustitiam, utpote cui nihil sit rei familiaris, verum
                      alitur e publico.</hi>
                </p>
-               <p n="9 (15)">
+               <p n="9(15)">
                   <hi rend="bold">Nulla illi femina datur propria, sed per vicissitudines, in
                      quamcunque commotus sit, usurariam sumit. Vnde ei nec votum nec spes conceditur
                      liberorum.</hi>
                </p>
-               <p n="9 (16)">
+               <p n="9(16)">
                   <hi rend="bold">Secundam stationem euntibus Orchades praebent. Sed Orchades ab
                      Ebudibus porro sunt septem dierum totidemque noctium cursu numero tres. Vacant
                      homine, non habent siluas, tantum iunceis herbis inhorrescunt. Cetera earum
                      nudae harenae et rupes tenent.</hi>
                </p>
-               <p n="9 (17)">
+               <p n="9(17)">
                   <hi rend="bold">Ab Orchadibus Tylen usque quinque dierum ac noctium nauigatio est.
                      Sed Tyle larga et diutina Pomona copiosa est. Qui illic habitant, principio
                      veris inter pecudes pabulis vivunt, dein lacte, in hiemem conpercunt arborum
                      fructus. Vtuntur feminis vulgo: certum matrimonium nulli.</hi>
                </p>
-               <p n="11 (19)">praeterea, ut taceam metallorum largam variamque copiam quibus
+               <p n="11(19)">praeterea, ut taceam metallorum largam variamque copiam quibus
                   Brittaniae solum undique generum pollet venis locupletibus, gagates hic plurimus
                   optimusque est lapis: si decorem requiras, nigrogemmeus: <hi rend="bold">si
                      qualitatem, nullius fere ponderis,</hi> si naturam, aqua ardet, oleo

@@ -82,16 +82,10 @@
           <desc>dr cum tractu longo supra r</desc>
         </char>
       </charDecl>
-      <refsDecl n="CTS">
-        <cRefPattern matchPattern="(\w+).(\w+)"
-          replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/tei:div[@n='$2'])"
-          n="chapter">
-          <p>This pointer pattern extracts section</p>
-        </cRefPattern>
-        <cRefPattern matchPattern="(\w+)"
-          replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])" n="book">
-          <p>This pointer pattern extracts book</p>
-        </cRefPattern>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="book">
+        <citeStructure match="./div" use="@n" unit="chapter" delim="." />
+      </citeStructure>
       </refsDecl>
     </encodingDesc>
     <profileDesc>

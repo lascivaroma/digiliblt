@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Fragmentum Parisinum de notis [= notarum quae uersibus apponi consuerunt laterculus]</title>
+            <respStmt>
+               <resp>transcodifica di base da rtf a xml-tei</resp>
+               <name>piero colombo - step srl</name>
+            </respStmt>
+            <respStmt>
+               <resp>Controllo marcatura XML-TEI</resp>
+               <name>Alberto Crotto </name>
+            </respStmt>
+            <author xml:id="AUT000000">
+               <persName type="usualname">Anonymus</persName>
+               <persName type="fullname">Anonymus</persName>
+               <date from="-0001" to="-0002"/>
+               <note type="bio" xml:lang="it">Autore anonimo</note>
+               <note type="bio" xml:lang="en">Anonymous author</note>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2020</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000212</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>
+                  <hi rend="italic">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc.</hi>, ex recensione H. Keilii, Hildesheim 1961, 533-536 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</p>
+               <p>Scheda in allestimento</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>
+                  <hi rend="italic">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc</hi>., ex recensione H. Keilii, Hildesheim 1961, 533-536 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</p>
+               <p>Work in progress</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 533-536 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         
+         <charDecl>
+            <char xml:id="char1">
+               <desc>asteriscus</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="※" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char2">
+               <desc>ceraunion</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="★" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char3">
+               <desc>obelos</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="—" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char4">
+               <desc>asteriscus cum obelo</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="※—" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char5">
+               <desc>simplex ductus</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="ﬥ" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char6">
+               <desc>diple</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="˃" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char7">
+               <desc>diple periestigmene</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="⸖" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char8">
+               <desc>antisigma</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="Ɔ" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char9">
+               <desc>antisigma cum puncto</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="Ɔ." version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char10">
+               <desc>coronis</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value=" ͡ " version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char11">
+               <desc>diple obelismene</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="&gt;—" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char12">
+               <desc>aversa obelismene</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="˂—" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char13">
+               <desc>obelus adpunctus</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value=".—." version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char14">
+               <desc>obelus cum aversa</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="—˂" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char15">
+               <desc>diple superne obelata</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="&gt;¯" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char16">
+               <desc>recta et aversa superne obelata</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="&gt;¯ ˂¯" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char17">
+               <desc>chi et ro</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="☧" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char18">
+               <desc>phi et ro</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="ΦP" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char19">
+               <desc>ancora superior</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="↑" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char20">
+               <desc>ancora inferior</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="↓" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char21">
+               <desc>bis dictum</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="›" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char22">
+               <desc>alienus versus</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value=".Ɔ" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char23">
+               <desc>metafrasis latina</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="F" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char24">
+               <desc>metafrasis graeca</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="Φ" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char25">
+               <desc>aprepes</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="M" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char26">
+               <desc>contra historiam</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="Π" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char27">
+               <desc>supervacuus</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="Θ" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char28">
+               <desc>repugnans</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="∙−" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char29">
+               <desc>recte positus</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="H※" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char30">
+               <desc>praepositum sine consequente</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="_" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char31">
+               <desc>consequens sine praeposito</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="∙_" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char32">
+               <desc>alienus et supervacuus</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="-˃" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char33">
+               <desc>graeca metafrasis et bis dictum et repugnans</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="Φ)Φן" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char34">
+               <desc>graeca metafrasis et repugnans</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="ΦP" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char35">
+               <desc>graeca metafrasis et latina</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="ΦF" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+         </charDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT</hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi> : grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici. <lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt; <lb/>
+               <hi rend="italic">loci desperati</hi> :  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo <lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...] <lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000020">
+                  <catDesc xml:lang="it">Grammatica</catDesc>
+                  <catDesc xml:lang="en">Grammar</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="-1" to="-1"/>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000212.dlt000212.digilibLT-lat1">
+         <head>Parisinus de notis</head>
+         <div type="section">
+            <head>de notis</head>
+            <p>
+               <g ref="#char3"/> obelus. <g ref="#char1"/> asteriscus. <g ref="#char4"/> asteriscus cum obelo. <g ref="#char5"/> simplex ductus. <g ref="#char6"/> diple. <g ref="#char7"/> diple periestigmene.<g ref="#char8"/> antisigma. <g ref="#char9"/> antisigma cum puncto. <g ref="#char10"/> coronis.<g ref="#char11"/> diple obelismene. <g ref="#char12"/> auersa obelismene.<g ref="#char2"/> ceraunion. <milestone unit="page" n="p.534vol.VIIKeil"/>
+               <g ref="#char13"/> obelus adpunctus. <g ref="#char14"/> obelus cum auersa. <g ref="#char15"/> diple superne obelata.<g ref="#char16"/> recta et auersa superne obelatae. <g ref="#char17"/> chi et ro.<g ref="#char18"/> fi et ro.<g ref="#char19"/> ancora superior.<g ref="#char20"/>ancora inferior. alogus. his solis in adnotationibus Ennii Lucilii et historicorum usi sunt † uarrus hennius haelius aequae et postremo Probus, qui illas in Virgilio et Horatio et Lucretio apposuit, ut <supplied>in</supplied> Homero Aristarchus.</p>
+            <p>
+               <g ref="#char3"/> obelus uersibus apponitur hac causa. Pisistratus quondam Atheniensium tyrannus inordinata et confusa adhuc poesi Homeri praemio sollicitare proposuit eos qui <supplied>eam</supplied> ordinarent iisque praemii nomine in singulos uersus singulos obolos constituit. mercede multi inducti pauperes, quibus ingenium affluebat, quoniam aut inuenire aut disponere † debebat non poterant, fingendo plurimos uersus operis nobilitatem corruperunt.</p>
+            <p>unde euenit, ut postea prudentiores uiri, quorum summus in hac re fuit Aristarchus, quotiens inprobarent uersus quasi aut malos aut non Homericos, obelo potissimum notandos existimarent. nam et ipsius Homeri proprios sed non eo dignos eadem hac nota condemnarunt.</p>
+            <p>
+               <g ref="#char1"/> asteriscum Aristophanes apponebat illis locis quibus sensus deesset, Aristarchus autem ad eos, qui in hoc puta loco positi erant, cum aliis scilicet non recte ponerentur. item Probus et antiqui nostri. <milestone unit="page" n="p.535vol.VIIKeil"/>
+               <g ref="#char4"/>asteriscus cum obelo propria nota est Aristarchi. utebatur autem ea in his uersibus, qui non suo loco positi erant. item antiqui nostri et Probus. <g ref="#char5"/> simplex ductus inter uersus ponebatur ad separandas res a rebus quae inconexa currerent, quem ad modum <supplied>in</supplied> catalogo, cum loca a locis aut <supplied>regiones a</supplied> regionibus, et in agone, <supplied>cum</supplied> praemia a praemiis, certamina a diuersis certaminibus separantur.</p>
+            <p>
+               <g ref="#char6"/> diplen aperistikton primus Leagoras Syracusanus apposuit Homericis uersibus ad separationem Olympi a caelo, proprie Olympum ab eo pro monte positum adnotans, nusquam pro caelo, quod saepe <foreign xml:lang="grc">οὐρανὸν εὐρύν</foreign> dicat et <foreign xml:lang="grc"> μακρὸν Ὄλυμπον</foreign>, neque e contrario epitheta permutet. ponebat autem tam ad montis significationes quam ad caeli: utrimque manifestatur uoluntas eius. usus et in multis Aristarchus, nunc ea quae praeter consuetudinem tam uitae nostrae quam ipsius poetae apud eum inuenirentur adnotans, nunc proprias ipsius figuras, interdum ea in quibus copiosus est, rursus quae semel apud eum ponerentur. similiter in nostris auctoribus Probus. <g ref="#char7"/> diple periestigmene apponebatur in his quae Zenodotus Ephesius non recte adiecerat aut detraxerat aut permutauerat. et nostri ea usi sunt. <g ref="#char8"/> antisigma ponebatur ad eos uersus quorum ordo permutandus erat.</p>
+            <p>sic et in nostris auctoribus inuenitur.</p>
+            <p>
+               <g ref="#char9"/> antisigma cum puncto ponebatur, cum eiusdem sensus uersus duplices essent et dubitaretur, qui potius legendi. sic et apud nostros.<g ref="#char10"/> coronis tantum in fine libri posita inuenitur.</p>
+            <p>
+               <g ref="#char2"/> ceraunium ponitur, quotiens multi uersus inprobantur, ne per singulos obelentur.</p>
+            <milestone unit="page" n="p.536vol.VIIKeil"/>
+            <p>
+               <g ref="#char12"/> auersa obelismene † in ore ponitur, quae ad aliquid respiciunt ut <quote type="poetry">«nosne tibi fluxas Phrygiae»</quote>.</p>
+            <p>
+               <g ref="#char13"/> obelus cum puncto ad ea de quibus dubitatur tolli debeant necne.</p>
+            <p>
+               <g ref="#char11"/> diple obelismene ad separandas in comoediis et tragoediis periodos.</p>
+            <p>
+               <g ref="#char14"/>
+               <supplied> obelus cum</supplied> auersa, quotiens strofae antistrofos infertur.</p>
+            <p>
+               <g ref="#char15"/> diple superne obelata ponitur ad condicionem locorum uel temporum uel personarum mutatam.</p>
+            <p>
+               <g ref="#char16"/> recta et auersa superne obelatae ponuntur cum eadem * significant similemque sequentem esse.</p>
+            <p>
+               <g ref="#char17"/> chi et ro. haec sola ex uoluntate unius cuiusque ad aliquid adnotandum ponitur.</p>
+            <p>
+               <g ref="#char18"/> fi et ro. haec apponuntur, quotiens uel emendatio uel sensus sollicitius est inspiciendus.</p>
+            <p>
+               <g ref="#char19"/> ancora superior ad aliquod praecipue dictum.</p>
+            <p>
+               <g ref="#char20"/> ancora inferior ad humilius uel inconuenientius quid enuntiatum.</p>
+            <p>
+               <hi rend="bold"> notae simplices</hi>
+            </p>
+            <p>
+               <g ref="#char21"/> bis dictum. <g ref="#char22"/> alienus uersus. <g ref="#char23"/> metafrasis Latina. <g ref="#char24"/> metafrasis Graeca. <g ref="#char25"/> malum metrum aut aprepes. <g ref="#char26"/> contra historiam. <g ref="#char27"/> superuacuus. <g ref="#char28"/> repugnans. <g ref="#char29"/> recte positus et pugnanti contrarius. <g ref="@char30"/> praepositum sine consequente. <g ref="#char31"/> consequens sine praeposito. <g ref="#char32"/> alienus et superuacuus. <g ref="#char33"/> Graeca metafrasis et bis dictum et repugnans. <g ref="#char34"/> Graeca metafrasis et repugnans. <g ref="#char35"/> metafrasis Graeca et Latina. <milestone unit="page" n="p.537vol.VIIKeil"/>
+            </p>
+         </div>
+      </body>
+   </text>
+</TEI>

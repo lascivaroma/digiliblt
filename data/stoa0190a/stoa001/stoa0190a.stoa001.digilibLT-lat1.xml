@@ -31,16 +31,12 @@
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
-      <refsDecl n="CTS">
-        <cRefPattern n="part" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/tei:div[@n='$2']//tei:ab[@n='$3'])">
-          <p>This pointer pattern extracts section within chapters</p>
-        </cRefPattern>
-        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/tei:div[@n='$2'])">
-          <p>This pointer pattern extracts section within chapters</p>
-        </cRefPattern>
-        <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
-          <p>This pointer pattern extracts chapters</p>
-        </cRefPattern>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="book">
+        <citeStructure match="./div" use="@n" unit="section" delim=".">
+          <citeStructure match=".//ab" use="@n" unit="part" delim="." />
+        </citeStructure>
+      </citeStructure>
       </refsDecl>
       <projectDesc>
         <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>

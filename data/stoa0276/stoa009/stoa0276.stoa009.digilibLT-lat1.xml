@@ -30,13 +30,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
          </projectDesc>
          <editorialDecl>
-
             <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
@@ -71,16 +72,13 @@
          </langUsage>
       </profileDesc>
    </teiHeader>
-
    <text>
-
-
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0276.stoa009.digilibLT-lat1">
          <div>
             <head>PASSIO SANCTARUM PERPETUAE ET FELICITATIS</head>
             <div type="cap" n="1">
                <p>
-                  <milestone unit="par" n="1"/> Si vetera fidei exempla, et Dei gratiam testificantia et aedificationem hominis operantia, propterea in litteris sunt digesta, ut lectione eorum quasi repraesentatione rerum et Deus honoretur et homo confortetur, cur non et nova documenta aeque utrique causae convenientia et digerantur?  <milestone unit="par" n="2"/>  Vel quia proinde et haec vetera futura quandoque sunt et necessaria posteris, si in praesenti suo tempore minori deputantur auctoritati, propter praesumptam venerationem antiquitatis.  <milestone unit="par" n="3"/>  Sed viderint qui unam virtutem Spiritus unius Sancti pro aetatibus iudicent temporum, cum maiora reputanda sunt novitiora quaeque, ut novissimiora, secundum exuperationem gratiae in ultima saeculi spatia decretam.  <milestone unit="par" n="4"/>  
+                  <milestone unit="par" n="1"/> Si vetera fidei exempla, et Dei gratiam testificantia et aedificationem hominis operantia, propterea in litteris sunt digesta, ut lectione eorum quasi repraesentatione rerum et Deus honoretur et homo confortetur, cur non et nova documenta aeque utrique causae convenientia et digerantur?  <milestone unit="par" n="2"/>  Vel quia proinde et haec vetera futura quandoque sunt et necessaria posteris, si in praesenti suo tempore minori deputantur auctoritati, propter praesumptam venerationem antiquitatis.  <milestone unit="par" n="3"/>  Sed viderint qui unam virtutem Spiritus unius Sancti pro aetatibus iudicent temporum, cum maiora reputanda sunt novitiora quaeque, ut novissimiora, secundum exuperationem gratiae in ultima saeculi spatia decretam.  <milestone unit="par" n="4"/>
                   <hi rend="italic">In novissimis enim diebus, dicit Dominus, effundam de Spiritu meo super omnem carnem, et prophetabunt filii filiaeque eorum; et super servos et ancillas meas de meo Spiritu effundam; et iuvenes visiones videbunt, et senes somnia somniabunt</hi>.  <milestone unit="par" n="5"/>  Itaque et nos, qui sicut prophetias ita et visiones novas pariter repromissas et agnoscimus et honoramus, ceterasque virtutes Spiritus Sancti ad instrumentum Ecclesiae deputamus (cui et missus est idem omnia donativa administratu<supplied>ru</supplied>s in omnibus, pro<supplied>ut</supplied> unicuique distribuit Dominus) necessario et digerimus et ad gloriam Dei lectione celebramus, ut ne qua aut inbecillitas aut desperatio fidei apud veteres tantum aestimet gratiam divinitatis conversatam, sive <supplied>in</supplied> martyrum sive in revelationum dignatione, cum semper Deus operetur quae repromisit, non credentibus in testimonium, credentibus in beneficium.  <milestone unit="par" n="6"/>  Et nos itaque <hi rend="italic">quod audivimus et contrectavimus, annuntiamus et vobis</hi>, fratres et filioli, <hi rend="italic">uti et vos</hi> qui interfuistis rememoremini gloriae Domini, et qui nunc cognoscitis per auditum <hi rend="italic">communionem habeatis cum</hi> sanctis martyribus, et per illos cum Domino nostro <hi rend="italic">Iesu Christo</hi>, cui est claritas et honor in saecula saeculorum. Amen.</p>
             </div>
             <div type="cap" n="2">
@@ -165,9 +163,6 @@
      <milestone unit="par" n="11"/>  O fortissimi ac beatissimi martyres! O vere vocati et electi in gloriam Domini nostri Iesu Christi! Quam qui magnificat et honorificat et adorat, utique et haec non minora veteribus exempla in aedificationem Ecclesiae legere debet, ut novae quoque virtutes unum et eundem semper Spiritum Sanctum usque adhuc operari testificentur, <supplied>et</supplied> omnipotentem Deum Patrem et Filium eius Iesum Christum Dominum nostrum, cui est claritas et inmensa potestas in saecula saeculorum. Amen. </p>
             </div>
          </div>
-   
-   
       </body>
    </text>
-
 </TEI>

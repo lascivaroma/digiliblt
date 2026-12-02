@@ -3,7 +3,8 @@
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Fragmentum Parisinum de rhythmo</title>
+            <title>Fragmentum Parisinum de iambico metro</title>
+            <author/>
             <respStmt>
                <resp>transcodifica di base da rtf a xml-tei</resp>
                <name>piero colombo - step srl</name>
@@ -26,48 +27,48 @@
                   <ref target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
                </p>
             </availability>
-            <idno>dlt000214</idno>
+            <idno>dlt000209</idno>
          </publicationStmt>
          <sourceDesc>
             <p>
-               <hi rend="italic">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc.,</hi> ex recensione H. Keilii, Hildesheim 1961, 631, 14-632 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</p>
+               <hi rend="italic">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc.,</hi> ex recensione H. Keilii, Hildesheim 1961, 630, 2-631, 12 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</p>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
-	        <projectDesc>
+         
+         <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
-	        </projectDesc>
-	        <editorialDecl>
+         </projectDesc>
+         <editorialDecl>
             <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT</hi>
             </p>
-	           <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone
 	  l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note
 	  e commenti e ogni altro contenuto redatto da editori moderni.</p>
-	           <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima
 	  correttezza di trascrizione</p>
-	           <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la
 	  distinzione u/v minuscole.</p>
-	           <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
-	           <p> Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi> :
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p> Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi> :
 	  grassetto, corsivo, spaziatura espansa. </p>
-	           <p> Sono stati normalizzati e marcati nel modo seguente i diacritici. <lb/> espunzioni:
+            <p> Sono stati normalizzati e marcati nel modo seguente i diacritici. <lb/> espunzioni:
 	  &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;
 	  <lb/>
-	              <hi rend="italic">loci desperati</hi> :
+               <hi rend="italic">loci desperati</hi> :
 	   &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo <lb/>
 	  lacuna materiale: &lt;gap/&gt; si visualizza [...] <lb/> lacuna integrata dagli editori:
 	  &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;
 	 </p>
-	           <p> Sono stati marcati i termini in lingua greca
+            <p> Sono stati marcati i termini in lingua greca
 	  &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;
 	 </p>
-	           <p> Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi
+            <p> Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi
 	  [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
-	           </p>
-	        </editorialDecl>
+            </p>
+         </editorialDecl>
       </encodingDesc>
       <profileDesc>
          <langUsage>
@@ -77,11 +78,9 @@
    </teiHeader>
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0361a.stoa002.digilibLT-lat1">
-         <head>Fragmentum Parisinum de rhythmo</head>
+         <head>Fragmentum Parisinum de iambico metro</head>
          <p>
-            <milestone unit="row" n="riga 14 vol. VI Keil"/> dicimus rhythmum esse, ubi tantum legitimi pedes sunt et nullo modo certo fine; metrum esse, ubi pedes legitimi certo fine coercentur. </p>
-         <p> rursus quoniam eorum metrorum, quae certo fine clauduntur, alia sunt in quibus non habetur ratio diuisionis circa medium, alia sunt in quibus habetur, est haec differentia notanda uocabulis. quapropter illud, ubi non habetur haec ratio, rhythmi <supplied>genus</supplied> metrum proprie uocatum est; hoc autem, ubi habetur, uersus nominatur. unde apparet quoniam non est uersus ex eo appellatus, ut non nulli putant, quod a certo fine ad eius caput reditur: nam hoc illi cum eis etiam metris, quae uersus non sunt, apparet esse commune. sed magis formasse a contrario nomen inuenitur, <supplied>ut</supplied>, quem ad modum grammatici deponens uerbum appellauerunt, quod r litteram non deponat, <del>sed</del> ita quod duobus membris confit, quorum neutrum in alterius loco salua lege numerorum constituitur, <del>et</del> quia uerti non potest, uersus uocetur. quod ut manifestius fiat, subiciamus exempla. <quote type="poetry">«arma uirumque cano»</quote>, ecce una pars uersus: <quote type="poetry">«Troiae qui primus ab oris»</quote>, ecce altera. uerte ordinem et pronuntia Troiae qui primus ab oris arma <milestone unit="page" n="p. 632 vol. VI Keil"/> uirumque cano. uides quia hae partes in tantum differunt, ut alii pedes metri esse cernantur. quia ergo diuisiones istae omnimodis a se inuicem dissident et metrum ex eis rursum non fit heroicum, ab hac causa uersus dicitur <foreign xml:lang="grc">κατ’ ἀντίφρασιν</foreign>, quod reuerti non possit. si autem tales diuisiones sint, quales in illo metro sunt, <quote type="poetry">«cornua uelatarum uertimus antemnarum»</quote>, et uertere poteris iterum, ut est uertimus antemnarum cornua uelatarum, quia sibi praepostero ordine copulari possunt, nihilo minus metrum faciunt heroicum. tales compositiones uersus omnino appellari non <del>proprie</del> possunt, nisi abusiue, sed tantum metra uocantur. haec etiam in reliquis metrorum generibus fieri similiter dicimus. </p>
-         <milestone unit="page" n="p. 633 vol. VI Keil"/>
+            <milestone unit="row" n="riga2vol.VIKeil"/> iambicum metrum a monometro hypercatalecto usque in octametrum acatalectum Iuba teste procedit. recipit autem pedes quinque, iambum, tribrachyn, spondium, dactylum, anapaestum. sed locis inparibus, id est primo, tertio, quinto et deinceps, omnes quos diximus indifferenter suscipit pedes; locis uero paribus, id est secundo, quarto, sexto et deinceps, tantum tres, iambum, tribrachyn et anapaestum. et hoc omnes fere, qui diligenter iambico usi sunt, custodiuerunt. sed Latini comici, dum satis student communibus fabulis et gestiunt comoedias ad sermonem uitae uocare, corruperunt leges iambi. nam primum secundo et quarto et sexto, id est paribus locis, non illis tribus tantum pedibus utuntur, sed omnibus quinque. nec illud etiam seruant, ut uel quadam uarietate in ipsis pedibus utantur, sed quoniam recipit, ut diximus, spondium, plerumque omnes spondios faciunt; quoniam anapaestum, plerumque omnes anapaestos, atque eadem de ceteris seruant. quin etiam contenti sunt plerumque unum tantum locum in toto uersu pedi legitimo reseruare, nec non solutiones ita crebras ponunt, ut plerumque decem breues et amplius sequentes <milestone unit="page" n="p.631vol.VIKeil"/> deprehendas. plerumque etiam aut acephalos faciunt eosdem iambos aut hypercatalectos, quae res metrum hoc, id est iambicum, in trochaicum conuertat necesse est. nam siue unam syllabam demas ab initio, siue unam addas de iambo, trochaicum facis. quae res dedit eis occasionem, ut <supplied>in</supplied> iambicis metris etiam legibus trochaicorum uterentur. igitur propter has causas sciendum est in comoediam plerumque incidere et dactylica metra propter dactylum, et anapaestica propter anapaestum, et spondiaca propter spondium, et quae de tribrachi fiunt, nec non, ut diximus, propter acephalos uel hypercatalectos uersus etiam trochaica. nec illud seruant Latini, ut trimetros tantum uersus efficiant. nam crescunt a trimetris usque in octametros, id est faciunt uersus de sedecim pedibus, ultra numquam, nec iterum minorem sex pedibus uersum esse permittunt. </p>
       </body>
    </text>
 </TEI>

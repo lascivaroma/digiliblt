@@ -30,7 +30,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="oration">
+        <citeStructure match="./div" use="@n" unit="scholion" delim="."/>
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -76,7 +80,7 @@
 
 
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0357b.stoa001.digilibLT-lat1">
-         <div type="ptext" n="ptext">
+         <div type="ptext" n="1">
             <head>IN CATILINAM I.</head>
             <div type="schol" n="33">
                <p> 
@@ -85,7 +89,7 @@
          </div>
     
     
-         <div type="ptext" n="ptext">
+         <div type="ptext" n="2">
             <head>IN CATILINAM II.</head>
             <div type="schol" n="1">
                <p> 
@@ -116,7 +120,7 @@
          </div>
      
      
-         <div type="ptext" n="ptext">
+         <div type="ptext" n="3">
             <head>IN CATILINAM III.</head>
             <div type="schol" n="15">
                <p> 
@@ -128,7 +132,7 @@
             </div>
          </div>
       
-         <div type="ptext" n="ptext">
+         <div type="ptext" n="4">
             <head>IN CATILINAM IIII.</head>
             <div type="schol" n="1">
                <p> 
@@ -152,7 +156,7 @@
             </div>
          </div>
       
-         <div type="ptext" n="ptext">
+         <div type="ptext" n="5">
             <head>PRO M. MARCELLO.</head>
             <div type="schol" n="9">
                <p> 
@@ -180,7 +184,7 @@
             </div>
          </div>
       
-         <div type="ptext" n="ptext">
+         <div type="ptext" n="6">
             <head>PRO Q. LIGARIO.</head>
             <div type="schol" n="12">
                <p> 
@@ -200,7 +204,7 @@
             </div>
          </div>
       
-         <div type="ptext" n="ptext">
+         <div type="ptext" n="7">
             <head>PRO REGE DEIOTARO.</head>
             <div type="schol" n="1">
                <p> 
@@ -238,7 +242,7 @@
             </div>
          </div>
       
-         <div type="ptext" n="ptext">
+         <div type="ptext" n="8">
             <head>IN VERREM ACT. II LIB. II.</head>
             <div type="schol" n="1">
                <p> 

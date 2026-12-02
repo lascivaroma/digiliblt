@@ -31,7 +31,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -91,7 +93,7 @@
 
 
       <body xml:lang="grc" n="urn:cts:latinLit:stoa0170a.stoa001.digilibLT-lat1">
-         <div type="ptext" n="ptext">
+         <div type="part" n="1">
             <head>EX 'FASTORVM LIBRIS'</head>
 
             <div type="cap" n="1" xml:lang="grc">
@@ -170,7 +172,7 @@
 
          </div>
 
-         <div type="ptext" n="ptext">
+         <div type="part" n="2">
             <head>EX LIBRIS ETRVSCAE DISCIPLINAE</head>
 
             <div type="cap" n="8" xml:lang="grc">
@@ -219,7 +221,7 @@
 
          </div>
 
-         <div type="ptext" n="ptext">
+         <div type="part" n="3">
             <head>EX LIBRIS ʻDE DIIS ANIMALIBVSʼ</head>
 
             <div type="cap" n="10">
@@ -298,7 +300,7 @@
 
          </div>
 
-         <div type="ptext" n="ptext">
+         <div type="part" n="4">
             <head>EX LIBRO ʻDE ORACVLO APOLLINIS CLARIIʼ</head>
 
             <div type="cap" n="18">

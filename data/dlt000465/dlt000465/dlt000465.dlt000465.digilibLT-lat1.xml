@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Scholia in Verg. codicis Medicei</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Beatrice Strona</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <author xml:id="AUT000000">
+               <persName type="usualname">Anonymus</persName>
+               <persName type="fullname">Anonymus</persName>
+               <date from="-0001" to="-0002"/>
+               <note type="bio" xml:lang="it">Autore anonimo</note>
+               <note type="bio" xml:lang="en">Anonymous author</note>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2020</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000465</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>M. Ihm, <hi rend="italic">Die Scholien im Codex Mediceus des Vergilius</hi>, «Rheinisches Museum für Philologie», 45 (1890), 622-636.</p>
+               <p>Scheda in allestimento</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>M. Ihm, <hi rend="italic">Die Scholien im Codex Mediceus des Vergilius</hi>, «Rheinisches Museum für Philologie», 45 (1890), 622-636.</p>
+               <p>Work in progress</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">M. Ihm, Die Scholien im Codex Mediceus des Vergilius, «Rheinisches Museum für Philologie», 45 (1890), 622-636.</bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000037">
+                  <catDesc xml:lang="it">Scoliastica</catDesc>
+                  <catDesc xml:lang="en">Scholia</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="-1" to="-1">999 (non ante saec. V)</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000465.dlt000465.digilibLT-lat1">
+         <div n="I6">
+            <p>DEVS. Augustus, quem appellat deum a beneficio accepto: vel Roma, ut ait Apronianus.</p>
+         </div>
+         <div n="II15">
+            <p>NONNE MENALCAN. Per Menalcan intellegit Cebetem puerum, qui quanquam teste Aproniano Aegyptius esset, non carebat gratia.</p>
+         </div>
+         <div n="III18">
+            <p>LYCISCA. Nomen est canis, vel fictum a poeta ex lyco, id est lupo, vel ut Apronianus ait, quasi Lacessa, ut sit ex Laconia, quoniam ex ea regione optimi veniunt canes.</p>
+         </div>
+         <div n="III60">
+            <p>AB IOVE PRINCIPIVM. Vult Apronianus ut per Iovem et Apollinem intellegamus Octavium Caesarem, qui Iovi et Apollini templa fecerit.</p>
+         </div>
+         <div n="IV57">
+            <p>LINO. Linus peritissimus cytharae, Apollinis et Calliopes filius, Orphei discipulus. Hic cum uxorem erudiret periit: in cuius honorem cytharae chordas dedicavit.</p>
+         </div>
+         <div n="VI67">
+            <p>LINVS] . . . . fuit. Hic cum uxorem duceret periit. Huius in honorem/////////cord[a]s [l]in[eas]? Quae canerent fecit.</p>
+         </div>
+         <div n="VI70">
+            <p>ASCRAEO] hesiod[o] scilicet quem imitatus georgica scribsit, unde ait: ‘ascreumque [cano roma]na per op[pida carmen]’. Nam as[cra civitas?] boetiae [est ubi? he]s[i]odus [natus? . . .] persem[. . . . . . .].</p>
+         </div>
+         <div n="VI79">
+            <p>DAPES] viscera. DONA] caput.</p>
+         </div>
+         <div n="VI83">
+            <p>EVROTAS] flubius lacedemoniae.</p>
+         </div>
+         <div n="VII17">
+            <p>SERIA] seria necess[a]ria grabia.</p>
+         </div>
+         <div n="VII21">
+            <p>LIBETHRIDES] libetris mons [est helico]nis.</p>
+         </div>
+         <div n="VII33">
+            <p>SINVM LACTIS] sinum lactis hic sit[ellam] dixit, alibi inflation[em . . .] t////m, ut: ‘longius ex a[ltoque] sinum trahit’.</p>
+         </div>
+         <div n="VII41">
+            <p>SARDONIIS] apiastrium.</p>
+         </div>
+         <div n="VII47">
+            <p>DEFENDITE] defendite submobete, ut: ‘hunc, oro, defende furorem' . . . . . . ensus diebusqu . . . . . est pecori fontes et umbram arbuti providete s . . . . . . . s autem vindic[are; ut:] ‘tum teneras defendo a frigore myrtus’.</p>
+         </div>
+         <div n="VII53">
+            <p>HIRSVTAE] [irsut]um spinosum, pi[losum al]ibi, ut: ‘irsutumque [supercili]um’ et: ‘camyris ir[sutae] cornibus aures’. Sig[nifica]t et asperis, ut: ‘fron[dibus ir]sutis’ et: ‘irsuti se[cueru]nt corpora bepres’.</p>
+         </div>
+         <div n="VII61">
+            <p>ALCIDAE] [alcid]es dictus apo tis [alcis i]d est a fortitu[dine qu]ae graece alce [dicitu]r; al[ii] alc[ei filium hercul]em [esse v]olunt.</p>
+         </div>
+         <div n="VII69">
+            <p>HAEC MEMINI] [memini] illam [rem ut]: ‘memini prae[dicere querc]us’ et: ‘nume[ros memini’]. Alibi illius rei [ut: ‘nec memi]nisse viae me[dia palinur]us in [unda’ et: ‘nec ne]morum [patitur memi]nis[se nec herbae’ et . . . . .].</p>
+         </div>
+         <div n="VIII15">
+            <p>ROS]</p>
+            <lg>
+               <l> ros dicitur leu[is u]mo[r noc-]</l>
+               <l>tis, ut ipse a[it: ‘e]rra[ns bu-]</l>
+               <l>cula cam[po de]cut[iat rorem’ ;]</l>
+               <l>et: ‘dumque tymo pasce[ntur apes] </l>
+               <l>dum rore cicades’ qu[. . . . . . </l>
+               <l>etiam apes rore[. . . . . . . . . </l>
+               <l>et frigidum et aer[. . . . . . . </l>
+               <l>ipse ponit trahi[. . . . . . . . . </l>
+               <l>uirgilius addi[t umo-?</l>
+               <l>ris significatio[nem ‘spar-] </l>
+               <l>gens rore leui’ ; [et: ‘ramum] </l>
+               <l>rore madent[em’ ; et: ‘ro-] </l>
+               <l>rantia uidi[mus as-]</l>
+               <l>tra’ ; et: ‘spar[git ra-] </l>
+               <l>pida ungul[a rores san-]</l>
+               <l>guineos’ ; et: ‘ror[antes]</l>
+               <l>sanguine [cristas’.] </l>
+            </lg>
+         </div>
+         <div n="VIII22">
+            <p>LOQVENTES] sonantes.</p>
+         </div>
+         <div n="VIII41">
+            <p>VT] [ut h]ic statim signifi[cat] id est: ‘ut belli signum’. [Sig]nificat autem et quem[ad]modum: ‘ut reduces illi [lud]unt’. Propria autem [sign]ificatione ut posuit: [‘ut fa]ciem mutatus et ora [cupid]o’; et: ‘ut cum te gre[mio a]ccipiet’; et: ‘iret ut [ad mu]ros’.</p>
+         </div>
+         <div n="VIII54">
+            <p>ELECTRA] electra, quae nunc sucina dicimus.</p>
+         </div>
+         <div n="VIII56">
+            <p>ARION] [arion m]usicae artis pe[ritissi]mus fuit. Hic cum [propter? s]ocios se e navi in [mare pr]aecipitasset, [ab uno?] delfino sici[lia pro ?]vectus est’.</p>
+         </div>
+         <div n="VIII65">
+            <p>ADOLE] adole incende ut: ‘ca[stis ad]olendo altaria [taedis’]; et: ‘flammis adol[ere pe]nates imperat’; e[t: ‘panchae]is adolescunt ign[ibus a]rae’; et: ‘iussos ad[olemus] honores’. Sign[ificat] crescit ut: ‘dum [prima] nobis adulesci[t frondi]bus aetas’, unde e[t adules]centiam dici vo[lunt?].</p>
+         </div>
+         <div n="VIII87">
+            <p>PROPTER] iuxta.</p>
+         </div>
+         <div n="IX49">
+            <p>APRICIS] [ap]ricis calidis, ut alibi: ‘[et a]pricis statio [gr]atissima mergis’; [et:] ‘apricis coquitur [vi]ndemia saxis’.</p>
+         </div>
+         <div n="IX50">
+            <p>NEPOTES] [. . . .ex]emplis, ut: ‘hac casti maneant in religione nepotes’; et: ‘maneat nostros ea cura nepotes’; et: ‘carosque nepotes’; et: ‘pugnent ipsique nepotesque’; et: ‘centum conplexa nepotes’; et: ‘anne aliquis magna de stirpe nepotum’; et: ‘animamque nepotis’; et: ‘famamque et facta nepotum’.</p>
+         </div>
+         <div n="IX61">
+            <p>STRINGVNT] [string]unt putant, ut [alibi: ‘stri]ngere comam’. [Signific]a[t] metere ut: ‘et [fragili ia]m stringeret [ordea c]ulmo’. Significat [colliger]e: ‘sed tamen et [quernas] glandes tum [stringe]re tempus’. Sig[nificat co]mponere ut: ‘[et strin]gere remos’. Sig[nificat in]plentem ut: ‘s[tringen]tem ripas’. Signifi[cat vuln]eraverat ut: ‘le[vis hasta] temille strinxerat’. [Significa]t tangat ut: ‘leba [stringat] sine palmu[la caute]s’; et: ‘deflexit par[tim strin]gentia corpus [alma ven]us’; et: ‘tandem strinxit de corpore turni’.</p>
+         </div>
+         <div n="IX65">
+            <p>FASCE] fasce honere ut: ‘iniusto sub fasce uiam carpet’; et: ‘utroque animam sub fasce dedere’.</p>
+         </div>
+         <div n="X2">
+            <p>LYCORIS] [li]corin uolumniam citerin loquitur quam triumuiri [co]rnelius gallus et marcus antonius amauerunt. Quam [pe]r potentiam antonius secum duxit in galliam ad exercitum proficiscens.</p>
+         </div>
+         <div n="X5">
+            <p>DORIS] doris mater ne[reidum] est. Han(c) significa[t ubi di?]cit nereidum m[atri?].</p>
+         </div>
+         <div n="X7">
+            <p>ATTONDENT] adtondent pascuntur, ut: ‘tondentes campum late candore nivali’. Significat pr[ae]ciduntur ut: ‘nocte arida prata tondentur’. Significat detonsis ut: ‘cum tonsis inlot[us] adesit sudor’; et: ‘tondentur quitisi’; et: ‘candidior postquam tondenti barba cadebat’. Significat conpositis ut: ‘tonsisque ferunt mantilia villis’; et: ‘tonsa coma pressa [coro]na’. Significat cultas ut: ‘tonsas cessare novales’; ut: ‘tonsis in ballibus illam past[ores’]; et e contrario: ‘intonsi mon[tes]’.</p>
+         </div>
+         <div n="X11">
+            <p>parnassus mons [phoci]dos, pindus tessali[ae. Ao]niae aganippe f[ons bo]etiae.</p>
+         </div>
+         <div n="X20">
+            <p>VVIDVS] ubidus sagin[atus]</p>
+            <p>uolu/////////////</p>
+         </div>
+         <div n="X49">
+            <p>SECET] [. . . . . ‘secuit] sub nubibus arcum’. Signi[fic]at diviso ut: ‘secto [via limite quadret’ . . . . . . ‘flu]ctusque atros aquilone secabat’; et: ‘secat ultima pistis aequora’; et: ‘carpatium liby[cum]que secat’; et: ‘media aeneas freta nocte secabat’; et: ‘labitur alta secans’. Significat [ha]bet ut: ‘quamquisque secat spem’.</p>
+         </div>
+         <div n="X66">
+            <p>SITHONIASQVE] siton traciae regio es[t a sito-]</p>
+            <lg>
+               <l>ne phillidis patre dic[ta quae]</l>
+               <l>demophonta adama[vit.]</l>
+            </lg>
+         </div>
+         <div n="X67">
+            <p>LIBER] liber interior, cor[tex ex-?]</p>
+            <lg>
+               <l>terior [ut:] ‘udoque doc[ent in-]</l>
+               <l>olescere libro’.</l>
+            </lg>
+         </div>
+         <div n="X.75">
+            <p>SVRGAMVS]</p>
+            <lg>
+               <l>surgamus hic pr[opriam]</l>
+               <l>significationem [habet]</l>
+               <l>id est qui sedem [deserit?]</l>
+               <l>[sive?] erigamur. [Significat]</l>
+               <l>crescentem [ut: ‘illum sur-]</l>
+               <l>gentem ball[ibus imis’]</l>
+               <l>dies////////////</l>
+               <l>altius et/////////</l>
+               <l>surg//////////////</l>
+               <l>et: ‘surg[entes adterat]</l>
+               <l>herb[as’////////////</l>
+               <l>‘surg[entes demoror]</l>
+               <l>[a]ust[ros’///////</l>
+               <l>/////r/////////////</l>
+               <l>////////////////////</l>
+               <l>....................surge//////////////</l>
+               <l>t////////////////////</l>
+               <l>suss////////////////</l>
+               <l>sider///////////////</l>
+            </lg>
+         </div>
+      </body>
+   </text>
+</TEI>

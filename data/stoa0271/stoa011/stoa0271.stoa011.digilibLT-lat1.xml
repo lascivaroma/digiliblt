@@ -32,14 +32,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
          </projectDesc>
          <editorialDecl>
-
-
             <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
@@ -67,57 +67,44 @@
       [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
             </p>
          </editorialDecl>
-
       </encodingDesc>
       <profileDesc>
          <langUsage>
             <language ident="la">Latino</language>
          </langUsage>
       </profileDesc>
-
    </teiHeader>
-
    <text>
-
-
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0271.stoa011.digilibLT-lat1">
          <div type="section">
             <head>AD THEODOSIVM IMPERATOREM</head>
-
             <div type="cap" n="1">
                <p>
                   <hi rend="italic">Symmachus ad Theodosium imperatorem:</hi> beatum iam parvulum meum, cui pium
        <supplied>adrisit</supplied> ... (<hi rend="italic">Arusianus Messius VII p. 458 Keil. s. v.
        Arrisit illi. </hi>) </p>
             </div>
-
             <div type="cap" n="2">
                <p>
                   <hi rend="italic">Symmachus ad Theodosium imperatorem:</hi> solere principes bona verba
       largiri. (<hi rend="italic">Arusianus Messius VII p. 489 Keil. s. v. Largior hanc rem.</hi>)
      </p>
             </div>
-
          </div>
-
          <div type="section">
             <head>DE CENSVRA NON RESTITVENDA</head>
-
             <div type="cap" n="3">
                <p> Quae tempestate resecata est. (<hi rend="italic">cf. Symmachus, epist. IV 29, 2</hi>) </p>
             </div>
          </div>
-
          <div type="section">
             <head>EX LIBRIS INCERTIS</head>
-
             <div type="cap" n="4">
                <p>
                   <hi rend="italic">Retinetis facundissimi Symmachi eximium dictum:</hi> specto feliciter
       virtutis eius augmenta, qui differo laudare principia. (<hi rend="italic">Cassiod. var. XI 1
        fin.</hi>) </p>
             </div>
-
             <div type="cap" n="5">
                <p>
                   <hi rend="italic">Sed si pudoris nostri fecisses utcumque rationem. Symmachianum illud te
@@ -132,14 +119,11 @@
        qui dixit:</hi> sicut vera laus ornat, sic falsa castigat. (<hi rend="italic">Pelag. pap.
        epist. 8 (9).</hi>) </p>
             </div>
-
             <div type="cap" n="6">
                <p>
                   <hi rend="italic">Symmachus sic: </hi> verba dare captivi est, argentum dare satellitis. (<hi rend="italic">Sergii explan. in artem Donati, IV p. 488 Keil</hi>). </p>
             </div>
          </div>
-
       </body>
    </text>
-
 </TEI>

@@ -1,0 +1,1517 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>De observantia ciborum = De uictu II</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Sofia Rota e Beatrice Strona</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <respStmt xml:id="RES000007">
+               <resp xml:lang="it">ideazione e direzione del progetto (ambito linguistico-letterario); preparazione testi e codifica XML; realizzazione schede autori e opere</resp>
+               <resp xml:lang="en">project conception and management (language and literature); text editing; XML encoding; author of introductions to individual authors and works</resp>
+               <persName>
+                  <name>Raffaella Tabacco</name>
+                  <roleName xml:lang="en">Full Professor</roleName>
+                  <roleName xml:lang="it">Professore ordinario</roleName>
+                  <orgName type="email">raffaella.tabacco@uniupo.it</orgName>
+                  <orgName type="inst">Dip. Studi Umanistici - Univ. Piemonte Orientale A.Avogadro</orgName>
+                  <orgName type="web"> </orgName>
+               </persName>
+            </respStmt>
+            <author xml:id="AUT000099">
+               <persName type="usualname">Hippocrates Latinus</persName>
+               <persName type="fullname"/>
+               <date from="0499" to="0599"/>
+               <note type="bio" xml:lang="it">
+                  <p>La designazione <hi rend="italic">Hippocrates Latinus</hi> si può intendere come il complesso di tutte le traduzioni latine dal <hi rend="italic">Corpus Hippocraticum</hi> fino al pieno Medioevo (Kibre 1985), ma in un’accezione più ristretta indica una rosa di traduzioni tardolatine di alcune opere greche di quel <hi rend="italic">Corpus. </hi>Si tratta dei seguenti testi (Mazzini 1983; Mazzini-Flammini 1983; Mazzini 1985; Langslow 2000):</p>
+                  <p>
+                     <hi rend="italic">Aphorismi</hi> - traduzione completa di Ἀφωρισμοί, conservata nei codici <hi rend="italic">Mutinensis</hi> O.I.11 (s. VIII-IX); <hi rend="italic">Parisinus </hi>11219 (s. IX); <hi rend="italic">Parisinus</hi> 7021 (s. IX); <hi rend="italic">Vendocinensis</hi> 172 (s. XI); <hi rend="italic">Rotomangensis </hi>O.55 (s. XI). Edizione: Müller Rohlfsen 1980; cfr. Haverling 1995.</p>
+                  <p>
+                     <hi rend="italic">De aere</hi>
+                     <hi rend="italic">aquis locis</hi> - traduzione completa di Περὶ ἀέρων ὑδάτων τόπων conservata nei codici <hi rend="italic">Ambrosianus </hi>G. 108 inf. (s. IX); <hi rend="italic">Parisinus </hi>7027 (s. IX). Un ulteriore frammento (capitoli 1-11) si legge nel codice <hi rend="italic">Hunterianus</hi> 96 della Biblioteca Universitaria di Glasgow (s. IX). Edizioni: Kühlewein 1905; Gundermann 1911; Grensemann 1996.</p>
+                  <p>
+                     <hi rend="italic">De morbis mulierum</hi> o<hi rend="italic"> </hi>
+                     <hi rend="italic">De mulierum affectibus</hi> - traduzione di estratti dai libri I e II del Περὶ γυναικείων. Quanto al libro I, traduzione (talora parziale) di alcuni capitoli nei codici <hi rend="italic">Parisinus</hi> 11219 (s. IX) e <hi rend="italic">Leninopolitanus </hi>F. v. VI. 3 (s. IX); edizione: Mazzini-Flammini 1983, con il titolo <hi rend="italic">De conceptu </hi>(messo tuttavia in discussione da Vázquez Buján 1986 e 1986b, che suggerisce di attenersi a <hi rend="italic">De mulierum affectibus</hi>). Quanto al libro II, traduzione (talora parziale) di alcuni capitoli nel citato <hi rend="italic">Leninopolitanus</hi>, editi, all’interno di un’antologia di precetti ginecologici intitolata <hi rend="italic">De diversis causis mulierum</hi>, da Brütsch 1922 (Mazzini-Flammini 1983, pp. 10-13).</p>
+                  <p>
+                     <hi rend="italic">De natura humana</hi> - traduzione (con lacune) dei capitoli 20-23 del Περὶ φύσιος ἀνθρώπου (corrispondenti ai capitoli 5-8 dell’operetta in passato erroneamente distinta, al suo interno, con il titolo Περὶ διαίτης ὑγιεινῆς / <hi rend="italic">De salubri diaeta</hi>) nel già citato codice <hi rend="italic">Parisinus </hi>7027. Edizioni: Mazzini 1982-1983 (cfr. Mazzini 1983, p. 485, nota 11); Vázquez Buján 1982-1983. All’esigua tradizione diretta si può aggiungere qualche minimo frammento ricavabile da tradizione indiretta (Ferraces Rodríguez 2007).</p>
+                  <p>
+                     <hi rend="italic">De numeris septenariis</hi> o <hi rend="italic">De</hi>
+                     <hi rend="italic">septimanis </hi>- traduzione del Περὶ ἑβδομάδων, nei ricordati codici <hi rend="italic">Ambrosianus</hi> G. 108 inf. e <hi rend="italic">Parisinus </hi>7027. Edizioni: Roscher 1913; un ulteriore frammento in Paxton 1993; Agge 2004. “Più che parlare di traduzione completa, è forse meglio dire che la traduzione latina rappresenta quanto di più esteso possediamo di questo trattato; il greco, frammentariamente conservato, non rappresenta nemmeno la metà di quanto ci rimane attraverso la traduzione” (Mazzini 1983, p. 484, n. 3).</p>
+                  <p>
+                     <hi rend="italic">De uictus ratione</hi> o semplicemente <hi rend="italic">De uictu</hi> - traduzione dai primi due libri del Περὶ διαίτης. Quanto al libro I, traduzione di alcuni capitoli nel citato codice <hi rend="italic">Parisinus </hi>7027; edizione: Deroux-Joly 1978. Quanto al libro II, traduzione completa nel codice <hi rend="italic">Bodmerianus</hi> 84 (Cologny; s. IX); edizione, con il titolo <hi rend="italic">De obseruantia ciborum</hi>: Mazzini 1977, riveduta e corretta in Mazzini 1984 (a proposito della tradizione indiretta del <hi rend="italic">De obseruantia ciborum</hi>: Mazzini 1983, p. 484, n. 7; Mazzini 1984, pp. 34 ss.; cfr. Mazzini 1992).</p>
+                  <p>           </p>
+                  <p>
+                     <hi rend="italic">Prognosticum</hi> o anche <hi rend="italic">Prognosticon </hi>o<hi rend="italic"> Prognostica</hi> (Fichtner 2016 n. 3, pp. 10-11) - traduzione completa di Προγνωστικόν nei codici <hi rend="italic">Ambrosianus </hi>G. 108 inf.; <hi rend="italic">Monacensis </hi>11343 (s. XIII). Edizione: Alexanderson 1963.</p>
+                  <p>In linea di massima, e soprattutto in seguito agli studi di Augusto Beccaria, queste traduzioni sono state considerate unitariamente. Si devono quasi certamente a traduttori diversi, tuttavia si è ritenuto che possano essere ricondotte tutte a un unico ambiente. Beccaria ha proposto di individuarlo in Ravenna fra la fine del V e gli inizi del VI secolo (seguito da Mazzini 1984, p. 12; 1985, 1985b). Questi presupposti sono stati messi in discussione da Vázquez Buján 1984, secondo il quale, mentre allo stato attuale delle indagini non è metodologicamente sicuro procedere a una valutazione unitaria del complesso dei testi conservati, resta aperta la possibilità che uno o più di essi non risalgano all’ambiente di Ravenna, per il quale una vera e propria scuola risulterebbe individuabile soprattutto per la seconda metà del VI secolo (cfr. anche Vázquez Buján 1982-1983; 1986). In particolare, segnalando che la testimonianza di Cassiodoro <hi rend="italic">Institutiones </hi>I 31, 2, databile fra 551 e 562, offre un <hi rend="italic">terminus ante quem</hi> per l’esistenza di traduzioni latine di Ippocrate, Vázquez Buján 1984 pone il problema se l’Ippocrate latino di cui si disponeva a <hi rend="italic">Viuarium</hi> provenisse da Ravenna, o invece sia giunto a Ravenna da <hi rend="italic">Viuarium</hi>. Secondo lo studioso, il fatto che Cassiodoro abbia portato con sé da Ravenna materiali per la sua fondazione monastica di <hi rend="italic">Viuarium</hi> resta solo una possibilità. Per converso, va sottolineato che a <hi rend="italic">Viuarium</hi> si intrattenevano relazioni con l’Africa del Nord, dove erano fiorenti la scienza medica e l’attività di traduzioni, e se ne ricevevano manoscritti. E non si può nemmeno escludere che le traduzioni possano essere state preparate proprio a <hi rend="italic">Viuarium </hi>(Vázquez Buján 1984, pp. 677-78). Si tratta dunque a suo parere di questioni desinate a rimanere aperte, così come altre, quali per esempio il livello di competenza di alcuni di questi traduttori (Vázquez Buján 1984b, 1986b, p. 150, con rinvio a Müller Rohlfsen 1980).</p>
+                  <p>Questi testi sono particolarmente rilevanti come documento di un latino non letterariamente sorvegliato e vicino alla lingua parlata nella quotidianità. Un tentativo di stilare una dettagliata tipologia del comportamento di questi traduttori rispetto al testo greco di partenza è stato operato da Mazzini 1983, che distingue per esempio diversificazioni intenzionali (“omissioni, aggiunte e variazioni dovute alle convinzioni scientifiche, religiose ed etiche del traduttore [cfr. Mazzini 1983b] o ai mutati bisogni sanitari dell’epoca” e “adattamenti ed aggiustamenti dovuti alle esigenze didattiche”) e preterintenzionali (che possono dipendere da “travisamenti del senso derivanti dalla difficoltà intrinseca dell’argomento”, da “inadeguatezza della lingua latina usata, oberata di volgarismi e grecismi” o infine “dalla diversità del modello tradotto, rispetto alla tradizione manoscritta greca in nostro possesso”; cfr. anche Mazzini 1984, 1985b). È ancora Mazzini a soffermarsi in dettaglio sui caratteri di questo latino volgare (1982-1983, pp. 257-262; 1983, pp. 490-491; Mazzini-Flammini 1983, pp. 13-35; 1984, pp. 12-27; cfr. anche Mras 1919 e Deroux-Joly 1978, pp. 145-151). Una simile analisi conduce Vázquez Buján 1986 sulla sola traduzione del <hi rend="italic">De mulierum affectibus</hi>, indicando in un nuovo e approfondito studio comparato della tecnica di traduzione dei singoli trattati uno dei futuri principali compiti degli studiosi del settore, nonché una delle principali vie per poter raggiungere più attendibili risultati quanto al problema di fondo se tutto l’Ippocrate latino tardoantico oggi noto possa essere ricondotto o meno a un unico e medesimo ambiente (1984; 1984b; 1986, p. 56, con accenni per esempio a differenze fra il <hi rend="italic">Prognosticon </hi>e il <hi rend="italic">De uictu</hi>).</p>
+                  <p>Nel complesso, fin dalla scelta delle opere del <hi rend="italic">corpus Hippocraticum </hi>da tradurre, l’Ippocrate latino tardoantico sembra ispirarsi a criteri fondamentalmente pratici e utilitaristici (Mazzini 1985b, p. 384), ovvero alla divulgazione di una serie di conoscenze che, prescindendo da inquadramenti teorici o filosofici, potesse immediatamente consentire di distinguere le singole malattie e applicarvi gli opportuni rimedi, soprattutto tramite dieta e piante medicinali (Mazzini 1983, p. 485). Con l’eccezione degli <hi rend="italic">Aphorismi</hi>, la fortuna di queste traduzioni non fu tanto diretta quanto indiretta, e si può misurare soprattutto nel recupero che queste conoscenze hanno poi conosciuto in varie forme di antologie e trattatelli apocrifi (Mazzini 1983, p. 485). [F. Giannotti]</p>
+               </note>
+               <note type="bio" xml:lang="en"/>
+               <ref type="geomap" source="#"/>
+               <ref type="resp" source="#RES000007"/>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2021</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000122</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>De observantia ciborum. Traduzione tardo-antica del ΠερÃ¡Â½Â¶ διαÃŽÂ¯της pseudoippocratico l. II, introduzione, testo critico ed index verborum memorabilium a cura di I. Mazzini, Roma 1984.</p>
+               <p>Sul trattato pseudoippocratico ΠερÃ¡Â½Â¶ διαÃŽÂ¯της in quattro libri (<hi rend="italic">De diaeta </hi>o<hi rend="italic"> De uictu </hi>o<hi rend="italic"> De uictus ratione</hi>: Fichtner 2016, pp. 45-56), il suo contenuto, le sue traduzioni latine e in particolare quelle tardoantiche del gruppo di opere cui si usa dare la denominazione di <hi rend="italic">Hippocrates latinus</hi>, si veda <hi rend="italic">De uictu </hi>I (scheda opera).</p>
+               <p>Quanto al libro II, se ne conserva una traduzione completa in un unico manoscritto, il <hi rend="italic">Bodmerianus</hi> 84 (Cologny; prima metà del s. IX, ff. 1-22v). Essa è stata edita da Innocenzo Mazzini con il titolo <hi rend="italic">De obseruantia ciborum</hi> dapprima in rivista nel 1977 (<hi rend="italic">editio princeps</hi>) e quindi, con revisione, correzioni e ampio studio introduttivo, in volume nel 1984. Appare di autore diverso da colui che ha provveduto alla traduzione del libro I, in quanto, rispetto a quella, si rivela “notevolmente più fedele” (Mazzini 1984, p. 12). Mazzini si sofferma con ampia trattazione sui fenomeni linguistici riscontrabili nell’opera (fatti grafico-fonetici, morfologici, sintattici e di lessico: 1984, pp. 13-28) e sulla tecnica di traduzione (aggiunte, omissioni, variazioni: pp. 28-31). Quest’ultimo tema è stato trattato anche da Capponi 1996-1997 e 1997, e ripreso da Mazzini stesso nel quadro di altri interventi più generalmente riguardanti l’<hi rend="italic">Hippocrates Latinus</hi>. Secondo Mazzini il traduttore è un greco, o un bilingue, esperto dell’arte, e – in linea con le tesi degli studi di Beccaria – l’opera, come le altre traduzioni del gruppo, sarebbe riconducibile all’ambiente di una scuola medica operante in Ravenna nel VI secolo (1984, pp. 31-34). Per queste dibattute questioni (cfr. Vázquez Buján 1984 e 1985b) si rinvia alla scheda autore.</p>
+               <p>Sul piano critico-testuale, sebbene questa traduzione sia conservata in un <hi rend="italic">codex unicus</hi>, apprezzabili apporti offre la tradizione indiretta (Mazzini 1984, pp. 34-39) e in particolare una compilazione dietetica in quattro libri risalente nel suo nucleo originario a fine V-inizio VI secolo, i <hi rend="italic">Dynamidia</hi> (o <hi rend="italic">Dynamidia Hippocratis</hi>: Beccaria 1959, pp. 29-31; Joly 1975, pp. 11-18; Mazzini 1992), in cui il <hi rend="italic">De obseruantia ciborum</hi> è ampiamente sfruttato. [F. Giannotti]</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>De observantia ciborum. Traduzione tardo-antica del ΠερÃ¡Â½Â¶ διαÃŽÂ¯της pseudoippocratico l. II, introduzione, testo critico ed index verborum memorabilium a cura di I. Mazzini, Roma 1984.</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">De observantia ciborum. Traduzione tardo-antica del Περὶ διαίτης pseudoippocratico l. II, introduzione, testo critico ed index verborum memorabilium a cura di I. Mazzini, Roma 1984.</bibl>
+            <bibl xml:id="BIB000130" type="MO" subtype="_">
+               <title>Medical Latin in the Roman Empire</title>
+               <author>Langslow, D.</author>
+               <publisher>Oxford University Press</publisher>
+               <pubPlace>Oxford</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="517"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003199" type="ED" subtype="_">
+               <title>Hippokrates. De aeribus aquis locis. Interlineare Augabe der spätlateinischen Übersetzung und des Fragments einer Hochmittelalterlichen Übersetzung</title>
+               <author>Grensemann, H.</author>
+               <publisher/>
+               <pubPlace>Bonn</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003198" type="ED" subtype="_">
+               <title>De conceptu. Estratti di un'antica traduzione latina del Περὶ γυναικείων pseudoippocratico l. I</title>
+               <author>Mazzini, I.; Flammini, G.</author>
+               <publisher/>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002373" type="MI" subtype="_">
+               <title>Lettres latines du moyen age et de la Renaissance</title>
+               <author>Cambier, C.; Deroux, C.; Préaux J.</author>
+               <publisher/>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003469" type="AM" subtype="_">
+               <title>La version latine du livre I du traité pseudo-hippocratique Du régime (editio princeps)</title>
+               <author>Deroux, C.; Joly, R.</author>
+               <publisher/>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="129" to="151"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003501" type="ED" subtype="_">
+               <title>Die hippokratische Schrift Prognostikon. Überlieferung und Text</title>
+               <author>Alexanderson, B.</author>
+               <publisher/>
+               <pubPlace>Stockholm</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003614" type="ED" subtype="_">
+               <title>Die hippokratische Schrift von der Siebenzahl in ihrer vierfachen Überlieferung zum erstenmal herausgegeben und erläutert</title>
+               <author>Roscher, W. F.</author>
+               <publisher/>
+               <pubPlace>Paderborn</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003613" type="AR" subtype="RHT">
+               <title>La antigua traducción latina del tratado "De natura humana" del Corpus Hippocraticum</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>12-13</series>
+               <biblScope unit="page" from="387" to="396"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003616" type="ED" subtype="_">
+               <title>Die pseudo-hippokratische Schrift von der Siebenzahl, Edition, Übersetzung und Kommentar</title>
+               <author>Agge K.</author>
+               <publisher/>
+               <pubPlace>Marburg</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003662" type="MO" subtype="_">
+               <title>De diversis causis mulierum nach einer Petersburger Handschrift aus dem IX Jahrhundert zum ersten Male gedrückt</title>
+               <author>Brütsch, W.</author>
+               <publisher/>
+               <pubPlace>Diss. Freiburg i. Br.</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003661" type="AR" subtype="QSGNM">
+               <title>Reste antiker Gynäkologye im frühen Mittelalter</title>
+               <author>Diepgen, P.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1933</date>
+               <series>3</series>
+               <biblScope unit="page" from="226" to="242"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003660" type="MO" subtype="_">
+               <title>Philosophy and Dietetics in the Hippocratic On Regimen: A Delicate Balance of Health</title>
+               <author>Bartoš, H.</author>
+               <publisher/>
+               <pubPlace>Leiden - Boston</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001431" type="MI" subtype="_">
+               <title>Maladie et maladies dans les textes latins antiques et médiévaux. Actes du Ve Colloque International «Textes médicaux latins» (Bruxelles, 4-6 septembre 1995)</title>
+               <author>Deroux, C.</author>
+               <publisher>Latomus</publisher>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="458"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003659" type="AR" subtype="Latomus">
+               <title>Une intéressante erreur de traduction (Hippocrates Latinus, De obseruantia ciborum IV, p. 50-51, l. 110-117 Mazzini)</title>
+               <author>Deroux, C.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2013</date>
+               <series>72/1</series>
+               <biblScope unit="page" from="223" to="225"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003657" type="AR" subtype="InvLuc">
+               <title>Appunti sul "De observantia ciborum" (304-330; 369-458)</title>
+               <author>Capponi, F.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1996</date>
+               <series>18-19</series>
+               <biblScope unit="page" from="31" to="130"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003658" type="AR" subtype="Koinonia">
+               <title>De obseruantia ciborum 264-286</title>
+               <author>Capponi, F.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1997</date>
+               <series>21/1-2</series>
+               <biblScope unit="page" from="5" to="24"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003656" type="MI" subtype="_">
+               <title>Ancient Concepts of the Hippocratic, Papers presented at the XIIIth International Hippocratic Colloquium (Austin, Texas, August 2008)</title>
+               <author>Dean-Jones, L.; Rosen, R.</author>
+               <publisher/>
+               <pubPlace>Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB000138" type="MI" subtype="_">
+               <title>Prefazioni, prologhi, proemi di opere tecnico-scientifiche latine, vol. II</title>
+               <author>Santini, C.- Scivoletto, N.</author>
+               <publisher>Herder</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003655" type="AM" subtype="_">
+               <title>Le strutture prefatorie del commento all'antica traduzione latina degli Aforismi</title>
+               <author>Flammini, G.</author>
+               <publisher>Herder</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="579" to="616"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003654" type="AR" subtype="Galenos">
+               <title>Fragmentos de la antigua traducción latina del "De natura hominis" hipocrático en textos médicos tardoantiguos</title>
+               <author>Ferraces Rodríguez, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2007</date>
+               <series>1</series>
+               <biblScope unit="page" from="137" to="147"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003653" type="MI" subtype="_">
+               <title>Comprendre et maîtriser la nature au Moyen Âge, Mélanges d'histoire des sciences offerts à Guy Beaujouan</title>
+               <author>AA. VV.</author>
+               <publisher/>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003652" type="AM" subtype="_">
+               <title>Quelques remarques lexicales sur l'ancienne traduction latine des "Aphorismes hippocratiques"</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher>Latomus</publisher>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="354" to="365"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002099" type="AR" subtype="Dynamis">
+               <title>Vindiciano y el tratado De natura generis humani</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>2</series>
+               <biblScope unit="page" from="0" to="56"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003634" type="MO" subtype="_">
+               <title>El de mulierum affectibus del Corpus Hippocraticum. Estúdio y edición critica de la antigua traducción latina</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace>Santiago de Compostela</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003640" type="AR" subtype="Voces">
+               <title>Aspectos léxicos de los médicos tardo-latinos: la traducción de los "Aforismos" Hipocráticos y su comentario altomedieval</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1993</date>
+               <series>4</series>
+               <biblScope unit="page" from="9" to="20"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003641" type="AR" subtype="RHT">
+               <title>Notas para la edición de la antigua traducción latina de los Aforismos hipocráticos</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1993</date>
+               <series>23</series>
+               <biblScope unit="page" from="73" to="94"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003642" type="AR" subtype="Gal">
+               <title>Sur les traces de l'ancienne traduction latine des Aphorismes dans le manuscrit Paris, BNF, latin 7102</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2008</date>
+               <series>2</series>
+               <biblScope unit="page" from="107" to="118"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003643" type="AR" subtype="RHT">
+               <title>La transmisión latina de los Aforismos hipocráticos en el códice Paris, BNF, latin 11218</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2018</date>
+               <series>n.s. 13</series>
+               <biblScope unit="page" from="195" to="244"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003644" type="AM" subtype="_">
+               <title>Éléments complémentaires en vue de l'édition critique de l'ancienne version latine des Aphorismes hippocratiques</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher>Éditions BHMS</publisher>
+               <pubPlace>Lausanne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="119" to="130"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003650" type="AR" subtype="SM">
+               <title>Problemas generales de las antiguas traducciones médicas latinas</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1984</date>
+               <series>25</series>
+               <biblScope unit="page" from="641" to="680"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003651" type="AR" subtype="Euphrosyne">
+               <title>Diez años de estudios sobre las antiguas traducciones latinas de Hipocrates</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1986</date>
+               <series>n.s. 14</series>
+               <biblScope unit="page" from="147" to="151"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003647" type="MI" subtype="_">
+               <title>Tradizione e ecdotica dei testi medici tardoantichi e bizantini, Atti del Convegno internazionale (Anacapri 29-31 ottobre 1990)</title>
+               <author>Garzya, A.</author>
+               <publisher/>
+               <pubPlace>Napoli</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001570" type="MI" subtype="_">
+               <title>I testi di medicina latini antichi. Problemi filologici e storici. Atti del I Convegno Internazionale, Macerata - S. Severino M., 26-28 aprile 1984</title>
+               <author>Fusco, F. - Mazzini, I.</author>
+               <publisher>Bretschneider</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003615" type="ED" subtype="_">
+               <title>De observantia ciborum. Traduzione tardo-antica del Περὶ διαίτης pseudoippocratico</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003630" type="AR" subtype="Rombarb">
+               <title>De natura humana. Estratti di un'antica traduzione latina parzialmente inedita del Περὶ φύσιος ἀνθρώπου di Polibo</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>7</series>
+               <biblScope unit="page" from="255" to="271"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003645" type="AM" subtype="_">
+               <title>Ippocrate latino dei secoli V-VI: tecnica di traduzione</title>
+               <author>Mazzini, I.</author>
+               <publisher>Bretschneider</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="383" to="387"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003646" type="AM" subtype="_">
+               <title>Caratteri comuni a tutto l'Ippocrate latino tardoantico e conseguenti considerazioni su alcuni emendamenti al testo</title>
+               <author>Mazzini, I.</author>
+               <publisher>Bretschneider</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="65" to="74"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003638" type="MO" subtype="_">
+               <title>Die Diätlehre in frühmittelalterlischen lateinischen Kommentar zu den hippokratischen Aphorismen (I.1-11): Text und Untersuchungen</title>
+               <author>Kühn, J.-H.</author>
+               <publisher>Selbstverlag</publisher>
+               <pubPlace>Neustadt/Weinstrasse</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003637" type="AR" subtype="Hermes">
+               <title>Mitteilungen aus einer alten lateinischen Übersetzung der Aphorismen des Hippokrates</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1882</date>
+               <series>17</series>
+               <biblScope unit="page" from="484" to="488"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003636" type="AR" subtype="IMU">
+               <title>Un nuovo frammento della traduzione 'ravennate' degli Aforismi di Ippocrate e del vecchio commento cosiddetto 'oribasiano'</title>
+               <author>Haverling, G.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1995</date>
+               <series>38</series>
+               <biblScope unit="page" from="307" to="317"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003635" type="AR" subtype="Latomus">
+               <title>Neues zur Überlieferung der lateinischen "Aphorismen" im Frühmittelalter</title>
+               <author>Fischer, K.-D.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2003</date>
+               <series>62/1</series>
+               <biblScope unit="page" from="156" to="164"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003633" type="MO" subtype="_">
+               <title>Hippocrates' Woman: Reading the Female Body in Ancient Greece</title>
+               <author>King, H.</author>
+               <publisher/>
+               <pubPlace>London</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003624" type="AR" subtype="Hermes">
+               <title>Das 24. Kapitel von "De aeribus, aquis, locis" und die Einheit der Schrift</title>
+               <author>Grensemann, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1979</date>
+               <series>107</series>
+               <biblScope unit="page" from="423" to="441"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003632" type="MO" subtype="_">
+               <title>Hippokratische Gynäkologie. Die gynäkologischen Texte des Autors C nach den pseudohippokratischen Schriften De mulieribus I, II und De sterilibus</title>
+               <author>Grensemann, H.</author>
+               <publisher/>
+               <pubPlace>Wiesbaden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003628" type="MO" subtype="_">
+               <title>Quaestiones grammaticae ad vetustam translationem libri, qui incribitur Περὶ αέρων ὑδάτων τόπων pertinentes</title>
+               <author>Wenz, J.</author>
+               <publisher/>
+               <pubPlace>Diss. Marburg</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003627" type="AR" subtype="Hermes">
+               <title>Die Schrift Περὶ αέρων ὑδάτων τόπων in der lateinischen Übersetzung des Cod. Parisinus 7027</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1905</date>
+               <series>40</series>
+               <biblScope unit="page" from="248" to="274"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003626" type="MO" subtype="_">
+               <title>Hippocrate, Airs, eaux, lieux</title>
+               <author>Jouanna, J.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003625" type="MO" subtype="_">
+               <title>Hippocratis de aere, aquis, locis, mit der alten lateinischen Übersetzung</title>
+               <author>von G. Gundermann</author>
+               <publisher/>
+               <pubPlace>Bonn</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003623" type="MO" subtype="_">
+               <title>Vetusta Hippocratis libri Περὶ ἀέρων ὑδάτων τόπων inscripti uersio latina ad codicum fidem recensita</title>
+               <author>Brinkmann, L.</author>
+               <publisher/>
+               <pubPlace>Diss. Münster</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003622" type="MO" subtype="_">
+               <title>Note di lessicografia ippocratica. Il trattato sulle arie, le acque, i luoghi</title>
+               <author>Bozzi, A.</author>
+               <publisher/>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003621" type="MO" subtype="_">
+               <title>Il trattato ippocratico Peri aeron, hydaton, topon e la sua traduzione latina tardo-antica. Concordanze contrastive con il calcolatore elettronico e commento linguistico-filologico al testo latino</title>
+               <author>Bozzi, A.</author>
+               <publisher/>
+               <pubPlace>Pisa</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003620" type="MO" subtype="_">
+               <title>Ippocrate, Arie acque luoghi</title>
+               <author>Bottin, L.</author>
+               <publisher/>
+               <pubPlace>Venezia</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003619" type="MO" subtype="_">
+               <title>Ippocrate. L'arte della medicina</title>
+               <author>Carena, C.</author>
+               <publisher/>
+               <pubPlace>Torino</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002095" type="AR" subtype="IMU">
+               <title>Sulle tracce di un antico canone latino di Ippocrate e di Galeno. I. Le prime traduzioni latine di Ippocrate</title>
+               <author>Beccaria A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1959</date>
+               <series>2</series>
+               <biblScope unit="page" from="1" to="56"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003617" type="MO" subtype="_">
+               <title>I codici di medicina nel periodo presalernitano, (secoli IX, X e XI)</title>
+               <author>Beccaria, A.</author>
+               <publisher/>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003618" type="AR" subtype="IMU">
+               <title>Sulle tracce di un antico canone latino di Ippocrate e di Galeno. II. Gli Aforismi di Ippocrate nelle versioni e nei commenti del primo medioevo</title>
+               <author>Beccaria, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1961</date>
+               <series>4</series>
+               <biblScope unit="page" from="1" to="75"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003631" type="MI" subtype="_">
+               <title>Studi di lessicologia medica antica</title>
+               <author>Boscherini, S.</author>
+               <publisher/>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003678" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, vol. IV</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003679" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, VIII</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003680" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, IX</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003681" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, vol. VI</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003677" type="AM" subtype="_">
+               <title>Notas sobre la naturaleza textual del comentario tardolatino a los "Aforismos" hipocráticos</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="409" to="424"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003676" type="AR" subtype="SAGM">
+               <title>Fragment einer unbekannten lateinischen Übersetzung des hippokratischen Prognostikon</title>
+               <author>Sigerist, H. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1940</date>
+               <series>23</series>
+               <biblScope unit="page" from="87" to="90"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003675" type="MO" subtype="_">
+               <title>Hippocrate, Pronostic</title>
+               <author>Jouanna, J.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003673" type="AR" subtype="Hermes">
+               <title>Die handschriftlische Grundlage des Prognostikon und eine lateinische Übersetzung desselben</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1890</date>
+               <series>25</series>
+               <biblScope unit="page" from="113" to="140"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003674" type="AR" subtype="Philologus">
+               <title>Beiträge zur Geschichte und Beurtheilung der hippokratischen Schriften</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1884</date>
+               <series>42</series>
+               <biblScope unit="page" from="119" to="133"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003672" type="AR" subtype="WS">
+               <title>Sprachliche und textkritische Bemerkungen zur spätlateinischen Übersetzung der hippocratischen Schrift von der Siebenzahl</title>
+               <author>Mras, K.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1919</date>
+               <series>41</series>
+               <biblScope unit="page" from="61" to="74"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003671" type="AR" subtype="BHM">
+               <title>"Signa mortifera": Death and Prognostication in Early Medieval Monastic Medicine</title>
+               <author>Paxton, F. S.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1993</date>
+               <series>67</series>
+               <biblScope unit="page" from="631" to="650"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003670" type="AM" subtype="_">
+               <title>Regimen in the Hippocratic Corpus: Diaita and Its Problems</title>
+               <author>Jouanna, J.</author>
+               <publisher/>
+               <pubPlace>Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="209" to="241"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003669" type="AM" subtype="_">
+               <title>The Hippocratic Aphorisms in Ptolemaic and Roman times</title>
+               <author>Hanson, A. E.</author>
+               <publisher/>
+               <pubPlace> Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="48" to="60"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003668" type="MI" subtype="_">
+               <title>Homo edens. Regimi, miti e pratiche dell'alimentazione nella civiltà del Mediterraneo, Congresso realizzato dalla Fiera di Verona (13-15 aprile 1987)</title>
+               <author>Longo, O.; Sarpi, P.</author>
+               <publisher/>
+               <pubPlace>Verona</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003663" type="AM" subtype="_">
+               <title>Testi medici latini antichi e altomedievali. Gli ultimi venti anni di ricerca: consuntivo e prospettive</title>
+               <author>Mazzini, I.</author>
+               <publisher>Universidade da Coruña</publisher>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="11" to="37"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003667" type="AR" subtype="Aufidus">
+               <title>Alimentazione, gastronomia, dietetica, nel mondo classico (saggio di sintesi e approfondimento di alcune tematiche)</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1998</date>
+               <series>23</series>
+               <biblScope unit="page" from="35" to="56"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003664" type="AR" subtype="Scriptorium">
+               <title>Les versions latines du Régime pseudohippocratique</title>
+               <author>Joly, R.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1975</date>
+               <series>29</series>
+               <biblScope unit="page" from="3" to="22"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003665" type="MO" subtype="_">
+               <title>Hippocrate, Du régime</title>
+               <author>Joly, R.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003666" type="AR" subtype="AC">
+               <title>La traduction latine du livre II du régime et l'unité de la tradition hippocratique</title>
+               <author>Joly, R.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1964</date>
+               <series>33</series>
+               <biblScope unit="page" from="45" to="57"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003649" type="MI" subtype="_">
+               <title>Formes de la pensée dans la collection Hippocratique, Actes du IV Colloque International Hippocratique, Lausanne 21-26 septembre 1981</title>
+               <author>Lasserre, F.; Mudry, Ph.</author>
+               <publisher>Librairie Droz</publisher>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003648" type="MI" subtype="_">
+               <title>Tradición griega y textos médicos latinos antiguos en el período presalernitano, Actas del VIII Coloquio Internacional "Textos médicos latinos antiguos" (Coruña, 2-4 septiembre 2004)</title>
+               <author>Ferraces-Rodríguez, A.</author>
+               <publisher>Universidade da Coruña</publisher>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003682" type="AM" subtype="_">
+               <title>Le traduzioni latine di Ippocrate eseguite nei secoli V e VI: limiti e caratteristiche della sopravvivenza del corpus ippocratico fra tardo antico ed alto medioevo</title>
+               <author>Mazzini, I.</author>
+               <publisher>Librairie Droz</publisher>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="483" to="492"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003683" type="AM" subtype="_">
+               <title>Alimentazione e salute secondo i medici del mondo antico</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Verona</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="257" to="264"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003684" type="AM" subtype="_">
+               <title>Il linguaggio della ginecologia latina antica: lessico e fraseologia</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="45" to="91"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003686" type="AM" subtype="_">
+               <title>Dynamidia Hippocratis: esempio di problematiche ecdotiche tardoantiche</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Napoli</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="257" to="269"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003685" type="AR" subtype="BIHM">
+               <title>Περὶ γυναικείων A of the Corpus Hippocraticum in a Medieval Translation (Cod. Lenopolitanus lat. F. v. VI. 3, fol. 9)</title>
+               <author>Walter, G.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1935</date>
+               <series>3</series>
+               <biblScope unit="page" from="603" to="605"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003639" type="ED" subtype="_">
+               <title>Die lateinische ravennatische Übersetzung der hippokratischen Aphorismen aus dem 5./6. Jahrhundert n. Chr. Textkonstitution auf der Basis der Übersetzungscodices</title>
+               <author>Müller Rohlfsen, I.</author>
+               <publisher/>
+               <pubPlace>Hamburg</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003687" type="ED" subtype="_">
+               <title>Hippocrate, Du régime</title>
+               <author>Joly, R.; Byl, S.</author>
+               <publisher/>
+               <pubPlace>Berlin</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003688" type="BI" subtype="_">
+               <title>Corpus Hippocraticum. Bibliographie der hippokratischen und pseudohippokratischen Werke</title>
+               <author>Fichtner, G.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003689" type="AR" subtype="Rombarb">
+               <title>De observantia ciborum. Un'antica traduzione latina del Περὶ διαίτης pseudoippocratico l. II (editio princeps)</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="287" to="357"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002112" type="MO" subtype="_">
+               <title>Bibliographie des textes médicaux latins. Antiquité et haut moyen âge. Premier supplement 1986-1999</title>
+               <author>Fischer, K.-D.</author>
+               <publisher>Publications de l'Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003690" type="AR" subtype="Latomus">
+               <title>Ein neuer Textzeuge der altlateinischen Übersetzung der hippokratischen Schrift Über die Umwelt</title>
+               <author>Fischer, K.-D.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1995</date>
+               <series>54/1</series>
+               <biblScope unit="page" from="51" to="57"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002113" type="MO" subtype="_">
+               <title>Bibliographie des textes médicaux latins. Antiquité et haut moyen âge</title>
+               <author>Sabbah, G. - Corsetti, P. P. - Fischer, K.-D.</author>
+               <publisher>Publications de l'Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003691" type="MO" subtype="_">
+               <title>The Cambridge Companion to Hippocrates</title>
+               <author>Portmann, P.</author>
+               <publisher/>
+               <pubPlace>Cambridge</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB000190" type="MI" subtype="_">
+               <title>Textes médicaux latins antiques</title>
+               <author>Sabbah, G.</author>
+               <publisher>Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001123" type="MI" subtype="_">
+               <title>Le latin médical: la constitution d'un langage scientifique: réalités et langage de la médecine dans le monde romain. Actes du IIIe Colloque International "Textes médicaux latins antiques" (Saint-Étienne, 11-13 septembre 1989)</title>
+               <author>Sabbah, G.</author>
+               <publisher>Publications de l'Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="428" to="428"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003629" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, vol. II</title>
+               <author>Littré, E.</author>
+               <publisher>Wentworth Press</publisher>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Modifiche apportate al testo dell'edizione di riferimento </hi>
+            </p>
+            <p>Si sono corretti i seguenti errori di stampa: in XIV "Smen lini" in "Semen lini" e in CI 2 "in in corpore" in "in corpore".</p>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000024">
+                  <catDesc xml:lang="it">Medicina</catDesc>
+                  <catDesc xml:lang="en">Medicine</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0499" to="0599">saec. V-VI</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000117.dlt002.digilibLT-lat1">
+         <div type="cap" n="&lt;I&gt;">
+            <p>
+               <hi rend="italic">De positione locorum</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Regiones adaeque uniuscuiusque positione et naturam qualiter sese habeant, ut agnosci possint, hinc dicere incipiam. Meridiana pars calidior sicciorque est magis quam septentrionalis, ob hoc quia proximior est soli. In his autem regionibus necesse est et gentes ipsas hominum et quaecumque de eadem terra nascuntur, sicciora et calidiora et fortiora esse in aduersa parte, ut puta Affricae Lybie contra Pontum et sibi adiacentia ex utraque parte. <milestone unit="par" n="2"/> Ipse etiam regiones inter se habent differentiam: nam quaecumque fuerint altiora loca, frigidiora sunt campestribus quoque; quae inter septentrionalia habentur, sicciora sunt his quae ex aduerso fuerint in hisdem locis ob hoc quia magis abundant humore: in his enim imbres non tenentur, in illis autem tenentur. Verum stagnosa et palustria calefaciunt et humectant: calefaciunt ideo quia cauis et conclusis locis detentus humor, nullum potest habere spiramentum; humectant autem ideo quia terra ipsa quae parit humida sunt, quibuscum homines nutriuntur, sed et spiritus ipse que accipimus, grassior est propter humorem qui inmobiles habetur.<milestone unit="par" n="3"/> Sed et illa loca quae caua sunt et carent humorem et sicca sunt et calida: calida quidem quia, cum sint in ualle, conclusa sunt; sicca autem quia ipse modicus humor per fructum siccatur et quoniam spiritus quem accipimus, cum sit siccus, humorem qui in nobis est ad suum trahit nutrimentum, non inueniens foris cibum quo alatur, ac sic efficitur ut nostra corpora siccentur. Nec non et illa regio que in meridiano posita montibus obscuratur: ab eadem parte Auster illic acerrimus et pernitiosus est. <milestone unit="par" n="4"/> Simili ratione et illa quae in septentrionali posita, montibus subiacet a parte uenti pernitiosum turbolentumque patitur Aquilonem. Sed et in Aquilone, regio quae fuerit in planitię posita, habuerit autem sibi uicinas ciuitates, uel ex mari insulam quae subiacet uentis calidis id est aestiuis, pernitiosa est ideo quia neque Aquilonis puram suscipit auram neque, grauantibus calidis uentis, potest ullum refrigerium habere. Insulae equidem que epyro subiacent frigidiores sunt, ob hoc quia niues et glacies in epiro diu manent atque hinc frigidior uentus cadet in subiacentibus insulis. Niues autem quae uicinae sunt pelago, minus possunt soliditatem habere in hieme.</p>
+         </div>
+         <div type="cap" n="&lt;II&gt;">
+            <p>Vero singulorum uis uentorum et natura ita agnoscenda est.<lb/>
+               <hi rend="italic">De qualitate uentorum</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Natura quidem omnium uentorum humectare et refrigerare nouit, non solum corpora animantum, uerum etiam ea quae terra parit, ob hoc quoniam sine dubio uenti omnes transitum per niues habent et glaciem et flumina et insulas, quae loca humorem et frigdorem habere dinoscuntur. Et quidem ualidiores uenti maiora et fortiora transeunt loca, minus autem fortes, per minora et inualidiora; nam ut animantibus quibusdam uero imbecillior est spiritus, ita et aliis omnibus quibusdam uero iuxta magnitudinem maximus habetur. Natura ergo, ut diximus, uentorum humectare nouit et refrigerare. Sed locorum positio<supplied>ne</supplied> et regionum per quas transitum faciunt ad alias regiones, inmutantur etiam uenti iuxta naturam ita ut sint frigidiores, calidiores, humidiores, sicciores, salubriores. <milestone unit="par" n="2"/> Causa autem huius rei ita dinoscenda: Aquilo quidem frigidus est, humidus flat, ideo quia et loca et regiones tales pertransit quae minus inlustrantur sole cuiusque uirtus minus trahit humorem, <supplied>neque</supplied> calefacit aerem; ac per hoc fit ut, iuxta naturam loci, ubi quidem proximiores sunt niues, frigidus sit uentus, ubi uero longius, minus sit frigidus. <milestone unit="par" n="3"/> Sed et Auster de regionibus quidem et ipse natura frigidis exoritur, quem ad modum et Aquilo, pertransit loca frigida et niues et glaciem infinitam. His igitur qui in illis locis habitant, sic frigidum spirat quo modo nobis Aquilo, sed ad nos iam non talis peruenit. Cum enim radiis solis fuerit exhaustus et amiserit humorem transiens per loca calidiora et sicciora immutatur et extenuatur et hac causa ad nos siccior et calidior uenit. <milestone unit="par" n="4"/> Et est uicinis regionibus uirtute et natura qualem describsimus, siccus et calidus quemammodum in Africa. Illic enim huius flatus non solum fructus et germina siccat omnia, uerum etiam homines ipsos. Nam cum neque mare sit proximum, neque flumen unde possit humorem haurire uel adsumere, procul dubio, quasi indigens uirtute, utpote qui tantis regionum caloribus fatigatus atque distructus, trahit ad se omnem humorem, quem non solum in fructibus, uerum etiam in hominibus, ut supra dixi, repperit. Ad uero cum pelagum transierit et calidus et humectus et rarus, repletur maris humore quem superfundit regionibus ad quas deuenerit et erit calidus et humidus. Simili ratione et alii uenti repperiuntur. <milestone unit="par" n="5"/> Qualitas autem locorum et uentorum sic se habet: uenti quidem qui ex mare surgunt et cadent supra terras, siue de niuibus, siue de glatie, siue de stagnis, siue de fluminibus, uniuersi humectant et refrigerant non solum fructus sed et omnia animantia et salutem omnibus corporibus pręstant, hi tamen qui non nimium frigorem habent. Illi autem pernitiosi sunt qui maximas inmutationes corporibus faciunt, hoc est calidi et frigidi: haec autem patiuntur illi qui in regionibus palustribus habitant et calidis iuxta maxima flumina. Alii autem uenti qui de praedictis locis nascuntur, prosunt hominibus quique et serenitatem faciunt et aetherem purissimum, nam hi etiam anime prosunt irrorantes eandem. <milestone unit="par" n="6"/> Illi uero uenti qui per terram ueniunt, sine dubio sicci sunt, utpote qui a sole siccantur et alimentum de terra non accipiunt. Hii ergo carentes humorem, perniciem inferunt sed et arboribus et animantibus. Sed et illi qui de montibus inruunt ciuitatibus, non solum siccant, sed etiam conturbant spiritum quem spiramus et ita nocent corpora humana ut etiam ualitudinis et infirmitates creent. Igitur et uirtutem et naturam singulorum ita debemus agnoscere; qualiter autem ad singula parati debeamus esse, procedenti sermone narrabo.</p>
+         </div>
+         <div type="cap" n="&lt;III&gt;">
+            <p>
+               <hi rend="italic">De cibo et potu</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Itaque cibi et potus uirtutem et naturam, siue illam quae naturalis est, siue eam quae per artem fit, ita debemus agnoscere. Quoniam multi de his rebus temptauerunt dicere, id est de suauitate et de pinguedine, de salsedine et de aliis ceteris rebus, nihil tamen integrae aut ad plenum, de eorum uirtute potuerunt agnoscere. Neque enim eiusdem uirtutis sunt omnes species quae uidentur dulcis esse, sed neque pinguis, nequae aliae ceterae species: est enim dulce quod facile egeritur, aliut restringit, aliut uero siccat. <milestone unit="par" n="2"/> Sunt aliae species quae, cum uideantur uiscide, facile egeruntur; sunt uero aliae quae neutrum faciunt, nec non et calidae species aliae quae quam plurime uarias habent uirtutes. Quoniam ergo simul de omnibus dicere nequeo, singularum specierum uirtutes ut sese habent explanabo.</p>
+         </div>
+         <div type="cap" n="IV">
+            <p>
+               <hi rend="italic">De hordei uirtute</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Hordeum natura humidum est et frigidum; et purgatorium sucus palearum: hoc ut agnoscas, hordeum non frixum sic coque in aqua et uidebis defluere sucum copiosissimum. Si uero frixeris, hordeum refrigerabit et restringit. Item si adusseris, it quod inest humidum aut purgatorium perit austeritate ignis, quod uero remanserit, erit frigidum et siccum. Cum ergo uolueris refrigerare quodlibet, facies de polenta sed et maza, cibus de pulentis quo adsidue utimur: huiusmodi <supplied>maza</supplied> habet uirtutem. <milestone unit="par" n="2"/> Farina consparsa uirtutem quidem non habet magnam, facilius egeritur; magis tamen nutrit et pascit, si fuerit candida et minus egeritur. Consparsum ergo ut praedixi, prius adroratum, minusque madefactum, laeuissimum est, egeritur et refrigerat quia frigida aqua adsparsa est. Egeritur autem quia cito conficitur; leuissimum est quia maxima pars cibi una cum uento egeritur; precludit enim aditos per quos procedit cibus; alium cibum superuenientem minus pręualent suscipere, id ergo quod spritui sociatum et extenuatum fuerit, uentos creat, sursum ructuatur, pars uero per inferiores meatos egeritur; maxima ergo pars supra memorati cibi consumitur. <milestone unit="par" n="3"/> Si uero uolueris hoc genus panis conspargere et ita dare, erit siccus uirtute actenus, quia polenta natura cum calida sint minusque acceperint aquam, omnem humorem consumunt qui in uentrem est siccitate et calore suo. Ita etenim consueuit calor frigdorem ad se trahere et rursus frigdor calore; consumpto itaque humore qui in uentre est et necesse est illum siccari, simulque refrigerari partem aquae que cum polentis fuerit ingressa. Omne igitur quod uolueris <supplied>refrigerare</supplied> aut siccare siue fluxum uentris, siue aliud quodlibet calorem lesum, hoc genere panis medeberis. <milestone unit="par" n="4"/> Polenta uero sicca, trita, minus siccant ideo quia densa sunt, sed nutriunt corpus optime, paulatim enim conficiuntur et facile penetrant aditos corporis, unde fit ut tardius egerantur, uentos itaque non creant, neque ructos. Illa uero que prius consparsa, postea trita fuerint, minus quidem nutriunt, sed facile egeruntur et uentos creant. <milestone unit="par" n="5"/> Sed et <foreign xml:lang="grc">κυκεών</foreign> de quo Circe dicitur fecisse panem cum polentis, solum in aqua refrigerat et nutrit; in uino autem calefacit, nutrit et restringit; in melle etiam calefacit minus et nutrit, sed magis egeritur, nisi mellis fuerit abundantia, quae si fuerit, restringit.</p>
+         </div>
+         <div type="cap" n="&lt;V&gt;">
+            <p>
+               <hi rend="italic">De lactis possibilitate</hi>
+               <lb/> Nec non et lac nutrit optime ea ratione qua ouilum restringit, caprinum magis egeritur, baccinum autem minus. Equinum <supplied>u</supplied>ero et asininum pręcipue egeritur.</p>
+         </div>
+         <div type="cap" n="VI">
+            <p>
+               <hi rend="italic">De tritici uirtute</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Triticum fortius est hordeo et melius nutrit, sed non sic egeritur, neque ipsum, neque sucus eius. Panis misculatus uero quidem et nutrit et egeritur, candidus autem nutrit magis, sed minus egeritur. Et ex ipsis panibus fermentacius quidem leuis est ex eo quia austeritas fermenti consumpsit humorem qui nutrire solet; egerimus autem ideo quia cito conficitur. Azimus autem, id est sine fermento, tardius quidem egeritur, sed magis nutrit. His etiam qui suco conspargitur leuissimus est et nutrit copiose et egeritur: nutrit propter candorem, leuis etiam est propter spuma qua consparsus est. Quo suco non solum fermentatur triticum, sed adnectitur quae digestio appellatur. <milestone unit="par" n="2"/> Item ex ipsis panibus, qui maximi fuerint, magis nutriunt ideo quia humor qui inest non facile exuritur uehementia ignis. Sed et hi qui in furno coquuntur magis nutriunt, ideo quia minus exuruntur igne. Clibanitius etiam et focatius ualde sicci sunt: focatius quidem quia in cineris amittit humorem, clibanitius autem in testo. Fortior tamen in his omnibus est siligineus; sed et his qui de grussa farina fuerit factus, omnibus fortius nutrit, sed non ualde egeritur. <milestone unit="par" n="3"/> Similiter farina munda, cum aqua puta refrigerat. Consparsus sucus furfurum et colatus leuis est et egeritur. Simila etiam, in lacte cocta egeritur, magis tamen si in aqua coquatur, propter serum, maxime ergo ubi plus uolueris egerere. Simila in melle et oleo cocta aut ergo frixa et urit propter pinguedinem et dulcedinem. Et quia cum dissimilia sint et non debeant similiter coqui, in unum mixta rem contrariam faciunt. Siligo uel fatina cocta fortissima sunt et nutriunt sed non egeruntur. <milestone unit="par" n="4"/> Triticum trimenstrum leuius furfuribus et quod exinde factum fuerit, magis tamen egeritur. Haec quae saginant fruges refrigerant et humectant et in cibo et in soruitione. <milestone unit="par" n="5"/> Pulenta siue farina recentia sicciora sunt ueteribus ideo quia et naturali habundant calore et manibus uel opere diu tractata fatiscent. Ea cum autem ueterescunt, amittunt calorem et frigdor illis accedit. Panis calidus siccat, frigidus minus, multo minus siccus, sed ex parte extenuat.</p>
+         </div>
+         <div type="cap" n="VII">
+            <p>
+               <hi rend="italic">De faba</hi>
+               <lb/> Faba nutrit et stringit et uentos creat; replet quia superuenientem <supplied>cibum</supplied> non admittit suscipere meatus, stat autem quia modicas reliquias habet ciui.</p>
+         </div>
+         <div type="cap" n="&lt;VIII&gt;">
+            <p>
+               <hi rend="italic">De piso</hi>
+               <lb/> Pisum uero minus inflat, sed magis egeritur.</p>
+         </div>
+         <div type="cap" n="&lt;IX&gt;">
+            <p>
+               <hi rend="italic">De faselo</hi>
+               <lb/> Faselum multo melius egeritur et minus inflat, nutritque optime.</p>
+         </div>
+         <div type="cap" n="&lt;X&gt;">
+            <p>
+               <hi rend="italic">De cicere</hi>
+               <lb/> Cicer album et nigrum molliunt et urinam prouocant et nutriunt: nutrit quidem id quod in illo carnosum est, quod uero dulce fuerit prouocat urinam et egeritur etiam per uentrem salsedo ipsius.</p>
+         </div>
+         <div type="cap" n="&lt;XI&gt;">
+            <p>
+               <hi rend="italic">De millio et panico</hi>
+               <lb/> Panicum siccum est et restringit. <supplied>Farina</supplied> cum caricis mixta fortiter medetur dolentis. Ipsum uero milium saginat quidem sed non egeritur, neque restringit.</p>
+         </div>
+         <div type="cap" n="&lt;XII&gt;">
+            <p>
+               <hi rend="italic">De lenticula</hi>
+               <lb/> Lenticula deducit uentrem magis et urinam.</p>
+         </div>
+         <div type="cap" n="&lt;XIII&gt;">
+            <p>
+               <hi rend="italic">De erbo</hi>
+               <lb/> Eruum fortissimum est et restringit et saginat et replet et decorum facit hominem.</p>
+         </div>
+         <div type="cap" n="&lt;XIV&gt;">
+            <p>
+               <hi rend="italic">Semen lini</hi>
+               <lb/> Lini semen nutrit et restringit et ex parte refrigerat.</p>
+         </div>
+         <div type="cap" n="&lt;XV&gt;">
+            <p>
+               <hi rend="italic">De ormino</hi>
+               <lb/> Orminum similes res facit.</p>
+         </div>
+         <div type="cap" n="&lt;XVI&gt;">
+            <p>
+               <hi rend="italic">De lupino</hi>
+               <lb/> Lupini natura quidem calidi et fortissimi sunt, sed cocti leuiores et frigidiores sunt et egeruntur.</p>
+         </div>
+         <div type="cap" n="&lt;XVII&gt;">
+            <p>
+               <hi rend="italic">Eryssimum</hi>
+               <lb/> Eryssimum humectat et egeritur. <del>Vrtica egeritur</del>.</p>
+         </div>
+         <div type="cap" n="&lt;XVIII&gt;">
+            <p>
+               <hi rend="italic">De cucumere</hi>
+               <lb/> Cucumis semen urinam magis quam uentrem mouet.</p>
+         </div>
+         <div type="cap" n="&lt;XIX&gt;">
+            <p>
+               <hi rend="italic">De sesamum</hi>
+               <lb/> Sesamum egeritur sed et replet et saginat: egeritur quidem cortex, sucus; saginat uero caro ipsius, sed solutum minus quidem egeritur, sed et replet et saginat fortiter. Humectat etiam et exurit propter insitam sibi pinguitudinem.</p>
+         </div>
+         <div type="cap" n="&lt;XX&gt;">
+            <p>
+               <hi rend="italic">De papauere</hi>
+               <lb/> Papauer restringit quidem et replet et est fortissimum, sed fortius est quod nigrum fuerit. Horum omnium sucus magis egeritur quam carnes; coquendo ergo seruabis ita ut cum uolueris aliquid siccare, sucum prius detrahens, carnibus utaris. Vbi autem mollire, magis sucum eorum quam carnibus utaris.</p>
+         </div>
+         <div type="cap" n="&lt;XXI&gt;">
+            <p>De animalibus <del>uero</del>. De carne animalium quae ad escam proficiunt ita agnosce:<lb/>
+               <hi rend="italic">De carne bubula</hi>
+               <lb/> Bubula fortissima est et uix egeritur, nec non conficitur in uentrem propter sanguinis densitatem, nam et habundat sanguis huic animali: unde et carnes eius grauissimae sunt homini, non solum autem, sed et sanguis et lac. Nam quibus sanguis et lac simile est, sine dubio et carnes erunt similes.</p>
+         </div>
+         <div type="cap" n="&lt;XXII&gt;">
+            <p>
+               <hi rend="italic">De carne caprina</hi>
+               <lb/> Caprina uero leuior est, et magis egeritur.</p>
+         </div>
+         <div type="cap" n="&lt;XXIII&gt;">
+            <p>
+               <hi rend="italic">De porcina</hi>
+               <lb/> Porcina <del>maior etiam</del> uirtutem maximam prestat corpori et egeritur copiose, ideo quia uenas habet subtilissimas et sanguinis parum, carnes uero abundantes.</p>
+         </div>
+         <div type="cap" n="&lt;XXIV&gt;">
+            <p>
+               <hi rend="italic">De agni carne</hi>
+               <lb/> Agnina adęque leuior est quam uerbicina; aedina magis quam caprina; sunt enim humidiores carnes et minus habundantes sanguinem. Nam cum sicca sint et fortissima animalia haec naturaliter, cum tenera sunt facile egeruntur, cum uero creuerint efficiuntur grauissima.</p>
+         </div>
+         <div type="cap" n="&lt;XXV&gt;">
+            <p>
+               <hi rend="italic">De carne uituli</hi>
+               <lb/> Nam et uitulorum carnes, sicut superius dictum est, melius intelleguntur.</p>
+         </div>
+         <div type="cap" n="&lt;XXVI&gt;">
+            <p>
+               <hi rend="italic">De carne porcina</hi>
+               <lb/> Porcina adęque grauior est quam apruna. Cum enim animal hoc natura sit pingue et carnosum, minusque abundans sanguine, recens multo humore abundat, itaque <supplied>cum</supplied> superuenientis cibi minus potuerint adire meatos.</p>
+         </div>
+         <div type="cap" n="&lt;XXVII&gt;">
+            <p>
+               <hi rend="italic">
+                  <del>De catti carnes</del>
+               </hi>
+               <lb/>
+               <supplied>manentes</supplied>
+               <del>cattus</del> calefaciunt et conturbant uentrem.</p>
+         </div>
+         <div type="cap" n="&lt;XXVIII&gt;">
+            <p>
+               <hi rend="italic">De asini<supplied>na</supplied>
+               </hi>
+               <lb/> Asinina etiam egeritur magis quam pollitrina.</p>
+         </div>
+         <div type="cap" n="&lt;XXIX">
+            <p>
+               <hi rend="italic">De caballina&gt;</hi>
+               <lb/> Caballina leuior est.</p>
+         </div>
+         <div type="cap" n="&lt;XXX">
+            <p>
+               <hi rend="italic">De canina&gt;</hi>
+               <lb/> Canina siccat et saginat et uirtutem dat, sed minus egeritur. Catulorum uero carnes humectant et egeruntur et urinam magis mouent.</p>
+         </div>
+         <div type="cap" n="&lt;XXXI&gt;">
+            <p>
+               <hi rend="italic">De apruna</hi>
+               <lb/> Apruna siccat et uirtutem dat et magis egeritur.</p>
+         </div>
+         <div type="cap" n="&lt;XXXII&gt;">
+            <p>
+               <hi rend="italic">De ceruina</hi>
+               <lb/> Ceruina minus siccat et egeritur sed urinam magis mouet.</p>
+         </div>
+         <div type="cap" n="&lt;XXXIII&gt;">
+            <p>
+               <hi rend="italic">De carne leporina</hi>
+               <lb/> Leporina siccat et constringit et ex parte tamen mouet urinam.</p>
+         </div>
+         <div type="cap" n="&lt;XXXIV">
+            <p>
+               <hi rend="italic">De uulpina&gt;</hi>
+               <lb/> Vulpina humidior est et prouocat urinam.</p>
+         </div>
+         <div type="cap" n="&lt;XXXV&gt;">
+            <p>
+               <hi rend="italic">De hericina</hi>
+               <lb/> Herici caro humidior est et prouocat urinam.</p>
+         </div>
+         <div type="cap" n="&lt;XXXVI&gt;">
+            <p>
+               <hi rend="italic">De auibus ita agnosce</hi>
+               <lb/> Aues pene omnes sicciores sunt quadripedibus, nam predicte neque uesicam habent, nec mingunt, neque spuma aut saliba est in ipsis propter nimium calorem uentris; ita fit ut per hoc humor uniuersus consummatur qui in corporibus illorum est et esca efficiatur caloris. Ideo ergo non mingunt, neque potest habere humorem quia, ut supra comprehendi, natura siccę sunt.</p>
+         </div>
+         <div type="cap" n="&lt;XXXVII&gt;">
+            <p>
+               <hi rend="italic">De columbina carne</hi>
+               <lb/> Nimium ergo sicca est caro columbi agrestis, secundo perdicis, tertio columbae, pulli et turturis; humidior uero anseris. Quaecumque ergo aues colligunt sementa, sicciores sunt aliis.</p>
+         </div>
+         <div type="cap" n="&lt;XXXVIII&gt;">
+            <p>
+               <hi rend="italic">De uolatilibus aquaticis</hi>
+               <lb/> Anates uero et quecumque aues in paludibus remorantur humectiores sunt.</p>
+         </div>
+         <div type="cap" n="&lt;XXXIX&gt;">
+            <p>
+               <hi rend="italic">De piscibus</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Nec non et pisces sicci sunt hii: scorpena, draco, glaucus, perca; leuissimi autem aspratiles pene omnes ut puta turdus, apua, gobio. Hi pisces leuiores sunt pelagicis. Cum enim uno loco sint et non habeant discursos, rariores carnes habent et leuiores. <milestone unit="par" n="2"/> Pelagici uero qui in profundo sunt et fluctibus fatigantur laborem, fortiorem et profundiorem habent carnem; torpedo uero et serra et lolligo et his similes leuiorem. Sed et illi qui in cenosis et aquossis locis pascuntur ut puta capitones, pectines et anguillę grauissimi sunt, ideo quia de luto et ceno nutriuntur, unde et spiritus ingrediens in hominem laedit eum et grauat. <milestone unit="par" n="3"/> Fluminales uero et stagnensis his grauiores sunt. Polypi etiam et saepiae his quae similia neque leuia sunt, sic utique plerique aestimant, neque egeruntur sed et oculis caliginem incutiunt; liquor tamen historum egeritur. Sed et conculae, id est concilium, bucini, nicli, ostrea et his similia, ipsa quidem sicca sunt, sed liquor eorum egeritur. Muscli adque et pectines magis egeruntur quam illa. Ortica autem et mel marinum humectat et egeritur. <milestone unit="par" n="4"/> Echinorum oua et lucustę egeruntur, similiter et cancri, sed magis fluminales urinam prouocant. Pisces salsi extenuant et siccant. Qui autem pinguis sunt <del>et</del> egeruntur paulatim. Sicciores sunt pisces salsi maritimi, secundo loco fluminales, satis autem humidi sunt stagnenses. Ipsi autem pisces non solum salsi, uerum etiam recentes sicciores sunt.</p>
+         </div>
+         <div type="cap" n="&lt;XL&gt;">
+            <p>
+               <hi rend="italic">De diuersis animalibus</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Animalia quoque agrestia uel siluestria sicciores pascuntur cibos, quoniam labore et exercitio, sole quoque et frigore siccantur; nam et spiritos sicciores et leuiores potiuntur. <milestone unit="par" n="2"/> Igitur agrestia sicciora sunt mansuetis et illa quae terram uorant his quae herbis aluntur, et illa quae fructuosa sunt his quae minus comedunt fructos, sed et illa quae parum bibunt et sine sanguine sunt, et ea quae aetate uigent his quę seniora sunt et parua, masculi magis quam femine et qui testibus uirent, his quę sine testibus sunt, et nigra candidis et hirsuta leuibus: his autem aduersa omnia humidiora sunt. <milestone unit="par" n="3"/> Nec non ipsorum animalium fortissimę carnes sunt quę inopia cibi et labore sibimet adquirunt; leuiores uero sunt carnes quae minus laborant et sanguinis non multum habent, sunt et interanea animalium. Eorum ergo quae sanguine carent, cerebrum et medullam fortia sunt. Lebissimi autem capita, pedes et musculi. Piscium uero sicciores sunt et leuiores qui fuerint uetustiores: capita et uentriculi humidiores sunt propter medullam et cerebellum.</p>
+         </div>
+         <div type="cap" n="&lt;XLI&gt;">
+            <p>
+               <hi rend="italic">De ouis</hi>
+               <lb/> Oua gallinacia fortia sunt, nutriunt multum et inflant: fortia ideo quia natiuitas est animantes, nutrit autem quia cum sit modica molis, dispergitur in maiorem.</p>
+         </div>
+         <div type="cap" n="&lt;XLII&gt;">
+            <p>
+               <hi rend="italic">De caseo</hi>
+               <lb/> Caseus fortis est et calidus, nutrit et replet: fortis quidem, quia prope natiuitate est; nutrit autem, quia lactis quod carnosum, in eo remanet; calidum uero quia pingue est; replet autem quia suco et quagulo consparsum est.</p>
+         </div>
+         <div type="cap" n="&lt;XLIII&gt;">
+            <p>
+               <hi rend="italic">De aqua</hi>
+               <lb/> Aqua frigida et humida est.</p>
+         </div>
+         <div type="cap" n="&lt;XLIV&gt;">
+            <p>
+               <hi rend="italic">De uino diuerso</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Vinum calidum et siccum, habet autem et purgatorii quippiam ex materia. Vina tamen diuersa sunt: nam quod fuerit nigrum et austerum, siccius est et neque egeritur, neque mingitur, neque spuitur. Siccat autem consumens humorem ex corpore calore suo. Nigrum uero quod fuerit, humidum est et <supplied>in</supplied>ualidum et inflat et magis egeritur, dulce uero quod fuerit humidum est et <supplied>in</supplied>ualidum, dulce uero quod fuerit inflat et humorem prestat. <milestone unit="par" n="2"/> Vinum album austerum calefacit, non tamen siccat, magisquae per urinam quam per uentrem egeritur. Vinum nouellum magis egeritur quam uetus ex eo quia prope dulce est, nam et melius nutrit; id quod odorem habet, magis quam illud quod non fuerit <del>nam</del> aromaticum eiusdem aetatis, <del>leue</del> est enim maturius et illut quod pingue fuerit ab eo quod delicatum est. Nam uina delicatiora, candida et dulcia urinam magis prouocant quam uentrem, umectant etiam corpus et inualidum faciunt nutrientes quod contrarium est in corpore. <milestone unit="par" n="3"/> Mustum inflat et uentrem turbat et deducit: inflat quidem calore suo et deducit, purgat; feruore autem suo, turbat uentrem et deducit. Vinum acetonicum refrigerat, humectat et extenuat; euacuat humorem corporis, humectat etiam aqua quae cum uino ingressa est. <milestone unit="par" n="4"/> Acetum frigidum est ex eo quia consumit humorem qui in corpore est; restringit autem magis quam egeritur, ideo quia neque nutrit et est austerum. Sapa calefacit et humectat et deducit; calefacit quia de uino est, humectat quia nutrit, deducit etiam quia cum sit calida et cocta est. Loticium humectat deducit et inflat sicut mustum.</p>
+         </div>
+         <div type="cap" n="&lt;XLV&gt;">
+            <p>
+               <hi rend="italic">De melle</hi>
+               <lb/> Mel purum calidum est et siccum, cum aqua uero mixtum humectat et deducit, fellitis et flegmaticis restringit. Vinum dulce quod fuerit, flegmaticis magis deducit uentrem.</p>
+         </div>
+         <div type="cap" n="&lt;XLVI&gt;">
+            <p>
+               <hi rend="italic">De oleribus <supplied>ita</supplied> est: de aleo</hi>
+               <lb/> Alium calidum est et deducit et mingitur; corpori quidem bonum est, oculis uero perniciosum. Cum enim mouet uentrem et deducit quod in uentrem simulque urinam, oculis caliginem facit. Coctum tamen inualidum est. Inflat autem calore suo et uentos mouet.</p>
+         </div>
+         <div type="cap" n="&lt;XLVII&gt;">
+            <p>
+               <hi rend="italic">De caepa</hi>
+               <lb/> Caepe oculis quidem prosunt, sed corpori inutiles propter calorem et acrimonia quia nec egeruntur, nec nutriunt corpus, ob hoc inutiles. Nam et calefacientes siccant artos.</p>
+         </div>
+         <div type="cap" n="&lt;XLVIII&gt;">
+            <p>
+               <hi rend="italic">Porrorum qualitas</hi>
+               <lb/> Porrus minus quidem calefacit, urinam tamen mouet et egeritur; habet etiam et partem purgatoriam. Humectat et carbunculum curat stomachi, sed post cibum accipiendus est.</p>
+         </div>
+         <div type="cap" n="&lt;IL&gt;">
+            <p>
+               <hi rend="italic">De rafano</hi>
+               <lb/> Rafani humectant dispergentes flecmata austeritate sua; folia tamen minus austera sunt. Artriticis hoc est articulis dolentibus contrarius est, supernatat etiam et uix digeritur.</p>
+         </div>
+         <div type="cap" n="&lt;L&gt;">
+            <p>
+               <hi rend="italic">De cardamomo</hi>
+               <lb/> Cardamomum calidum est et conficit carnes<del>ei</del>; ita autem constringit flegmata ut faciat stranguriam, id est meatum urinae obtrudat.</p>
+         </div>
+         <div type="cap" n="&lt;LI&gt;">
+            <p>
+               <hi rend="italic">De sinapi et eruca</hi>
+               <lb/> Sinape calidum est et egeritur, sed hoc urinam restringit. Eruca similia his operatur.</p>
+         </div>
+         <div type="cap" n="&lt;LII&gt;">
+            <p>
+               <hi rend="italic">De uirtute coriandri</hi>
+               <lb/> Coriandrum calefacit et stringit. Sommum etiam facit et caruunculum curat, sed postea comestum.</p>
+         </div>
+         <div type="cap" n="&lt;LIII&gt;">
+            <p>
+               <hi rend="italic">De lactuca</hi>
+               <lb/> Lactuca frigidissima est prius quam habeat sucum. Imbecillum tamen corpus facit ex parte.</p>
+         </div>
+         <div type="cap" n="&lt;LIV&gt;">
+            <p>
+               <hi rend="italic">Anethum</hi>
+               <lb/> Anethum calefacit et constringit et prohibet etiam sternutum, naribus aplicitum.</p>
+         </div>
+         <div type="cap" n="&lt;LV&gt;">
+            <p>
+               <hi rend="italic">De apio</hi>
+               <lb/> Apium mingitur, magis quam egeritur, cuius magis radices egeruntur quam ipsum apium.</p>
+         </div>
+         <div type="cap" n="&lt;LVI&gt;">
+            <p>
+               <hi rend="italic">Ocimum</hi>
+               <lb/> Ocimum siccat et restringit.</p>
+         </div>
+         <div type="cap" n="&lt;LVII&gt;">
+            <p>
+               <hi rend="italic">Ruta</hi>
+               <lb/> Ruta mingitur magis quam egeritur; habet etiam quippiam frigoris et superat uenenum si prius fuerit austus sucus eius.</p>
+         </div>
+         <div type="cap" n="&lt;LVIII&gt;">
+            <p>Aelaelisfaco<supplied>s</supplied>
+               <lb/> Aelęlisfacos siccat et restringit.</p>
+         </div>
+         <div type="cap" n="&lt;LIX&gt;">
+            <p>
+               <hi rend="italic">Herba lupina</hi>
+               <lb/> Herba lupina id est strignos frigida est et retinet semen quod per somnum solet proici.</p>
+         </div>
+         <div type="cap" n="&lt;LX&gt;">
+            <p>
+               <hi rend="italic">Portulaca</hi>
+               <lb/> Portulaca recens refrigerat, salefacta uero calefacit et purgat.</p>
+         </div>
+         <div type="cap" n="&lt;LXI&gt;">
+            <p>
+               <hi rend="italic">Menta</hi>
+               <lb/> Menta calefacit et mingitur et uomicas restringit, quam qui frequenter comederit priuabitur semine, minusque ualebit natura et corpus habebit debile.</p>
+         </div>
+         <div type="cap" n="&lt;LXII&gt;">
+            <p>
+               <hi rend="italic">Lapatium</hi>
+               <lb/> Lapatium calefacit et humorem maxime deducit.</p>
+         </div>
+         <div type="cap" n="&lt;LXIII&gt;">
+            <p>
+               <hi rend="italic">De atriplice</hi>
+               <lb/> Atriplicis frigidam et humidam uirtutem habet, in cibo sumta uentrem <supplied>non</supplied> soluit.</p>
+         </div>
+         <div type="cap" n="&lt;LXIV&gt;">
+            <p>
+               <hi rend="italic">Bletus</hi>
+               <lb/> Bletus calefacit, non tamen egeritur.</p>
+         </div>
+         <div type="cap" n="&lt;LXV&gt;">
+            <p>
+               <hi rend="italic">Brassica</hi>
+               <lb/> Brassica calefacit et fel deducit.</p>
+         </div>
+         <div type="cap" n="&lt;LXVI&gt;">
+            <p>
+               <hi rend="italic">Baetae</hi>
+               <lb/> Beta<supplied>e</supplied> sucus deducit; ipsa beta restringit. Radices autem fortius deducunt.</p>
+         </div>
+         <div type="cap" n="&lt;LXVII&gt;">
+            <p>
+               <hi rend="italic">Cucurbitae</hi>
+               <lb/> Cucurbita frigida est et humectat et deducit.</p>
+         </div>
+         <div type="cap" n="&lt;LXVIII&gt;">
+            <p>
+               <hi rend="italic">Napi</hi>
+               <lb/> Napi calidissimi sunt et conturbant corpus; non tamen deducuntur, sed minguntur.</p>
+         </div>
+         <div type="cap" n="&lt;LXVIIII&gt;">
+            <p>
+               <hi rend="italic">Pulegium</hi>
+               <lb/> Puleium calefacit et deducit.</p>
+         </div>
+         <div type="cap" n="&lt;LXX&gt;">
+            <p>
+               <hi rend="italic">Origanum et thumum</hi>
+               <lb/> Origanum calefacit et <supplied>t</supplied>hymum uero calidum est et mingitur, deducit etiam flecmata.</p>
+         </div>
+         <div type="cap" n="&lt;LXXI&gt;">
+            <p>
+               <hi rend="italic">Ysopum</hi>
+               <lb/> Ysopum calefacit et flecma deducit.</p>
+         </div>
+         <div type="cap" n="&lt;LXXII">
+            <p>
+               <hi rend="italic">Agreste olus&gt;</hi>
+               <lb/> Agreste uero olus quod os calefacit et odorem reddit suauem, calefacit et urinam mouet magis quam deducit; quod uero humidam et frigidam uim habet, minus; quod suaue et odore gratissimum et egeritur; quod uero uiscidum et austerum fuerit, restringit; quodque acidum fuerit et suaui odore egeritur; sed id quod calefacit os calidum est et siccum; quod etiam acidum fuerit et frigidum, sucus huius mouet urinam. Sucus <foreign xml:lang="grc">κρήθμου</foreign>
+               <unclear> capitalis sed et liquor in aqua cocta fuerit </unclear> uel infusa kitisu.</p>
+         </div>
+         <div type="cap" n="&lt;LXXIII&gt;">
+            <p>
+               <hi rend="italic">De fenuculo et ceteris</hi>
+               <lb/> Feniculum semper uiuum, adiantu, porrus, strumus, strychnos infrigdant. Scolopendra, mentha, seseli, puleiu, ortica deducunt et purgant, sed et ciceris, lentis, hordei, betae, brassicę, herbe mercurialis quam ali uirginalem uocant, sabuci, urtice <supplied>
+                  <gap/>
+               </supplied> nec ea quae salsę horum om<supplied>nium</supplied> deducit, magis quam urinam mouet.</p>
+         </div>
+         <div type="cap" n="&lt;LXXIV&gt;">
+            <p>
+               <hi rend="italic">De pomis diuersis</hi>
+               <lb/> Sed et poma recentia facilius egeruntur, quam illa quae fuerint sicca. Sed et horum uirtute dicimus. Mora calefaciunt. Pira matura calefaciunt, inmatura restringunt.</p>
+         </div>
+         <div type="cap" n="&lt;LXXV&gt;">
+            <p>
+               <hi rend="italic">De mespila</hi>
+               <lb/> Mespila hiemalia matura deducunt et uentrem purgant, inmatura uero restringunt.</p>
+         </div>
+         <div type="cap" n="&lt;LXXVI&gt;">
+            <p>
+               <hi rend="italic">Mala</hi>
+               <lb/> Mala dulcia uix digeruntur, acida uero quae fuerint matura, minus grauia sunt, nam et frigdores habent quippiam. Horum sucus uomicas restringit.</p>
+         </div>
+         <div type="cap" n="&lt;LXXVII&gt;">
+            <p>
+               <hi rend="italic">De agrestibus malis</hi>
+               <lb/> Agrestia uero mala restringunt, sed cocta magis egeruntur; quarumque sucos suspiriosus bene accipit.</p>
+         </div>
+         <div type="cap" n="&lt;LXXVIII&gt;">
+            <p>
+               <hi rend="italic">De sorbis et aliis pomis</hi>
+               <lb/> Sorba uero et precocia et mespila et omne huius modi pomum uiscidum est et constringit.</p>
+         </div>
+         <div type="cap" n="&lt;LXXVIIII&gt;">
+            <p>
+               <hi rend="italic">De malis granatis</hi>
+               <lb/> Mali granati sucus dulcis egeritur, ex parte tamen urit; uinosa minus urunt, acida uero frigidiora sunt. Pyrenes uero magis his omnibus restringunt.</p>
+         </div>
+         <div type="cap" n="&lt;LXXX&gt;">
+            <p>
+               <hi rend="italic">De pepone</hi>
+               <lb/> Mingitur, egeritur et inflat.</p>
+         </div>
+         <div type="cap" n="&lt;LXXXI&gt;">
+            <p>
+               <hi rend="italic">De uuis</hi>
+               <lb/> Vua calida est et humida et egeritur. Maxime tamen alba quae fuerit calefacit fortiter ideo quia multum caloris habet; quae autem inmaturior fuerit, minus calefacit, sed mustum potum purgat. Vua passa egeritur quidem sed exurit.</p>
+         </div>
+         <div type="cap" n="&lt;LXXXII&gt;">
+            <p>
+               <hi rend="italic">De ficis</hi>
+               <lb/> Ficus uiridis humectat et deducit et calefacit: humectat quidem quia pingui suco sunt; calefacit autem propter sucum; egeritur etiam dulcedo ipsorum. Primi ergo qui fuerint pessimi sunt propter nimium sucum, sequentes meliores sunt. Sicci autem calidissimi sunt et exurunt sed egeruntur.</p>
+         </div>
+         <div type="cap" n="&lt;LXXXIII&gt;">
+            <p>
+               <hi rend="italic">De amigdalis</hi>
+               <lb/> Amigdala calidissima sunt sed nutriunt: calida sunt ob pinguitudinem nutriunt quia carnosa sunt.</p>
+         </div>
+         <div type="cap" n="&lt;LXXXIV&gt;">
+            <p>
+               <hi rend="italic">Nuces rotunde</hi>
+               <lb/> Nuces rotunde adaeque idem faciunt. Latiores uero maturae nutriunt et egeruntur, cum fuerint mundatę inflant; cortices uero earum stringunt.</p>
+         </div>
+         <div type="cap" n="&lt;LXXXV&gt;">
+            <p>
+               <hi rend="italic">De castaneis</hi>
+               <lb/> Castanee autem et balani et glandes stringunt sed uirides, cocte uero minus.</p>
+         </div>
+         <div type="cap" n="&lt;LXXXVI&gt;">
+            <p>
+               <hi rend="italic">De diuersis carnibus</hi>
+               <lb/> Carnes pingues caledissime sunt sed egeruntur. Carnes salfacte in uino quidem siccant et nutriunt: siccant quidem propter uinum, nutriunt uero carnes. Carnes in aceto salfacte minus quidem calefaciunt propter uim aceti, sed nutriunt copiose. Carnes sale tantum salfacte minus quidem nutriunt ob hoc quia humor sale consumptus est, estenuant ergo et siccant et egeruntur habundantissime. <milestone unit="par" n="2"/> Itaque hoc genere uirtus adicienda est et minuenda, quoniam igne et aqua omnia constant, animalia et arbores et his nutriuntur et digeruntur. Quicumque cibi fortiores sunt, hos coquendo et refrigerando uirtute euacuabis, humidos uero calefaciendo, adhurendo, siccos etiam coquendo; humectare amaros, adaeque austeros dulcedine condire; nec non duriores uel strictiores pinguioribus temperantur, ut puta quaecumque coquentur uel assantur, magis stringunt quam ea quę cruda sunt, ob hoc quia humor consumitur ab igne et sucus et pinguedo. Cum ergo in uentrem deuenerit, trahit ad se humorem de uentre obtrudens rostra uenarum, calefaciens et siccans; qua ratione fit ut restringat omnes humo<supplied>res</supplied>, aditibus omnibus pręclusis.</p>
+         </div>
+         <div type="cap" n="&lt;LXXXVII&gt;">
+            <p>
+               <hi rend="italic">Quae regiones qualia gignant</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Quae regiones qualia gignant: nam et illa quae de siccis et minus aquosis et suffocatis regionibus nascuntur, uniuersa sicciora sunt et maiorem uirtutem prestant corpori. Et cum uideantur aliis dissimilia esse, haec tamen et densiora sunt et fortiora et meliores saporis sunt quam illa quae de humidis et frigidis regionibus colliguntur. Non solum ergo uirtutem cibi et potui et animalium debet unusquisque agnoscere, uerum etiam et regiones ipsas unde ueniunt singula. Itaque cum ex ipsis cibis uolueris maiorem uirtutem corpori prestare, his debes uti qui de locis siccioribus sunt; cum uero de leuioribus, de his locis quae aquosa sunt et riguatione. <milestone unit="par" n="2"/> Quod fuerit dulce, uiscidum, salsum, amarum et austerum, quodque pulposum calefacere nouit, siue sit humidum, siue siccum. Id ergo quod humores siccos in se habet, siccat et calefacit; illut uero quod plus uidetur humores habere, calefaciens humectat et egeritur magis quam quod siccum est: nutriens etenim corpus, temperatur in uentre et humectatum egeritur. <milestone unit="par" n="3"/> Sed illud quod calefaciens neque per aluum, neque per uescicam, neque alio ullo pacto egeritur, siccat corpus cur quoniam calefactum corpus uacuatur humorem: pars enim in ipsis cibis remanet, pars ad nutrimentum caloris animae proficit, pars etiam per inuisibiles meatos egeritur, foris calefacta et extenuata. Omne quod fuerit dulce, pingue et sucosum complere nouit, ob hoc quia de modica mole sucus abundans editur: calefactum etenim et diffusum cum replet calorem qui in corpore est et facit eum quiescere. <milestone unit="par" n="4"/> Illud uero quod fuerit acidum, austerum, durum, uiscidum et siccum non replet ideo quia meatus uenarum radet et purgat: unum etenim exsiccans, aliud mordens, aliud radens obstupefacit et constringit adque consumit humorem qui in carne est et grande spatium facit in corpore. Igitur cum uolueris de pinguioribus replere et de multis euacuare, his talibus uti. <milestone unit="par" n="5"/> Omnia recentiora maiorem prestant uirtutem uetustioribus quia prope uiuum sunt; illa uero quae uetera et deteriora sunt, egeruntur magis quam recentiora cur quoniam iuxta putredinem sunt. Nam et quae carnosa sunt, uento et humore habundant, ob hoc quoniam illut quod deberet igne confici, necesse habet uenter operari qui minus praeualet quam cibi quos suscipit. Pulmenta etiam quae adteruntur et condimentis saliuntur calida sunt et humida quoniam et pingue et calidum et siccum habent eis dissimiles uirtutes, simul bulliunt. Quae uero salfacta fuerint, cum <supplied>non</supplied> sint calida, meliora sunt.</p>
+         </div>
+         <div type="cap" n="&lt;LXXXVIII&gt;">
+            <p>
+               <hi rend="italic">De lauacro</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> De lauacro ita noscendum est: aqua ad potum quę proficit humectat, refrigerat specialiter corpus; nam salsum lauacrum calefacit et siccat, huius enim naturae est calor ut possit consumere humorem. Sed et calida lauacra ieiunum hominem extenuant et refrigerant, consumit enim corporis humorem calore suo. Priuatum autem corpus humorem necesse est frigidum esse: post cibum uero calefacit et humectat, diffundens humorem et cibos qui in corpore sunt, maiorem molem nutrit corporis. <milestone unit="par" n="2"/>
+               <del>Qui in</del> frigidum adaeque lauacrum contraria his operatur: inani corpori et calido prestat frigdorem. Post cibum uero, cum sit calidum et plenum umbrae, calefacit et siccat humorem qui inest. <milestone unit="par" n="3"/> Et in refectione similiter pinguedo calefacit et humectat et mollit. Sol et calor siccat hac ratione quia calore suo et siccat et trahit ad se humorem de corpore. Vmbra etiam et frigdor ex parte humectat quia dat magis quam accipit. Sudores omnes uniuersos extenuant et siccant, hos enim egestos, sine dubio extenuatur corpus.</p>
+         </div>
+         <div type="cap" n="&lt;LXXXVIIII&gt;">
+            <p>
+               <hi rend="italic">De luxuria</hi>
+               <lb/> Luxuria extenuat, siccat, humectat: et calefacit quidem propter laborem et frigdorem qui egeritur; extenuat autem permutatione; humectat uero quia id quod nimio labore confectum fuerit, proficit in humorem.</p>
+         </div>
+         <div type="cap" n="&lt;XC&gt;">
+            <p>
+               <hi rend="italic">De uomitu</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Vomitus extenuat hac rationem qua cibus euacuatur, non tamen siccat nisi qui postera directe fuerit curatus, sed magis humectat corrupto corpore per laborem, si uero postera die parcus fuerit homo et calido, sed non nimio usus fuerit cibo, siccare potest. <milestone unit="par" n="2"/> Nam et uentrem strictum soluit et solutum restringit uomitus: ille enim humectat, hic uero abstrahit humorem. Igitur cum uolueris restrictum mollire aluum, acceptum cibum fac diutius retineri, dein potos cibusque acidos, salsos pinguesque offerre curato.</p>
+         </div>
+         <div type="cap" n="&lt;XCI&gt;">
+            <p>
+               <hi rend="italic">De fluxu uentris</hi>
+               <lb/> Sed et nimium uentris fluxum restringes hoc genere: post cibum statim uomicam prouocabis prius quam cibus in humorem conuersus, omnibus artibus permisceatur; post uero cibos austeros et stipticos accipiant.</p>
+         </div>
+         <div type="cap" n="&lt;XCII&gt;">
+            <p>
+               <hi rend="italic">De Sommo</hi>
+               <lb/> Somnus ieiuno homini corpus extenuat et refrigerat euacuans humorem qui inest ita tamen ut non sit prolixus. Si autem prolixior fuerit magis, calefaciens consumit adaeque dissoluens corpus et debilitans. Post cibum uero calefaciens humectat cibus effundens in corpore. Siccare autem maxime potest somnus qui fuerit post matutinam deambulationen.</p>
+         </div>
+         <div type="cap" n="&lt;XCIII&gt;">
+            <p>
+               <hi rend="italic">De uigiliis</hi>
+               <lb/> Vigiliae uero laedunt hominem post cibum, quia non conficiuntur cibi; ieiunum uero extenuant quidem sed minus laedunt.</p>
+         </div>
+         <div type="cap" n="&lt;XCIV&gt;">
+            <p>
+               <hi rend="italic">De otio</hi>
+               <lb/> Otium humectat et debilitat corpus, quietus enim calor animae torpescit, minus conficiens humorem corporis.</p>
+         </div>
+         <div type="cap" n="&lt;XCV&gt;">
+            <p>
+               <hi rend="italic">De labore</hi>
+               <lb/> Labor siccat et fortius efficit corpus. Vnus cibus extenuat et siccat, uentrem restringit ideo quia calor animi consumit humorem qui in uentrem et carnibus habetur, prandium uero diuersum contraria his operatur.</p>
+         </div>
+         <div type="cap" n="&lt;XCVI&gt;">
+            <p>
+               <hi rend="italic">De aqua</hi>
+               <lb/> Aqua calida extenuat omnia, sed et frigida similiter. Nam et frigdor nimius et cibi et potus et spiritus constringit humorem corporis et uentrem difficilem nimio frigdore et glacię deficiente humore animae, similiter et caloris nimietas sic constringit ut vix resolvi possit. Id vero quod nimio calore carnes <supplied>
+                  <gap/>
+               </supplied> euacuatum humorem, minusque impertit nutrimentum, frigdorem prestat homini: ideo autem hoc facit, quia corpus priuatum humore et frigido spiritu repletum, procul dubio totum potest torpescere.</p>
+         </div>
+         <div type="cap" n="&lt;XCVII&gt;">
+            <p>
+               <hi rend="italic">De uarietate laboris</hi>
+               <lb/> Noscendum est etiam de uarietate laboris. Est enim labor naturalis, est etiam qui per necessitatem obuenit. Itaque naturalis labor est oculorum, aurium, uocis, sollicitudinis: oculorum quidem sic: respiciens animam quamlibet rem, mouetur adque in ipso motu calefit; calefacta uero siccatur, priuata humore qui inerat. Aurium: ita sonus inruens auribus commouet animam, quae commota et calefacta siccatur; <milestone unit="par" n="2"/> curis etiam diuersis quibus mouetur homo, his animam et calefacit et priuat ab humore, dolet consumetque carnes et maciem infert homini; sed et uocis labor, siue per canticum, siue per lectionem, siue per declamatione permouet animam, calefacit, siccat et consumit insitum humorem. <milestone unit="par" n="3"/> Nec non et pedum gressus naturalis quidem sunt, sed ipsi habent partem necessitatis. Quorum uirtus sic agnoscitur; incessus deambulationis post caenam siccat uentrem et corpus, neque permittit saginam increscere hac ratione: commoto homine calefaciunt cibi et corpus ipsum: adtrahit ergo humorem et <supplied>caro</supplied>, non permittit increscere pinguedinem in uentrem, quare fit ut corpus quidem repleatur, uenter uero extenuetur. <milestone unit="par" n="4"/> Siccaturque hac ratione: cum plenum cibo corpus fuerit permotum, id quod ualde suptile fuerit et delicatum, naturali permixtum calori adsumitur, quod uero adspiramine fuerit austum, flatu resoluitur in aerem, pars etiam egeritur per urinam unde fit, siccior pars sola relinquatur, sicceturque uenter et carnes extenuentur. <milestone unit="par" n="5"/> Matutini adeque incesus extenuant et caput et uisum et auditum acuunt et aluum molliunt: extenuant quidem quia permoto et calefacto corpore, humor consumitur et pars quidem in aerem attollitur, pars per muccos et salibas proicitur, pars etiam calori animae proficit. Sed et aluus ideo mollitur quia desuper ueniens frigdor, calorem qui inest deprimit deorsum. <milestone unit="par" n="6"/> Atque ideo caput leuius efficitur quia, grauiori parte egesta, calor qui in uentre est, trahit ad se uniuersum humorem de capite ac sic oculi <supplied>aures</supplied>que purgati acuuntur.</p>
+         </div>
+         <div type="cap" n="&lt;XCVIII&gt;">
+            <p>
+               <hi rend="italic">De exercitio</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Exercitium atque incessus purum et delicatum faciunt corpus, neque permittunt labore ipso confici corpus, sed magis purificant illum. <milestone unit="par" n="2"/> Nec non et cursus, siue velox, siue his qui per metas fit calefaciens, carnes concoquentur et diffundet et uirtutem ciui conficit, corpus autem currentis graue et <supplied>t</supplied>ardum efficit; solis uero potest hic talis cursus prodesse comestoribus, sed et ipsis hieme potius quam aestate. <milestone unit="par" n="3"/> Sed etiam cursus <supplied>cum amictu</supplied> uirtutem quidem habet eandem, sed magis calefacit et carnes humidiores efficit et pallidiores ob hoc quia inruentem sincerum spiritum non purgat, sed in uno adque eodem loco uertitur adque exercetur: igitur prodest his qui fuerint siccis corporibus, similiter et obessis qui deducere uolunt carnes et senioribus propter corporis frigdorem. <milestone unit="par" n="4"/> Sed et cursus per longa spatia iterati et aequi, carnes quidem minus nutriunt, sed magis extenuant et enim interioribus partibus animae <supplied>
+                  <gap/>
+               </supplied> siccant. Rotae etiam minus laborantes adque humorem ad se trahentes minuunt et dissoluunt carnes, sed potius extenuant et constringunt carnes simul et uentrem ex eo quia uelocissimum aurientes spiritum, humore uniuersum consumunt. Sed et apala manus iactata ad utramque, siccis quidem et repente incongrua sunt: solent enim contrahere corpus. Calefactum uero corpus <supplied>cutem</supplied> fortiter extenuat, potius uero carnes solidat quam rotae, uacuat tamen humorem carnes. <unclear>
+                  <foreign xml:lang="grc">Διὰ κινήματα κουφίσματα</foreign> duri fortius caballus </unclear> carnes quidem minus calefacit, corpus uero et animam <supplied>excitat</supplied>, spoliat spiritum.</p>
+         </div>
+         <div type="cap" n="&lt;IC&gt;">
+            <p>
+               <hi rend="italic">De palestra et luctatione</hi>
+               <lb/> Lucta uero et unctio exteriori carni incutiunt laborem, calefaciunt etiam et constringunt carnes, simulque nutriunt hac de causa, quia carnes naturaliter robustae balidiores efficiuntur, quae molliores fuerint nutriuntur. Sicut ergo superius dixi, carnes quae densę fuerint roborantur, uacuę autem quae fuerint nutriuntur. Carnes itaque quasi uaene calefactę et siccate trahent ad se cibum per uenas adque nutriuntur.</p>
+         </div>
+         <div type="cap" n="&lt;C&gt;">
+            <p>
+               <hi rend="italic">Cylistra uel uolutatio</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> Volutatio eadem operatur, potius autem siccat propter puluerem afae et minus nutrit carnes. Calefactio manuum extenuat et lene corpus facit carnesquae sursum trahit. Culeus plenus sablo caesus manibus et rotatio manuum it idem operatur; retentio uero spiritus adoperit poros, corpus mollit et spiritum sub cute foris excludit. <milestone unit="par" n="2"/> Et exercitium palestre tale est: sablo quidem frigidus est, oleum uero calidum. Ita hiemis tempore oleum nutrit hac causa quia frigus excludit e corpore; aestate uero oleum abundanti calore, corrumpit carne nimietate non solum olei, sed etiam laborum. <milestone unit="par" n="3"/> Sablo etiam aestate congruit corpori ideo quia cum sit frigidus, non sinit carnes nimio labore consumi, e contra hieme frigdori nimio dissipatur. Aestate ergo post exertitium debet in afa uolutari quia frigdor hoc tempore iuuat corpus, sed si nimius fuerit, dura et lenta corpora facit. Confricatio olei cum aqua mollitiem prestat corpori et non eum sinit nimis calefieri.</p>
+         </div>
+         <div type="cap" n="&lt;CI&gt;">
+            <p>
+               <hi rend="italic">De laboribus corporalibus</hi>
+               <lb/>
+               <milestone unit="par" n="I"/> De laboribus qui in corpore fiunt, dicemus. Quicumque hominum otiosiores fuerint et subito laborare ceperint, sine dubio fatigantur et opprimuntur necessitate laboris, utpote quorum corpus insuetum peregrinari coeperint. Laborat etiam corpora eorum qui cotidie exercentur nouitate alterius minus consueti laboris. Sed et illi laborant qui cotidie exercentur ui et necessitate maximi laboris. <milestone unit="par" n="2"/> Figurae ergo laboris hae sunt: uirtus uero huius se ita habet: hi qui se otio dederunt, minusque exercentur, humidas carnes habent, cum laborare uoluerint, excitato calore, corpora dissoluuntur. Carnes itaque cum aut per sudorem, aut cum ipso corpore confecte fuerint, ille solus dolet locus unde maxima pars uidetur humoris recessisse. Id uero quod iam dissipatum calore laboris resederit in corpore, non solum ipsud dolet, sed et locus qui suscipit partem humoris, cur quoniam confectus et maceratus humor iam non prodest predictis membris corporis sed impugnatę agit<del>ur</del>. In membris ossosis non potest habere stabilitatem, sed in carnosis, adque his prestat dolorem quousque abscedat. Et cum non ualeat transire, corrumpitur et ipse humor in loca in quibus residere <supplied>potuit</supplied> quodque in his locis superuenerit. <milestone unit="par" n="3"/> Si ergo maxima pars fuerit illius humoris residens in carnibus, ut supra memoraui, sanis, calefaciens corpus facit febrem flagrantissimam. Calefactus etenim sanguis atque corruptus, uelocissimam causam facit corpori unde et totum corpus delimatur a spiritu, et id quod uidetur consistere, prius calefactum, extenuatum et inminutum, extruditur per cutem foris, quodque sudor nuncupat<supplied>ur</supplied> calidus. Hoc uero digesto, reformatur sanguis et ad priorem redit statum, febris etiam extinguitur, laborquae desinit tertio die. <milestone unit="par" n="4"/> Hoc itaque genere curandus est (sc. labor): calefaciens et labans calidę soluis id quod fuerit strictum, sed et gressum <supplied>non</supplied> uiolento purgabis; parco etiam cibo et potu paulatim reformabis statum corporis; confricare etiam oportet oleo leuiter, ne forte ui et necessitate et calefactum corpus exuratur; sed et perunctiones et mollimentis his qui sudorem prouocent et molliant corpus prodest uti. <milestone unit="par" n="5"/> His etiam qui insueto labore fatigantur, ideo quoniam corpus quod non ante laborauit necesse est humidum esse, occurrente ei necessitate nobi laboris, sicuti et illi qui nullum nouit laborem. Itaque mouilitate laboris huius, procul dubio conficiuntur carnes primo, deinde uaporant, postea reformantur, sicut et illius prioris, igitur et hic curabitur ita: exerceri primo debet consuetis exercitiis ut id quod fuerat constrictum, modo calefactum, extenuetur et purgetur et alia pars corporis neque otiosa neque humida inueniatur. <milestone unit="par" n="6"/> Medetur itaque et huic lauacrum et confricatio similis priori. Calefactionis uero genus huic non conuenit ideo quia labor uel exercitium calefaciens extenuat et repurgat id quod fuerit constrictum. <milestone unit="par" n="7"/> Solitus uero labor qui de consuetudine uenit, hoc genere fit, quando plus quam oportet laborauerit: consumuntur uero carnes, adque priuate humore confraglantur et dolent adque perhorrescunt, correptae diuturnis febribus, nisi recte curatus fuerit homo. Oportet ergo eum primo lauacro, neque calido nimio lauari, post lauacrum uero bibere uinum lene, cenare etiam largissime cibos diuersos, bibere autem aquatas potiones, uinum etiam lene et abundantissimum, quousque bene repletę extollantur. Ad haec uomere conuenit adque inde dormire deliciose; post sommum uero paulatim reuerti ad prioris cibos et potos et conuersationem; hoc autem fiat per dies VI iugitur quibus repetitur consuetudo cibi et potus. <milestone unit="par" n="8"/> Virtus autem curationis huiusce talis est: sex diebus si potuerit sustinere corpus frugalitatem ut siccetur et superflui laboris nimietate aut parcitate cibi extenuetur, ualde bene cedet. Sed hoc aliis facere <supplied>facile</supplied>, aliis onerosum est: siccat enim corpus et accipient diuersos cibos apparatos; singula membra trahunt ad se cibi id quod illis fuerit congruum, quibus repletis, cum per uomicam uenter fuerit uacuatus, incipit superfluo humore ad se trahere escae uirtutem. Proinde ita curabis ut id quod superfluum est in carnibus egeratur, siue ui, siue labore, siue medicamine. Paulatim uero reddatur homo priscae consuetudini cu<supplied>m</supplied> moderamine.<lb/>
+               <lb/> Ippocratis peri dietes explicit hoc est de obseruantia ciborum.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

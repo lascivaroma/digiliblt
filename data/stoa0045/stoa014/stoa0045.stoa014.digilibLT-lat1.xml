@@ -33,11 +33,9 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-                <p>This pointer pattern extracts unknown</p>
-            </cRefPattern>
-            </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      </refsDecl>
             <projectDesc>
                 <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
                 <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -85,7 +83,7 @@
             <head> AVSONII BVRDIGALENSIS VASATIS GRATIARVM ACTIO AD GRATIANVM IMPERATOREM PRO
                 CONSVLATV </head>
             <lb/>
-            <milestone unit="cap" n="1 "/>
+            <milestone unit="cap" n="1"/>
             <div type="par" n="1">
                 <p> Ago tibi gratias, imperator Auguste; si possem, etiam referrem. Sed neque tua
                     fortuna desiderat remunerandi uicem neque nostra suggerit restituendi
@@ -124,7 +122,7 @@
                     dixerunt. Spem superas, cupienda praeuenis, uota praecurris: quaeque animi
                     nostri celeritas diuinum instar affectat, beneficiis praeeuntibus anteceditur.
                     Praestare tibi est, quam nobis optare, uelocius.<lb/>
-                  <milestone unit="cap" n="2 "/> Ago igitur gratias, optime imperator. </p>
+                  <milestone unit="cap" n="2"/> Ago igitur gratias, optime imperator. </p>
             </div>
             <div type="par" n="6">
                 <p> Ac si quis hunc sermonem meum isdem uerbis tam saepe repetitum inopiae loquentis
@@ -164,7 +162,7 @@
                     patre principibus quaestura communis, et tui tantum praefectura beneficii, quae
                     et ipsa non uult uice simplici gratulari, liberalius diuisa quam iuncta, cum
                     teneamus duo integrum, neuter desiderat separatum.<lb/>
-                  <milestone unit="cap" n="3 "/>
+                  <milestone unit="cap" n="3"/>
                 </p>
             </div>
             <div type="par" n="12">
@@ -196,7 +194,7 @@
                     continentiam iactare: non habui. Vnum praestare temptaui, et hoc ipsum quasi
                     meum uindicare non possum: in tua enim positum est opinione, si
                         merui.<lb/>
-                  <milestone unit="cap" n="4 "/>
+                  <milestone unit="cap" n="4"/>
                 </p>
             </div>
             <div type="par" n="16">
@@ -234,7 +232,7 @@
                     praelatus antiquis, quos etiam elegantia sententiae istius antecessisti, uincas
                     propria singulorum: in Menelao regiam dignationem, in Vlixe prudentiam, in
                     Nestore senectutem. <lb/>
-                  <milestone unit="cap" n="5 "/>
+                  <milestone unit="cap" n="5"/>
                 </p>
             </div>
             <div type="par" n="21">
@@ -264,7 +262,7 @@
                     succinctum per omnes honorum gradus festinata bonitate proueheres; timere ut
                     uidereris, ne in me uita deficeret, dum tibi adhuc aliquid, quod deberes
                     praestare, superesset. <lb/>
-                  <milestone unit="cap" n="6 "/>
+                  <milestone unit="cap" n="6"/>
                 </p>
             </div>
             <div type="par" n="25">
@@ -298,7 +296,7 @@
                     intellexere omnes, sic nobis ordinem ipse fecisti, sic amicus deo es, ut a te
                     iam impetratum sit, quod optatur, a quo et quod nondum optamus,
                         adipiscimur.<lb/>
-                  <milestone unit="cap" n="7 "/>
+                  <milestone unit="cap" n="7"/>
                 </p>
             </div>
             <div type="par" n="30">
@@ -341,7 +339,7 @@
                 <p> Vnus in ore omnium Gratianus, potestate imperator, uirtute uictor, Augustus
                     sanctitate, pontifex religione, indulgentia pater, aetate filius, pietate
                     utrumque. <lb/>
-                  <milestone unit="cap" n="8 "/>
+                  <milestone unit="cap" n="8"/>
                 </p>
             </div>
             <div type="par" n="36">
@@ -380,7 +378,7 @@
                     unus hausisti. Agant et pro me gratias uoces omnium Galliarum, quarum praefecto
                     hanc honorificentiam detulisti. Vltra progredior, et hoc quia debere te dicis:
                     agat, quae optime agere potest, uox ista, quam docui.<lb/>
-                  <milestone unit="cap" n="9 "/>
+                  <milestone unit="cap" n="9"/>
                 </p>
             </div>
             <div type="par" n="41">
@@ -413,7 +411,7 @@
                     classes populi et urbanarum tribuum praerogatiuae et centuriae iure reuocatae.
                     Quae comitia pleniora umquam fuerunt quam quibus praestitit deus consilium,
                     imperator obsequium?<lb/>
-                  <milestone unit="cap" n="10 "/>
+                  <milestone unit="cap" n="10"/>
                 </p>
             </div>
             <div type="par" n="45">
@@ -448,7 +446,7 @@
                     tuas si in omnibus pilis atque porticibus, unde de plano legi possint, instar
                     edicti pendere mandauero, nonne tot statuis honorabor, quot fuerint paginae
                         libellorum?<lb/>
-                  <milestone unit="cap" n="11 "/>
+                  <milestone unit="cap" n="11"/>
                 </p>
             </div>
             <div type="par" n="51">
@@ -476,7 +474,7 @@
             <div type="par" n="54">
                 <p> Geminum quippe in uno habitu radiat nomen Augusti: Constantius in argumento
                     uestis intexitur, Gratianus in muneris honore sentitur.<lb/>
-                  <milestone unit="cap" n="12 "/>
+                  <milestone unit="cap" n="12"/>
                 </p>
             </div>
             <div type="par" n="55">
@@ -508,7 +506,7 @@
                     commendabilius ei uideri <supplied>uni</supplied> quam pluribus esse
                     praepositum. Nulla enim est equidem contumelia secundi, sed in duobus gloria
                     magna praelati. <lb/>
-                  <milestone unit="cap" n="13 "/>
+                  <milestone unit="cap" n="13"/>
                 </p>
             </div>
             <div type="par" n="59">
@@ -539,7 +537,7 @@
                     memorabo, nulla spe ad plenum exsequendi, sed uniuersi ut intellegant eorum quae
                     in te praedicanda sunt a me poscendam esse notitiam, ab aliis dignitatem. Nec
                     excellentia, sed cotidiana tractabo. <lb/>
-                  <milestone unit="cap" n="14 "/>
+                  <milestone unit="cap" n="14"/>
                 </p>
             </div>
             <div type="par" n="63">
@@ -574,7 +572,7 @@
                     ego sentio, sacrarii tui, nullus umquam superiorum aut dicenda pensius cogitauit
                     aut consultius cogitata disposuit aut disposita maturius
                         expediuit.<lb/>
-                  <milestone unit="cap" n="15 "/>
+                  <milestone unit="cap" n="15"/>
                 </p>
             </div>
             <div type="par" n="68">
@@ -612,7 +610,7 @@
                     interpellantibus praebere aditus nec de occupatione causari; tu confirmas adire
                     cunctantes et iam querimoniis explicatis, ne quid adhuc sileatur,
                         interrogas.<lb/>
-                  <milestone unit="cap" n="16 "/>
+                  <milestone unit="cap" n="16"/>
                 </p>
             </div>
             <div type="par" n="72">
@@ -650,7 +648,7 @@
                     aliorum collatione praecellere; abundant in te ea bonitatis et uirtutis exempla,
                     quae sequi cupiat uentura posteritas et si rerum natura pateretur, adscribi sibi
                     uoluisset antiquitas.<lb/>
-                  <milestone unit="cap" n="17 "/>
+                  <milestone unit="cap" n="17"/>
                 </p>
             </div>
             <div type="par" n="76">
@@ -676,7 +674,7 @@
                 <p> Inde cunctis salute nostra carior factus meruisti ut haberes amicos obnoxios
                     promptos, deuotos fideles, in aeuum omne mansuros, quales caritas potius quam
                     fortuna conciliat. <lb/>
-                  <milestone unit="cap" n="18 "/>
+                  <milestone unit="cap" n="18"/>
                 </p>
             </div>
             <div type="par" n="79">

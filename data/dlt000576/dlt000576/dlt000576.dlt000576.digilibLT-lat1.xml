@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>De finalibus metrorum [De finalibus]</title>
+            <respStmt>
+               <resp>transcodifica di base da rtf a xml-tei</resp>
+               <name>piero colombo - step srl</name>
+            </respStmt>
+            <respStmt>
+               <resp>Controllo marcatura XML-TEI</resp>
+               <name>Alberto Crotto </name>
+            </respStmt>
+            <author xml:id="AUT000000">
+               <persName type="usualname">Anonymus</persName>
+               <persName type="fullname">Anonymus</persName>
+               <date from="-0001" to="-0002"/>
+               <note type="bio" xml:lang="it">Autore anonimo</note>
+               <note type="bio" xml:lang="en">Anonymous author</note>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2020</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000576</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>
+                  <hi rend="italic">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc.</hi>, ex recensione H. Keilii, Hildesheim 1961, 240-242 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</p>
+               <p>Scheda in allestimento</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>
+                  <hi rend="italic">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc.</hi>, ex recensione H. Keilii, Hildesheim 1961, 240-242 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</p>
+               <p>Work in progress</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 240-242 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT</hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi> : grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici. <lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt; <lb/>
+               <hi rend="italic">loci desperati</hi> :  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo <lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...] <lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000020">
+                  <catDesc xml:lang="it">Grammatica</catDesc>
+                  <catDesc xml:lang="en">Grammar</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0499" to="0599">saec. V-VI</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000576.dlt000576.digilibLT-lat1">
+         <head>[Victorinus] de finalibus</head>
+         <div type="section">
+            <head>praefatio</head>
+            <p>ultimarum syllabarum naturam, sicut poposceras, breuiter dilucideque digessi. in qua re audacia mea tuo defenditur imperio. nam hoc opus <del>durum</del>, uelut facile ac per se patens dum multi reliquerunt, difficilius reddiderunt.</p>
+         </div>
+         <div type="section">
+            <head>de syllabis</head>
+            <p>in omnibus partibus orationis syllabae primae uel mediae quales sint exemplis facilius est quam arte colligere. quare nos disputemus de ultimis, quibus poetae licet saepe uel licentia uel necessitate metri <milestone unit="page" n="p.241vol.VIKeil"/> indifferenter utantur, non tamen idcirco qualiter se naturaliter habeant nesciendum est. ergo a nomine sumamus exordium tractantes pariter de Latinis et de his Graecis, quae in nostram orationem uidentur posse transire.</p>
+            <p>quamquam de litteris et de syllabis multiplex sit copiosusque tractatus, tamen is magis aperiendus a nobisque susceptus est, qui ad dimensionem pedum metrorumque perducit.</p>
+            <p>igitur litterae aut uocales sunt aut consonantes dicuntur. et uocales quidem habentur hae quinque, a e i o u, consonantes uero reliquae omnes.</p>
+            <p>quarum aliae semiuocales, aliae mutae procul dubio nuncupantur.</p>
+            <p>semiuocales enim sunt VII, <del>ut</del> f l m n r s x, mutae autem reliquae omnes numero VIIII hae scilicet, b c d g h k p q t. sed ex uocalibus excipiuntur i et u, quae saepenumero pro consonantibus ponuntur, id est cum uel secum fuerint iunctae, ceu Iuno uita, uel aliis uocalibus antelatae, ut Ianus Venus. hoc etiam i amplius praestat, quod in uno sermone duabus uocalibus interiecta duplicis fungitur loco, ut Troia Maia. item ex semiuocalibus hae quattuor adnotantur, l m n r, quae cum in eadem syllaba consonantibus aliis postponuntur, siue illae sui generis, hoc est semiuocales fuerint, siue adeo mutae, interdum deficiunt et consonantis significatione fraudantur, ut clarus frater gnarus Tmolus. s quoque non numquam de metro excluditur. x uero sine controuersia duplicem obtinet potestatem, quasi c s in una significatione pronuntians. z etiam <del>propter Graeca uocabula uidetur admissa</del> duplicis aliquotiens habetur in loco. h modo consonans, modo adspirationis nuda dumtaxat creditur nota. et illae quidem quattuor liquidae nuncupantur, quoniam, ut dictum est, non numquam propriam significationem amittunt; itemque aliae quattuor, s x z h, quod supra notauimus, hac inter se uarietate discordant.</p>
+            <p>quae cum ita sint, aut unius uocalis enuntiatione, ut i, aut duarum triumue siue etiam quattuor litterarum conexione syllaba procreatur, scilicet aut breuis aut longa aut inter utramque communis. breuis syllaba dicitur quae et correptam uocalem habet nec in duas desinit consonantes uel unam scilicet geminatam uel i duabus uocalibus interpositam. longa uero syllaba nuncupatur cui unum ex his quattuor contingit, quibus indiget breuis, ut dos, quae natura producitur: item ars, quam duarum consonantium positio efficit longam: pix uel fax, quas duplex consonans productas ostendit: aio, quam i littera geminata et inter duas collocata uocales reddidit longam. nam diphthongoe sane semper longae sunt omnes, quae numero quattuor fuisse noscuntur, ae oe au eu.</p>
+            <milestone unit="page" n="p.241vol.VIKeil"/>
+            <p>communes syllabae fiunt modis octo sic: cum correptam uocalem sequitur subiecta consonantibus liquida; est enim longa ita, <quote type="poetry">«uasto Cyclopis in antro»</quote>, breuis hoc modo, <quote type="poetry">«uastoque ab rupe Cyclopas»</quote>: aut cum correpta uocalis in unam desinit consonantem sequente h, quae interdum adspirationis creditur nota; est enim longa ita, <quote type="poetry">«terga fatigamus hasta»</quote>, breuis hoc modo, <quote type="poetry">«quisquis honos tumuli»</quote>: aut cum correptam uocalem duae consonantes excipiunt, quarum prior s fuerit; est enim longa ita, <quote type="poetry">«unde spissa coma»</quote>, breuis item hoc modo, <quote type="poetry">«ponite spes sibi quisque»</quote>: aut cum breuis syllaba orationis terminat partem; est enim longa ita, <quote type="poetry">«nam tibi Thymbre caput Euandrius a(bstulit) e(nsis)»</quote>, breuis item hoc modo, <quote type="poetry">«hoc caput o ciues»</quote>: aut cum diphthongon uocalis statim subsequitur; est enim longa ita, <quote type="poetry">«Musae Aonides»</quote>, breuis item hoc modo, <quote type="poetry">«insulae Ionio in magno»</quote>: aut cum longam alia uocalis subsequitur; est enim longa ita, <quote type="poetry">«o ego infelix quem tu fugis»</quote>, breuis item hoc modo, <quote type="poetry">«sub Ilio alto»</quote>: aut cum pronomen c littera terminatum uocalis statim sequitur; est enim longa ita, <quote type="poetry">«hoc erat alma parens»</quote>, breuis item hoc modo, <quote type="poetry">«solus hic inflexit sensus»</quote>: aut cum correptam uocalem sequitur z; est enim longa ita, <quote type="poetry">«Mezenti ducis exuuias»</quote>, breuis item hoc modo, <quote type="poetry">«nemorosa Zacynthus»</quote>.</p>
+            <p>haec de positione syllabarum nos dixisse sufficiat. nam quod pertinet ad naturam, primas syllabas, longaene sint an breues, solis confirmamus exemplis; medias uero in Latino sermone accentu dinoscimus.</p>
+            <p>ultimas arte colligimus. qualis ultima syllaba uideatur, hoc modo quaeritur; puta amicissimorum, quibus ex syllabis constet. dicimus itaque primam breuem; legimus enim <quote type="poetry">«nimium dilexit amicum»</quote>: secundam longam, quoniam, cum dicimus amicus, paenultima cum accentu probatur, quem, si breuis esset, numquam possideret: tertiam positione longam, quartam breuem; cum enim dicimus amicissimus, antepaenultima in accentu inuenitur, quo non careret, si longa esset: quintam longam, quoniam, cum dicimus amicissimorum, paenultima cum accentu inuenitur. ultima uero per singulas partes orationis rationes subiectae monstrabunt.</p>
+         </div>
+         <div type="section">
+            <head>de nomine</head>
+            <p>
+               <hi rend="bold">de nomine</hi>
+            </p>
+            <p>. omnia nomina sex casibus declinantur, de quibus singulis disputabimus singillatim.</p>
+            <milestone unit="page" n="p.242vol.VIKeil"/>
+         </div>
+      </body>
+   </text>
+</TEI>

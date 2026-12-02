@@ -40,7 +40,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -86,13 +93,13 @@
          <head>Marii Servii Honorati Grammatici <lb/> CENTIMETER</head>
          <div type="section">
             <p>
-               <milestone unit="page" n="p. 456 vol. IV Keil"/>
-               <milestone unit="row" n="riga 3 vol. IV Keil"/> Clarissimo Albino Seruius grammaticus. </p>
+               <milestone unit="page" n="p.456vol.IVKeil"/>
+               <milestone unit="row" n="riga3vol.IVKeil"/> Clarissimo Albino Seruius grammaticus. </p>
             <p> Tibi hunc libellum, praetextatorum decus Albine, deuoui. Nam licet patris auique, quibus
      maximam reuerentiam litterae debent, cottidie urgearis exemplo ibique pubescas, quo uelut ad
      Musarum sacraria uenitur, non tamen caelo suo tantum numina perfruuntur, saepe humiles lucos ac
      uilia pauperum tecta subierunt. Quare laboris mei uelim faueas uoto, indulgeas audaciae. Quod
-     si secus cesserit, in cupiditatem deuotionis interpretabor euentum placendi. Vale.<milestone unit="page" n="p. 457 vol. IV Keil"/>
+     si secus cesserit, in cupiditatem deuotionis interpretabor euentum placendi. Vale.<milestone unit="page" n="p.457vol.IVKeil"/>
             </p>
          </div>
          <div type="section">
@@ -122,7 +129,7 @@
             <head>
                <hi rend="bold"> De iambicis</hi>
             </head>
-            <p> Metra iambica locis inparibus quinque recipere possunt pedes, <milestone unit="page" n="p. 458 vol. IV Keil"/> iambum tribrachum spondeum dactylum anapaestum, locis autem paribus
+            <p> Metra iambica locis inparibus quinque recipere possunt pedes, <milestone unit="page" n="p.458vol.IVKeil"/> iambum tribrachum spondeum dactylum anapaestum, locis autem paribus
      tantum iambum uel tribrachum, et apud comicos frequenter anapaestum, ita tamen ut multarum
      breuium iunctura uitetur. Sed ex multis tredecim usui tradenda subieci. </p>
             <p>
@@ -161,7 +168,7 @@
      brachycatalecto, ut est hoc: <lb/> ‛marcent lucernae, sol propinquat, non tamen uacas’. </p>
             <p>
                <milestone unit="par" n="12"/> De aristophanio. Aristophanium constat tetrametro catalectico,
-     ut est hoc: <milestone unit="page" n="p. 459 vol. IV Keil"/>
+     ut est hoc: <milestone unit="page" n="p.459vol.IVKeil"/>
                <lb/>‛portum petamus, aura lassat, uela solue malo’. </p>
             <p>
                <milestone unit="par" n="13"/> De anacreontio. Anacreontium constat tetrametro acatalecto, ut
@@ -203,7 +210,7 @@
      hoc:<lb/> ‛splendet aurum, gemma fulget, forma sed placet’. </p>
             <p>
                <milestone unit="par" n="10"/> De sotadico. Sotadicum constat tetrametro brachycatalecto, ut
-     est hoc:<lb/> ‛Thracium nefas renarrat cantitans hirundo’.<milestone unit="page" n="p. 460 vol. IV Keil"/>
+     est hoc:<lb/> ‛Thracium nefas renarrat cantitans hirundo’.<milestone unit="page" n="p.460vol.IVKeil"/>
             </p>
             <p>
                <milestone unit="par" n="11"/>De archilochio. Archilochium constat tetrametro catalectico, ut
@@ -247,7 +254,7 @@
      hoc:<lb/> ‛uirgo decens comulas religa tibi’. </p>
             <p>
                <milestone unit="par" n="9"/> De alcmanio. Alcmanium constat tetrametro hypercatalecto, ut est
-     hoc: <milestone unit="page" n="p. 461 vol. IV Keil"/>
+     hoc: <milestone unit="page" n="p.461vol.IVKeil"/>
                <lb/> ‛uita quieta nimis caret ingenio’. </p>
             <p>
                <milestone unit="par" n="10"/> De stesichorio. Stesichorium constat pentametro catalectico, ut
@@ -290,7 +297,7 @@
      syllaba, in duas soluitur breues. Sed ex plurimis haec tredecim usui tradenda subieci. </p>
             <p>
                <milestone unit="par" n="1"/> De threnico. Threnicum constat monometro acatalecto, ut est
-     hoc:<lb/> ‛calidum iubar est’. <milestone unit="page" n="p. 462 vol. IV Keil"/>
+     hoc:<lb/> ‛calidum iubar est’. <milestone unit="page" n="p.462vol.IVKeil"/>
             </p>
             <p>
                <milestone unit="par" n="2"/> De chorico. Choricum constat monometro hypercatalecto, ut est
@@ -327,7 +334,7 @@
      est hoc:<lb/> ‛sua munera fert Venus alma rosas iuueni Cinyreiadae’. </p>
             <p>
                <milestone unit="par" n="13"/> De aristophanio. Aristophanium constat tetrametro catalectico,
-     ut est hoc:<lb/> ‛date uina mihi, date serta, iuuat dare tempora tota Lyaeo’. <milestone unit="page" n="p. 463 vol. IV Keil"/>
+     ut est hoc:<lb/> ‛date uina mihi, date serta, iuuat dare tempora tota Lyaeo’. <milestone unit="page" n="p.463vol.IVKeil"/>
             </p>
          </div>
          <div type="section">
@@ -366,7 +373,7 @@
      hoc: ‛Maecenas atauis Lydia quos fert genite’. </p>
             <p>
                <milestone unit="par" n="4"/> De anacreontio. Anacreontium constat tetrametro catalectico, ut
-     est hoc: ‛infandum tetigit sidera carmen magicorum’.<milestone unit="page" n="p. 464 vol. IV Keil"/>
+     est hoc: ‛infandum tetigit sidera carmen magicorum’.<milestone unit="page" n="p.464vol.IVKeil"/>
             </p>
          </div>
          <div type="section">
@@ -408,7 +415,7 @@
      hoc: ‛tibi ueris fero donum, sola quod dant Veneri’. </p>
             <p>
                <milestone unit="par" n="6"/> De alcmanio. Alcmanium constat tetrametro acatalecto, ut est
-     hoc: ‛timor omnis docet artis, timor auget bona mentis’. <milestone unit="page" n="p. 465 vol. IV Keil"/>
+     hoc: ‛timor omnis docet artis, timor auget bona mentis’. <milestone unit="page" n="p.465vol.IVKeil"/>
             </p>
          </div>
          <div type="section">
@@ -446,7 +453,7 @@
      hoc:<lb/> ‛Hellespontiacos tuum numen protegit hortos’. </p>
             <p>
                <milestone unit="par" n="10"/>De phalaecio. Phalaecium constat spondeo, dactylo, tribus
-     trochaeis, ut est hoc: <milestone unit="page" n="p. 466 vol. IV Keil"/>
+     trochaeis, ut est hoc: <milestone unit="page" n="p.466vol.IVKeil"/>
                <lb/> ‛Hermus diuitibus superbit undis’. </p>
             <p>
                <milestone unit="par" n="11"/>De sapphico. Sapphicum constat trochaeo, spondeo, dactylo, duobus
@@ -479,7 +486,7 @@
             <p>
                <milestone unit="par" n="20"/>De archilochio. Archilochium constat penthemimere dactylica et
      dimetro iambico acatalecto, ut est hoc:<lb/> ‛sidera cuncta micant decore lucis aureo’.
-      <milestone unit="page" n="p. 467 vol. IV Keil"/>
+      <milestone unit="page" n="p.467vol.IVKeil"/>
             </p>
             <p>
                <milestone unit="par" n="21"/>De archilochio. Archilochium constat dimetro iambico
@@ -502,7 +509,7 @@
          </div>
          <div type="section">
             <p> Habes, lector, in conpendio discendi manualem libellum, quem magis probabis, si tibi usus
-     scribendi pretium uoluptatis exsoluat. <milestone unit="page" n="p. 468 vol. IV Keil"/>
+     scribendi pretium uoluptatis exsoluat. <milestone unit="page" n="p.468vol.IVKeil"/>
             </p>
          </div>
       </body>

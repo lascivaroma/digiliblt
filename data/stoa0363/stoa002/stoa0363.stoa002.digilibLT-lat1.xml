@@ -30,7 +30,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -79,7 +86,7 @@
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0363.stoa002.digilibLT-lat1">
          <div type="section">
             <head>De attributis personae</head>
-            <milestone unit="page" n="p. 305 Halm"/>
+            <milestone unit="page" n="p.305Halm"/>
             <p>Cum sint undecim attributa personis, quibus adprobatur cuiusque persona, nomen hominis certis
      suis designans et sanguinem et hominem nominibus explicatur, cum nullo socium neque nomine
      neque attributo.</p>
@@ -100,7 +107,7 @@
                </hi>, studium si perseuerat.
      Sed ut studium intellegam, illud debeo considerare, quod ipso studio petitur, ut litteratura
      aut geometria; quod si perceptum sit, habitus <del>studio perceptus</del> est.</p>
-            <p>Ergo natura <milestone unit="page" n="p. 306 Halm"/> accidens qualitas est, ut animae uel
+            <p>Ergo natura <milestone unit="page" n="p.306Halm"/> accidens qualitas est, ut animae uel
      corpori uel extrinsecus, et accidens ab ortu ac natali. Accidit autem mari uel feminae; nam
      marem esse aut feminam non iam inter commoda conputatur.</p>
             <p>Adfectio est accidens qualitas uel repente uel <del>studio</del> mox desitura (nam si
@@ -133,7 +140,7 @@
      plenus sit perceptione ipsius artis, tamen aliquantum argumento detrahit si neges in eadem
      exercitatione uixisse, ut ipse contra Caecilium, quia aufert uictum, infirmat habitum, cum
      dicit: <hi rend="italic">Quando tute tui periculum fecisti?</hi> Plerumque etiam si nihil agat
-     ex <milestone unit="page" n="p. 307 Halm"/> habitu, hoc ipsum, quod nihil agit, est illi
+     ex <milestone unit="page" n="p.307Halm"/> habitu, hoc ipsum, quod nihil agit, est illi
      uictus, id est uitae modus (nam ut in uictu est, quibus amicis utatur, item in uictu est, et si
      non utatur). Et certe, quia nihil horum debet deesse personae, potest habitum habere ex
      geometriae perceptione, in qua nihil agit, et uictum de usu rhetoricae. Victus autem omnis ad
@@ -167,7 +174,7 @@
             <head>De attributis negotio</head>
             <p>Negotium factum ipsum est, unde iudicium est; in iudicium enim uel in deliberationem uel in
      demonstrationem non uenitur, nisi propter factum. Singula igitur quaeque, quae homini aut
-     obiciuntur aut de homine quaeruntur, <milestone unit="page" n="p. 308 Halm"/> facta sunt: ipsa
+     obiciuntur aut de homine quaeruntur, <milestone unit="page" n="p.308Halm"/> facta sunt: ipsa
      igitur singula facta negotium sunt. Sunt alia facta, quae probationem tribuunt ipsi facto, unde
      quaeritur sub quolibet statu. Sunt tertia facta, quae extra ipsum factum et extra facta, quae
      uicina sunt ad factum et probant factum, uitae praeteritae: haec <hi rend="italic">personae
@@ -197,7 +204,7 @@
      praestat, non erit illud argumentum a loco, sed a facultate. Qualitatiuus autem locus praestat
      argumentum ex opportunitate; quae opportunitas quibus rebus possit intellegi ipse posuit.</p>
             <p>Tempus quid esset, diu generaliter docuit: <hi rend="italic">pars quaedam</hi>, inquit, <hi rend="italic">aeternitatis</hi>. Hoc quoque in tria tempora diuisit, quae ipsa tempora
-      <milestone unit="page" n="p. 309 Halm"/> partitus est; nam praeteritum tribus modis
+      <milestone unit="page" n="p.309Halm"/> partitus est; nam praeteritum tribus modis
      consideratur, consideratur praesens et futurum binis. Verum haec omnia magis ad cognitionem
      temporis dixit, quod quid esset insinuare cupiebat, quam ut apta sint in gestione negotii. Quid
      ergo aptum erit huic parti (nam huic attributum est tempus)? Aestimatio eiusdem temporis et
@@ -231,7 +238,7 @@
      quo loquor; qui probat quidem, de negotio quod euenit rebus gestis, id, quod
       <supplied>in</supplied> negotio est. Quoniam tamen et praeteriti temporis euentus et futuri
      temporis euentus aliquotiens sumitur, et hic uideri extraneus potest a negotio, ex negotio
-      <milestone unit="page" n="p. 310 Halm"/> tamen oriens. Vnde probatum est adiuncta nunc
+      <milestone unit="page" n="p.310Halm"/> tamen oriens. Vnde probatum est adiuncta nunc
      omnimodis externa, adfecta tamen aliquo modo adiungi, ut certa, quae supra diximus, nunc aliqua
      ex ipso uel in ipso negotio, alio modo tamen se habentia, quam gesti negotii textus ipse et
      ordo consistit, circa personam certissimae quaestionis.</p>

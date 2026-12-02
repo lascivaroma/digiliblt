@@ -42,7 +42,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -98,7 +105,7 @@
           poetas:<lb/> cognatus uirtute sua metrumque recusans, <lb/>hic quoque uult numeris uoces
           frenare uagantes. </p>
             <p> Item sic: <lb/> Doctus Aristoteles paeanem laudat utrumque: <lb/>a longa incipiens
-          primordia pulchra locabit, <milestone unit="page" n="p. 566 vol. VI Keil"/>
+          primordia pulchra locabit, <milestone unit="page" n="p.566vol.VIKeil"/>
                <lb/> 'aspicere' ut uerbum est, contrarius ille supremus; <lb/>Tullius hunc laudat cui sit
           paenultima longa: <lb/>'esse' trochaeus adest, 'uideatur' tertius ille <lb/>quem paeana
           uocat Musis deuota uetustas: <lb/>hic membris numerus melior, cui tertia longa. </p>
@@ -119,7 +126,7 @@
           <lb/>Sed magis erigitur spondeo clausula fortis: <lb/>hanc docet eloquium summi
           Demosthenis artem. </p>
             <p> Item uersus Rufini: </p>
-            <p> Spondeo narrare solent tibi rhetores acta,<milestone unit="page" n="p. 567 vol. VI Keil"/>
+            <p> Spondeo narrare solent tibi rhetores acta,<milestone unit="page" n="p.567vol.VIKeil"/>
                <lb/> quod grauis et tardus res gestas mentibus adfert; <lb/> dactylicis certant pedibus,
           quia currere possunt. <lb/>Dicimus egregios Theopompi more labores,<lb/> et uitam insignem
           laudamus Isocratis arte: <lb/>hic stilus historiis, hic laudibus aptior haeret. </p>
@@ -143,7 +150,7 @@
             <p> Cicero de numeris oratoriis sic dicit: <quote type="prose"> «insistit autem ambitus
             modis pluribus, e quibus unum est secuta Asia maxime, qui dichoreus uocatur, cum duo
             extremi chorei sunt, id est e singulis longis et breuibus: explanandum est enim quod iam
-            ab aliis eidem pedes aliis uocabulis nomi<milestone unit="page" n="p. 568 vol. VI Keil"/>nantur. Sed in orationis numero nihil est tam uitiosum, quam si semper est idem: cadit
+            ab aliis eidem pedes aliis uocabulis nomi<milestone unit="page" n="p.568vol.VIKeil"/>nantur. Sed in orationis numero nihil est tam uitiosum, quam si semper est idem: cadit
             autem per se ipse ille praeclare, quo etiam satietas formidanda est magis»</quote>. </p>
             <p> Quintilianus in arte de numeris et structura Demosthenis sic dicit: <quote type="prose">«nam quo fit ut Demosthenis seuera uideatur compositio <quote type="poetry">‛<foreign xml:lang="grc">τοῖς θεοῖς εὔχομαι πᾶσι καὶ πάσαις’</foreign>
                   </quote>, et illa quae
@@ -172,7 +179,7 @@
             spiritu potest; sed hic naturae modus est, artis alius: nam cum sint numeri plures,
             iambum et trochaeum frequentem segregat ab oratore Aristoteles -Catule- uester, qui
             natura tamen incurrunt ipsi in orationem sermonemque nostrum; sed sunt insignes
-            percussiones eorum <milestone unit="page" n="p. 569 vol. VI Keil"/> numerorum et minuti
+            percussiones eorum <milestone unit="page" n="p.569vol.VIKeil"/> numerorum et minuti
             pedes. Quare primum ad heroum nos, dactylici et anapaesti et spondei pedem, inuitat, in
             quo inpune progredi licet duo dumtaxat pedes aut paulo plus, ne<del>c</del> plane in
             uersum aut in similitudinem uersus incidamus: ‛altae sunt geminae quibus’; hi tres heroi
@@ -199,7 +206,7 @@
             circuitus ipse uerborum sit aut breuior quam aures expectent, aut longior quam uires
             atque anima patiatur. Clausulas autem diligentius etiam seruandas esse arbitror quam
             superiora, quod in his maxime perfectio atque absolutio iudicatur. Nam uersus aeque
-            prima et media et extrema pars <milestone unit="page" n="p. 570 vol. VI Keil"/>
+            prima et media et extrema pars <milestone unit="page" n="p.570vol.VIKeil"/>
             adtenditur, qui debilitatur, in quacumque est parte titubatum; in oratione autem pauci
             prima cernunt, postrema plerique, <supplied>quae</supplied> quoniam apparent et
             intelleguntur, uarianda sunt, ne aut animorum iudiciis repudientur aut aurium satietate.
@@ -224,7 +231,7 @@
             accuratius. Quis ergo istos ferat, qui hos auctores non probent? nisi omnino haec esse
             ab iis praecepta nesciunt»</quote>. </p>
             <p> In alio loco sic dicit: <quote type="prose">«fluit omnino numerus a primo tum incitatius
-              <milestone unit="page" n="p. 571 vol. VI Keil"/> breuitate pedum, tum proceritate
+              <milestone unit="page" n="p.571vol.VIKeil"/> breuitate pedum, tum proceritate
             tardius; cursum contentiones magis requirunt, expositiones rerum tarditatem»</quote>. </p>
             <p> In alio loco sic dicit: <quote type="prose">«cur de perfugis nostris copias conparant
             contra nos? prima sunt illa duo, quae commata Graeci uocant, nos incisa dicimus; deinde
@@ -248,7 +255,7 @@
             numquam singulis, paulo alias pluribus, inter quae uariis clausulis se interponit raro
             numerosa comprehensio»</quote>. </p>
             <p> Idem Cicero de Theophrasto sic dicit: <quote type="prose">«namque ego illud adsentior
-              <milestone unit="page" n="p. 572 vol. VI Keil"/> Theophrasto, qui putat orationem,
+              <milestone unit="page" n="p.572vol.VIKeil"/> Theophrasto, qui putat orationem,
             quae quidem sit polita atque facta quodam modo, non adstricte, sed remissius numerosam
             esse oportere. etenim, sicut ille suspicatur, et ex istis modis quibus hic usitatus
             uersus efficitur, post anapaestus, procerior quidam numerus, effloruit, inde ille
@@ -275,7 +282,7 @@
             inconditam antiquorum dicendi consuetudinem delectationis atque aurium causa, quem ad
             modum scribit discipulus eius Naucrates, numeris adstringeret. Namque haec duo musici,
             qui erant quondam item poetae, machinati ad uoluptatem sunt, uersum atque cantum, ut et
-            uerborum numero et <milestone unit="page" n="p. 573 vol. VI Keil"/> uocum modo et
+            uerborum numero et <milestone unit="page" n="p.573vol.VIKeil"/> uocum modo et
             delectatione uincerent aurium satietatem. Haec igitur duo -uocis dico moderationem et
             uerborum conclusionem- quoad orationis seueritas pati possit, <del>et</del> a poetica ad
             eloquentiam traducenda duxerunt. In quo illud est uel maximum, quod uersus in oratione
@@ -299,7 +306,7 @@
           Theodorus Byzantius, Theophrastus, Hieronymus; Latine de numeris hi: Cicero, Victorinus,
           Eusebius, Terentianus, Varro, Probus, Charisius, Diomedes, Quintilianus, Donatus, Victor,
           Seruius. </p>
-            <p> Item Cicero in oratore de numeris et pedibus et de compositione sic: <quote type="prose">«nam qui <milestone unit="page" n="p. 574 vol. VI Keil"/> Isocraten maxime mirantur hoc
+            <p> Item Cicero in oratore de numeris et pedibus et de compositione sic: <quote type="prose">«nam qui <milestone unit="page" n="p.574vol.VIKeil"/> Isocraten maxime mirantur hoc
             in eius summis laudibus ferunt, quod uerbis solutis numeros primus adiunxerit. cum enim
             uideret oratores cum seueritate audiri, poetas autem cum uoluptate, tum dicitur numeros
             secutus, quibus etiam in oratione uteremur, cum iucunditatis causa, tum ut uarietas
@@ -327,7 +334,7 @@
             etiam paeana qui dixit aptiorem, in quo esset longa postrema, uidet parum, quoniam nihil
             ad rem est postrema quam longa sit. Iam paean, quod plures habet syllabas, numerus a
             quibusdam, non pes existimatur»</quote>. </p>
-            <p> Idem Cicero in <milestone unit="page" n="p. 575 vol. VI Keil"/> dialogis de re publica
+            <p> Idem Cicero in <milestone unit="page" n="p.575vol.VIKeil"/> dialogis de re publica
           multa dicit, referens Asianos oratores ditrochaeo clausulas terminare. </p>
             <p> Terentianus de cretico, hoc est de amphimacro pede, sic dicit: «optimus pes et melodis
           et pedestri<del>s</del> gloriae, <lb/> plurimum orantis decebit, quando paene in
@@ -348,7 +355,7 @@
             fuerit Demosthenes, cuius non tam uibrarent fulmina illa, nisi numeris contorta
             ferrentur»</quote>. </p>
             <p> Versus Rufini u.c. de numeris et pedibus oratorum. </p>
-            <milestone unit="page" n="p. 576 vol. VI Keil"/>
+            <milestone unit="page" n="p.576vol.VIKeil"/>
             <p> Creticus aut spondeus erit paeanue supremus,<lb/>dactylus atque trochaeus adest uel
           cursor iambus, <lb/> partibus in cunctis qui ponitur ante supremum,<lb/>temporibusue pares
           hos omnes reddere possunt, <lb/>soluere seu longas malis, ut syllaba
@@ -373,7 +380,7 @@
             uidetur et tardior; habet tamen stabilem quendam et non expertem dignitatis gradum, in
             incisionibus uero multo magis et in membris: paucitatem enim pedum grauitate sua et
             tarditate compensat»</quote>. </p>
-            <milestone unit="page" n="p. 577 vol. VI Keil"/>
+            <milestone unit="page" n="p.577vol.VIKeil"/>
             <p> Donatus de structuris et pedibus oratoriis <del>numerorum</del> sic dicit: «Cicero in
           exornatione sententiae clausulaque ponenda modo ditrochaeum probat pedem, modo paeana
           primum aptum incipientibus, modo paeana quartum finientibus congruum, modo dochmium ex
@@ -394,7 +401,7 @@
             miscendi et temperandi»</quote>. </p>
             <p> Cicero ad Herennium in arte rhetorica de membro, id est <foreign xml:lang="grc">περὶ
             κώλου</foreign>, sic dicit: <quote type="prose">«membrum orationis appellatur res
-            breuiter absoluta sine <milestone unit="page" n="p. 578 vol. VI Keil"/> totius
+            breuiter absoluta sine <milestone unit="page" n="p.578vol.VIKeil"/> totius
             sententiae demonstratione, quae denuo alio membro orationis excipitur, hoc pacto: ‛et
             inimico proderas’: id est unum, quod appellamus membrum; deinde hoc excipiatur oportet
             altero: ‛et amicum laedebas’. Ex duobus membris haec exornatio potest constare, sed

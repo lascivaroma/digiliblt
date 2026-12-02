@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Scholia in Optatianum Porfyrium</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Rebecca Conti</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <author xml:id="AUT000000">
+               <persName type="usualname">Anonymus</persName>
+               <persName type="fullname">Anonymus</persName>
+               <date from="-0001" to="-0002"/>
+               <note type="bio" xml:lang="it">Autore anonimo</note>
+               <note type="bio" xml:lang="en">Anonymous author</note>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2021</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000456</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>Publilii Optatiani Porfyrii, <hi rend="italic">Carmina. I. Textus adiecto indice uerborum</hi>,  recensuit G. Polara, Aug. Taurinorum - Mediolani etc. 1973 (inter carmina singula).</p>
+               <p>Scheda in allestimento</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>Publilii Optatiani Porfyrii, <hi rend="italic">Carmina. I. Textus adiecto indice uerborum</hi>,  recensuit G. Polara, Aug. Taurinorum - Mediolani etc. 1973 (inter carmina singula).</p>
+               <p>Work in progress</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Publilii Optatiani Porfyrii, Carmina. I. Textus adiecto indice uerborum, recensuit G. Polara, Aug. Taurinorum - Mediolani etc. 1973 (inter carmina singula).</bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000037">
+                  <catDesc xml:lang="it">Scoliastica</catDesc>
+                  <catDesc xml:lang="en">Scholia</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="-1" to="-1"/>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000456.dlt000456.digilibLT-lat1">
+         <div n="2">
+            <p>In hac pagina omnes versus tricenarum quinarum litterarum sunt. Et primi versus prima littera S communis est cum acrostichide; ultima littera id est S communis est cum telestichide; ultima littera acrostichidis, id est S communis est cum ultimo versu. Primi versus media littera, id est octava decima, S, caput est medii versus; acrostichidis media littera, quae est octava decima, S, incipit alium medium versum: qui medii versus vel ad directum ire possunt, vel a medio flecti, idem sonantes. Est autem versus qui per omnes has partes sonat</p>
+            <l>Sante, tui vatis, Caesar, miserere serenus.</l>
+            <p>Quadrae quattuor, eodem versu inclusae, habent per omnes partes senas denas litteras; in quibus quadris mediis octonae litterae ad directum minio scriptae faciunt versum</p>
+            <l>Aurea sic mundo disponas saecula toto.</l>
+         </div>
+         <div n="3">
+            <p>Et haec pagina tricenas quinas litteras per omnes versus habet. Et est primus versus minio per amfractum a prima littera usque ad ultimam litteram primi versus</p>
+            <l>Fingere Musa queat tali si carmine vultus.</l>
+            <p>Simili amfractu per acrostichidem in deorsum versum a secunda littera usque ad paene ultimam</p>
+            <l>Augusti, et metri et versus lege manente.</l>
+            <p>Item simili amfractu ultimus versus a prima littera usque ad ultimam sui</p>
+            <l>Picta elementorum vario per musica textu.</l>
+            <p>Adaeque iterum pari amfractu in telestichide a secunda littera ac deorsum versum usque ad paene ultimam</p>
+            <l>Vincere Apelleas audebit pagina ceras.</l>
+            <p>Item ab octava decima primi versus littera ad directum per medium deorsum versum descendens</p>
+            <l>Grandia quaerentur, si vatis laeta Camena.</l>
+            <p>Item ab octava decima acrostichidis per medium ad directum versus</p>
+            <l>Orsa iuvet, versu consignans aurea saecla.</l>
+            <p>In hac pagina quattuor hexagona sunt pari numero litterarum, et octo orthogona adaeque pari numero litterarum per singulas litteras crescentia rel decrescentia.</p>
+         </div>
+         <div n="5">
+            <p>Et in hac pagina tricenae quinae litterae per omnes versus sunt, et de minio scriptum est in medio corpore paginae AVG XX CAES X. Sed in lineis litterarum trium AVG percurrit versus</p>
+            <l>Cum sic scripta placent, audent sibi devia Musae. </l>
+            <p>In duarum sequentium quae sunt XX</p>
+            <l>Per varios signare modos devotaque mentis.</l>
+            <p>Item trium tertiarum quae sunt CAE</p>
+            <l>Gaudia, quae pingens loquitur mea, Phoebe, Camena.</l>
+            <p>In duarum quae sunt quarto loco SX</p>
+            <l>Summe parens, da voce pia tricennia fari.</l>
+         </div>
+         <div n="6">
+            <p>In hac adaeque pagina per omnes versus tricenae quinae litterae sunt; per quam paginam discurrunt duo versus de minio scripti, uterque quinarum partium orationis, quae singulae septenas litteras habent; quarum ultima manente quattuor inter se vices mutant ita, ut prima si velis sit quarta, et quarta rursum prima, secunda cum velis sit tertia, et tertia cum velis sit secunda, et manente ultima fiat reciprocus multifariam versus, non solum ipse se mutans, sed et cum alio versu eandem varietatis optinens rationem, ordine servato partium quae mutari velis, ut possis quamvis inde partem orationis pro ordine suarum partium mutare. Sunt autem versus duo hi:</p>
+            <lg>
+               <l>Dissona Musarum vinciri stamine gaudens</l>
+               <l>grandia conabor Phoebeo carmina plectro</l>
+            </lg>
+            <p>Idem versus et per amfractus varios sursum ac deorsum discurrunt. In hac eadem pagina quattuor quadrata in angulis sunt senarum litterarum, duo trigona, et duo octogona maiora dimidiata, et unum hexagonum in medio, et scalena per angulos quattuor, omnia pari numero litterarum et pari ordine crescentia vel decrescentia; id est omnia similia, trigona trigonis, octogona octogonis, quadrata quadratis, scalena scalenis.</p>
+         </div>
+         <div n="7">
+            <p>Et in hac pagina tricenae quinae litterae per omnes partes sunt; in qua <supplied>a</supplied> prima littera primi versus per oblicum rubrica descendens usque ad quadraturam mediam et de quadratura per oblicum ad ultimam primi versus ascendens facit versum</p>
+            <l>Ausonium columen, lux alma et gloria Romae.</l>
+            <p>Rursum ab acrostichidis tertia decima littera, quae est V, per oblicum ascendens usque ad primi versus prope medietatem, et inde per oblicum descendens ad telestichidis tertiam decimam litteram, quae est I, facit versum</p>
+            <l>Virtutum specimen, mitis clementia mundi.</l>
+            <p>Novissimae autem partes orationum his duobus versibus alternis utraeque utrique versui serviunt. Deinde per acrostichidem a quarta decima littera novem litterae ad directum descendentes, et contra se pari ordine prope in media pagina aliae novem, et item ultra mediam paginam pari ordine aliae novem, et item in telestichide aliae novem faciunt versum</p>
+            <l>Iustitiaeque parens, spes felix, otia rerum.</l>
+            <p>Rursum a vicesima tertia littera acrostichidis, id est A, per oblicum ad ultimum versum descendens et inde paululum directa et ascendens per oblicum ad vicesimam tertiam telestichidis litteram facit versum</p>
+            <l>Aetherium munus nobis per saecula missum.</l>
+            <p>Item ab ultima littera acrostichidis, a prima novissimi versus, per oblicum ascendens ad mediam quadraturam et paululum directa et per oblicum descendens usque ad ultimam novissimi versus litteram facit versum</p>
+            <l>Rectorisque dei per te praesentia pollet.</l>
+            <p>In hac pagina sunt hexagona pari numero litterarum quattuor, trigona isopleura pari numero litterarum octo, quadratum medium omni parte pari numero litterarum unum.</p>
+         </div>
+         <div n="8">
+            <p>Et in hac pagina omnium versuum tricenae quinae litterae sunt, et per omnes partes laterum totidem. In qua a prima littera primi versus ad novissimam ultimi versus per oblicum descendit versus</p>
+            <l>Alme, salutari nunc haec tibi pagina signo.</l>
+            <p>Et rursus a prima littera ultimi versus usque ad novissimam primi versus per oblicum ascendit hic versus</p>
+            <l>Scripta micat, resonans nominibus domini.</l>
+            <p>Rursus prope medietatem hinc acrostichidis, illinc telestichidis, scriptae litterae utrimque septenae ad directum minio in duabus litteris quae sunt I et E, et in media acrostichide in S littera linea deformata; exprimitur per has tres partes versus heroicus</p>
+            <l>Nate deo, solus salvator, sancte, bonorum.</l>
+            <p>Rursum in linea V litterae quae est ad medietatem ultimi versus, et in linea S litterae quae est in telestichidis medietate pentameter versus scriptus est hic</p>
+            <l>Tu deus es iusti, gratis tu fidei.</l>
+            <p>Rursum per mediam Graecam X litteram ad directum virgula descendens, quae habet inflexuram quasi P litteram Graecam, habet scripturam prosa</p>
+            <l>Sit Victoria comes Aug. et natis eius.</l>
+            <p>Quae omnis pictura habet monogrammum Christi et minio litteras scriptas IESVS.</p>
+         </div>
+         <div n="9">
+            <p>In hac pagina per omnes partes tricenae septenae litterae sunt, et de minio scripta est species palmae. In qua palma primi duo rami quia breves videbantur nec versum poterant implere, adiuncta est linea per directum in primo versu tam in primordio quam in fine, quae impleret hunc per directum et per oblicum</p>
+            <l>Castalides, versu docili concludite palmam.</l>
+            <p>Eadem C littera prima littera communi manente, et M littera ultima primi versus communi manente, secundus ramus per oblicum descendens et ascendens facit versum hunc</p>
+            <l>Constantine fave; te nunc in carmina Phoebum.</l>
+            <p>Per tertium ramum adaeque descendit et ascendit hic versus</p>
+            <l>Mens vocat, ausa novas metris indicere leges.</l>
+            <p>Per quartum ramum adaeque per oblicum descendit et ascendit hic versus</p>
+            <l>Limite sub parili crescentis undique ramos.</l>
+            <p>Per medium truncum descendit a media littera primi versus usque ad mediam ultimi hic versus</p>
+            <l>Reddat ut intextus Musarum carmine versus.</l>
+         </div>
+         <div n="10">
+            <p>In hac pagina triginta quinque litterae per omnes partes sunt. In qua a prima littera primi versus ad ultimam novissimi rubrica per oblicum descendens habet scriptum</p>
+            <l>Constantine maxime imperator et invicte.</l>
+            <p>Item a prima ultimi versus per oblicum rubrica ascendens usque ad ultimam primi versus adaeque habet scriptum</p>
+            <l>Aeternae pacis providentissimus custos.</l>
+            <p>A septima primi versus ad septimam a fine eiusdem versus per amfractum ascendens et descendens habet scriptum</p>
+            <l>Pater imperas, avus imperes.</l>
+            <p>Item a septima ultimi versus ad septimam a fine eiusdem versus hoc idem habet. A tertia decima primi versus in tertiam decimam a fine eiusdem versus, habet scriptum</p>
+            <l>Pius et felix.</l>
+            <p>Eadem ratione et in ultimo versu hoc idem scriptum est. A septima acrostichidis in septimam a fine acrostichidis habet scriptum</p>
+            <l>Aurei saeculi restaurator.</l>
+            <p>Identidem a septima telestichidis ad septimam a fine eiusdem telestichidis hoc idem habet scriptum. A tertia decima acrostichidis in tertiam decimam a fine eiusdem acrostichidis habet scriptum</p>
+            <l>Omnia magnus.</l>
+            <p>Identidem a tertia decima telestichidis in tertiam decimam <supplied>a fine</supplied> eiusdem telestichidis hoc habet scriptum.</p>
+         </div>
+         <div n="11">
+            <p>In hac pagina acrostichis habet scriptum</p>
+            <l>Fortissimus imperator</l>
+            <p>quartae decimae litterae</p>
+            <l>Clementissimus rector</l>
+            <p>ultimae</p>
+            <l>Constantinus invictus.</l>
+         </div>
+         <div n="12">
+            <p>In hac pagina superiore tricenae quinae litterae omnes sunt. Sed acrostichis cum telestichide iuncta facit versum</p>
+            <l>Certa salus rerum, proles invicta Tonantis.</l>
+            <p>In qua a secunda littera noni versus per oblicum bis ascendens et bis descendens rubrica ad paene ultimam eiusdem versus designat</p>
+            <l>Orbi tu renovas felicis tempora saecli.</l>
+            <p>Item a secunda decimi versus littera ad paene ultimam eiusdem bis ascendens et bis descendens rubrica continet versum hunc</p>
+            <l>Aurea iustitiae terris insignia donas.</l>
+         </div>
+         <div n="13">
+            <p>In hac pagina versus est ex dimidio iambico et dimidio trochaico constans, qui dum fit reciprocus trochaicam partem in iambicam vertit et iambicam in trochaicam. Eadem pagina in acrostichide habet</p>
+            <l>Pius Augustus</l>
+            <p>in telestichide</p>
+            <l>Constantinus.</l>
+         </div>
+         <div n="14">
+            <p>In hac pagina tricenae quinae litterae sunt. In qua Christi monogrammum rubrica depictum est, per quam a prima primi versus littera ad ultimam novissimi linea decurrens continet</p>
+            <l>Summi dei auxilio nutuque perpetuo tutus.</l>
+            <p>Et a prima ultimi versus ad novissimam primi per oblicum ascendit scriptura haec</p>
+            <l>Orbem totum pacavit trucidatis tyrannis.</l>
+            <p>A media littera primi versus usque ad mediam ultimi per directum descendit rubrica continens</p>
+            <l>Constantinus pius et aeternus imperator.</l>
+            <p>Inflexio quae Graecam litteram facit habet scriptum per rubricam</p>
+            <l>Reparator orbis.</l>
+         </div>
+         <div n="15">
+            <p>In hac pagina primus versus ex disyllabis partibus orationis constat, secundus ex trisyllabis, tertius ex tetrasyllabis, quartus ex pentasyllabis. Quintus ex una duabus tribus quattuor quinque syllabis constat qui dicitur rhopalius, sextus ex quinque partibus orationis, quarum manente ultima ceterae quattuor per vices ordinem suum mutant. Septimus de octo partibus orationis solus constat, nec bis ullam partem habet, nec minus aliquam. Octavus per omnes casus declinatur. Nonus ad directum heroicus et reciprocus heroicus est. Decimus ad directum pentameter et reciprocus pentameter est. Vndecimus ad directum hexameter est et reciprocus nulla adempta littera vel syllaba fit idem pentameter. Duodecimus heroicus est, tertius decimus pentameter; dum redeunt, pentameter fit heroicus et heroicus pentameter. Quartus decimus et quintus decimus ad directum heroici sunt, dum redeunt Sotadici.</p>
+         </div>
+         <div n="16">
+            <p>In hac pagina acrostichis habet scriptum</p>
+            <l>Domino nostro Constantino perpetuo Augusto.</l>
+            <p>Decimae omnium versuum litterae, tum nonae decimae et vicesimae octavae, per diversum descendentes per ordinem directum, litteris Graecis tres versus habent. Et est in decimis omnium versuum litteris versus hic Graecus</p>
+            <l>
+               <foreign xml:lang="grc">Νεῖμέν σοι βασιλεῦ Χριστὸς καὶ σοῖς τεκέεσσι</foreign>.</l>
+            <p>In nonis decimis versus est hic</p>
+            <l>
+               <foreign xml:lang="grc">Τίμιον εὐσεβίης κρατέειν ἀρετῆς τε βραβεῖον</foreign>.</l>
+            <p>In vicesimis octavis versus est hic</p>
+            <l>
+               <foreign xml:lang="grc">Εὐνομίης ἄρχειν τε καὶ Αὐσονίοισιν ἀνάσσειν</foreign>.</l>
+            <p>Sed cum hoc ordine deorsum versum Graece legantur, eaedem litterae, per diversum ordinem legentibus rectum dum in eadem pagina locantur, versibus Latinis obsequium suum Latinarum litterarum officio praebent, ut sit diversitas, cum hac Graece significatus suos exprimunt, hac Latine.</p>
+         </div>
+         <div n="19">
+            <p>In hac pagina a monogrammo Iesu oritur principium lectionis, ut pectore levetur obscuritas. In qua duo versus Graece sunt, incipientes a laeva parte monogrammi, ex quibus unus eiusdem signi reliquia partibus functus media littera N terminator</p>
+            <l>
+               <foreign xml:lang="grc">Τὴν ναῦν δεῖ κόσμον, σὲ δὲ ἄρμενον εἰνὶ νομίζιν</foreign>.</l>
+            <p>Alter inde descendens ad alveum navis speciem gubernaculi partis suae fine concludit, qui est talis</p>
+            <l>
+               <foreign xml:lang="grc">Θούροις τεινόμενον σῆς ἀρετῆς ἀνέμοις</foreign>.</l>
+            <p>Versus vero, qui aut a prora incipiunt aut a rostro aut a remis aut desub prora, extremo puppis acumine terminati, texta invicem alla vota circumcludunt, qui sunt tales</p>
+            <lg>
+               <l>Navita nunc tutus contemnat, summe, procellas.</l>
+               <l>Nigras nunc tutus contemnat, summe, procellas.</l>
+               <l>Tutus contemnat summis cumulata tropaeis.</l>
+               <l>Pulsa mente mala contemnat, summe, procellas.</l>
+               <l>Spe quoque Roma bona contemnat, summe, procellas.</l>
+               <l>Roma felix floret semper votis tuis.</l>
+            </lg>
+         </div>
+         <div n="20">
+            <p>In hac pagina organi species est XXVI versibus depicta, in qua superior pars omnis heroico metro scripta est, cuius primus versus XXV litterarum est, et inde singuli per ordinem, incrementis singularum litterarum, ad quinquaginta usque perveniunt, cuius numeri est ultimus versus, qui primi versus numerum duplicat litterarum, cum sit pari metro. Deinde per medium diversa rubrica scriptus est versus</p>
+            <l>Augusto victore iuvat rata reddere vota</l>
+            <p>qui quasi regulam organi designat. Incidunt versus qui loco collaborum positi sunt et habent metrum iambicum dimetrum catalecticum, omnes litterarum octonum denum.</p>
+         </div>
+         <div n="21">
+            <p>In hac pagina deorsum scripta a prima littera primi versus rubrica descendens usque ad octavam octavi et per amfractum ascendens usque ad paene ultimam eiusdem octavi versus habet minio scriptum</p>
+            <l>Publilius Optatianus Porfyrius haec lusi.</l>
+            <p>Item a prima novissimi versus usque ad octavam noni per amfractum ascendens et descendens usque ad paene ultimam noni versus habet scriptum heroicum versum, qui dum redit fit Sotadicus et est hic</p>
+            <l>Omne genus metri tibi pangens optume Basse.</l>
+            <p>Item a prima littera sexti versus ad tertiam octavi tres litterae HIC, et a tertia decima octavi ad quintamn decimam sexti VER, et inde ad septimam decimam octavi SV, et inde a vicesima septima octavi ad vicesimam nonam sexti SVA, et inde ad tricesimam primam octavi RI, et inde a tricesima prima noni ad vicesimam nonam undecimi OCO, et inde ad vicesimam septimam noni LO, et inde a septima decima noni ad quintam decimam undecimi RED, et inde ad tertiam decimam noni IS, et inde a tertia noni usque ad primam undecimi PAR facit hendecasyllabum hunc</p>
+            <l>Hic versus vario colore dispar.</l>
+         </div>
+         <div n="23">
+            <p>Hi decem versus triginta et octo litterarum hanc habent continentiam: unus versus Graecis litterie scriptus est qui a prima novissimi usque ad ultimam eiusdem per amfractum ascendit et descendit</p>
+            <l>
+               <foreign xml:lang="grc">Μάρκε, τεὴν ἄλοχον τὴν ‘Υμνίδα Νεῖλος ἐλαύνει</foreign>.</l>
+            <p>Cuius versus litterae Graecae ad directum ordinem legentibus Latinis versibus officio Latinarum litterarum obsequuntur.</p>
+         </div>
+         <div n="24">
+            <lg>
+               <l>Omnipotens genitor tuque o divisio mixta,</l>
+               <l>filius atque pater et sanctus spiritus unum,</l>
+               <l>faveas votis.</l>
+            </lg>
+         </div>
+         <div n="25">
+            <p>Hi quattuor versus omnes pari ratione conscripti sunt ita ut manente ultima parte orationis ceteras partes omnium versuum ordinibus tantum invicem mutatis vel ad directum vel ad reciprocum modum variare possis; ita dumtaxat, ut primae partes cum primis vel quartis versuum vices mutent, secundae cum secundis vel tertiis, et possis, si velis, nulla parte orationis addita ex his quattuor versibus mixtis octoginta quattuor facere ita, ut nullus sui similis sit.</p>
+         </div>
+         <div n="26">
+            <p>Haec pagina iambico bimetro catalectico scripta servat ubique legem metri, arae imaginem fecit.</p>
+         </div>
+         <div n="27">
+            <p>Haec fistula est versuum heroicorum quindecim, a primo versu usque ad ultimum per singulas litteras decrescens.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

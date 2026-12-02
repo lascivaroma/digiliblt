@@ -35,7 +35,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -82,7 +89,7 @@
          <div type="section">
             <head>praefatio (et epilogus)</head>
             <p>
-               <milestone unit="row" n="riga 4 vol. V Keil"/>
+               <milestone unit="row" n="riga4vol.VKeil"/>
                <hi rend="bold"> prologus</hi>
             </p>
             <p> cum semper nouas quaestiones doctoribus auditorum acutiora commouere solent ingenia et
@@ -103,7 +110,7 @@
                <hi rend="bold"> de coniugationibus uerborum</hi>
             </p>
             <p> tres quidem sunt apud Graecos coniugationum species: una, quae carens tenore in fine
-      <foreign xml:lang="grc">βαρύτονος</foreign> ab eis appellatur, quae ex <milestone unit="page" n="p. 448 vol. V Keil"/> consonantibus ante finalem <foreign xml:lang="grc">ω</foreign>
+      <foreign xml:lang="grc">βαρύτονος</foreign> ab eis appellatur, quae ex <milestone unit="page" n="p.448vol.VKeil"/> consonantibus ante finalem <foreign xml:lang="grc">ω</foreign>
      inuentis ordinem sex coniugationum significat; alia, quae circumflexo accentu prolata apud eos
      iure <foreign xml:lang="grc">περισπωμένη</foreign> nominatur et ex uocalibus in secunda persona
      inuentis ordinem trium coniugationum ostendit; et tertia, quam ex finali terminatione in
@@ -130,7 +137,7 @@
                </supplied> quod inchoatiua quidem, quae semper deriuatiua sunt nec a
      uerbis tantum modo, sed etiam a nominibus deriuantur, et in sco solum desinunt et unius tantum
      modo sunt omnibus artigraphis in hoc consentientibus tertiae coniugationis, ut hebesco calesco
-     pertimesco euanesco tremesco terresco <milestone unit="page" n="p. 449 vol. V Keil"/> horresco
+     pertimesco euanesco tremesco terresco <milestone unit="page" n="p.449vol.VKeil"/> horresco
      patesco notesco feruesco labasco dormisco uesperasco purpurasco inueterasco senesco iuuenesco
      glisco. quo modo meditatiua in urio solum desinunt et quartae tantum modo sunt coniugationis,
      ut lecturio dicturio micturio esurio. frequentatiua uero, quae similiter inchoatiuis et
@@ -155,7 +162,7 @@
      tamen non in deriuatiuis solum, sed etiam in primitiuis possidet, ut habeo taceo candeo egeo
      squaleo timeo maneo stupeo areo censeo pateo caueo; eodemque modo in eor quoque desinentia non
      solum passiua, sed etiam deponentia uel communia secundae sunt semper coniugationis, ut
-     polliceor liceor medeor reor mereor uereor misereor fateor <milestone unit="page" n="p. 450 vol. V Keil"/> profiteor tueor intueor. notantur primae quidem coniugationis beo
+     polliceor liceor medeor reor mereor uereor misereor fateor <milestone unit="page" n="p.450vol.VKeil"/> profiteor tueor intueor. notantur primae quidem coniugationis beo
      creo meo commeo nauseo enucleo laqueo screo, quartae uero eo et queo, et quae tam ex his quam
      ex illis conponuntur. sicut u quoque uocalem ante o uel or finalem habentia uerba primitiua
      tertia sibi sola coniugatio uindicat, ut inbuo tribuo acuo induo arguo fluo polluo pluo adluo
@@ -179,7 +186,7 @@
      nomine uel amplius aduerbio, sicut satio satias a satias nomine, quo utebantur antiqui pro eo
      quod est satietas, ut Terentius in <hi rend="italic">eunucho</hi>
                <quote type="poetry">«ubi
-      satias fieri coepit, commuto locum»</quote>, <milestone unit="page" n="p. 451 vol. V Keil"/>
+      satias fieri coepit, commuto locum»</quote>, <milestone unit="page" n="p.451vol.VKeil"/>
      potest uenire. lanio quoque uerbum a nomine lanius, quod idem Terentius in eadem <hi rend="italic">eunucho</hi> pluraliter per apocopam posuit, <quote type="poetry">«coci lani
       fartores»</quote>, non est dubium fieri. quidquid igitur uerbum in io desinens et praedicta
      carens obseruatione, id est siue penitus origine nominis priuatum est, siue a nomine deriuatum
@@ -208,7 +215,7 @@
      uenire, prius mihi uidetur de hac aliquid ambiguitate, si possim, disserere. itaque sciendum
      est quod, sicut rerum, quaequae sint, sic etiam ubertati uocum studens natura tam uerba de
      nominibus quam de uerbis nomina procreauit. et multa quidem paene de singulis nominum
-     terminationibus genuit, quae primae coniugationi <milestone unit="page" n="p. 452 vol. V Keil"/> dedit uerborum, de quibus postea dicetur. pauciores uero nominum terminationes, nec ab omni
+     terminationibus genuit, quae primae coniugationi <milestone unit="page" n="p.452vol.VKeil"/> dedit uerborum, de quibus postea dicetur. pauciores uero nominum terminationes, nec ab omni
      motu uerborum, nec eas ipsas semper in multis nominibus a uerborum deriuatione traduxit; quas
      qui perceperit, intellegere facilius potest adhaerentia uerbis nomina, utrum ipsa uerborum sint
      origines, an deducantur a uerbis. a tribus enim quasi fontibus uerbalia nomina deducuntur, id
@@ -232,7 +239,7 @@
      praecedentibus etiam, ut rubeo rubicundus, uereor uerecundus, quod e pro i seruauit. ante or
      quoque, quorum pauca ex aliis, pleraque ex secunda ueniunt coniugatione et neutralibus maxime
      uerbis; quae quia non possunt ad passiuam transeuntia significationem in or desinere
-     uerbaliter, nomen a uerbo secundae <milestone unit="page" n="p. 453 vol. V Keil"/> praesertim
+     uerbaliter, nomen a uerbo secundae <milestone unit="page" n="p.453vol.VKeil"/> praesertim
      coniugationis deriuatum in or desinens quasi incorporalis rei fecere uocabulum, ubique seruata
      scilicet consonante positionis, absque s et t, quae solae ante or inuentae solent ostendere nec
      incorporalia nomina, nec a praesenti, sed ab infinitiuo futuri deducta, ut tonsor defensor
@@ -258,7 +265,7 @@
      uus, occido occiduus, praedor praeduus, caedo incaeduus, perspicio perspicuus, diuido diuiduus;
      item in ulus, bibo bibulus, pendo pendulus, credo credulus, strido stridulus, gero gerulus,
      lego legulus, unde murilegulus, tremo tremulus, cerno cernulus, queror querulus, adopto
-     adoptulus. ante <milestone unit="page" n="p. 454 vol. V Keil"/> ax quoque uel ex, ut uoro
+     adoptulus. ante <milestone unit="page" n="p.454vol.VKeil"/> ax quoque uel ex, ut uoro
      uorax, audeo audax, tumeo tumax, contumeo contumax, teneo tenax, dico dicax, capio capax, rapio
      rapax, perspicio perspicax, efficio efficax, fallo fallax, emo emax, uiuo uiuax, sagio (unde
      praesagio) sagax, salio salax (unde <quote type="poetry">«caudamque salacem»</quote> Horatius
@@ -284,7 +291,7 @@
      arceo arcus, metuo metus, gradior gradus <del>scio scius multiscius inscius praescius, fluo
       refluus septemfluus</del>; sic inuideo inuidus, profugio profugus, a facio luctificus
      terrificus laetificus beneficus maleficus ueneficus, a dico fatidicus ueredicus maledicus, a
-     uolo uis beniuolus maliuolus, a <milestone unit="page" n="p. 455 vol. V Keil"/> uolo uolas
+     uolo uis beniuolus maliuolus, a <milestone unit="page" n="p.455vol.VKeil"/> uolo uolas
      ueliuolus (unde <quote type="poetry">«mare ueliuolum»</quote>), a frango naufragus uel
      nauifragus. in um quoque uel in rum, ut uado <del>hoc</del> uadum <del>uel hic uas huius
       uadis</del>, scalpo scalprum, fulcio fulcrum, iungo iugum. fiunt et o finali tantum reiecta de
@@ -309,7 +316,7 @@
      praedictas facta terminationes, ut probatio inuocatio laudatio obrigatio eleuatio usurpatio
      aequatio obseruatio exhibitio munitio dictio lectio auditio; item bellator bellatrix, uenator
      uenatrix, fultor fultrix, uictor uictrix, petitor petitrix, auditor auditrix, nutritor nutrix
-     minus una syllaba propter euphoniam, item doctor doctrix, <milestone unit="page" n="p. 456 vol. V Keil"/> et ab eo doctrina, tonsor tonstrix tonstrina, textor textrix
+     minus una syllaba propter euphoniam, item doctor doctrix, <milestone unit="page" n="p.456vol.VKeil"/> et ab eo doctrina, tonsor tonstrix tonstrina, textor textrix
      textrina; item optatiuus deriuatiuus deminutiuus subditiuus; nec non et in sio et in sor et in
      sibilis et in tilis et in ticius desinentibus nominibus, quae mutatione um in has terminationes
      fiunt, ut uisum uisio iussio mersio laesio missio iussor suasor risor pransor sponsor tonsor
@@ -339,7 +346,7 @@
      memoriam perstrinxisse, reliquae parti promissionis meae satisfacere temptabo, id est supra
      positis obseruationibus nominum de uerbis traductorum exceptis, quidquid uerbum appositum
      nomini reperiatur (nam non solum a uerbo nomen, sed etiam uerbum a nomine deductum), ostendere
-     quod <milestone unit="page" n="p. 457 vol. V Keil"/> ipsum uerbum a nomine traductum o finalem
+     quod <milestone unit="page" n="p.457vol.VKeil"/> ipsum uerbum a nomine traductum o finalem
      praecedente consonante non ad aliam nisi ad primam uerborum pertinet coniugationem; idque
      manifestius apparebit, si per singulas uni cuique declinationum attributas terminationes
      exempla decurrant; nisi forte uel mere Graecae sint, quae plerumque in nominibus inuentae
@@ -366,7 +373,7 @@
      crispas, q aequus aequo aequas, obliquus obliquo obliquas, propinquus propinquo propinquas, r
      ignarus ignoro ignoras, s lassus lasso lassas, t latus dilato dilatas, laetus laetor laetaris,
      aptus apto aptas, sollicitus sollicito sollicitas, cruentus cruento cruentas, x laxus laxo
-     laxas, u uiduus uiduo uiduas, <milestone unit="page" n="p. 458 vol. V Keil"/> mutuus mutuor
+     laxas, u uiduus uiduo uiduas, <milestone unit="page" n="p.458vol.VKeil"/> mutuus mutuor
      mutuaris: a fixis, c locus loco locas, fucus fuco fucas, Graecus graecor graecaris, g uulgus
      uulgo uulgas, l stimulus stimulo stimulas, m fumus fumo fumas, n terminus termino terminas,
      annus perenno perennas, sonus sono sonas, r numerus numero numeras, u riuus diriuo diriuas, ch
@@ -392,7 +399,7 @@
      tristis contristor contristaris, testis testor testaris; in os, os oris oro oras, ros roris
      roro roras, dos dotis doto dotas; in us, decus decoris decoro decoras, ulcus ulcero ulceras,
      pondus pondero ponderas, olus oleror oleraris, munus muneror muneraris; aes aeris adaero
-      <milestone unit="page" n="p. 459 vol. V Keil"/> adaeras; laus laudis laudo laudas, fraus
+      <milestone unit="page" n="p.459vol.VKeil"/> adaeras; laus laudis laudo laudas, fraus
      fraudo fraudas; pax paco pacas; nex necis neco necas, uindex uindicis uindico uindicas, iudex
      iudico iudicas, remex remigo remigas, lex lego legas; radix eradico eradicas, cornix cornicor
      cornicaris; uox uoco uocas, nox noctis pernocto pernoctas; merx, mercis mercor mercaris; hiems
@@ -421,7 +428,7 @@
      et propago propagas et palpo palpas et indago indagas uerba, licet primae sunt coniugationis et
      habent adhaerentia sibi nomina formido caligo propago palpo indago, tamen, quia non respondent
      syllabis genitiui nominum, merito mihi uidentur magis nomina de uerbo tulisse, quam de
-     nominibus ipsa traducta. nam et siquis uelit attendere <milestone unit="page" n="p. 460 vol. V Keil"/> perspicacius, artis subtilitatem mirabitur, quae coniugationum
+     nominibus ipsa traducta. nam et siquis uelit attendere <milestone unit="page" n="p.460vol.VKeil"/> perspicacius, artis subtilitatem mirabitur, quae coniugationum
      distinguens confusionem a positione uerborum traducta uerbalia nomina, paucissima quidem et ea
      ipsa uix in duabus aut tribus terminationibus ex prima, ex aliarum uero coniugationum uerbis
      multa et a pluribus clausulis progenuit nomina. et ceterarum quidem coniugationum praesens
@@ -448,7 +455,7 @@
      coguntur, ut ater atri atra, tener teneri tenera, longus longi longa, arduus ardui ardua, sic
      haec uerba de nominibus fieri dicimus, quod genitiuorum syllabis positio uerbi respondet, ut
      sacer sacri sacro sacras, liber liberi libero liberas, uigil uigilis uigilo uigilas, semen
-     seminis semino seminas, memor memoris memoro memoras, miles militis milito militas, <milestone unit="page" n="p. 461 vol. V Keil"/> iudex iudicis iudico iudicas, manceps mancipis mancipo
+     seminis semino seminas, memor memoris memoro memoras, miles militis milito militas, <milestone unit="page" n="p.461vol.VKeil"/> iudex iudicis iudico iudicas, manceps mancipis mancipo
      mancipas. et sic semper ex certis et manifestis incerta regulantur et ambigua; nemoque dubitat,
      quod priora prorsus a uerbis sunt nomina, in quibus naturaliter substantia nominis antecedit
      actum qui spectatur in uerbis. </p>
@@ -474,7 +481,7 @@
      siue deriuatiua sint, solam secundam etiam in forma perfecta habent; frequentatiua uero et
      inchoatiua, carentia uocali ante o, primam et tertiam inuicem necessario sortiuntur; meritoque
      utraque forma deriuatiuorum ad eam maxime uenit coniugationem, in qua suae finalitatis
-      <milestone unit="page" n="p. 462 vol. V Keil"/> inueniebat etiam primitiua. et sic alias
+      <milestone unit="page" n="p.462vol.VKeil"/> inueniebat etiam primitiua. et sic alias
      similiter traductiones uerborum antecedente consonante prima sibi tantum coniugatio uindicat,
      seu a uerbis seu a nominibus ueniant. qualia sunt in co uel in to uel in lo uel in cinor uel in
      cito uel etiam in alias quasdam terminationes desinentia. </p>
@@ -501,7 +508,7 @@
      mutuor tumultuor infatuo, quia ex nominibus uacuus uiduus sinus tenuis fluctus aestus mutuus
      tumultus fatuus deriuata sunt, iure sibi prima uindicat coniugatio. nam tribus et metus et lues
      et strues magis ipsa deducuntur a uerbis tribuo metuo luo struo, quam faciunt uerba. si autem
-      <milestone unit="page" n="p. 463 vol. V Keil"/> in io desinat, tum considerabimus: et siquidem
+      <milestone unit="page" n="p.463vol.VKeil"/> in io desinat, tum considerabimus: et siquidem
      nomen ei appositum habeat ultra duas syllabas et paenultimam in i desinentem sequente uocali,
      secundum datas in ante dictis obseruationes primae erit coniugationis; hoc autem non consecuto
      uerbum in io desinens a nomine deriuatum, a quacumque uenerit declinatione, paucis illis
@@ -527,7 +534,7 @@
      habeant adhaerentia nomina trisyllaba i paenultimam puram habentia, primae esse coniugationis
      non possunt, sed ad quartam perueniunt, paucis illis exceptis, quae sola sibi tertia uindicat;
      sic quacumque consonante antecedente ex nominibus facta uerba, siquidem seruent consonantem
-     nominis, primae sunt <milestone unit="page" n="p. 464 vol. V Keil"/> coniugationis. i uero quam
+     nominis, primae sunt <milestone unit="page" n="p.464vol.VKeil"/> coniugationis. i uero quam
      non habuit nomen in uerbo addentia respuuntur a prima coniugatione et ad quartam plerumque
      redeunt et una syllaba crescunt a genitiuo nominis, ut punio superbio custodio gestio ineptio;
      quod in uerbis primae coniugationis a nominibus deductis non solet euenire. nam positio uerbi,
@@ -548,7 +555,7 @@
      carentia tertiae sunt, ut ferueo ferues et feruo feruis, unde Virgilius in octauo libro <quote type="poetry">«feruere Leucaten»</quote> dixit: strido stridis, ut Virgilius <hi rend="italic">georgicon</hi> libro IIII <quote type="poetry">«stridere apes utero»</quote>, strideo
      strides, ut Lucanus sexto libro <quote type="poetry">«auribus incertum feralis strideat
       umbra»</quote>: tueor et tuor, quod apud Statium in libro III legimus, <quote type="poetry">«hosne ego complexus genitrix, haec oscula nati / uestra tuor? sic uos extremo in fine
-      ligauit»</quote>; ex quo compositum etiam intuor idem in eodem libro dixit, <quote type="poetry">«armigeras summi Iouis exultante caterua / <milestone unit="page" n="p. 465 vol. V Keil"/> intuor, Inachii sunt hi tibi, concipe, reges»</quote>: idem etiam
+      ligauit»</quote>; ex quo compositum etiam intuor idem in eodem libro dixit, <quote type="poetry">«armigeras summi Iouis exultante caterua / <milestone unit="page" n="p.465vol.VKeil"/> intuor, Inachii sunt hi tibi, concipe, reges»</quote>: idem etiam
      aliud ab eo compositum in VIII libro <hi rend="italic">Thebaidos</hi> extulit, contuor, ut
       <quote type="poetry">«namque modo infensos utero mihi contuor enses»</quote>. </p>
             <p> sola itaque prima coniugatio syllabas genitiuorum nominis custodire solet in uerbi
@@ -575,7 +582,7 @@
      quosdam motus habent. in uor quoque desinentia primitiua tertiae sunt, ut fruor frueris liquor
      liqueris, loquor loqueris, sequor sequeris. quorum posteriora ad consonantium regulam pertinere
      uidentur et in cor desinentium uerborum habere praeteritum, ut locutus sum, secutus sum.
-     consonantibus uero solis antecedentibus in <milestone unit="page" n="p. 466 vol. V Keil"/> or
+     consonantibus uero solis antecedentibus in <milestone unit="page" n="p.466vol.VKeil"/> or
      desinentia, si passiua non sint nec deriuentur ab actiuis, ut illorum sequantur coniugationes,
      siue deponentia sint seu communia, uniformis illa regula uindicat ut primae tantum modo sint
      ipsa quoque coniugationis obseruationem secuta generalem, quia pleraque sunt a nominibus
@@ -602,7 +609,7 @@
      coniugatio, quamuis plerumque deriuatiua, tamen habet interdum et primitiua. tertia uero absque
      in sco desinentibus inchoatiuis et communibus uel deponentibus in scor desinentibus, in quibus
      solis terminationibus habet deriuatiua, in omnibus reliquis finalitatibus non facile
-     deriuatiua, sed primitiua tantum uerba habere <milestone unit="page" n="p. 467 vol. V Keil"/>
+     deriuatiua, sed primitiua tantum uerba habere <milestone unit="page" n="p.467vol.VKeil"/>
      reperitur. sed quia in omnibus iam ante dictis sunt tam primitiua, de quibus aliquid potest
      ignorari, quam deriuatiua, quorum dubia est originatio, nequid restet ambigui, placet etiam
      specialiter singulas terminationes uerborum scrutari. quoniam autem de uerbis in eo uel in eor
@@ -633,7 +640,7 @@
       ianua»</quote>. </p>
             <p> scaberet etiam, quod tertiae personae imperfecti temporis subiunctiui modi quandam speciem
      seruans apud Horatium in I libro <hi rend="italic">sermonum</hi> reperitur, ut <quote type="poetry">«saepe caput scaberet uiuos et roderet ungues»</quote>, notamus quasi tertiae
-     coniugationis, licet nullum eius alium motum apud <milestone unit="page" n="p. 468 vol. V Keil"/> aliquem inueniri cognouimus, nisi infinitiuum scabere apud Menippeum Varronem in <hi rend="italic">Catamito </hi>; quod uenire a positione uerbi quod est scabio uel scabo, unde
+     coniugationis, licet nullum eius alium motum apud <milestone unit="page" n="p.468vol.VKeil"/> aliquem inueniri cognouimus, nisi infinitiuum scabere apud Menippeum Varronem in <hi rend="italic">Catamito </hi>; quod uenire a positione uerbi quod est scabio uel scabo, unde
      scabies nomen est deriuatum, et uerisimile potest existimari. </p>
             <p> i uero antecedente haec tantum sunt tertiae coniugationis, breui quidem ut bibo bibis, longa
      uero ut scribo scribis. item u uocali longa antecedente unum est tertiae coniugationis, ut nubo
@@ -659,7 +666,7 @@
      longa antecedente, dico dicis, id est narro, ut distet ab eo cui breuis i antecedit et sensu et
      coniugatione et tempore. unde merito suis respondent primitiuis ab utroque composita, ut
       <del>edico edicis</del> praedico praedicis longitudinem primitiui seruans tertiae est
-     coniugationis, <milestone unit="page" n="p. 469 vol. V Keil"/> praeteritum perfectum tempus in
+     coniugationis, <milestone unit="page" n="p.469vol.VKeil"/> praeteritum perfectum tempus in
      xi faciens, ut praedixi, quando quod Graece <foreign xml:lang="grc">προλέγω</foreign> monstrat;
      praedico autem praedicas item breuitatem primitiui seruans primae est, praeteritum perfectum
      tempus in aui faciens, ut praedicaui, cum quod Graece <foreign xml:lang="grc">κηρύσσω</foreign>
@@ -686,7 +693,7 @@
      componitur obtrunco obtruncas. </p>
             <p> sic etiam uerbum inesco inescas, quod Terentius in <hi rend="italic">adelphis</hi> ponit,
       <quote type="poetry">«nescis inescare homines, Sannio»</quote>, primae est coniugationis,
-     licet <milestone unit="page" n="p. 470 vol. V Keil"/> s habeat ante co; quod a nomine esca
+     licet <milestone unit="page" n="p.470vol.VKeil"/> s habeat ante co; quod a nomine esca
      deductum tam nominis seruauit scripturam in uerbo, quam regulam a nomine deriuatorum uerborum. </p>
             <p> notantur tertiae uinco uincis et ab eo composita, conuinco conuincis, deuinco deuincis;
      parco quoque, quod solum r ante co habens est tertiae coniugationis. s uero antecedente,
@@ -712,7 +719,7 @@
      uel es uel is ante cor inuenta, etiamsi a nominibus deducantur, sine dubio tertiae sunt, ut
      dictum est, coniugationis, ut nascor irascor uescor ulciscor nanciscor paciscor comminiscor
      adipiscor obliuiscor expergiscor. </p>
-            <milestone unit="page" n="p. 471 vol. V Keil"/>
+            <milestone unit="page" n="p.471vol.VKeil"/>
             <p> in do desinentia uerba uocali praecedente, siquidem sint a nominibus deriuata, generali
      regula primae subiacebunt coniugationi uerborum, ut sedes sedis sedo sedas, nudus nudo nudas,
      foedus foedo foedas <del>tardus tardo tardas</del>, heres exheredo exheredas, Cicero <hi rend="italic">pro Sexto Roscio</hi>
@@ -734,7 +741,7 @@
             <p> item libro VI <quote type="poetry">«excudent alii spirantia mollius aera»</quote>, item <hi rend="italic">georgicon</hi> libro I <quote type="poetry">«durum procudit arator / uomeris
       obtunsi dentem, cauat arbore lintres»</quote>: trudo trudis, detrudo detrudis, abstrudo,
      obtrudo; <del>rudo</del> et cuius apud Persium legimus infinitiuum rudere, <quote type="poetry">«findor, ut Arcadiae pecuaria rudere credas»</quote>, ab eo uenire potest quod est rudo
-     rudis, ut est ex participio eius, quo <milestone unit="page" n="p. 472 vol. V Keil"/> Virgilius
+     rudis, ut est ex participio eius, quo <milestone unit="page" n="p.472vol.VKeil"/> Virgilius
      utitur, suspicari: <hi rend="italic">Aeneidos</hi> enim libro III dicit <quote type="poetry">«primusque rudentem / contorsit laeuas proram Palinurus ad undas»</quote>, item libro VII
       <quote type="poetry">«hinc exaudiri gemitus iraeque leonum / uincla recusantum et sera sub
       nocte rudentum»</quote>, item <hi rend="italic">georgicon</hi> libro III <quote type="poetry">«comminus obtruncant ferro grauiterque rudentes / caedunt»</quote>. </p>
@@ -754,7 +761,7 @@
      XII <quote type="poetry">«ad caelum undabat uortex»</quote>, idem in eodem <quote type="poetry">«hinc densi rursus inundant»</quote>, idem in libro IIII <hi rend="italic">georgicon</hi>
                <quote type="poetry">«ergo apibus fetis idem atque examine multo / primus
       abundare et spumantia cogere pressis / mella fauis»</quote>: fecundus fecundo fecundas, idem
-     in eodem <quote type="poetry">«et uiridem Aegyptum nigra fecundat harena»</quote>: <milestone unit="page" n="p. 473 vol. V Keil"/> secundus secundo secundas, idem <hi rend="italic">Aeneidos</hi> libro III <quote type="poetry">«rite secundaret uisus omenque leuaret»</quote>. </p>
+     in eodem <quote type="poetry">«et uiridem Aegyptum nigra fecundat harena»</quote>: <milestone unit="page" n="p.473vol.VKeil"/> secundus secundo secundas, idem <hi rend="italic">Aeneidos</hi> libro III <quote type="poetry">«rite secundaret uisus omenque leuaret»</quote>. </p>
             <p> ab eo quoque quod est menda uel mendum <del>nomine</del> (utramque enim terminationem
      ueteres usurpant: Cicero in <hi rend="italic">praetura Siciliensi</hi>
                <quote type="prose">«quod
@@ -776,7 +783,7 @@
      circumdas, pessumdo pessumdas; cum monosyllabis autem praepositionibus uel cum nominibus
      compositum tertiae fit coniugationis, ut trado tradis, reddo reddis, perdo perdis, prodo
      prodis. </p>
-            <milestone unit="page" n="p. 474 vol. V Keil"/>
+            <milestone unit="page" n="p.474vol.VKeil"/>
             <p> sic etiam credo uendo a cretum do et uenum do, ut quidam putant, composita. sed quamuis
      praeter consuetudinem sit Latinorum uerborum, ut eadem manente finalitate compositio sola mutet
      coniugationem, uidetur tamen hoc imitatione Graecorum mutatum, apud quos simplex quidem uerbum
@@ -801,7 +808,7 @@
      composita, siue seruent a in compositione, ut perago circumago, seu mutent eam, ut exigo
      subigo, seu penitus excludant, ut dego cogo. e ante go praecedente tertiae sunt, ut lego legis,
      dego degis etiam ab ago compositum. </p>
-            <p> excipiuntur nego negas, lego legas e longam habens ad differentiam <milestone unit="page" n="p. 475 vol. V Keil"/> primitiui et a nomine quod est lex legis deriuatum. lego enim legas
+            <p> excipiuntur nego negas, lego legas e longam habens ad differentiam <milestone unit="page" n="p.475vol.VKeil"/> primitiui et a nomine quod est lex legis deriuatum. lego enim legas
      legitime et iure seruans e longam nominis primae est coniugationis. adlego quoque et ablego et
      relego, licet aliud significare uidentur, eiusdem sunt coniugationis, ut a lego, quod
      paenultimam longam habet, deriuata: Virgilius in III libro <hi rend="italic">georgicon</hi>
@@ -821,7 +828,7 @@
      nauĭgas, licet quibusdam uidentur ab ago uerbo composita, tamen, quia cum nominibus sunt
      composita, iure primam coniugationem meruerunt. longam i ante go habentia, siquidem trisyllaba
      sint, primae sunt similiter, ut instīgo uestīgo fatīgo calīgo; disyllaba uero tertiae, ut fīgo
-     fīgis, flīgo flīgis, unde adflīgo conflīgo sunt composita. o antecedente <milestone unit="page" n="p. 476 vol. V Keil"/> primae sunt, ut rogo rogas, interrogo interrogas. cogo enim cogis ab
+     fīgis, flīgo flīgis, unde adflīgo conflīgo sunt composita. o antecedente <milestone unit="page" n="p.476vol.VKeil"/> primae sunt, ut rogo rogas, interrogo interrogas. cogo enim cogis ab
      ago compositum, quod ostendit et in praeterito perfecto suo coegi, seruat coniugationem
      primitiui. u antecedente primae sunt, ut fugo coniugo conrugo nugor nugaris, quae a nominibus
      fuga iugum ruga nugas facta iure sunt primae. notatur tertiae sugo sugis, ut primitiuum. item n
@@ -840,7 +847,7 @@
             <p> aio et meio, quod et mingo dicitur, i pro consonante ante o habentia, tertiae sunt, ut
      primitiua, et licet defectiua sunt, habent tamen quaedam signa tertiae. tertia enim persona
      pluralis aiunt et infinitiuus meiere apud Iuuenalem in primo libro lectus, <quote type="poetry">«cuius ad effigiem non tantum meiere fas est»</quote>, indicant coniugationem praedictam. nam
-     scio fio, quae sunt quartae, et <milestone unit="page" n="p. 477 vol. V Keil"/> hio et pio,
+     scio fio, quae sunt quartae, et <milestone unit="page" n="p.477vol.VKeil"/> hio et pio,
      quae sunt primae, i uocalem ante o habent, de quibus abunde dictum in ante latis existimo. </p>
             <p> in lo desinentia a uel e uel i uocalibus antecedentibus primae sunt coniugationis, ut halo
      halas, exhalo exhalas, anhelo gelo protelo uigilo sibilo uentilo, excepto alo alis, id est
@@ -865,7 +872,7 @@
      coniugationis, ut fallo fallis, uello uellis, tollo tollis, percello percellis, excello
      excellis, quod etiam excelleo antiqui dixerunt, psallo Graecum psallis, ut Salustius in <hi rend="italic">Catilinario</hi>
                <quote type="prose">«psallere et saltare elegantius, quam
-      necesse erat probae»</quote>, Horatius <hi rend="italic">epistularum</hi> libro II <milestone unit="page" n="p. 478 vol. V Keil"/>
+      necesse erat probae»</quote>, Horatius <hi rend="italic">epistularum</hi> libro II <milestone unit="page" n="p.478vol.VKeil"/>
                <quote type="poetry">«psallimus et saltamus Achiuis
       scitius unctis»</quote>: pello pellis, id est trudo, unde componitur appello appellis. nam
      quod ad salutationem pertinet, licet simplex non facile inuenitur, tamen in compositione
@@ -889,7 +896,7 @@
       crinem, / comere quem frustra me dedignante solebas»</quote>. </p>
             <p> in mor pauca quidem, primae tamen inueniuntur, quippe a nomine deriuata, ut rimor rimaris a
      rima, racemor racemaris a racemo. </p>
-            <p> in no desinentia quacumque uocali antecedente breui uel longa <milestone unit="page" n="p. 479 vol. V Keil"/> primae sunt solius coniugationis, ut no nas nat monosyllabum, Ouidius
+            <p> in no desinentia quacumque uocali antecedente breui uel longa <milestone unit="page" n="p.479vol.VKeil"/> primae sunt solius coniugationis, ut no nas nat monosyllabum, Ouidius
      in libro I <hi rend="italic">metamorphoseon</hi>
                <quote type="poetry">«nat lupus inter
       oues»</quote>, sano sanas, mano ceno alieno sereno: i longa antecedente declino declinas,
@@ -914,7 +921,7 @@
      tamen consterno etiam consternas differentiae significationis causa primae inuenitur, ut
      Statius libro VII <hi rend="italic">Thebaidos</hi>
                <quote type="poetry">«adiurat turmasque metu
-      consternat inani»</quote>, <milestone unit="page" n="p. 480 vol. V Keil"/> cuius participium
+      consternat inani»</quote>, <milestone unit="page" n="p.480vol.VKeil"/> cuius participium
      passiuum praeteriti temporis Ouidius in V libro <hi rend="italic">fastorum</hi> refert, <quote type="poetry">«Hippolyte infelix, uellem coluisse Dionen, / cum consternatis deripereris
       equis»</quote>. </p>
             <p> in po uerba primitiua uel deriuatiua primae sunt coniugationis, ut crepo crepas, discrepo
@@ -938,7 +945,7 @@
      elĭquas, Lucanus libro VII <quote type="poetry">«excussit cristas galeis capulosque solutis /
       perfudit gladiis ereptaque pila liquauit»</quote>, Persius <quote type="poetry">«Phyllidas,
       Hypsipylas, uatum aut plorabile siquid, / eliquat, ac tenero supplantat uerba palato»</quote>,
-     Ouidius <hi rend="italic">fastorum</hi> libro IIII <milestone unit="page" n="p. 481 vol. V Keil"/>
+     Ouidius <hi rend="italic">fastorum</hi> libro IIII <milestone unit="page" n="p.481vol.VKeil"/>
                <quote type="poetry">«nec pigeat tritum nigro cum lacte papauer /
       sumere et expressis mella liquata fauis»</quote>. </p>
             <p> cum uero sint a nominibus, tunc iure primae sunt coniugationis, ut aequus aequo aequas,
@@ -966,7 +973,7 @@
      quacumque alia uocali antecedente ro syllabam similiter uerba sunt primae coniugationis, ut aro
      aras, paro spiro deliro uoro ploro roboro, Horatius <hi rend="italic">carminum</hi> libro IIII
       <quote type="poetry">«rectique cultus pectora roborant»</quote>: laboro obscuro instauro
-     inauro figuro, Horatius <hi rend="italic">epistularum</hi> lib(ro) II <milestone unit="page" n="p. 482 vol. V Keil"/>
+     inauro figuro, Horatius <hi rend="italic">epistularum</hi> lib(ro) II <milestone unit="page" n="p.482vol.VKeil"/>
                <quote type="poetry">«os tenerum pueri balbumque poeta
       figurat»</quote>: exceptis uro uris et quaero actiuo quaeris, ex quo composita, licet ae
      diphthongon in i longam conuertunt, coniugationem tamen seruant, ut inquiro inquiris, Lucanus
@@ -987,7 +994,7 @@
                <quote type="poetry">«aliquid conuassem»</quote>:
      accuso accusas, merso curso cesso. excipiuntur accerso arcesso lacesso facesso capesso incesso,
      cuius inpersonale infinitiuum Virgilius duodecimo libro dixit, <quote type="poetry">«incessi
-      muros, ignis ad tecta uolare»</quote>; Statius quoque in libro I <hi rend="italic">Thebaidos</hi> extulit eius actiuum uel neutrale uerbum infinitiuum <quote type="poetry">«hanc etiam poenis incessere gentem decretum est»</quote>, idem libro III <milestone unit="page" n="p. 483 vol. V Keil"/>
+      muros, ignis ad tecta uolare»</quote>; Statius quoque in libro I <hi rend="italic">Thebaidos</hi> extulit eius actiuum uel neutrale uerbum infinitiuum <quote type="poetry">«hanc etiam poenis incessere gentem decretum est»</quote>, idem libro III <milestone unit="page" n="p.483vol.VKeil"/>
                <quote type="poetry">«nec tua cara fides, ne falsa
       incessere gaude»</quote>; cuius idem imperatiuum libro XI <quote type="poetry">«solumque quod
       ante uocasti inuideo, ne incesse moras»</quote>; licet in eodem libro participium quasi
@@ -1015,7 +1022,7 @@
                <quote type="poetry">«eorum animas lactas»</quote> idem in eadem <quote type="poetry">«nisi me lactasses amantem»</quote>: marito maritas, Statius libro II <hi rend="italic">Achilleidos</hi>
                <quote type="poetry">«dum Pelea dulce maritat Pelion»</quote>,
      Horatius in <hi rend="italic">epodo</hi>
-               <milestone unit="page" n="p. 484 vol. V Keil"/>
+               <milestone unit="page" n="p.484vol.VKeil"/>
                <quote type="poetry">«altas maritat populos»</quote>: leto letas, Ouidius in <hi rend="italic">ibide</hi>
                <quote type="poetry">«quique Lycurgiden letauit et arbore natum»</quote>, idem in
      III <hi rend="italic">metamorphoseon</hi> libro <quote type="poetry">«letataque corpora
@@ -1034,7 +1041,7 @@
      sunt deriuatiua, ut leuo leuas, seruo curuo, notantur tertiae duo, uiuo uiuis, unde nomen est
      deriuatum uiuus, et lauo lauis, ut Virgilius in X libro <quote type="poetry">«lauit inproba
       teter ora cruor»</quote>, Horatius <hi rend="italic">carminum</hi> libro II <quote type="poetry">«uillaque, flauus quam Tiberis lauit»</quote>, idem <hi rend="italic">sermonum</hi> libro I <quote type="poetry">«ora manusque tua lauimus, Feronia,
-      lympha»</quote>; quod et primae coniugationis inuenitur, Iuuenalis libro I <milestone unit="page" n="p. 485 vol. V Keil"/>
+      lympha»</quote>; quod et primae coniugationis inuenitur, Iuuenalis libro I <milestone unit="page" n="p.485vol.VKeil"/>
                <quote type="poetry">«nec pueri credunt, nisi qui nondum
       aere lauantur»</quote>, cuius supinum Horatius in libro I <hi rend="italic">sermonum</hi>
      protulit, <quote type="poetry">«ast ubi me fessum sol acrior ire lauatum / admonuit»</quote>. </p>
@@ -1058,7 +1065,7 @@
      deficio, fero praefero perfero infero affero suffero defero, turbo proturbo, scribo describo
      conscribo, neco eneco, uinco conuinco, fraudo defraudo, fundo infundo, cedo discedo concedo,
      ligo inligo, ago perago circumago subigo exigo cogo, traho subtraho, halo exhalo, fallo
-     refello, clamo reclamo, emo coemo, no adno, pono expono repono depono <milestone unit="page" n="p. 486 vol. V Keil"/> inpono, crepo discrepo, repo adrepo inrepo, aro exaro, curro incurro
+     refello, clamo reclamo, emo coemo, no adno, pono expono repono depono <milestone unit="page" n="p.486vol.VKeil"/> inpono, crepo discrepo, repo adrepo inrepo, aro exaro, curro incurro
      discurro concurro, penso dispenso compenso, uiso inuiso. canto decanto, mitto inmitto submitto,
      curuo incuruo, soluo dissoluo, duco deduco educo, nisi sensus causa mutetur coniugatio,
      producta quidem paenultima tertiae, educo educis, correpta autem paenultima primae, educo
@@ -1084,7 +1091,7 @@
      nominum subiecta et quasi a nominibus deriuata iure ad primam ueniunt coniugationem uerborum,
      ut litigo litigas, remigo remigas, uociferor uociferaris, morigeror morigeraris. et maxime
      excludentia i, quam in simplici uerbo ante o habuerunt, etiamsi cum praepositione componantur,
-     mutant coniugationem, ut aedifico <milestone unit="page" n="p. 487 vol. V Keil"/> aedificas,
+     mutant coniugationem, ut aedifico <milestone unit="page" n="p.487vol.VKeil"/> aedificas,
      significo significas, sacrifico sacrificas, laetifico laetificas, amplifico amplificas,
      terrifico terrificas; mancipo quoque aucupo participo, licet possunt haec quasi a nominibus
      manceps et auceps et particeps, sicut uindico uindicas, iudico iudicas, indico indicas,
@@ -1110,7 +1117,7 @@
      est in primitiuo sedeo sedi, factum expulsione e, quae ante o erat, productaque paenultima,
      facit uerbum primae coniugationis, sedo sedas (quo modo in circumflexis apud Graecos Syracusano
      more saepe uerbi positio deriuatur ab alterius uerbi praeterito perfecto, ut <foreign xml:lang="grc">ποιῶ πεποίηκα πεποιήκω</foreign>,<foreign xml:lang="grc"> νοῶ νενόηκα
-      νενοήκω</foreign>); quod potest etiam a <milestone unit="page" n="p. 488 vol. V Keil"/>
+      νενοήκω</foreign>); quod potest etiam a <milestone unit="page" n="p.488vol.VKeil"/>
      praeterito perfecto, quod est <del>sedeo</del> sedi producta paenultima. nomen fecisse haec
      sedes eadem uerbi longitudine etiam in nomine seruata. ut ab eo quod est rumpo rupi rupes,
      sterno straui strages, sic a nomine sedes deriuatum uerbum generalis regula nominum iure primae
@@ -1125,7 +1132,7 @@
       loquor queror euertor utor nitor, et illis exceptis quae ante cor as uel es uel is habent, ut
       irascor nascor uescor paciscor nanciscor, et quidquid simile inueniatur, quae iure tertiae
       sunt, quia haec forma, id est in sco desinens, tertiam coniugationem uindicat sibi</del>. </p>
-            <milestone unit="page" n="p. 494 vol. V Keil"/>
+            <milestone unit="page" n="p.494vol.VKeil"/>
          </div>
       </body>
    </text>

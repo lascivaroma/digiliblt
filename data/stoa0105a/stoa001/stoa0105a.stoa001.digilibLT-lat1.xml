@@ -32,7 +32,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -44,7 +46,6 @@
             <p>Si è corretto in LVIII, 2 "aliquoties" in "aliquotiens"; si è omessa la seconda occorrenza
      del numero di paragrafo erroneamente ripetuta in LX, 4. Si sono inserite a testo le additiones
      contenute in una sezione a conclusione dell'opera nell'edizione.</p>
-
             <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
@@ -79,10 +80,7 @@
          </langUsage>
       </profileDesc>
    </teiHeader>
-
    <text>
-
-
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0105a.stoa001.digilibLT-lat1">
          <div type="pr" n="pr">
             <head>Incipit liber Damigeronis peritissimi de lapidibus.</head>
@@ -121,7 +119,6 @@
                <milestone unit="par" n="12"/> Praestat enim multum in omnibus actionibus per singula
       <foreign xml:lang="grc">ἱερατικά</foreign>, quae Graeci uocant, omnium lapidum.</p>
          </div>
-
          <div type="pr" n="pr">
             <milestone unit="par" n="1"/>
             <salute> Euax Arabie rex Tiberio imperatori salutem.</salute>
@@ -132,7 +129,6 @@
                <milestone unit="par" n="3"/> Nam et ego tibi inuicem misi quodcumque carius per terram in
      Orientis partibus de omnibus remediorum lapidibus nomen existit.</p>
          </div>
-
          <div type="index" n="index">
             <head>Incipit de lapidibus et eorum generibus.</head>
             <p>
@@ -156,7 +152,6 @@
                <milestone unit="par" n="9"/> Hi quaerendi tibi erunt ut habeas per omne tempus uitae tuae in
      custodiam diuinam et sanus eris et securus semper. </p>
          </div>
-
          <div type="index" n="index">
             <p>
                <milestone unit="par" n="1"/> De sculpturis eorum. </p>
@@ -188,7 +183,6 @@
                <milestone unit="par" n="11"/>Melius autem est si domino genitori tuo lapidem sculptum
      habueris. </p>
          </div>
-
          <div type="pr" n="pr">
             <p>
                <milestone unit="par" n="1"/> De lapidibus et eorum sculpturis, ut supra, septizonio. </p>
@@ -216,11 +210,9 @@
                <milestone unit="par" n="8"/> Egyptilla. Tutela Veneris. Ingenui uenerem uictricem. Liberti
      uenerem <gap/> hoc est intuendum. Serui columbam supra astantem. </p>
          </div>
-
          <div type="index" n="index">
             <p>Incipit indicia ualetudinis de lapidibus et eorum uirtutibus Damigeronis doctissimi. </p>
          </div>
-
          <div type="cap" n="1">
             <head>I. Lapis aetites.</head>
             <p>
@@ -545,7 +537,7 @@
      dolores et euersiones facit. Incensus serpentes fugat et epilepticos prodit. Incenditur et in
      aquam mittitur et per triduum de eadem aqua potui detur parturienti et liberabitur. Demonibus
      et omnibus maleficis resistit. Virginitatem deprehendit. Fictilia uasa ex eo depicta non
-     delentur. <milestone unit="MSS" n="E EVAX"/> Mancipia si uis emere hoc trito suffumiga et
+     delentur. <milestone unit="MSS" n="EEVAX"/> Mancipia si uis emere hoc trito suffumiga et
      statim apparet si lunaticus fuerit. <milestone unit="par" n="6"/> Tantam uirtutem habet iste
      lapis et omnes fraudes et ligamenta persoluit. <milestone unit="par" n="7"/> Et succensus omnes
      angues et uiperas et serpentes exfugat ex loco. </p>
@@ -725,7 +717,7 @@
          </div>
          <div type="cap" n="34">
             <head>XXXIV. Lapis galactites. </head>
-            <p> 
+            <p>
                <milestone unit="par" n="1"/>
     Galactites lapis, hunc quidam uocant ananciten, alteri leucographiten, alii Egyptii
      smaragdum, alii galbaniten, dicunt magi et Egyptii syneciten. <milestone unit="par" n="2"/>
@@ -954,7 +946,7 @@
          </div>
          <div type="cap" n="57">
             <head>LVII. Lapis chelonites. </head>
-            <p> 
+            <p>
                <milestone unit="par" n="1"/>
     Chelonites lapis fortis est et grauis, similis testudinis marinae. <milestone unit="par" n="2"/> Est uarius purpureus. <milestone unit="par" n="3"/> Imbres et grandines euertit et
      tempestates. <milestone unit="par" n="4"/> Si eum mittis in aquam pluuianam aut marinam et
@@ -1143,16 +1135,12 @@
             <p>
                <milestone unit="MSS" n="CT"/>
     .</p>
-
             <p>EXPLICIT LIBER DE LAPIDIBVS. LEGE FELICITER.</p>
          </div>
-
-
          <div type="section">
             <head>CAPITVLA VERSIONIS ALPHABETICAE<lb/> E FONTIBVS ALIENIS HAVSTA<lb/> PRISCOQVE LAPIDARIO
      ADDITA</head>
-
-            <div type="cap" n="Suppl. 5.">
+            <div type="cap" n="Suppl.5.">
                <head>De asio lapide.</head>
                <p>
                   <milestone unit="par" n="1"/> Asius lapis in Alexandria tantummodo inuenitur. <milestone unit="par" n="2"/> Cuius est optimus ad usum medicinae qui est colore candidus et leuis in
@@ -1163,14 +1151,12 @@
       circumscribit. <milestone unit="par" n="6"/> Datur etiam more electuarii ptisicis. <milestone unit="par" n="7"/> Viscide autem relaxare potest, habet autem saporem salsuginosum et
       nitrosum. </p>
             </div>
-
-            <div type="cap" n="Suppl. 6.">
+            <div type="cap" n="Suppl.6.">
                <head>De alabastrite lapide.</head>
                <p>
                   <milestone unit="par" n="1"/> Alabastrites lapis uirtutis est laxatiuae. <milestone unit="par" n="2"/> Emollit denique duritias et stomachi dolores ceroto admixtus. </p>
             </div>
-
-            <div type="cap" n="Suppl. 23.">
+            <div type="cap" n="Suppl.23.">
                <head>De frigio lapide.</head>
                <p>
                   <milestone unit="par" n="1"/> Frigius lapis est quo in Frigia infectores utuntur, unde et
@@ -1183,21 +1169,18 @@
       combustionibus medetur. <milestone unit="par" n="8"/> Lauatur sicut cathmia. <milestone unit="par" n="9"/> Pro pustulis tere in mortario et misce rosaceum cum medullis et induc.
        <milestone unit="par" n="10"/> Et si fuerint pustule aquatiles cum uino induc. </p>
             </div>
-
-            <div type="cap" n="Suppl. 29.">
+            <div type="cap" n="Suppl.29.">
                <head>De cristallo lapide.</head>
                <p>
                   <milestone unit="par" n="1"/> Cristallus lapis uires stipticas habet. <milestone unit="par" n="2"/> Quidam autem eum dederunt tritum cum melle ad bibendum ad generandum lac. </p>
             </div>
-
-            <div type="cap" n="Suppl. 32.">
+            <div type="cap" n="Suppl.32.">
                <head>De lince lapide.</head>
                <p>
                   <milestone unit="par" n="1"/> Lincis lapis quem multi ligurium uocant. <milestone unit="par" n="2"/> Mox ubi minxerit linx lapis fit qui electrum dicitur. <milestone unit="par" n="3"/>
       Dolorem stomachi compescit. <milestone unit="par" n="4"/> Ventris abstinet reumatismum. </p>
             </div>
-
-            <div type="cap" n="Suppl. 33.">
+            <div type="cap" n="Suppl.33.">
                <head>De lithargiro lapide.</head>
                <p>
                   <milestone unit="par" n="1"/> Lithargirum nascitur ex harena molipdinis quae combusta
@@ -1218,8 +1201,7 @@
        <milestone unit="par" n="15"/> Rugas uultibus infricata tendit, liuores corporis emendat.
      </p>
             </div>
-
-            <div type="cap" n="Suppl. 43.">
+            <div type="cap" n="Suppl.43.">
                <head>De pirite lapide.</head>
                <p>
                   <milestone unit="par" n="1"/> Pirites lapis est ex quo eramen fit. <milestone unit="par" n="2"/> Eligendus est autem colorem eraminis habens, qui missus in foco frangitur. <milestone unit="par" n="3"/> Comburitur uero sic: melle unctus in carbonibus uiuis mittitur et
@@ -1231,8 +1213,7 @@
       carnes purgat uel perequat lapis iste. <milestone unit="par" n="8"/> Combustus a multis
       difriges dicitur. </p>
             </div>
-
-            <div type="cap" n="Suppl. 49.">
+            <div type="cap" n="Suppl.49.">
                <head>De sardio lapide.</head>
                <p>
                   <milestone unit="par" n="1"/> Sardius lapis dictus eo quod repertus sit primum a sardis.
@@ -1240,8 +1221,6 @@
        <milestone unit="par" n="3"/> Set inter gemmas sunt eius genera uilissima, et sunt V. </p>
             </div>
          </div>
-
       </body>
    </text>
-
 </TEI>

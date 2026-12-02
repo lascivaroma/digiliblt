@@ -68,12 +68,9 @@
                         [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
                 </p>
             </editorialDecl>
-            <refsDecl n="CTS">
-                <cRefPattern n="comment" matchPattern="(\w+)"
-                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body//tei:seg[@n='$1'])">
-                    <p>This pointer pattern extracts books </p>
-                </cRefPattern>
-            </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body//seg" use="@n" unit="comment" />
+      </refsDecl>
         </encodingDesc>
         <profileDesc>
             <langUsage>
@@ -846,7 +843,7 @@
                         <seg n="530">
                             <q>QVAM OB REM TANTOPERE NOS CELARE VOLVERIS PARTVM PRAESERTIM CVM ET
                                 RECTE ET TEMPORE PEPERERIT. </q> et inuectio in eam <milestone
-                                unit="cap" n="21 (536,)"/>
+                                unit="cap" n="21(536,)"/>
                             <q>SED NVNC MIHI IN MENTEM VENIT EX HAC RE QVOD LOCVTA ES OLIM CVM ILLVM
                                 GENERVM CEPIMVS. </q> suspicatur autem, quod aegre mater puellae
                             ferat Pamphilum amare meretricem et ex hac causa partum celare uoluerit.

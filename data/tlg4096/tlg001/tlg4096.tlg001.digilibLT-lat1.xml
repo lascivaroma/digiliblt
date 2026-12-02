@@ -39,7 +39,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -88,7 +95,7 @@
          <head>DOSITHEI ARS</head>
          <div type="cap" n="1">
             <p>
-               <milestone unit="page" n="p. 376 vol. VII Keil"/> Ars grammatica est scientia
+               <milestone unit="page" n="p.376vol.VIIKeil"/> Ars grammatica est scientia
  emendati sermonis in loquendo et scribendo poematumque ac lectionis prudens
  praeceptum. Grammaticus est qui uniuscuiusque rei uim ac proprietatem potest
  explanare loquela.<lb/> Artis grammaticae officium constat partibus quattuor:
@@ -96,7 +103,7 @@
  pronuntiatio seruiens dignitati personarum exprimensque habitum animi cuiusque.
  Emendatio est recorrectio errorum, qui per scriptum dictionemue fiunt. Enarratio
  est obscurorum sensuum quaestionumque narratio. Iudicium est quo poemata
- ceteraque<milestone unit="page" n="p. 377 vol. VII Keil"/> scripta perpendimus
+ ceteraque<milestone unit="page" n="p.377vol.VIIKeil"/> scripta perpendimus
  et discernimus. Artis grammaticae initia ab elementis surgunt, elementa
  figurantur in litteras, litterae coguntur in syllabas, syllabis comprehenditur
  dictio, dictiones coguntur in partes orationis, oratio in uirtutes ac uitia
@@ -113,7 +120,7 @@
  circumflexum accentum poni necesse est, nec amplius quam unum uel hunc uel
  illum. Nam grauis ponitur in pluribus. Acutus cum apud Graecos tria loca teneat:
  ultimam et paenultimam et ei proximam syllabam, apud nos duobus tantum locis
- poni potest: in paenultima, ut praelegisti, aut in ea<milestone unit="page" n="p. 378 vol. VII Keil"/>quae a fine sit tertia, ut praelegimus.
+ poni potest: in paenultima, ut praelegisti, aut in ea<milestone unit="page" n="p.378vol.VIIKeil"/>quae a fine sit tertia, ut praelegimus.
  Circumflexus, si pars orationis trium aut amplius fuerit syllabarum, non ponitur
  nisi paenultimum locum poterit inuenire, ut turbare. Monosyllaba, quaecumque
  positione longa fuerint, acutum habebunt accentum, ut pix. Quae natura longa
@@ -131,7 +138,7 @@
          </div>
          <div type="cap" n="3">
             <p>
-               <milestone unit="page" n="p. 379 vol. VII Keil"/>Graeca nomina si isdem litteris
+               <milestone unit="page" n="p.379vol.VIIKeil"/>Graeca nomina si isdem litteris
  proferentur, graecos accentus habebunt. Nam et cum dicimus<foreign xml:lang="grc">Θυιάς Ναίς</foreign>, acutum habebit posterior accentum, et
  cum<foreign xml:lang="grc">Θεμιστῶ Καλυψῶ</foreign>, ultimam circumflecti
  uidemus. Quod utrumque latinus sermo non patitur, nisi admodum raro sensus
@@ -147,7 +154,7 @@
 <supplied>uide</supplied>mus. Aspirationem H adscripta praestabit; si
  adscripta non erit, siccitatem.<lb/> His adiciunt hyphen, cum duo uerba quasi
  in unum pronuntiatione colligimus, et formam eius hanc faciunt: utriusque
-<milestone unit="page" n="p. 380 vol. VII Keil"/>uerbi proximas syllabas
+<milestone unit="page" n="p.380vol.VIIKeil"/>uerbi proximas syllabas
  inflexa subter uirgula iungunt, ut est<quote type="poetry">Turnus ut ante
  uolans</quote>. Item apostrophon cum uocalem ultimam subtrahimus. Hanc sic
  notant: ad caput eius consonantis, cui uocalis subtracta est, inflexam uirgulam,
@@ -167,7 +174,7 @@
          <div type="cap" n="6">
             <head>6. DE VOCE</head>
             <p>
-               <milestone unit="page" n="p. 381 vol. VII Keil"/>Vox est aer ictus sensibilis
+               <milestone unit="page" n="p.381vol.VIIKeil"/>Vox est aer ictus sensibilis
  auditu, quantum in ipso est. Omnis uox aut articulata est aut confusa.
  Articulata est quae litteris comprehendi potest. Confusa est quae scribi non
  potest.</p>
@@ -178,7 +185,7 @@
  initium, a quo sumitur incrementum et in quod resoluitur. Accidunt uni cuique
  litterae nomen, figura, potestas. Nomen est quo appellatur, figura qua notatur,
  potestas qua ualet. Litterarum sunt aliae uocales, aliae consonantes.<lb/>
- Vocales<milestone unit="page" n="p. 382 vol. VII Keil"/>sunt quae per se
+ Vocales<milestone unit="page" n="p.382vol.VIIKeil"/>sunt quae per se
  proferuntur et per se syllabam facere possunt. Sunt autem numero V: a e i o u.
  Ex his duae, i et u, transeunt in consonantium potestatem, cum aut ipsae inter
  se geminantur aut cum aliis uocalibus iunguntur, ueluti Iuno, uates.<lb/>
@@ -200,7 +207,7 @@
  interdum transiens in consonantium potestatem per se nec minus aliis sociata tam
  breues facit syllabas quam longas. Nota numeri, cum unum significat. O littera
  uocalis tam corripitur quam producitur et singularis et cum aliis copulata. V
- littera uocalis non numquam<milestone unit="page" n="p. 383 vol. VII Keil"/>transiens in consonantium potestatem corripitur produciturque et sola et cum
+ littera uocalis non numquam<milestone unit="page" n="p.383vol.VIIKeil"/>transiens in consonantium potestatem corripitur produciturque et sola et cum
  aliis coniuncta; nota numeri, cum V significat.</p>
          </div>
          <div type="cap" n="9">
@@ -215,7 +222,7 @@
  significat. N littera consonans semiuocalis liquida tam praeponitur uocalibus
  quam subiungitur, ut natus, ante. Item subiungitur et consonantibus, ut Cnidius,
  Cynthius. Nota praenominis, cum sola Numerium significat; item consonanti
- subiuncta g Gnaeum, quem antiqui<milestone unit="page" n="p. 384 vol. VII Keil"/>Gnaeuum, nunc uolgo breuius audimus Gnaeum, etiam si nominis causa ponimus. R
+ subiuncta g Gnaeum, quem antiqui<milestone unit="page" n="p.384vol.VIIKeil"/>Gnaeuum, nunc uolgo breuius audimus Gnaeum, etiam si nominis causa ponimus. R
  littera consonans semiuocalis liquida tam praeponitur uocalibus quam
  subiungitur, ut ramus, arma; item consonantibus subiungitur, ut in Crasso. S
  littera consonans semiuocalis tam praeponitur uocalibus consonantibusque quam
@@ -231,7 +238,7 @@
  quam subiungitur, ut capiens, scelestus; nota praenominis,<supplied>cum sola
  Gaium significat; item numeri,</supplied> cum centum significat. D littera
  consonans muta tam praeponitur uocalibus quam subiungitur, ut datus, additus.
- Propinqua litteris consonantibus his: s, c, g, l, p, r, m, t,<milestone unit="page" n="p. 385 vol. VII Keil"/>quae succedunt in locum eius, ut
+ Propinqua litteris consonantibus his: s, c, g, l, p, r, m, t,<milestone unit="page" n="p.385vol.VIIKeil"/>quae succedunt in locum eius, ut
 <supplied>asside,</supplied> accipe, aggere, alliga, appara, arripe,
  ammitte, attende; nota praenominis, cum Decimum significat, item numeri, cum
  quingentos significat. G littera consonans muta tam praeponitur uocalibus quam
@@ -245,7 +252,7 @@
  subiungitur, ut in his ponit, opponit; praeponitur et consonantibus, ut plaudit,
  prandit; nota praenominis, cum sola Publium significat, et cum r praeposita
  populum Romanum et subiecta r rem publicam et praeposita c litterae patres
- conscripti. Q littera consonans muta ex c et u litteris<milestone unit="page" n="p. 386 vol. VII Keil"/>composita, nota praenominis, cum Quintum sola
+ conscripti. Q littera consonans muta ex c et u litteris<milestone unit="page" n="p.386vol.VIIKeil"/>composita, nota praenominis, cum Quintum sola
  significat, item honoris uel dignitatis, cum quaestorem indicat, nec minus
  populum, cum ea notamus Quirites. Soli u litterae praeponitur. T littera
  consonans muta tam praeponitur uocalibus quam subiungitur, ut tulit, attulit.
@@ -260,7 +267,7 @@
  comprehensionibus. Hae autem aut breues sunt aut longae. Breues correpta uocalis
  facit aut cum antecedente consonante littera uocalis in fine syllabae
  corripitur, longas producta. In breui syllaba tempus est unum, in longa duo.<lb/>
-               <milestone unit="page" n="p. 387 vol. VII Keil"/>Syllabae aut natura longae
+               <milestone unit="page" n="p.387vol.VIIKeil"/>Syllabae aut natura longae
  sunt, aut positione. Natura longae fiunt, cum singulae uocales litterae
  producuntur, ut a et e, aut cum duae, ut ua, aut cum tres, ut uae; positione
  autem, cum correpta uocalis sequentes habet duas consonantes. Et hae aut in
@@ -279,7 +286,7 @@
                <lb/>&#x2028; longa autem in hoc: &#x2028;<quote type="poetry">Cyclops,
  Aetnaeus cultor, Neptunia proles.</quote>&#x2028;
                <lb/> At si duae consonantes in
- duas syllabas fuerint diuisae, non fit communis,<milestone unit="page" n="p. 388 vol. VII Keil"/>sed positione longa, ut supra retulimus:<lb/>
+ duas syllabas fuerint diuisae, non fit communis,<milestone unit="page" n="p.388vol.VIIKeil"/>sed positione longa, ut supra retulimus:<lb/>
  &#x2028;             <quote type="poetry">hoc erat alma parens;</quote>&#x2028;
                <lb/> nec si
  semiuocalis in unitatem cum liquida ueniat, ut sors.<lb/>Altero modo fiunt
@@ -308,7 +315,7 @@
          </div>
          <div type="cap" n="13">
             <head>13. DE DICTIONE</head>
-            <p>Dictio est ex syllabis finita cum significatione certa locutio, ut est<milestone unit="page" n="p. 389 vol. VII Keil"/>dico facio. Quaedam dictiones sunt
+            <p>Dictio est ex syllabis finita cum significatione certa locutio, ut est<milestone unit="page" n="p.389vol.VIIKeil"/>dico facio. Quaedam dictiones sunt
  simplices, ut facio, quaedam compositae, ut conficio. Ex compositis dictionibus
  quaedam fiunt ex duobus imperfectis, ut sinciput, cum intellegatur sematum
  caput; quaedam ex imperfecto et integro, ut est cismare, quo significatur citra
@@ -325,7 +332,7 @@
             <head>15. DE NOMINE</head>
             <p>Nomen est pars orationis cum casu sine tempore rem corporalem<supplied>aut
  incorporalem</supplied> significans proprie communiterue; proprie,
-<supplied>ut</supplied> Roma,<milestone unit="page" n="p. 390 vol. VII Keil"/>Tiberis, communiter,<supplied>ut</supplied>
+<supplied>ut</supplied> Roma,<milestone unit="page" n="p.390vol.VIIKeil"/>Tiberis, communiter,<supplied>ut</supplied>
  ciuitas, flumen. Nomen dicitur, quod unamquamque rem notat, quasi notamen
  sublata media syllaba per syncopen, uel a graeca origine<foreign xml:lang="grc">παρὰ τὸ ὄνομα</foreign>.</p>
          </div>
@@ -343,7 +350,7 @@
  ut Africanus, Creticus et his similia.<lb/> Appellatiua nomina sunt quae
  generaliter communiterque dicuntur. haec in duas species diuiduntur. Alia enim
  significant res corporales, quae uideri tangique possunt, et a quibusdam
- uocabula appellantur, ut homo,<milestone unit="page" n="p. 391 vol. VII Keil"/>arbor, pecus, quae nos corporalia uocamus. Alia quae<supplied>a</supplied>
+ uocabula appellantur, ut homo,<milestone unit="page" n="p.391vol.VIIKeil"/>arbor, pecus, quae nos corporalia uocamus. Alia quae<supplied>a</supplied>
  quibusdam appellationes dicuntur et sunt incorporalia, quae intellectu
  tantummodo percipiuntur, uerum neque uideri nec tangi possunt, ut est pietas,
  iustitia, decus, dignitas, facundia, doctrina. Ea nos appellatiua dicimus.</p>
@@ -360,7 +367,7 @@
  pronuntiatur etiam masculino<supplied>accipitur</supplied>, ut passer, aquila,
  anser, mustela.<lb/> Figurae nominum sunt duae, simplex et composita: simplex,<supplied>ut</supplied>
  felix;<supplied>composita, ut infelix</supplied>.<lb/> Componuntur
-<supplied>autem</supplied> nomina modis IIII: ex<milestone unit="page" n="p. 392 vol. VII Keil"/>duobus integris, ut suburbanum; ex duobus
+<supplied>autem</supplied> nomina modis IIII: ex<milestone unit="page" n="p.392vol.VIIKeil"/>duobus integris, ut suburbanum; ex duobus
  corruptis, ut opifex; ex integro et corrupto, ut ineptus, artifex; ex corrupto
  et integro, ut armipotens; aliquando ex pluribus, ut inexpugnabilis,
  inexorabilis.<lb/> Numeri sunt II: singularis, ut hic Cato; pluralis, ut hi
@@ -374,7 +381,7 @@
  ablatiuus.<lb/>Adicitur a diligentioribus etiam septimus casus. Semper ablatiuus uno modo
  profertur, cum a persona aut a loco aut a re ablatum quid
 <supplied>significetur</supplied>, ueluti ab Aenea stirpem deducit Romulus,
- ab Vrbe in Africam<milestone unit="page" n="p. 393 vol. VII Keil"/>redit, a
+ ab Vrbe in Africam<milestone unit="page" n="p.393vol.VIIKeil"/>redit, a
  libris Ciceronis intellectum est. Septimus uero casus modis IIII profertur:
  primo, cum in persona<supplied>aut in loco</supplied> aut in re intellegitur,
  ueluti in Scipione militaris uirtus enituit, in monte Caucaso poenas luit
@@ -395,7 +402,7 @@
  δύνασθαι</foreign>,<foreign xml:lang="grc"> προαιρέσει τοῦ
  λῃστεύειν</foreign>,<foreign xml:lang="grc"> σχήματι τοῦ
  ἐπιβουλεύειν</foreign> latine dixerimus: spe posse, uoluntate latrocinandi,
- consilio<milestone unit="page" n="p. 394 vol. VII Keil"/>insidiandi. Quarto
+ consilio<milestone unit="page" n="p.394vol.VIIKeil"/>insidiandi. Quarto
  modo, ueluti in illo: dicimus enim sic: nullo timore hostium castra irrupit,
  nulla spe per uim potiundi uallo fossaque moenia circumdat, nullis custodibus
  Palladium ereptum est, nullis insidiis palam uictus est hostis. Vbique enim
@@ -411,7 +418,7 @@
          </div>
          <div type="cap" n="20">
             <p>Sunt nomina quae gentem significant, ut Afer, Dacus, Hispanus; alia numerum, ut
- unus, duo, alia ordinem, ut primus, secundus; alia qualitatem,<milestone unit="page" n="p. 395 vol. VII Keil"/>ut malus, bonus, decorus albus, niger;
+ unus, duo, alia ordinem, ut primus, secundus; alia qualitatem,<milestone unit="page" n="p.395vol.VIIKeil"/>ut malus, bonus, decorus albus, niger;
  alia quantitatem, ut proculus, altus, magnus, sublimis, humilis; quaedam a
  moribus, ut remissus, lepidus, facetus, asper, ferox; quaedam ominalia, ut
  uitalis, saecularis, superstes; alia ab accidentibus uel sequentibus tracta, ut
@@ -430,7 +437,7 @@
  ulla comparatione, ut paruus paruulus, adulescens adulescentulus. Illud uero
  memineris, quod semper deminutiones generibus suis unde oriuntur consonant,
  pauca dissonant, ut haec rana hic ranunculus, glandium glandicula, beta
- betaceus, malua maluaceus, pistrinum pistrilla, ut Terentius in<milestone unit="page" n="p. 396 vol. VII Keil"/>Adelphis ensis ensicula et ensiculus –
+ betaceus, malua maluaceus, pistrinum pistrilla, ut Terentius in<milestone unit="page" n="p.396vol.VIIKeil"/>Adelphis ensis ensicula et ensiculus –
  Plautus ensicula in Rudente. Monoptota uero nomina et haec quae natura
  singularia sunt, id est elementa, item fluminum et montium nomina propria, item
  dies festi, item litterarum elementa, item numeri, deminutionem, quod Graeci
@@ -445,7 +452,7 @@
  his nascuntur specialia, quae diuiduntur et minuuntur originibus suis
  generalibus, ut homo, equus, taurus, laurus, pinus, fraxinus. Quaedam facta a
  sonis uel a uocibus, ut stridor, clangor, tinnitus, hinnitus, ululatus,
- fremitus, mugitus. Quaedam descendunt ab aduerbiis, ut hesternus,<milestone unit="page" n="p. 397 vol. VII Keil"/>hodiernus, crastinus, serus, nimius,
+ fremitus, mugitus. Quaedam descendunt ab aduerbiis, ut hesternus,<milestone unit="page" n="p.397vol.VIIKeil"/>hodiernus, crastinus, serus, nimius,
  citus. Alia a participiis figurata, ut ludibundus, laudabundus, lacrimabundus,
  anhelabundus, furibundus, moribundus, hiulcus qui hiat, petulcus qui petit. Sunt
  etiam quae Graeci<foreign xml:lang="grc">ἐπίθετα</foreign> dicunt, quae
@@ -461,7 +468,7 @@
             <p>Quaedam nomina sunt quae per se sine alterius partis orationis amminiculo
  intellegi non possunt, ut pater, frater; recipiunt enim sibi et illa per quae
  intelleguntur. Haec a Graecis<foreign xml:lang="grc">τῶν πρός τι</foreign>
- appellantur, id<milestone unit="page" n="p. 398 vol. VII Keil"/>est ad
+ appellantur, id<milestone unit="page" n="p.398vol.VIIKeil"/>est ad
  aliquid.<lb/>Sunt et similia<foreign xml:lang="grc">τῶν πρός τί πως
  ἔχοντα</foreign>, id est ad aliquid quodam modo attendentia, ut dexterior,
  sinisterior.<lb/> Sunt quoque quaedam<foreign xml:lang="grc">ὁμώνυμα</foreign>, quae una appellatione plura significant, ut nepos, acies.
@@ -476,7 +483,7 @@
          <div type="cap" n="24">
             <p>Nominibus accidunt etiam collationes. Gradus itaque collationis sunt tres:
  absolutus, ut doctus; comparatiuus, ut doctior; superlatiuus, ut doctissimus.
- Nomina collationis imposita parum proprie. Nam et doctus<milestone unit="page" n="p. 399 vol. VII Keil"/>collationis modus non est, cum absolutus sit et
+ Nomina collationis imposita parum proprie. Nam et doctus<milestone unit="page" n="p.399vol.VIIKeil"/>collationis modus non est, cum absolutus sit et
  nulli comparetur. Item doctior non recte dicitur comparatiuus, quia non
  comparet, sed superponat. Cum enim dico doctior illo sum, non comparo me illi,
  sed superpono.</p>
@@ -490,7 +497,7 @@
  unum tantum gradum recipiunt comparatiuum, ut senex senior, iuuenis iuuenior –
  iuuenissimus enim numquam; quaedam superlatiuum tantum, ut pius piissimus,
  bellus bellissimus. Sunt item superlatiua quae absolutum, hoc est<foreign xml:lang="grc">πρωτότυπον</foreign>, non habent, sed ab aduerbio ueniunt, ut
- ulterior, ultimus ab ultra, uel citerior, citimus<milestone unit="page" n="p. 400 vol. VII Keil"/>a citra, inferior, infimus<supplied>ab
+ ulterior, ultimus ab ultra, uel citerior, citimus<milestone unit="page" n="p.400vol.VIIKeil"/>a citra, inferior, infimus<supplied>ab
  infra</supplied>, superior, supremus<supplied>a supra</supplied>, prior
  etiam<supplied>et</supplied> primus<supplied>ab aduerbio</supplied> prius.
  Quaedam sunt quibus tantum gradus superlatiuus inuenitur, ut nouissimus, summus.
@@ -506,7 +513,7 @@
  – nam dissimilium comparatio nulla est –, ut hi duo uiri fortes, sed hic altero
  fortior. Item comparatiuus gradus et his qui sui generis sunt et his qui
  alterius sunt comparatur, ut equus uelocior equo dicitur, qui eiusdem generis
- est, item uelocior cane, qui alterius generis<milestone unit="page" n="p. 401 vol. VII Keil"/>est. Superlatiuus uero his tantum qui sui generis
+ est, item uelocior cane, qui alterius generis<milestone unit="page" n="p.401vol.VIIKeil"/>est. Superlatiuus uero his tantum qui sui generis
  sunt praeponitur. Nam uelocissimus equus non dicitur, nisi equis comparatus sit.
  Itaque superlatiuus gradus aut omnibus sui generis praeponitur, ut:<lb/>
                <quote type="poetry">O Danaum fortissime gentis / Tydides</quote>,<lb/> aut nullis.
@@ -524,7 +531,7 @@
  quae cuilibet personae potest accommodari: quis, qualis, quae. Genera pronominum
  sunt IIII: masculinum, ut hic; femininum, ut haec; neutrum, ut hoc; commune, ut
  ego. Figura pronominum duplex est: aut enim simplicia sunt, ut quis, ego, aut
- composita, ut quisquis,<milestone unit="page" n="p. 402 vol. VII Keil"/>egomet.
+ composita, ut quisquis,<milestone unit="page" n="p.402vol.VIIKeil"/>egomet.
  Numeri sunt II, singularis, ut hic, pluralis, ut hi. Communis quoque numerus
  inuenitur. Dicimus enim qui uir et qui uiri. Casus quibus declinantur totidem
  quot et nominum. Personae tres: ego, tu, ille. Sunt et pronomina ad aliquid, ut
@@ -551,7 +558,7 @@
  haec, o uos, ab his. Is, ea, id, eius, ei, eum, eam, id, o is, o tu, o id, ab
  eo, ea, eo; pluraliter ii, eae, ea, eorum, earum, eorum, iis, eis, eis, eos,
  eas, ea, o ii, o eae, o ea, ab iis, ab eis, ab eis. Iste, ista et istaec, istud
- et istuc, istius, isti, istum, istunc,<milestone unit="page" n="p. 403 vol. VII Keil"/>istam, istanc, istud et istuc, o iste, ista,
+ et istuc, istius, isti, istum, istunc,<milestone unit="page" n="p.403vol.VIIKeil"/>istam, istanc, istud et istuc, o iste, ista,
  istud, istuc, ab isto, ab istoc; pluraliter isti, istae, ista, et reliqua. Ipse,
  ipsa, ipsum et reliqua; pluraliter: ipsi, ipsae, ipsa et reliqua. Ipsum: quare
  non ipsud, ut illud et istud? Quoniam ueteres nominatiuum masculinum non ipse
@@ -568,7 +575,7 @@
  quodcumque; pluraliter: quicumque, quaecumque. Alius, alia, aliud; pluraliter:
  alii, aliae, alia. Alter, altera, alterum; pluraliter alteri, alterae, altera.
  Neuter, neutra, neutrum, neutrius; pluraliter: neutri, neutrae, neutra.
-<milestone unit="page" n="p. 404 vol. VII Keil"/>Vter, utra, utrum;
+<milestone unit="page" n="p.404vol.VIIKeil"/>Vter, utra, utrum;
  pluraliter: utri, utrae, utra. Vterque, utraque, utrumque; pluraliter: utrique,
  utraeque, utraque. Alteruter, alterutra, alterutrum. Vnus, una, unum.
  Vnusquisque. Quidam, quaedam, quoddam; pluraliter: quidam, quaedam, quaedam.
@@ -585,7 +592,7 @@
             <p>Possessiua: meus mea meum; pluraliter: mei meae mea. Sed ueteres mius dicebant,
  ut merito et uocatiuus secundum regulam manserit, ut sit o mi. Nam omnia nomina,
  quae nominatiuo ante us nouissimam syllabam i habent, uocatiuo i terminantur,
- ueluti Sallustius o Sallusti.<milestone unit="page" n="p. 405 vol. VII Keil"/>Tuus, tua, tuum; pluraliter: tui tuae tua.</p>
+ ueluti Sallustius o Sallusti.<milestone unit="page" n="p.405vol.VIIKeil"/>Tuus, tua, tuum; pluraliter: tui tuae tua.</p>
          </div>
          <div type="cap" n="32">
             <p>Ex his pronominibus aliquot sunt quae aduerbialiter quodam modo intelleguntur.
@@ -615,7 +622,7 @@
          <div type="cap" n="34">
             <head>34. DE VERBO</head>
             <p>
-               <milestone unit="page" n="p. 406 vol. VII Keil"/> Qualitas uerborum in quot est
+               <milestone unit="page" n="p.406vol.VIIKeil"/> Qualitas uerborum in quot est
  formis? IIII: absoluta, ut lego; meditatiua, ut lecturio; frequentatiua, ut
  lectito; inchoatiua, ut feruesco, calesco.<lb/> Modi quot sunt? V: indicatiuus,
  ut amo, doceo, lego; imperatiuus, ut ama, doce, lege; optatiuus, ut amarem et
@@ -629,7 +636,7 @@
          <div type="cap" n="35">
             <p>
                <del>Coniugationes uerborum.</del> Sum es est, pluraliter: sumus estis sunt; fui
- fuisti fuit fuimus fuistis fuerunt;<milestone unit="page" n="p. 407 vol. VII Keil"/> eram eras erat, pluraliter: eramus eratis erant;
+ fuisti fuit fuimus fuistis fuerunt;<milestone unit="page" n="p.407vol.VIIKeil"/> eram eras erat, pluraliter: eramus eratis erant;
  fueram fueras fuerat fueramus fueratis fuerant. Essem esses esset, pluraliter:
  essemus essetis essent; fuissem fuisses fuisset, pluraliter: fuissemus fuissetis
  fuissent; sim sis sit, pluraliter: simus sitis sint; fuerim fueris fuerit,
@@ -651,7 +658,7 @@
  comminus armis</quote>, item pugnatum est,<quote type="poetry">discumbitur
  ostro</quote>. Accommodantur loco, tempori, personis, aduerbio, ut bene illo
  loco studetur, bene illa hora studetur, bene apud Sacerdotem studetur.
-<milestone unit="page" n="p. 408 vol. VII Keil"/>
+<milestone unit="page" n="p.408vol.VIIKeil"/>
             </p>
          </div>
          <div type="cap" n="38">
@@ -682,7 +689,7 @@
  accidunt significatio comparatio figura.</p>
          </div>
          <div type="cap" n="40">
-            <p>Significationes aduerbiorum multae sunt.<milestone unit="page" n="p. 409 vol. VII Keil"/>Significant enim tempus finitum, ut hodie, cras,
+            <p>Significationes aduerbiorum multae sunt.<milestone unit="page" n="p.409vol.VIIKeil"/>Significant enim tempus finitum, ut hodie, cras,
  perendie, die tertio, die quarto, here et heri, nudius tertius, nocte, noctu,
  interdiu, pridie, postridie; tempus infinitum: olim, aliquando,
  quando<supplied>-cumque</supplied>, nuper, iam pridem, alias, iam, tum, ,
@@ -694,7 +701,7 @@
  sat, satis, parum, abunde, etiam, perquam, admodum, plerumque, nimis, insuper,
  amplius, minus, plene, humiliter, uaste, nimis, ualde, large, affatim;<lb/> in
  locum<supplied>infinita</supplied>: quo, ubi, huc, illuc, intro, foras,
- dextrorsum, introrsum, retrorsum, seorsum, utroque, utro,<milestone unit="page" n="p. 410 vol. VII Keil"/>neutro;<lb/> in loco infinita: ubi, ubicumque,
+ dextrorsum, introrsum, retrorsum, seorsum, utroque, utro,<milestone unit="page" n="p.410vol.VIIKeil"/>neutro;<lb/> in loco infinita: ubi, ubicumque,
  ubi, hic, illic, istic, ibidem, intus, penitus, foris, passim, usquam, nusquam,
  alicubi, utrubi, neutrubi, susum, deorsum, ibi, longe, insuper;<lb/>
                <supplied>e loco infinita</supplied>: unde, undecumque, undique, hinc, istinc,
@@ -709,7 +716,7 @@
  immo, nonne;<lb/> demonstrandi: en, ecce, em;<lb/> ordinis: deinceps, post,
  ante, tunc, inde;<lb/> percunctandi: quare, quid, quid ita, cur, numquid, cur
  ita, nempe, utrumne, ecquid, quomodo, sicine, quidnam;<lb/> congregandi: una,
- simul,<milestone unit="page" n="p. 411 vol. VII Keil"/>pariter;<lb/>
+ simul,<milestone unit="page" n="p.411vol.VIIKeil"/>pariter;<lb/>
  dubitandi: fors, forsitan, fortasse, fortassis;<lb/> similitudinis: ita,
  perinde, ceu, perinde ac si, aeque, ut, quasi, quemadmodum, qualiter, taliter,
  similiter, aequaliter, sicut, item, non secus, non aliter, tamquam, prout, adeo;
@@ -738,7 +745,7 @@
  quod multi dicunt, largiter, duriter, ignorantes rationem et nitentes
  auctoritate, cum et illi auctores, qui semel largiter ac duriter dixerunt,
  saepius large et dure dixerint. Sed nec hoc te<supplied>debet</supplied>
- praeterire,<milestone unit="page" n="p. 412 vol. VII Keil"/>quod nec
+ praeterire,<milestone unit="page" n="p.412vol.VIIKeil"/>quod nec
  difficilis, quamquam sit compositum a facilis, rationem sequitur, sed utrumque
  confundit, et pro difficiliter dicimus difficulter. Similiter et audax audacter,
  non audaciter.</p>
@@ -759,7 +766,7 @@
          </div>
          <div type="cap" n="44">
             <p>Sunt alia in e<supplied>uel ter sine</supplied> prototypo, uelut temere, abunde,
- iure, obiter.<lb/> Item haec aduerbia non habent<foreign xml:lang="grc">πρωτότυπον</foreign>, uelut post posterius postremum, supra<milestone unit="page" n="p. 413 vol. VII Keil"/>superius supremum, infra inferius
+ iure, obiter.<lb/> Item haec aduerbia non habent<foreign xml:lang="grc">πρωτότυπον</foreign>, uelut post posterius postremum, supra<milestone unit="page" n="p.413vol.VIIKeil"/>superius supremum, infra inferius
  infime,<supplied>prope</supplied> propius proxime, extra exterius extremo,
  ultra ulterius ultimo, citra citerius citime. Penes et penitus non habent ex se
  comparatiua nec superlatiua, ut supra scripta aduerbia.</p>
@@ -784,7 +791,7 @@
  super, sub, tenus; utriusque casus: in, sub, super, subter, ut ad Sacerdotem,
  ante tribunal, circa scholam, circum muros, cis Renum, contra Tiberim, citra
  terminum, erga filios, extra ciuitatem, intra muros, inter amicos, iuxta
- basilicam,<milestone unit="page" n="p. 414 vol. VII Keil"/>infra muros, in
+ basilicam,<milestone unit="page" n="p.414vol.VIIKeil"/>infra muros, in
  parricidam, ob iram, post tempus, propter illum, pone illum, praeter me, subtus
  lectum, sub umbram, super collem, supra fortunam, trans Tiberim, usque ad mare,
  ultra aetatem; ablatiui casus sunt, prae bello, sine puero, tenus pube;
@@ -822,7 +829,7 @@
                   <supplied>in
  plumam</supplied> squamis auro conserta tegebat</quote>&#x2028;
                <lb/>&#x2028;
-               <milestone unit="page" n="p. 415 vol. VII Keil"/>et<lb/>&#x2028;&#x2028;
+               <milestone unit="page" n="p.415vol.VIIKeil"/>et<lb/>&#x2028;&#x2028;
                <quote type="poetry"> atque huic in faciem soror ut conserua Metisci.
 </quote>
                <lb/>&#x2028; Interdum et pro particula superuacua, ut:<lb/>&#x2028;&#x2028;
@@ -882,7 +889,7 @@
 </quote>&#x2028;
                <lb/>Ponitur et pro in, ut:<lb/>
                <quote type="poetry">
-                  <milestone unit="page" n="p. 416 vol. VII Keil"/>namque sub
+                  <milestone unit="page" n="p.416vol.VIIKeil"/>namque sub
  ingenti lustrat dum singula templo</quote>,<lb/> id est in templo.</p>
          </div>
          <div type="cap" n="49">
@@ -931,7 +938,7 @@
                <lb/> Significat et ante, ut:<lb/>
                <quote type="poetry"> soli pro portis Messapus et acer Atinas &#x2028; sustentant aciem
 </quote>.<lb/>
-               <milestone unit="page" n="p. 417 vol. VII Keil"/>Item prodere
+               <milestone unit="page" n="p.417vol.VIIKeil"/>Item prodere
  modo ante dare significat, ut prodere patriam dicitur, modo porro dare et
  propagare,:<lb/>&#x2028;
                <quote type="poetry"> Italiam regeret, genus alto a
@@ -972,7 +979,7 @@
          <div type="cap" n="53">
             <p>Potestas coniunctionum in VI species diuiditur: sunt enim copulatiuae, causales,
  ratiocinatiuae, repletiuae, disiunctiuae, dubitandi.<lb/>&#x2028;
-               <milestone unit="page" n="p. 418 vol. VII Keil"/>Copulatiuae coniunctiones sunt hae:
+               <milestone unit="page" n="p.418vol.VIIKeil"/>Copulatiuae coniunctiones sunt hae:
  ac, que, atque, porro, quidem, quoque, etiam, at sed, autem, uero, id porro,
  equidem;<lb/> causales: nam, enim, quoniam, quia, eo, quod, ideo, ergo,
  idcirco, gratia, causa, uerum;<lb/>ratiocinatiuae: quatenus, itaque,
@@ -993,7 +1000,7 @@
  iungitur</supplied>, quotiens ad id tempus quo agebam refertur, ut apud
  Vergilium:<lb/>&#x2028;
                <quote type="poetry">
-                  <milestone unit="page" n="p. 419 vol. VII Keil"/>cum uenit, aulaeis iam se
+                  <milestone unit="page" n="p.419vol.VIIKeil"/>cum uenit, aulaeis iam se
  regina superbis<lb/>aurea composuit sponda,</quote>&#x2028;
                <lb/> id est «ipso
  tempore quo uenit se regina composuit»; et apud Ciceronem:<quote type="prose">tantum profeci, cum te<supplied>a</supplied> consulatu
@@ -1035,7 +1042,7 @@
 <supplied>non</supplied> paenitet me famae,</quote>&#x2028;
                <lb/> et<lb/>&#x2028;
                <quote type="poetry">
-                  <milestone unit="page" n="p. 420 vol. VII Keil"/>senex
+                  <milestone unit="page" n="p.420vol.VIIKeil"/>senex
  si quaeret me, modo isse dicito<lb/> ad portum,</quote>&#x2028;
                <lb/> pro si
  quaesiuerit.</p>
@@ -1074,7 +1081,7 @@
  γε</foreign> significat, optatiua recipit, ut apud Ciceronem:<quote type="prose">quamquam quid ego te inuitem?</quote>.</p>
          </div>
          <div type="cap" n="59">
-            <p>Vt recipit finitiua acutoque accentu elatum effertur, quotiens<milestone unit="page" n="p. 421 vol. VII Keil"/>pro eo accipitur quod est quomodo;
+            <p>Vt recipit finitiua acutoque accentu elatum effertur, quotiens<milestone unit="page" n="p.421vol.VIIKeil"/>pro eo accipitur quod est quomodo;
  quotiens uero pro eo quod est apud Graecos<foreign xml:lang="grc">ἵνα</foreign>, ut recipit optatiua: ut faciam. Non numquam tamen et accentu
  acuto elatum recipit subiunctiua, praeposito sane finitiuo uerbo, more quo supra
  formam relatiuam diximus, ut apud Vergilium:<lb/>
@@ -1155,7 +1162,7 @@
  dona ferentes;</quote>&#x2028;
                <lb/> modo deminutiua per gradus, ut:<lb/>
                <quote type="poetry">
-                  <milestone unit="page" n="p. 423 vol. VII Keil"/>felix qui potuit rerum
+                  <milestone unit="page" n="p.423vol.VIIKeil"/>felix qui potuit rerum
  cognoscere causas, &#x2028;<lb/> fortunatus et ille deos qui nouit agrestes.
 </quote>
             </p>
@@ -1197,7 +1204,7 @@
  modo pro separatiua:<lb/>&#x2028;
                <quote type="poetry"> aut onera accipiunt uenientum
  aut agmine facto, &#x2028;<lb/>
-                  <milestone unit="page" n="p. 424 vol. VII Keil"/>ignauum fucos pecus a
+                  <milestone unit="page" n="p.424vol.VIIKeil"/>ignauum fucos pecus a
  praesepibus arcent.</quote>&#x2028;
                <lb/>
                <supplied>Item</supplied>:<lb/>&#x2028;

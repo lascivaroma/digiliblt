@@ -1,88 +1,88 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <?oxygen RNGSchema="file:teilite.rnc" type="compact"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-    <teiHeader>
-        <fileDesc>
-            <titleStmt>
-                <title>Praecepta artis rhetoricae</title>
-                <author>Iulius Severianus</author>
-                <respStmt>
-                    <resp>Correzione linguistica</resp>
-                    <name>Corinna Senore</name>
-                </respStmt>
-                <respStmt>
-                    <resp>Codifica XML</resp>
-                    <name>Alice Borgna</name>
-                </respStmt>
-            </titleStmt>
-            <publicationStmt>
-                <publisher>digilibLT</publisher>
-                <pubPlace>Vercelli</pubPlace>
-                <date>2012</date>
-                <availability>
-                    <p>
-                        <ref target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
-                    </p>
-                </availability>
-                <idno>dlt000318</idno>
-            </publicationStmt>
-            <sourceDesc>
-                <p>Iulius Severianus, Praecepta artis rhetoricae, a cura di A. L. Castelli
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Praecepta artis rhetoricae</title>
+            <author>Iulius Severianus</author>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Corinna Senore</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Alice Borgna</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2012</date>
+            <availability>
+               <p>
+                  <ref target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+               </p>
+            </availability>
+            <idno>dlt000318</idno>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Iulius Severianus, Praecepta artis rhetoricae, a cura di A. L. Castelli
                     Montanari, Bologna 1995</p>
-            </sourceDesc>
-        </fileDesc>
-        <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
-            <projectDesc>
-                <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
-                <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
-            </projectDesc>
-            <editorialDecl>
-               
-                <p>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
-                <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone
                     l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note
                     e commenti e ogni altro contenuto redatto da editori moderni. </p>
-                <p> I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima
+            <p> I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima
                     correttezza di trascrizione</p>
-                <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la
                     distinzione u/v minuscole.</p>
-                <p> Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
-                <p> Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>:
+            <p> Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p> Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>:
                     grassetto, corsivo, spaziatura espansa.</p>
-                <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni:
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni:
                     &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
-                    <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo
                     si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza
                     [...]<lb/> lacuna integrata dagli editori:
                     &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;
                 </p>
-                <p>Sono stati marcati i termini in lingua greca
+            <p>Sono stati marcati i termini in lingua greca
                     &lt;foreign xml:lang="grc"&gt;αγβ&lt;/foreign&gt;
                 </p>
-                <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi
                     [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
             </p>
-            </editorialDecl>
-            
-        </encodingDesc>
-        <profileDesc>
-            <langUsage>
-                <language ident="la">Latino</language>
-            </langUsage>
-        </profileDesc>
-    </teiHeader>
-    <text>
-        <body xml:lang="lat" n="urn:cts:latinLit:stoa0259b.stoa001.digilibLT-lat1">
-            <div type="opus">
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:stoa0259b.stoa001.digilibLT-lat1">
+         <div type="opus">
             <head>
                  PRAECEPTA ARTIS RHETORICAE SVMMATIM COLLECTA DE MVLTIS AC SYNTOMATA A IVLIO
                     SEVERIANO 
             </head>
             <div type="cap" n="1">
-                <p> Forsitan me usurpatorem ardui operis atque inriti laboris, Desideri, fateare,
+               <p> Forsitan me usurpatorem ardui operis atque inriti laboris, Desideri, fateare,
                     quod hunc libellum ad te de arte dicendi scriptum miserim, cum possis advertere
                     nihil me rhetorum praeceptis adiunxisse, sed quae in ipsis sparsim legeram, in
                     quasdam sermonis angustias coartasse. Denique si haec quisquam digna existimet
@@ -100,7 +100,7 @@
                </p>
             </div>
             <div type="cap" n="2">
-                <p> Oratoriis artibus nemo instrui potest, nisi cui ingenium et frequens studium
+               <p> Oratoriis artibus nemo instrui potest, nisi cui ingenium et frequens studium
                     est. Primum animi sit oportet quaedam naturalis ad videndas ediscendasque res
                     potentia: tum vox, latus, decor, valetudo, frugalitas, laboris patientia.
                     Necessaria deinde orationum frequens lectio est, quae nos exemplo conformet,
@@ -115,7 +115,7 @@
                </p>
             </div>
             <div type="cap" n="3">
-                <p> In ceteris fere studiis verum quaeritur, finis autem oratoriae virtutis est
+               <p> In ceteris fere studiis verum quaeritur, finis autem oratoriae virtutis est
                     verisimilia dixisse vel tantum contendisse, quantum res passa sit ad victoriam.
                     Proxime quaerendum est quo genere orationis uti debeat orator: Atticorumne nobis
                     sequenda sit dictio, qui breves adstrictique et acres sunt, pure inter res ipsas
@@ -132,12 +132,12 @@
             </div>
             <lb/>
             <div type="cap" n="4">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE DISPONENDIS CRIMINIBVS </hi>
-                </p>
-                <lb/>
-                <p> Quidam a maximis criminibus ad levissima gradum faciunt, aut a levissimis ad
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE DISPONENDIS CRIMINIBVS </hi>
+               </p>
+               <lb/>
+               <p> Quidam a maximis criminibus ad levissima gradum faciunt, aut a levissimis ad
                     maxima: nos primum existimamus actorem quasi membra quaedam facere debere, ut
                     separet quae ad libidinem, quae ad avaritiam, quae ad crudelitatem aliudve quod
                     ad noxae genus pertinet: aut si non genera criminum, tempora tamen discernat,
@@ -157,22 +157,22 @@
             </div>
             <lb/>
             <div type="cap" n="5">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE PRINCIPIIS </hi>
-                </p>
-                <lb/>
-                <p> De principiis nihil putavi dicendum, quando quidem ad ea, quae arte scrutanda
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE PRINCIPIIS </hi>
+               </p>
+               <lb/>
+               <p> De principiis nihil putavi dicendum, quando quidem ad ea, quae arte scrutanda
                     sunt, natura duce saepius pervenitur.<lb/>
                </p>
             </div>
             <div type="cap" n="6">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE NARRATIONIBVS </hi>
-                </p>
-                <lb/>
-                <p> Narrationis certum est tres esse virtutes: ut dilucida sit, ut brevis, ut
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE NARRATIONIBVS </hi>
+               </p>
+               <lb/>
+               <p> Narrationis certum est tres esse virtutes: ut dilucida sit, ut brevis, ut
                     verisimilis. Dilucida fit, si apud nescientem narres: in qua intueberis initium,
                     medium et finem, ita ut ipsa narratio ordinem suum habeat; facile enim
                     percipitur, ubi quod sequitur ex priore pendet. Interdum aliqua suo loco
@@ -200,7 +200,7 @@
                </p>
             </div>
             <div type="cap" n="7">
-                <p> Narrari pro eo non expedit, qui omnia quae ab accusatore dicuntur tantum modo
+               <p> Narrari pro eo non expedit, qui omnia quae ab accusatore dicuntur tantum modo
                     negat nec ibi se fuisse. Talis causa Sullae fuit negantis sibi quidquam cum
                     Catilina convenisse contra rem publicam. Tales fere sunt ambitus causae et
                     repetundarum, in quibus unum rei patrocinium est, nullas se dedisse vel
@@ -221,12 +221,12 @@
             </div>
             <lb/>
             <div type="cap" n="8">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE DISPONENDIS ARGVMENTIS </hi>
-                </p>
-                <lb/>
-                <p> Litigatores quidem instruunt argumentis advocatos, artis patronorum est, ut haec
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE DISPONENDIS ARGVMENTIS </hi>
+               </p>
+               <lb/>
+               <p> Litigatores quidem instruunt argumentis advocatos, artis patronorum est, ut haec
                     disponant, figurent, ordinent, augeant, ut his adfectus intermisceant. In primis
                     videto quae ex iis sint valentia, vel quae infirmiora sint argumenta. Nam quae
                     erunt valentia, longiore oratione non prosequemur, ne aut dubitare de his
@@ -241,7 +241,7 @@
                </p>
             </div>
             <div type="cap" n="9">
-                <p> Cum plura erunt argumenta, a validis incipies, in validiora desines, medium
+               <p> Cum plura erunt argumenta, a validis incipies, in validiora desines, medium
                     imbecillioribus replebis: ut puta, validum argumentum est 'inimicus', mediocre
                     'ebrius', validissimum est 'in rixa hominem occidit'. Si unum validum argumentum
                     est et unum frivolum, a valido incipies, frivolum prosequeris, rursum validum
@@ -262,12 +262,12 @@
                </p>
             </div>
             <div type="cap" n="10">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE PROPOSITIONE ADVERSARII </hi>
-                </p>
-                <lb/>
-                <p> Responsurus autem adversario primum id, quod ille posuerit, verbis infirmioribus
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE PROPOSITIONE ADVERSARII </hi>
+               </p>
+               <lb/>
+               <p> Responsurus autem adversario primum id, quod ille posuerit, verbis infirmioribus
                     pronuntiato: quae vero incredibilia visa fuerint aut inbecilla, ita universa
                     ponentur, sicuti ab adversario dicta sunt, ut est illud: «Bostarem igitur
                     quendam dixit Norensem fugientem e Sardinia Scauri adventum», et infra addit
@@ -284,7 +284,7 @@
                </p>
             </div>
             <div type="cap" n="11">
-                <p> Propositis quibus responsuri sumus, quaerendum nobis erit an inter se comparata
+               <p> Propositis quibus responsuri sumus, quaerendum nobis erit an inter se comparata
                     repugnantia sint, ut suis armis conruant, ut Cicero de Antonio: «Avunculum suum
                     sceleratum esse fatebatur: poena adfectum quaerebatur». Item pro Caelio: «Cur
                     aut tam familiaris fuisti, ut aurum commodares? aut tam inimica, ut venenum
@@ -301,24 +301,24 @@
                </p>
             </div>
             <div type="cap" n="12">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE STATIBVS </hi>
-                </p>
-                <lb/>
-                <p> Status tres sunt. Vbi, quod a te factum obicitur, negas, coniectura est: ubi,
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE STATIBVS </hi>
+               </p>
+               <lb/>
+               <p> Status tres sunt. Vbi, quod a te factum obicitur, negas, coniectura est: ubi,
                     quod a te factum, fateris, sed negas eam vim nominis habere, quam adversarius
                     criminatur, finis est: at si neque de facto neque de nomine ambigitur, sed iure
                     factum contendis, qualitas nominatur.<lb/>
-                </p>
+               </p>
             </div>
             <div type="cap" n="13">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE CONIECTVRA </hi>
-                </p>
-                <lb/>
-                <p> In coniecturalibus causis hinc argumenta sumuntur: a personis, causis,
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE CONIECTVRA </hi>
+               </p>
+               <lb/>
+               <p> In coniecturalibus causis hinc argumenta sumuntur: a personis, causis,
                     facultatibus, verisimilibus, signis. Signum causam aut antecedit aut in eadem
                     est aut sequitur. Item proferuntur auditiones, suspiciones, spolia, quaestiones,
                     indices, fama vel opiniones et multa similia, quae rerum varietas subministrat.
@@ -333,7 +333,7 @@
                </p>
             </div>
             <div type="cap" n="14">
-                <p> A signis, quae causam antecedunt, instrumentum, iter et similia. Simul sunt, ut
+               <p> A signis, quae causam antecedunt, instrumentum, iter et similia. Simul sunt, ut
                     in pugna clamor et similia; sequuntur, ut in veneficio livor et tumor, in caede
                     vulnus et sanguis. Auditiones, ut Tullius: «Vos ex M. Favonio audistis Clodium
                     sibi dixisse, et audistis vivo Clodio periturum Milonem: post diem tertium gesta
@@ -358,12 +358,12 @@
                </p>
             </div>
             <div type="cap" n="15">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE FINE </hi>
-                </p>
-                <lb/>
-                <p> In finitivo statu quaeritur an sit, puta imminuta maiestas. Nam primus locus
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE FINE </hi>
+               </p>
+               <lb/>
+               <p> In finitivo statu quaeritur an sit, puta imminuta maiestas. Nam primus locus
                     accusatoris est, cum de vi nominis quaeritur, ut sit generalis eius definitio
                     brevis et aperta et ex opinione hominum ducta, hoc modo: «Maiestatem minuere est
                     de dignitate aut potestate populi Romani aliquid derogare». Quae definitio ut
@@ -377,7 +377,7 @@
                </p>
             </div>
             <div type="cap" n="16">
-                <p> Defensoris autem locus est, adversarii definitionem prius infirmare si falsa ex
+               <p> Defensoris autem locus est, adversarii definitionem prius infirmare si falsa ex
                     opinione hominum aut inutilis monstrabitur: post suam definitionem, ac si veram,
                     ponere, quae multa argumentatione et exemplis similibus confirmabitur: deinde
                     suscepti factum ab ipsa definitione dissimile esse ostendere, post locum
@@ -393,19 +393,19 @@
                     «quod si bona Publi Quincti possideres, possidere omnia eo iure deberes». At si
                     factum adversarii tuto definire nequiveris et verborum tuorum laqueos infirmari
                     posse conspexeris, rem ipsam tamquam indignam iudici demonstrabis. <lb/>
-                    <hi rend="bold"> DE QVALITATE </hi>
+                  <hi rend="bold"> DE QVALITATE </hi>
                   <lb/> In qualitate per coniecturam quaeritur quale sit, hoc
                     est, utrum iure factum sit an iniuria.<lb/>
                   <lb/>
                </p>
             </div>
             <div type="cap" n="17">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE AFFECTIBVS </hi>
-                </p>
-                <lb/>
-                <p> Raro affectus narrationibus interponuntur, quia non nisi gravium causarum sunt
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE AFFECTIBVS </hi>
+               </p>
+               <lb/>
+               <p> Raro affectus narrationibus interponuntur, quia non nisi gravium causarum sunt
                     sed ubi inseri possunt, magnum pondus rebus accomodant. Cum vero aliquem
                     affectum, hoc est aut invidiam aut misericordiam vel quid simile commovemus,
                     formam vel speciem narrationis excedere non debemus, sed affectus qui in
@@ -431,7 +431,7 @@
                </p>
             </div>
             <div type="cap" n="18">
-                <p> Plerique nuda argumenta posuerunt, affectus vero perorationibus, hoc est
+               <p> Plerique nuda argumenta posuerunt, affectus vero perorationibus, hoc est
                     epilogis reservarunt. Scire autem nos debemus, affectus, qui ex quaestionibus
                     nascuntur, statim ut propositioni responsuri sumus, esse reddendos: alibi enim
                     quam ubi nati sunt, interponi vel augeri non possunt, ut est: «Ad vadimonium non
@@ -449,7 +449,7 @@
                </p>
             </div>
             <div type="cap" n="19">
-                <p> Affectus namque hi sunt: ira, odium, misericordia, livor, metus, spes. Odium
+               <p> Affectus namque hi sunt: ira, odium, misericordia, livor, metus, spes. Odium
                     sine ira ex ante actae vitae facinoribus colligitur, quorum commemoratio ad hoc
                     fit in iudicio, non ut exinde nasci causa videatur, sed ut odiosa vita hominis
                     comprobetur, ut Cicero, qui flagitia Clodii superioris vitae retexuit. «Cuius
@@ -476,7 +476,7 @@
                </p>
             </div>
             <div type="cap" n="20">
-                <p> Contra dicenda erunt, ne specie miserationis, ne ira deducantur a fide aut de
+               <p> Contra dicenda erunt, ne specie miserationis, ne ira deducantur a fide aut de
                     odio, ut Cicero pro Caelio, cum dicit: «In quoddam odium sit iniustum vocatus»,
                     vel de livore agere tamquam apud malevolos, de timore loqui tamquam apud
                     timidos, de spe, cum vana spe sollecitare iudices velint. Affectus sibi
@@ -494,7 +494,7 @@
                </p>
             </div>
             <div type="cap" n="21">
-                <p> Affectus ex his trahitur: a re, a persona, a causa, a loco, a tempore, a signis,
+               <p> Affectus ex his trahitur: a re, a persona, a causa, a loco, a tempore, a signis,
                     a facultatibus, a toto ad partes, a partibus ad totum, a contrario, a minori ad
                     maius, a maiori ad minus, a simili, et a barbaris gentibus et a bestiis et
                     inanimalibus: ducitur et de ceteris locis, unde et argumenta sumuntur. Nec te
@@ -540,7 +540,7 @@
                </p>
             </div>
             <div type="cap" n="22">
-                <p> Affectus hactenus crescunt, ut cum eum qui sit caesus, occisum, qui sit
+               <p> Affectus hactenus crescunt, ut cum eum qui sit caesus, occisum, qui sit
                     improbus, latronem nominemus. Si extollendum aliquid fuerit, ampliora verba
                     ponenda sunt cum ipsis nominibus: ut Cicero: «Non furem, sed ereptorem, non
                     adulterum, sed expugnatorem pudicitiae, non sacrilegum, sed hostem sacrorum
@@ -556,7 +556,7 @@
                </p>
             </div>
             <div type="cap" n="23">
-                <p> Affectus tanto plus valet, quanto verbis firmioribus extollitur: in argumentis
+               <p> Affectus tanto plus valet, quanto verbis firmioribus extollitur: in argumentis
                     enim enucleata diligentia,in affectibus grandiloquium quaeritur. Sunt etiam alii
                     loci communes, qui magis ad causam ex periculi magnitudine, non ex causae genere
                     ducuntur: qui tamen non per totam causam, sed in omne genus causae incidunt.
@@ -574,20 +574,19 @@
                </p>
             </div>
             <div type="cap" n="24">
-                <p>
-                    <lb/>
-                    <hi rend="bold"> DE EPILOGIS </hi>
-                </p>
-                <lb/>
-                <p> Epilogos de omni causa rapies, et maxime quae misericordiam movere posse
+               <p>
+                  <lb/>
+                  <hi rend="bold"> DE EPILOGIS </hi>
+               </p>
+               <lb/>
+               <p> Epilogos de omni causa rapies, et maxime quae misericordiam movere posse
                     conspexeris: qui tamen erunt breves nec diu prosequendi: nam lacrimis comparati
                     sunt, quibus nihil citius arescit. Scire autem debes in omnibus fere officiis
                     caput esse artis, decere quod facias. Horum praeterea natura praeceptorum est,
                     ut etiam obesse videantur, si mediocriter nota sint: quae tunc infinitum
                     proderunt, si in animo frequenti usu sculpta permanserint. </p>
             </div>
-            </div>
-        </body>
-    </text>
-
+         </div>
+      </body>
+   </text>
 </TEI>

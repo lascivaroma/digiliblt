@@ -1,0 +1,1428 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Aphorismi</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Anna De Ferrari</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <respStmt xml:id="RES000007">
+               <resp xml:lang="it">ideazione e direzione del progetto (ambito linguistico-letterario); preparazione testi e codifica XML; realizzazione schede autori e opere</resp>
+               <resp xml:lang="en">project conception and management (language and literature); text editing; XML encoding; author of introductions to individual authors and works</resp>
+               <persName>
+                  <name>Raffaella Tabacco</name>
+                  <roleName xml:lang="en">Full Professor</roleName>
+                  <roleName xml:lang="it">Professore ordinario</roleName>
+                  <orgName type="email">raffaella.tabacco@uniupo.it</orgName>
+                  <orgName type="inst">Dip. Studi Umanistici - Univ. Piemonte Orientale A.Avogadro</orgName>
+                  <orgName type="web"> </orgName>
+               </persName>
+            </respStmt>
+            <author xml:id="AUT000099">
+               <persName type="usualname">Hippocrates Latinus</persName>
+               <persName type="fullname"/>
+               <date from="0499" to="0599"/>
+               <note type="bio" xml:lang="it">
+                  <p>La designazione <hi rend="italic">Hippocrates Latinus</hi> si può intendere come il complesso di tutte le traduzioni latine dal <hi rend="italic">Corpus Hippocraticum</hi> fino al pieno Medioevo (Kibre 1985), ma in un’accezione più ristretta indica una rosa di traduzioni tardolatine di alcune opere greche di quel <hi rend="italic">Corpus. </hi>Si tratta dei seguenti testi (Mazzini 1983; Mazzini-Flammini 1983; Mazzini 1985; Langslow 2000):</p>
+                  <p>
+                     <hi rend="italic">Aphorismi</hi> - traduzione completa di Ἀφωρισμοί, conservata nei codici <hi rend="italic">Mutinensis</hi> O.I.11 (s. VIII-IX); <hi rend="italic">Parisinus </hi>11219 (s. IX); <hi rend="italic">Parisinus</hi> 7021 (s. IX); <hi rend="italic">Vendocinensis</hi> 172 (s. XI); <hi rend="italic">Rotomangensis </hi>O.55 (s. XI). Edizione: Müller Rohlfsen 1980; cfr. Haverling 1995.</p>
+                  <p>
+                     <hi rend="italic">De aere</hi>
+                     <hi rend="italic">aquis locis</hi> - traduzione completa di Περὶ ἀέρων ὑδάτων τόπων conservata nei codici <hi rend="italic">Ambrosianus </hi>G. 108 inf. (s. IX); <hi rend="italic">Parisinus </hi>7027 (s. IX). Un ulteriore frammento (capitoli 1-11) si legge nel codice <hi rend="italic">Hunterianus</hi> 96 della Biblioteca Universitaria di Glasgow (s. IX). Edizioni: Kühlewein 1905; Gundermann 1911; Grensemann 1996.</p>
+                  <p>
+                     <hi rend="italic">De morbis mulierum</hi> o<hi rend="italic"> </hi>
+                     <hi rend="italic">De mulierum affectibus</hi> - traduzione di estratti dai libri I e II del Περὶ γυναικείων. Quanto al libro I, traduzione (talora parziale) di alcuni capitoli nei codici <hi rend="italic">Parisinus</hi> 11219 (s. IX) e <hi rend="italic">Leninopolitanus </hi>F. v. VI. 3 (s. IX); edizione: Mazzini-Flammini 1983, con il titolo <hi rend="italic">De conceptu </hi>(messo tuttavia in discussione da Vázquez Buján 1986 e 1986b, che suggerisce di attenersi a <hi rend="italic">De mulierum affectibus</hi>). Quanto al libro II, traduzione (talora parziale) di alcuni capitoli nel citato <hi rend="italic">Leninopolitanus</hi>, editi, all’interno di un’antologia di precetti ginecologici intitolata <hi rend="italic">De diversis causis mulierum</hi>, da Brütsch 1922 (Mazzini-Flammini 1983, pp. 10-13).</p>
+                  <p>
+                     <hi rend="italic">De natura humana</hi> - traduzione (con lacune) dei capitoli 20-23 del Περὶ φύσιος ἀνθρώπου (corrispondenti ai capitoli 5-8 dell’operetta in passato erroneamente distinta, al suo interno, con il titolo Περὶ διαίτης ὑγιεινῆς / <hi rend="italic">De salubri diaeta</hi>) nel già citato codice <hi rend="italic">Parisinus </hi>7027. Edizioni: Mazzini 1982-1983 (cfr. Mazzini 1983, p. 485, nota 11); Vázquez Buján 1982-1983. All’esigua tradizione diretta si può aggiungere qualche minimo frammento ricavabile da tradizione indiretta (Ferraces Rodríguez 2007).</p>
+                  <p>
+                     <hi rend="italic">De numeris septenariis</hi> o <hi rend="italic">De</hi>
+                     <hi rend="italic">septimanis </hi>- traduzione del Περὶ ἑβδομάδων, nei ricordati codici <hi rend="italic">Ambrosianus</hi> G. 108 inf. e <hi rend="italic">Parisinus </hi>7027. Edizioni: Roscher 1913; un ulteriore frammento in Paxton 1993; Agge 2004. “Più che parlare di traduzione completa, è forse meglio dire che la traduzione latina rappresenta quanto di più esteso possediamo di questo trattato; il greco, frammentariamente conservato, non rappresenta nemmeno la metà di quanto ci rimane attraverso la traduzione” (Mazzini 1983, p. 484, n. 3).</p>
+                  <p>
+                     <hi rend="italic">De uictus ratione</hi> o semplicemente <hi rend="italic">De uictu</hi> - traduzione dai primi due libri del Περὶ διαίτης. Quanto al libro I, traduzione di alcuni capitoli nel citato codice <hi rend="italic">Parisinus </hi>7027; edizione: Deroux-Joly 1978. Quanto al libro II, traduzione completa nel codice <hi rend="italic">Bodmerianus</hi> 84 (Cologny; s. IX); edizione, con il titolo <hi rend="italic">De obseruantia ciborum</hi>: Mazzini 1977, riveduta e corretta in Mazzini 1984 (a proposito della tradizione indiretta del <hi rend="italic">De obseruantia ciborum</hi>: Mazzini 1983, p. 484, n. 7; Mazzini 1984, pp. 34 ss.; cfr. Mazzini 1992).</p>
+                  <p>           </p>
+                  <p>
+                     <hi rend="italic">Prognosticum</hi> o anche <hi rend="italic">Prognosticon </hi>o<hi rend="italic"> Prognostica</hi> (Fichtner 2016 n. 3, pp. 10-11) - traduzione completa di Προγνωστικόν nei codici <hi rend="italic">Ambrosianus </hi>G. 108 inf.; <hi rend="italic">Monacensis </hi>11343 (s. XIII). Edizione: Alexanderson 1963.</p>
+                  <p>In linea di massima, e soprattutto in seguito agli studi di Augusto Beccaria, queste traduzioni sono state considerate unitariamente. Si devono quasi certamente a traduttori diversi, tuttavia si è ritenuto che possano essere ricondotte tutte a un unico ambiente. Beccaria ha proposto di individuarlo in Ravenna fra la fine del V e gli inizi del VI secolo (seguito da Mazzini 1984, p. 12; 1985, 1985b). Questi presupposti sono stati messi in discussione da Vázquez Buján 1984, secondo il quale, mentre allo stato attuale delle indagini non è metodologicamente sicuro procedere a una valutazione unitaria del complesso dei testi conservati, resta aperta la possibilità che uno o più di essi non risalgano all’ambiente di Ravenna, per il quale una vera e propria scuola risulterebbe individuabile soprattutto per la seconda metà del VI secolo (cfr. anche Vázquez Buján 1982-1983; 1986). In particolare, segnalando che la testimonianza di Cassiodoro <hi rend="italic">Institutiones </hi>I 31, 2, databile fra 551 e 562, offre un <hi rend="italic">terminus ante quem</hi> per l’esistenza di traduzioni latine di Ippocrate, Vázquez Buján 1984 pone il problema se l’Ippocrate latino di cui si disponeva a <hi rend="italic">Viuarium</hi> provenisse da Ravenna, o invece sia giunto a Ravenna da <hi rend="italic">Viuarium</hi>. Secondo lo studioso, il fatto che Cassiodoro abbia portato con sé da Ravenna materiali per la sua fondazione monastica di <hi rend="italic">Viuarium</hi> resta solo una possibilità. Per converso, va sottolineato che a <hi rend="italic">Viuarium</hi> si intrattenevano relazioni con l’Africa del Nord, dove erano fiorenti la scienza medica e l’attività di traduzioni, e se ne ricevevano manoscritti. E non si può nemmeno escludere che le traduzioni possano essere state preparate proprio a <hi rend="italic">Viuarium </hi>(Vázquez Buján 1984, pp. 677-78). Si tratta dunque a suo parere di questioni desinate a rimanere aperte, così come altre, quali per esempio il livello di competenza di alcuni di questi traduttori (Vázquez Buján 1984b, 1986b, p. 150, con rinvio a Müller Rohlfsen 1980).</p>
+                  <p>Questi testi sono particolarmente rilevanti come documento di un latino non letterariamente sorvegliato e vicino alla lingua parlata nella quotidianità. Un tentativo di stilare una dettagliata tipologia del comportamento di questi traduttori rispetto al testo greco di partenza è stato operato da Mazzini 1983, che distingue per esempio diversificazioni intenzionali (“omissioni, aggiunte e variazioni dovute alle convinzioni scientifiche, religiose ed etiche del traduttore [cfr. Mazzini 1983b] o ai mutati bisogni sanitari dell’epoca” e “adattamenti ed aggiustamenti dovuti alle esigenze didattiche”) e preterintenzionali (che possono dipendere da “travisamenti del senso derivanti dalla difficoltà intrinseca dell’argomento”, da “inadeguatezza della lingua latina usata, oberata di volgarismi e grecismi” o infine “dalla diversità del modello tradotto, rispetto alla tradizione manoscritta greca in nostro possesso”; cfr. anche Mazzini 1984, 1985b). È ancora Mazzini a soffermarsi in dettaglio sui caratteri di questo latino volgare (1982-1983, pp. 257-262; 1983, pp. 490-491; Mazzini-Flammini 1983, pp. 13-35; 1984, pp. 12-27; cfr. anche Mras 1919 e Deroux-Joly 1978, pp. 145-151). Una simile analisi conduce Vázquez Buján 1986 sulla sola traduzione del <hi rend="italic">De mulierum affectibus</hi>, indicando in un nuovo e approfondito studio comparato della tecnica di traduzione dei singoli trattati uno dei futuri principali compiti degli studiosi del settore, nonché una delle principali vie per poter raggiungere più attendibili risultati quanto al problema di fondo se tutto l’Ippocrate latino tardoantico oggi noto possa essere ricondotto o meno a un unico e medesimo ambiente (1984; 1984b; 1986, p. 56, con accenni per esempio a differenze fra il <hi rend="italic">Prognosticon </hi>e il <hi rend="italic">De uictu</hi>).</p>
+                  <p>Nel complesso, fin dalla scelta delle opere del <hi rend="italic">corpus Hippocraticum </hi>da tradurre, l’Ippocrate latino tardoantico sembra ispirarsi a criteri fondamentalmente pratici e utilitaristici (Mazzini 1985b, p. 384), ovvero alla divulgazione di una serie di conoscenze che, prescindendo da inquadramenti teorici o filosofici, potesse immediatamente consentire di distinguere le singole malattie e applicarvi gli opportuni rimedi, soprattutto tramite dieta e piante medicinali (Mazzini 1983, p. 485). Con l’eccezione degli <hi rend="italic">Aphorismi</hi>, la fortuna di queste traduzioni non fu tanto diretta quanto indiretta, e si può misurare soprattutto nel recupero che queste conoscenze hanno poi conosciuto in varie forme di antologie e trattatelli apocrifi (Mazzini 1983, p. 485). [F. Giannotti]</p>
+               </note>
+               <note type="bio" xml:lang="en"/>
+               <ref type="geomap" source="#"/>
+               <ref type="resp" source="#RES000007"/>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2021</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000246</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>I. Müller-Rohlfsen, Die lateinische ravennatisctische Übersetzung der hippokratischen Aphorismen aus dem 5./6. Jahrhundert n. Chr ., Textkonstitution auf der Basis der Übersetzungscodices, Hamburg 1980.</p>
+               <p>Il cosiddetto <hi rend="italic">Hippocrates Latinus</hi> presenta una traduzione completa degli <hi rend="italic">Aphorismi</hi>. Gli Ã¡Â¼ÂˆφωρισμοÃŽÂ¯, raccolta disorganica di massime e precetti disposti in sette sezioni (Littré 1844, pp. 458-609; recente traduzione italiana in Carena 2020, pp. 379-424; cfr. Fichtner 2016 pp. 21-23), sono una delle opere del <hi rend="italic">Corpus Hippocraticum</hi> che, probabilmente proprio per la natura di prontuario di facile consultazione e immediata applicazione pratica, ha conosciuto nell’Antichità, e soprattutto nel Medioevo, maggior fortuna e diffusione. “Più che a una raccolta di precetti, preparata man mano da Ippocrate e pubblicata così imperfetta dopo la sua morte, si è indotti a pensare a una specie di memoriale, nel quale una scuola o un circolo di medici ha annotato le osservazioni e le conclusioni di esperienze ormai assodate” (Beccaria 1961, p. 7, studio che resta tuttora capitale punto di riferimento: cfr. Vázquez Buján 2008, nota 3).</p>
+               <p>La traduzione latina tardoantica si lascia ricostruire grazie a cinque principali manoscritti, la cui dettagliata descrizione si trova in Beccaria 1956 (rispettivamente pp. 291-293, 166-173, 150, 188-189, 183-185) e 1961, pp. 5-7:</p>
+               <p>
+                  <hi rend="italic">Mutinensis</hi> O.I.11 (s. VIII-IX, ff. 25r-36v);</p>
+               <p>
+                  <hi rend="italic">Parisinus </hi>11219 (s. IX, ff. 1r-11v, 212r);</p>
+               <p>
+                  <hi rend="italic">Parisinus</hi> 7021 (I) (s. IX, ff. 2r-18r), con un frammento in 7021 (II) (s. X, ff. 1r-1v);</p>
+               <p>
+                  <hi rend="italic">Vendocinensis</hi> 172 (s. XI, ff. 1v-11r);</p>
+               <p>
+                  <hi rend="italic">Rotomangensis </hi>O.55 (fine s. XI; ff. 195r-198v, 215r-222v, 199r, 201v).</p>
+               <p>Su questi codici ha fissato il testo degli <hi rend="italic">Aphorismi</hi> l’edizione di Müller Rohlfsen 1980 (cfr. Vázquez Buján 1986b, 1993, 2010). Ad essi si è aggiunto poi un frammento risalente all’XI secolo, che comprende gli aforismi 3,21-41,1 con qualche lacuna (il cosiddetto <hi rend="italic">Fragmentum Ahlquistianum</hi>, edito da Haverling 1995). Ma è soprattutto importante sottolineare che in alcuni dei manoscritti citati (<hi rend="italic">Parisinus</hi> 7021 e <hi rend="italic">Vendocinensis</hi> 172; nel <hi rend="italic">Rotomangensis </hi>O.55, f. 195r, figura solo l’introduzione) e poi in un’ampia serie di altri codici (cfr. Beccaria 1961, pp. 26-29, Vázquez Buján 1993, p. 77), è tramandato, in misura varia e con diversificazioni, anche un commento, che Beccaria distingue da altri commenti seriori con la definizione “commento antico” e che la successiva tradizione filologica ha preso a designare come “<hi rend="italic">Lat A</hi>”. Tale commento sembra doversi collocare cronologicamente tra fine VI e inizi VII secolo. Infatti, secondo Beccaria 1961, pp. 41 e 58-59, esso mutuerebbe una definizione dell’<hi rend="italic">aforismus</hi> da Isidoro di Siviglia <hi rend="italic">Etymologiae </hi>IV 10, cui sarebbe pertanto posteriore, ma per Vázquez Buján 1984, pp. 675-76, nulla ci assicura che non possa essere il contrario.</p>
+               <p> <hi rend="italic">Lat A</hi> va tenuto in adeguata considerazione a fini critico-testuali, come sottolineano numerosi studi di Vázquez Buján (1986b, 1993, 1993b, 1994, 2008, 2010), che da tempo lavora all’edizione di questo commento.</p>
+               <p>Beccaria 1961 ha ipotizzato che tanto l’antica traduzione quanto, in ultima analisi, anche l’antico commento degli <hi rend="italic">Aphorismi</hi>, così come le altre traduzioni del <hi rend="italic">corpus Hippocraticum</hi> che costituiscono l’<hi rend="italic">Hippocrates Latinus</hi>, dovessero risalire all’ambiente di una scuola medica attiva in Ravenna nel VI secolo. La sua teoria ha fatto scuola, soprattutto in Italia, dove è stata sviluppata da vari interventi di Innocenzo Mazzini, ma ha conosciuto anche riserve e dissensi, soprattutto da parte di Vázquez Buján (vd. <hi rend="italic">Hippocrates Latinus</hi>, scheda autore).</p>
+               <p>L’antica traduzione cosiddetta ‘ravennate’ non rimase comunque la sola, così come si formarono altri commenti agli <hi rend="italic">Aforismi </hi>(Beccaria 1961, pp. 63 ss.). Una versione da essa divergente sembra per esempio affiorare in uno dei molti manoscritti medievali che conservano estratti degli aforismi, il <hi rend="italic">Parisinus </hi>11218, studiato da Fischer 2003 e Vázquez Buján 2018. [F. Giannotti]</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>I. Müller-Rohlfsen, Die lateinische ravennatisctische Übersetzung der hippokratischen Aphorismen aus dem 5./6. Jahrhundert n. Chr ., Textkonstitution auf der Basis der Übersetzungscodices, Hamburg 1980.</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">I. Müller-Rohlfsen, Die lateinische ravennatisctische Übersetzung der hippokratischen Aphorismen aus dem 5./6. Jahrhundert n. Chr., Textkonstitution auf der Basis der Übersetzungscodices, Hamburg 1980.</bibl>
+            <bibl xml:id="BIB000130" type="MO" subtype="_">
+               <title>Medical Latin in the Roman Empire</title>
+               <author>Langslow, D.</author>
+               <publisher>Oxford University Press</publisher>
+               <pubPlace>Oxford</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="517"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003199" type="ED" subtype="_">
+               <title>Hippokrates. De aeribus aquis locis. Interlineare Augabe der spätlateinischen Übersetzung und des Fragments einer Hochmittelalterlichen Übersetzung</title>
+               <author>Grensemann, H.</author>
+               <publisher/>
+               <pubPlace>Bonn</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003198" type="ED" subtype="_">
+               <title>De conceptu. Estratti di un'antica traduzione latina del Περὶ γυναικείων pseudoippocratico l. I</title>
+               <author>Mazzini, I.; Flammini, G.</author>
+               <publisher/>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002373" type="MI" subtype="_">
+               <title>Lettres latines du moyen age et de la Renaissance</title>
+               <author>Cambier, C.; Deroux, C.; Préaux J.</author>
+               <publisher/>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003469" type="AM" subtype="_">
+               <title>La version latine du livre I du traité pseudo-hippocratique Du régime (editio princeps)</title>
+               <author>Deroux, C.; Joly, R.</author>
+               <publisher/>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="129" to="151"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003501" type="ED" subtype="_">
+               <title>Die hippokratische Schrift Prognostikon. Überlieferung und Text</title>
+               <author>Alexanderson, B.</author>
+               <publisher/>
+               <pubPlace>Stockholm</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003614" type="ED" subtype="_">
+               <title>Die hippokratische Schrift von der Siebenzahl in ihrer vierfachen Überlieferung zum erstenmal herausgegeben und erläutert</title>
+               <author>Roscher, W. F.</author>
+               <publisher/>
+               <pubPlace>Paderborn</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003613" type="AR" subtype="RHT">
+               <title>La antigua traducción latina del tratado "De natura humana" del Corpus Hippocraticum</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>12-13</series>
+               <biblScope unit="page" from="387" to="396"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003616" type="ED" subtype="_">
+               <title>Die pseudo-hippokratische Schrift von der Siebenzahl, Edition, Übersetzung und Kommentar</title>
+               <author>Agge K.</author>
+               <publisher/>
+               <pubPlace>Marburg</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003662" type="MO" subtype="_">
+               <title>De diversis causis mulierum nach einer Petersburger Handschrift aus dem IX Jahrhundert zum ersten Male gedrückt</title>
+               <author>Brütsch, W.</author>
+               <publisher/>
+               <pubPlace>Diss. Freiburg i. Br.</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003661" type="AR" subtype="QSGNM">
+               <title>Reste antiker Gynäkologye im frühen Mittelalter</title>
+               <author>Diepgen, P.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1933</date>
+               <series>3</series>
+               <biblScope unit="page" from="226" to="242"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003660" type="MO" subtype="_">
+               <title>Philosophy and Dietetics in the Hippocratic On Regimen: A Delicate Balance of Health</title>
+               <author>Bartoš, H.</author>
+               <publisher/>
+               <pubPlace>Leiden - Boston</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001431" type="MI" subtype="_">
+               <title>Maladie et maladies dans les textes latins antiques et médiévaux. Actes du Ve Colloque International «Textes médicaux latins» (Bruxelles, 4-6 septembre 1995)</title>
+               <author>Deroux, C.</author>
+               <publisher>Latomus</publisher>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="458"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003659" type="AR" subtype="Latomus">
+               <title>Une intéressante erreur de traduction (Hippocrates Latinus, De obseruantia ciborum IV, p. 50-51, l. 110-117 Mazzini)</title>
+               <author>Deroux, C.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2013</date>
+               <series>72/1</series>
+               <biblScope unit="page" from="223" to="225"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003657" type="AR" subtype="InvLuc">
+               <title>Appunti sul "De observantia ciborum" (304-330; 369-458)</title>
+               <author>Capponi, F.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1996</date>
+               <series>18-19</series>
+               <biblScope unit="page" from="31" to="130"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003658" type="AR" subtype="Koinonia">
+               <title>De obseruantia ciborum 264-286</title>
+               <author>Capponi, F.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1997</date>
+               <series>21/1-2</series>
+               <biblScope unit="page" from="5" to="24"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003656" type="MI" subtype="_">
+               <title>Ancient Concepts of the Hippocratic, Papers presented at the XIIIth International Hippocratic Colloquium (Austin, Texas, August 2008)</title>
+               <author>Dean-Jones, L.; Rosen, R.</author>
+               <publisher/>
+               <pubPlace>Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB000138" type="MI" subtype="_">
+               <title>Prefazioni, prologhi, proemi di opere tecnico-scientifiche latine, vol. II</title>
+               <author>Santini, C.- Scivoletto, N.</author>
+               <publisher>Herder</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003655" type="AM" subtype="_">
+               <title>Le strutture prefatorie del commento all'antica traduzione latina degli Aforismi</title>
+               <author>Flammini, G.</author>
+               <publisher>Herder</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="579" to="616"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003654" type="AR" subtype="Galenos">
+               <title>Fragmentos de la antigua traducción latina del "De natura hominis" hipocrático en textos médicos tardoantiguos</title>
+               <author>Ferraces Rodríguez, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2007</date>
+               <series>1</series>
+               <biblScope unit="page" from="137" to="147"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003653" type="MI" subtype="_">
+               <title>Comprendre et maîtriser la nature au Moyen Âge, Mélanges d'histoire des sciences offerts à Guy Beaujouan</title>
+               <author>AA. VV.</author>
+               <publisher/>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003652" type="AM" subtype="_">
+               <title>Quelques remarques lexicales sur l'ancienne traduction latine des "Aphorismes hippocratiques"</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher>Latomus</publisher>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="354" to="365"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002099" type="AR" subtype="Dynamis">
+               <title>Vindiciano y el tratado De natura generis humani</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>2</series>
+               <biblScope unit="page" from="0" to="56"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003634" type="MO" subtype="_">
+               <title>El de mulierum affectibus del Corpus Hippocraticum. Estúdio y edición critica de la antigua traducción latina</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace>Santiago de Compostela</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003640" type="AR" subtype="Voces">
+               <title>Aspectos léxicos de los médicos tardo-latinos: la traducción de los "Aforismos" Hipocráticos y su comentario altomedieval</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1993</date>
+               <series>4</series>
+               <biblScope unit="page" from="9" to="20"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003641" type="AR" subtype="RHT">
+               <title>Notas para la edición de la antigua traducción latina de los Aforismos hipocráticos</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1993</date>
+               <series>23</series>
+               <biblScope unit="page" from="73" to="94"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003642" type="AR" subtype="Gal">
+               <title>Sur les traces de l'ancienne traduction latine des Aphorismes dans le manuscrit Paris, BNF, latin 7102</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2008</date>
+               <series>2</series>
+               <biblScope unit="page" from="107" to="118"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003643" type="AR" subtype="RHT">
+               <title>La transmisión latina de los Aforismos hipocráticos en el códice Paris, BNF, latin 11218</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2018</date>
+               <series>n.s. 13</series>
+               <biblScope unit="page" from="195" to="244"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003644" type="AM" subtype="_">
+               <title>Éléments complémentaires en vue de l'édition critique de l'ancienne version latine des Aphorismes hippocratiques</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher>Éditions BHMS</publisher>
+               <pubPlace>Lausanne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="119" to="130"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003650" type="AR" subtype="SM">
+               <title>Problemas generales de las antiguas traducciones médicas latinas</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1984</date>
+               <series>25</series>
+               <biblScope unit="page" from="641" to="680"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003651" type="AR" subtype="Euphrosyne">
+               <title>Diez años de estudios sobre las antiguas traducciones latinas de Hipocrates</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1986</date>
+               <series>n.s. 14</series>
+               <biblScope unit="page" from="147" to="151"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003647" type="MI" subtype="_">
+               <title>Tradizione e ecdotica dei testi medici tardoantichi e bizantini, Atti del Convegno internazionale (Anacapri 29-31 ottobre 1990)</title>
+               <author>Garzya, A.</author>
+               <publisher/>
+               <pubPlace>Napoli</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001570" type="MI" subtype="_">
+               <title>I testi di medicina latini antichi. Problemi filologici e storici. Atti del I Convegno Internazionale, Macerata - S. Severino M., 26-28 aprile 1984</title>
+               <author>Fusco, F. - Mazzini, I.</author>
+               <publisher>Bretschneider</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003615" type="ED" subtype="_">
+               <title>De observantia ciborum. Traduzione tardo-antica del Περὶ διαίτης pseudoippocratico</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003630" type="AR" subtype="Rombarb">
+               <title>De natura humana. Estratti di un'antica traduzione latina parzialmente inedita del Περὶ φύσιος ἀνθρώπου di Polibo</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>7</series>
+               <biblScope unit="page" from="255" to="271"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003645" type="AM" subtype="_">
+               <title>Ippocrate latino dei secoli V-VI: tecnica di traduzione</title>
+               <author>Mazzini, I.</author>
+               <publisher>Bretschneider</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="383" to="387"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003646" type="AM" subtype="_">
+               <title>Caratteri comuni a tutto l'Ippocrate latino tardoantico e conseguenti considerazioni su alcuni emendamenti al testo</title>
+               <author>Mazzini, I.</author>
+               <publisher>Bretschneider</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="65" to="74"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003638" type="MO" subtype="_">
+               <title>Die Diätlehre in frühmittelalterlischen lateinischen Kommentar zu den hippokratischen Aphorismen (I.1-11): Text und Untersuchungen</title>
+               <author>Kühn, J.-H.</author>
+               <publisher>Selbstverlag</publisher>
+               <pubPlace>Neustadt/Weinstrasse</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003637" type="AR" subtype="Hermes">
+               <title>Mitteilungen aus einer alten lateinischen Übersetzung der Aphorismen des Hippokrates</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1882</date>
+               <series>17</series>
+               <biblScope unit="page" from="484" to="488"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003636" type="AR" subtype="IMU">
+               <title>Un nuovo frammento della traduzione 'ravennate' degli Aforismi di Ippocrate e del vecchio commento cosiddetto 'oribasiano'</title>
+               <author>Haverling, G.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1995</date>
+               <series>38</series>
+               <biblScope unit="page" from="307" to="317"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003635" type="AR" subtype="Latomus">
+               <title>Neues zur Überlieferung der lateinischen "Aphorismen" im Frühmittelalter</title>
+               <author>Fischer, K.-D.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2003</date>
+               <series>62/1</series>
+               <biblScope unit="page" from="156" to="164"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003633" type="MO" subtype="_">
+               <title>Hippocrates' Woman: Reading the Female Body in Ancient Greece</title>
+               <author>King, H.</author>
+               <publisher/>
+               <pubPlace>London</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003624" type="AR" subtype="Hermes">
+               <title>Das 24. Kapitel von "De aeribus, aquis, locis" und die Einheit der Schrift</title>
+               <author>Grensemann, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1979</date>
+               <series>107</series>
+               <biblScope unit="page" from="423" to="441"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003632" type="MO" subtype="_">
+               <title>Hippokratische Gynäkologie. Die gynäkologischen Texte des Autors C nach den pseudohippokratischen Schriften De mulieribus I, II und De sterilibus</title>
+               <author>Grensemann, H.</author>
+               <publisher/>
+               <pubPlace>Wiesbaden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003628" type="MO" subtype="_">
+               <title>Quaestiones grammaticae ad vetustam translationem libri, qui incribitur Περὶ αέρων ὑδάτων τόπων pertinentes</title>
+               <author>Wenz, J.</author>
+               <publisher/>
+               <pubPlace>Diss. Marburg</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003627" type="AR" subtype="Hermes">
+               <title>Die Schrift Περὶ αέρων ὑδάτων τόπων in der lateinischen Übersetzung des Cod. Parisinus 7027</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1905</date>
+               <series>40</series>
+               <biblScope unit="page" from="248" to="274"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003626" type="MO" subtype="_">
+               <title>Hippocrate, Airs, eaux, lieux</title>
+               <author>Jouanna, J.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003625" type="MO" subtype="_">
+               <title>Hippocratis de aere, aquis, locis, mit der alten lateinischen Übersetzung</title>
+               <author>von G. Gundermann</author>
+               <publisher/>
+               <pubPlace>Bonn</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003623" type="MO" subtype="_">
+               <title>Vetusta Hippocratis libri Περὶ ἀέρων ὑδάτων τόπων inscripti uersio latina ad codicum fidem recensita</title>
+               <author>Brinkmann, L.</author>
+               <publisher/>
+               <pubPlace>Diss. Münster</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003622" type="MO" subtype="_">
+               <title>Note di lessicografia ippocratica. Il trattato sulle arie, le acque, i luoghi</title>
+               <author>Bozzi, A.</author>
+               <publisher/>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003621" type="MO" subtype="_">
+               <title>Il trattato ippocratico Peri aeron, hydaton, topon e la sua traduzione latina tardo-antica. Concordanze contrastive con il calcolatore elettronico e commento linguistico-filologico al testo latino</title>
+               <author>Bozzi, A.</author>
+               <publisher/>
+               <pubPlace>Pisa</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003620" type="MO" subtype="_">
+               <title>Ippocrate, Arie acque luoghi</title>
+               <author>Bottin, L.</author>
+               <publisher/>
+               <pubPlace>Venezia</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003619" type="MO" subtype="_">
+               <title>Ippocrate. L'arte della medicina</title>
+               <author>Carena, C.</author>
+               <publisher/>
+               <pubPlace>Torino</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002095" type="AR" subtype="IMU">
+               <title>Sulle tracce di un antico canone latino di Ippocrate e di Galeno. I. Le prime traduzioni latine di Ippocrate</title>
+               <author>Beccaria A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1959</date>
+               <series>2</series>
+               <biblScope unit="page" from="1" to="56"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003617" type="MO" subtype="_">
+               <title>I codici di medicina nel periodo presalernitano, (secoli IX, X e XI)</title>
+               <author>Beccaria, A.</author>
+               <publisher/>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003618" type="AR" subtype="IMU">
+               <title>Sulle tracce di un antico canone latino di Ippocrate e di Galeno. II. Gli Aforismi di Ippocrate nelle versioni e nei commenti del primo medioevo</title>
+               <author>Beccaria, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1961</date>
+               <series>4</series>
+               <biblScope unit="page" from="1" to="75"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003631" type="MI" subtype="_">
+               <title>Studi di lessicologia medica antica</title>
+               <author>Boscherini, S.</author>
+               <publisher/>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003678" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, vol. IV</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003679" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, VIII</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003680" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, IX</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003681" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, vol. VI</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003677" type="AM" subtype="_">
+               <title>Notas sobre la naturaleza textual del comentario tardolatino a los "Aforismos" hipocráticos</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="409" to="424"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003676" type="AR" subtype="SAGM">
+               <title>Fragment einer unbekannten lateinischen Übersetzung des hippokratischen Prognostikon</title>
+               <author>Sigerist, H. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1940</date>
+               <series>23</series>
+               <biblScope unit="page" from="87" to="90"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003675" type="MO" subtype="_">
+               <title>Hippocrate, Pronostic</title>
+               <author>Jouanna, J.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003673" type="AR" subtype="Hermes">
+               <title>Die handschriftlische Grundlage des Prognostikon und eine lateinische Übersetzung desselben</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1890</date>
+               <series>25</series>
+               <biblScope unit="page" from="113" to="140"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003674" type="AR" subtype="Philologus">
+               <title>Beiträge zur Geschichte und Beurtheilung der hippokratischen Schriften</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1884</date>
+               <series>42</series>
+               <biblScope unit="page" from="119" to="133"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003672" type="AR" subtype="WS">
+               <title>Sprachliche und textkritische Bemerkungen zur spätlateinischen Übersetzung der hippocratischen Schrift von der Siebenzahl</title>
+               <author>Mras, K.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1919</date>
+               <series>41</series>
+               <biblScope unit="page" from="61" to="74"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003671" type="AR" subtype="BHM">
+               <title>"Signa mortifera": Death and Prognostication in Early Medieval Monastic Medicine</title>
+               <author>Paxton, F. S.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1993</date>
+               <series>67</series>
+               <biblScope unit="page" from="631" to="650"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003670" type="AM" subtype="_">
+               <title>Regimen in the Hippocratic Corpus: Diaita and Its Problems</title>
+               <author>Jouanna, J.</author>
+               <publisher/>
+               <pubPlace>Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="209" to="241"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003669" type="AM" subtype="_">
+               <title>The Hippocratic Aphorisms in Ptolemaic and Roman times</title>
+               <author>Hanson, A. E.</author>
+               <publisher/>
+               <pubPlace> Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="48" to="60"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003668" type="MI" subtype="_">
+               <title>Homo edens. Regimi, miti e pratiche dell'alimentazione nella civiltà del Mediterraneo, Congresso realizzato dalla Fiera di Verona (13-15 aprile 1987)</title>
+               <author>Longo, O.; Sarpi, P.</author>
+               <publisher/>
+               <pubPlace>Verona</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003663" type="AM" subtype="_">
+               <title>Testi medici latini antichi e altomedievali. Gli ultimi venti anni di ricerca: consuntivo e prospettive</title>
+               <author>Mazzini, I.</author>
+               <publisher>Universidade da Coruña</publisher>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="11" to="37"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003667" type="AR" subtype="Aufidus">
+               <title>Alimentazione, gastronomia, dietetica, nel mondo classico (saggio di sintesi e approfondimento di alcune tematiche)</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1998</date>
+               <series>23</series>
+               <biblScope unit="page" from="35" to="56"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003664" type="AR" subtype="Scriptorium">
+               <title>Les versions latines du Régime pseudohippocratique</title>
+               <author>Joly, R.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1975</date>
+               <series>29</series>
+               <biblScope unit="page" from="3" to="22"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003665" type="MO" subtype="_">
+               <title>Hippocrate, Du régime</title>
+               <author>Joly, R.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003666" type="AR" subtype="AC">
+               <title>La traduction latine du livre II du régime et l'unité de la tradition hippocratique</title>
+               <author>Joly, R.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1964</date>
+               <series>33</series>
+               <biblScope unit="page" from="45" to="57"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003649" type="MI" subtype="_">
+               <title>Formes de la pensée dans la collection Hippocratique, Actes du IV Colloque International Hippocratique, Lausanne 21-26 septembre 1981</title>
+               <author>Lasserre, F.; Mudry, Ph.</author>
+               <publisher>Librairie Droz</publisher>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003648" type="MI" subtype="_">
+               <title>Tradición griega y textos médicos latinos antiguos en el período presalernitano, Actas del VIII Coloquio Internacional "Textos médicos latinos antiguos" (Coruña, 2-4 septiembre 2004)</title>
+               <author>Ferraces-Rodríguez, A.</author>
+               <publisher>Universidade da Coruña</publisher>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003682" type="AM" subtype="_">
+               <title>Le traduzioni latine di Ippocrate eseguite nei secoli V e VI: limiti e caratteristiche della sopravvivenza del corpus ippocratico fra tardo antico ed alto medioevo</title>
+               <author>Mazzini, I.</author>
+               <publisher>Librairie Droz</publisher>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="483" to="492"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003683" type="AM" subtype="_">
+               <title>Alimentazione e salute secondo i medici del mondo antico</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Verona</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="257" to="264"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003684" type="AM" subtype="_">
+               <title>Il linguaggio della ginecologia latina antica: lessico e fraseologia</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="45" to="91"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003686" type="AM" subtype="_">
+               <title>Dynamidia Hippocratis: esempio di problematiche ecdotiche tardoantiche</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Napoli</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="257" to="269"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003685" type="AR" subtype="BIHM">
+               <title>Περὶ γυναικείων A of the Corpus Hippocraticum in a Medieval Translation (Cod. Lenopolitanus lat. F. v. VI. 3, fol. 9)</title>
+               <author>Walter, G.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1935</date>
+               <series>3</series>
+               <biblScope unit="page" from="603" to="605"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003639" type="ED" subtype="_">
+               <title>Die lateinische ravennatische Übersetzung der hippokratischen Aphorismen aus dem 5./6. Jahrhundert n. Chr. Textkonstitution auf der Basis der Übersetzungscodices</title>
+               <author>Müller Rohlfsen, I.</author>
+               <publisher/>
+               <pubPlace>Hamburg</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003687" type="ED" subtype="_">
+               <title>Hippocrate, Du régime</title>
+               <author>Joly, R.; Byl, S.</author>
+               <publisher/>
+               <pubPlace>Berlin</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003688" type="BI" subtype="_">
+               <title>Corpus Hippocraticum. Bibliographie der hippokratischen und pseudohippokratischen Werke</title>
+               <author>Fichtner, G.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003689" type="AR" subtype="Rombarb">
+               <title>De observantia ciborum. Un'antica traduzione latina del Περὶ διαίτης pseudoippocratico l. II (editio princeps)</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="287" to="357"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002112" type="MO" subtype="_">
+               <title>Bibliographie des textes médicaux latins. Antiquité et haut moyen âge. Premier supplement 1986-1999</title>
+               <author>Fischer, K.-D.</author>
+               <publisher>Publications de l'Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003690" type="AR" subtype="Latomus">
+               <title>Ein neuer Textzeuge der altlateinischen Übersetzung der hippokratischen Schrift Über die Umwelt</title>
+               <author>Fischer, K.-D.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1995</date>
+               <series>54/1</series>
+               <biblScope unit="page" from="51" to="57"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002113" type="MO" subtype="_">
+               <title>Bibliographie des textes médicaux latins. Antiquité et haut moyen âge</title>
+               <author>Sabbah, G. - Corsetti, P. P. - Fischer, K.-D.</author>
+               <publisher>Publications de l'Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003691" type="MO" subtype="_">
+               <title>The Cambridge Companion to Hippocrates</title>
+               <author>Portmann, P.</author>
+               <publisher/>
+               <pubPlace>Cambridge</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB000190" type="MI" subtype="_">
+               <title>Textes médicaux latins antiques</title>
+               <author>Sabbah, G.</author>
+               <publisher>Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001123" type="MI" subtype="_">
+               <title>Le latin médical: la constitution d'un langage scientifique: réalités et langage de la médecine dans le monde romain. Actes du IIIe Colloque International "Textes médicaux latins antiques" (Saint-Étienne, 11-13 septembre 1989)</title>
+               <author>Sabbah, G.</author>
+               <publisher>Publications de l'Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="428" to="428"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003629" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, vol. II</title>
+               <author>Littré, E.</author>
+               <publisher>Wentworth Press</publisher>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000024">
+                  <catDesc xml:lang="it">Medicina</catDesc>
+                  <catDesc xml:lang="en">Medicine</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0499" to="0599">saec. V-VI</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000117.dlt004.digilibLT-lat1">
+         <div type="cap" n="1">
+            <p>
+               <milestone unit="par" n="1"/> Vita breuis, ars autem prolixa, tempus uero uelox, experimentum autem fallens, determinatio molesta. Oportet autem non solum medicum se ipsum praebere quae oportet facientem, sed et aegrotantem, et qui praesto sunt, et extraneos.<lb/>
+               <milestone unit="par" n="2"/> In perturbationibus uentrium et reiectationibus, quae sponte fiunt, si quidem, qualia oportet purgari, purgentur, utile est et apte ferunt, sin minus, contrarium; sic et inanitiones, si, quales oportet fieri, fiant, utile est et apte habentur, sin minus, contrarie; contemplari ergo oportet tempus et regionem et aetatem et morbos, in quibus oportet aut non.<lb/>
+               <milestone unit="par" n="3"/> In exercitationibus usque ad summum bona ualitudo est molesta, si in ultimo fuerit; non enim possunt manere in eodem, neque silere; qui autem non silent, iam non possunt ad melius accedere, superest ergo ad peius. Horum ergo ob causam bonam ualitudinem soluere conuenit, non tarde, ut iterum initium refectionis accipiat corpus; neque repressiones ad ultimum ducere, molestum est enim, sed qualis<supplied>cum</supplied>que fuerit natura eius, qui habet sustinere, ad hoc ducere; similiter quidem et inanitiones,quae ad ultimum perducunt, molestae, et iterum reparationes, quae ad ultimum fuerint, molestae.<lb/>
+               <milestone unit="par" n="4"/> Tenues et simplices cibi in longis semper causis et in acutis non conueniunt. Quae ad ultimum simplicitatis perducentes dietae, pessimae; et enim repletiones, quae ad ultimum ducunt, pessimae.<lb/>
+               <milestone unit="par" n="5"/> In tenuibus et simplicibus cibis delinquunt aegrotantes, propter quod magis uexantur: omne enim, quodcumque fit, magnum fit, magis quam in modico fortioribus dietis; propter hoc et sanis fallentes et pessimae sunt quae ualde definitae et adcertatae dietae, quia, quae delinquuntur, moleste sustinentur; propterea ergo tenues et simplices cibi fa(l)lentes a plurimis modico solidioribus.<lb/>
+               <milestone unit="par" n="6"/> In ultimas autem aegritudines ultimae curae ad perfectum optinent.<lb/>
+               <milestone unit="par" n="7"/> Vbi ualde secundum acumen est aegritudo, statim et ultimos labores habent, illic et ultime tenuioribus cibis necesse est uti; ubi autem non, se(d) conuenit humaniorem cibum adhibere, tantum subtrahere, quantum aegritudo melior ultimis sit.<lb/>
+               <milestone unit="par" n="8"/> Quando stabilita fuerit aegritudo, tunc tenuiore cibo necesse est uti.<lb/>
+               <milestone unit="par" n="9"/> Contemplari autem oportet aegrotantem, si sufficiat ad statum aegritudinis et utrum ille deficiat prius et non sufficiat ad cibum aut aegritudo prius deficiat et obtundatur.<lb/>
+               <milestone unit="par" n="10"/> Quibus enim continuo status, continuo tenuibus reficiendum, quibus autem in posterum status, in illo et ad illum modicum subtrahendum; ulterius autem uberius reficiendum, ut sufficiat aegrotans.<lb/>
+               <milestone unit="par" n="11"/>In accessionibus autem subtrahere decet, addere enim nociuum est; et quaecumque per circuitum admonent, in admonitionibus subtrahere.<lb/>
+               <milestone unit="par" n="12"/> Admonitiones enim et deductiones declarant aegritudines, et tempora anni, et circuitum ad inuicem incrementa, siue cotidie, siue die inter diem, siue per multum tempus fiant; sed et ex his, quae apparebunt, quemadmodum in pleuriticis sputum, si continuo apparuerit initiante quidem, breuiat, sin uero in posterum apparuerit, prolongat; et urinae et uentris egestiones et sudores, bonas et malas consummationes et breues et prolixas aegritudines apparere ostendunt.<lb/>
+               <milestone unit="par" n="13"/> Senes apte ieiunium ferunt, secundum consequentes aetate, minime pueri; omnium uero infantes, horum autem, quicumque forte ipsi ad se ipsos animosiores sunt.<lb/>
+               <milestone unit="par" n="14"/> Qui crescunt, plurimum habent innatum calidum, plurimo ergo cibo indigent, sin minus, corpus consumit<supplied>ur</supplied>. Senibus autem modicus calor, propterea itaque fomite paruo indigent, de plurimo enim extinguntur; propterea et febres senibus non similiter acutae, frigidum enim corpus est.<lb/>
+               <milestone unit="par" n="15"/> Ventres hieme et uerno feruentiores secundum naturam sunt et somni prolixiores. In his ergo temporibus refectiones multae dandae sunt; et enim naturale calidum multum est; nutrimento igitur plurimo indigent; exemplum aetates et athletae.<lb/>
+               <milestone unit="par" n="16"/> Liquida omnia nutrimenta febricitantibus conueniunt, maxime autem pueris, et ceteris sic solitis nutriri.<lb/>
+               <milestone unit="par" n="17"/> Et <unclear>quibus</unclear> semel aut iterum aut multum aut minus et in parte; concedendum est aliquid et tempori et regioni et aetati et consuetudini.<lb/>
+               <milestone unit="par" n="18"/> Aestate et autumno cibos grauiter ferunt, hieme facilius, uerno autem consequenter.<lb/>
+               <milestone unit="par" n="19"/> Quibus per circuitum accessiones fiunt, non dare, neque cogere, sed subtrahere adiectionem, antequam crisis fiat.<lb/>
+               <milestone unit="par" n="20"/> Quae soluuntur aegritudines et quae solutae sunt numero pari dierum, nihil mouendum, neque noui aliquid faciendum, neque farmacia, neque aliis exagitationibus, sed sinere.<lb/>
+               <milestone unit="par" n="21"/> Quae oportet deducere, qua magis elabuntur, hactenus deducere, per congrua loca.<lb/>
+               <milestone unit="par" n="22"/> Matura purga et moue, non inmatura, neque in initio, nisi si oportet.<lb/>
+               <milestone unit="par" n="23"/> Quae feruntur uel manant, non multitudinem expetendam, sed quousque feruntur, qualia oportet, tol<del>l</del>ere<supplied>t</supplied> bene; et ubi oportet usque ad defectionem accedere, et hoc facere, si toleret aegrotus.<lb/>
+               <milestone unit="par" n="24"/> In acutis causis raro et in initiis farmacia utendum est, et hoc bene et perfecte facere.<lb/>
+               <milestone unit="par" n="25"/> Si, qualia oportet purgari, purgentur, prodest et placide ferunt, contraria autem incommode.<lb/>
+            </p>
+         </div>
+         <div type="cap" n="2">
+            <p>
+               <milestone unit="par" n="1"/> In quocumque morbo somnus laborem praestat, mortale est; si uero somnus adiuuauerit, non est mortale.<lb/>
+               <milestone unit="par" n="2"/> Vbi alienationem somnus minuit, bonum est.<lb/>
+               <milestone unit="par" n="3"/> Somnus et uigiliae, utraque ultra modum, malum est.<lb/>
+               <milestone unit="par" n="4"/> Nec repletio nec indigentia nec aliud aliquid bonum est, quod ultra naturam fuerit.<lb/>
+               <milestone unit="par" n="5"/> Labores spontanei indicant morbos.<lb/>
+               <milestone unit="par" n="6"/> Quicumque laborantes corporibus plurimum non sentiunt, his mens aegrotat.<lb/>
+               <milestone unit="par" n="7"/> Quae per multum tempus extenuata sunt, tardius reparanda sunt, quae autem in modico, modice.<lb/>
+               <milestone unit="par" n="8"/> Si ex aegritudine cibum accipiens non conualescat, signum est, quia corpus plurimum cibum accipit; si autem hoc non accipienti contingat, significat, quoniam inanitionem expetit <del>corpora</del>.<lb/>
+               <milestone unit="par" n="9"/>
+               <supplied>Corpora</supplied> oportet, cum uoluerit quis purgare, mollia reddere.<lb/>
+               <milestone unit="par" n="10"/> Quae non pura sunt corpora, quanto magis nutris, plus noces.<lb/>
+               <milestone unit="par" n="11"/> Facile est repleri potu quam cibo.<lb/>
+               <milestone unit="par" n="12"/> Quae relinquuntur in morbis post solutiones, iterationes faciunt.<lb/>
+               <milestone unit="par" n="13"/> Quibuscumque crisis fit, his nox grauis, quae ante accessionem est, superueniens uero leuior plerumque.<lb/>
+               <milestone unit="par" n="14"/> In uentrium solutionibus immutationes, quae eduntur, iuuant, nisi se ad pessima demutent.<lb/>
+               <milestone unit="par" n="15"/> Vbi fauces aegrotant aut pustulae in corpore nascuntur, considerandae sunt egestiones: si enim cholodes fuerint, corpus conpatitur, sin uero qualia sanis fiunt, certum est corpus nutriri debere.<lb/>
+               <milestone unit="par" n="16"/> Vbi est indigentia, non oportet laborare.<lb/>
+               <milestone unit="par" n="17"/> Vbicumque cibus plus a natura introierit, hoc aegritudinem facit morbificat; manifestat autem sanatio.<lb/>
+               <milestone unit="par" n="18"/> Quae reficiunt copiose et uelociter, celerem et secessum faciunt.<lb/>
+               <milestone unit="par" n="19"/> Acutorum morborum non est in omnibus certa pronuntiatio neque salutis neque mortis.<lb/>
+               <milestone unit="par" n="20"/> Quibuscumque iuuenibus constitutis uentres soluti sunt, his senescentibus constringuntur, et quibus iuuenibus sicci sunt, his senescentibus humectantur.<lb/>
+               <milestone unit="par" n="21"/> Bolimum ebrietas soluit.<lb/>
+               <milestone unit="par" n="22"/> Quaecumque de repletione generantur aegritudines, inanitio sanat, et quaecumque de inanitione, repletio et aliorum contrarietas.<lb/>
+               <milestone unit="par" n="23"/> Acutae aegritudines determinantur in XIIII dies.<lb/>
+               <milestone unit="par" n="24"/> Septem dierum quarta denuntians, alterium ebdomadis octaua principatus, conspicienda autem undecima, ipsa enim est alterius ebdomadis quarta; contemplare rursus septimam decimam; haec enim est quarta quidem a quarta decima, septima autem ab undecima.<lb/>
+               <milestone unit="par" n="25"/> Aestiuae quartanae plerumque fiunt breues, autumnales uero prolixae et magis, quae ad hiemem coniunguntur.<lb/>
+               <milestone unit="par" n="26"/> Febres super spasmum fieri melius quam spasmum super febrem.<lb/>
+               <milestone unit="par" n="27"/> Eis, qui non secundum rationem releuantur, non oportet fidem habere, nec ualde uereri mala nascentia extra rationem; pleraque enim eiusmodi sunt incerta, et non ualde permanere nec remorari solent.<lb/>
+               <milestone unit="par" n="28"/> Febricitantium non ualde in superficie, permanere et nihil minuere corpus, uel extenuare magis a ratione, molestum est; hoc enim longitudinem aegritudinis ostendit, aliud uero imbecillitatem.<lb/>
+               <milestone unit="par" n="29"/> Inchoantibus morbis, si quid uidebitur mouere, moue; statum autem accipientibus, silere melius est.<lb/>
+               <milestone unit="par" n="30"/> Circa initia et fines omnia inbecilla, circa autem statum fortiora.<lb/>
+               <milestone unit="par" n="31"/> Ei, qui ex aegritudine apte reficitur, nihil accedere corpori, molestum.<lb/>
+               <milestone unit="par" n="32"/> Plerumque omnes pessime habentes, bene reficientes circa initia, et nihil addentes, in consummatione rursus abstinent; qui autem circa initia abstinent fortius, post modum uero bene reficientes, melius carent.<lb/>
+               <milestone unit="par" n="33"/> In omni aegritudine uegetari mentem et bene habere ad oblationes, bonum est; contrarium autem malum.<lb/>
+               <milestone unit="par" n="34"/> In morbis minus periclitantur, quibus propriae naturae et aetatis et qualitatis et temporis morbus fuerit magis quam quibus non propriae in his fuerit.<lb/>
+               <milestone unit="par" n="35"/> In omnibus morbis diuturnis, quae circa umbilicum et super pectinem, soliditatem habere, melius est, quod autem calde extenuatum et tabidum, pessimum; perniciosum autem huiusmodi et ad inferiores purgationes.<lb/>
+               <milestone unit="par" n="36"/>Qui salubria habent corpora, in medicaminum purgationibus debilitantur celerius et qui malo cibo utuntur.<lb/>
+               <milestone unit="par" n="37"/> Qui bono sunt corpore, in purgatione laborant.<lb/>
+               <milestone unit="par" n="38"/> Qui modico peius et potum et cibum, suauius autem, melioribus quidem, insuauioribus autem, magis eligendum.<lb/>
+               <milestone unit="par" n="39"/> Seniores a<supplied>b</supplied> iunioribus plerumque aegrotant minus; quaecumque autem eis diuturnae aegritudines nascuntur, plerumque commoriuntur.<lb/>
+               <milestone unit="par" n="40"/> Brances et corizae ualde senibus non maturantur.<lb/>
+               <milestone unit="par" n="41"/> Qui deficiunt frequenter et fortiter sine manifesta occasione, repente consummant.<lb/>
+               <milestone unit="par" n="42"/> Soluere apoplexiam fortem quidem inpossibile, imbecillem autem non facile.<lb/>
+               <milestone unit="par" n="43"/> Strangulatorum autem et deficientium, necdum mortuorum, non resipiscunt, quibus spuma fuerit in ore.<lb/>
+               <milestone unit="par" n="44"/> Qui ualde crassi sunt secundum naturam, celerius moriuntur, magis quam graciles.<lb/>
+               <milestone unit="par" n="45"/> Epilempticorum iuuenibus euadere contingit per inmutationem, maxime aetatis et temporum et uitae.<lb/>
+               <milestone unit="par" n="46"/> Duo dolores simul innati, non in eodem loco, fortior opprimit alterum.<lb/>
+               <milestone unit="par" n="47"/> Circa natiuitates saniae et dolores et febres accedunt magis quam factae.<lb/>
+               <milestone unit="par" n="48"/> In omni motu corporis, cum coeperit laborare, quiescere statim, adimit laborem.<lb/>
+               <milestone unit="par" n="49"/> Qui consueuerint solitos labores ferre, uel si fuerint inhabiles uel senes, ab insuetis, fortibus et iuuenibus, facile tolerant.<lb/>
+               <milestone unit="par" n="50"/> Post plurimum tempus consueta, et si sint peiora ab insuetis, minime molestare solent; oportet ergo consueta mutare.<lb/>
+               <milestone unit="par" n="51"/> Plurimum et repente replere uel inanire, calefacere uel infrigdare aut alio, quo libet, corpus mouere, molestum est et omne satis naturae inimicum; quod autem paulatim, utile est, et aliter ex alio transire in aliud.<lb/>
+               <milestone unit="par" n="52"/> Omnia secundum rationem facienti non occurrentibus secundum rationem, non transire ad alia, manente, quod fuerit uisum ex initio.<lb/>
+               <milestone unit="par" n="53"/> Quotquot uentres solutos habent, iuuenes constituti, melius transeunt a siccos habentes; in senecta peius transigunt, siccantur enim plerumque senescentibus.<lb/>
+               <milestone unit="par" n="54"/> In magnitudine corporis iuuenescere quidem, decens et non insuaue, senescere autem inutile et peius a modicis.</p>
+         </div>
+         <div type="cap" n="3">
+            <p>
+               <milestone unit="par" n="1"/> Inmutationes temporum maxime generant morbos, et in teluporibus magnae inmutationes: frigus et aestus et cetera cum ratione similiter.<lb/>
+               <milestone unit="par" n="2"/> Naturarum quaedam ad aestatem, quaedam ad hiemem bene et male consistunt.<lb/>
+               <milestone unit="par" n="3"/> Morborum alii ad alias bene et male consistunt, et aetates aliquae ad tempora et regiones et uictus.<lb/>
+               <milestone unit="par" n="4"/> In temporibus, quando eadem die aliquando aestus, aliquando frigus facit, autumnales morbos oportet sperare.<lb/>
+               <milestone unit="par" n="5"/> Austrini auditum grauant, caliginem faciunt, grauedinem capitis, maestificant, dissoluentes; quando hi praeualuerint, talia in morbis patiuntur; si autem septentrionales, tussiculae faucis, uentres duri, urinae difficiles, horrores, dolores laterum et pectorum, quando hi praeualuerint, talia sperare in aegritudinibus.<lb/>
+               <milestone unit="par" n="6"/> Quando aestas fuerit uerno similis, sudores in feribus multos sperare.<lb/>
+               <milestone unit="par" n="7"/> In siccis febres acutae nascuntur; et si praecipue fuerit annus talis constitutus et qualitatem fecerit eiusmodi, plerumque aegritudines eiusmodi oportet sperare.<lb/>
+               <milestone unit="par" n="8"/> In qualitatibus temporum, et tempora si secundum se repraesentantur, simplices et boni cursus aegritudines nascuntur, in inmoderatis autem instabiles et insolubiles.<lb/>
+               <milestone unit="par" n="9"/> In autumno acutissimae aegritudines et mortiferae, uerno autem salubriores et minime mortales.<lb/>
+               <milestone unit="par" n="10"/> Autumno ptysicis malum.<lb/>
+               <milestone unit="par" n="11"/> De temporibus autem, si quidem hiems sicca et frigida fuerit, uernum autem austrunum et compluens, necesse est aestate febres acutas et oculorum dolores et disinterias nasci, maxime mulieribus et quotquot humidas habent naturas.<lb/>
+               <milestone unit="par" n="12"/> Si uero austrina hiems fuerit et tranquilla et pluuialis, uernum autem siccum et tempestiuum, mulieres, quibus partus ad uernum inest, ex omni occasione abortiunt; quae autem generauerint, inutilia et morbida generant ita, ut statim moriantur aut debilia et inutilia et languida constituta uiuant; reliquis autem disinteriae et oculorum dolores sicci fiunt, senioribus autem catarrus celerius recedentes.<lb/>
+               <milestone unit="par" n="13"/> Si autem aestas sicca et frigida fuerit, autumnus autem pluuialis sit et austrinus, capitis dolores fortes hieme et tussis et raucedines et corizae, aliquibus et ptysis.<lb/>
+               <milestone unit="par" n="14"/> Si autem boreum sit et inaquosum, his quidem, qui humidae naturae sunt, et mulieribus conueniens; reliquis autem oculorum causae erunt siccae et febres acutae et corizae diuturnae, aliquibus autem et melancoliae.<lb/>
+               <milestone unit="par" n="15"/> Qualitates autem anni omni modo siccitates a pluuialibus sunt salubriores et minime mortales.<lb/>
+               <milestone unit="par" n="16"/> Aegritudines autem in pluuialibus plerumque fiunt: febres prolixae, uentres fluxus et putredines et epilemptici et apoplectici et sinancae; in siccis autem ptysici, oculorum causae, artretici, stranguiriae, disinteriae.<lb/>
+               <milestone unit="par" n="17"/> Per dies autem, boreae qualitates corpora condensant et fortia et boni motus et optimi coloris et boni auditus faciunt et uentres siccant et oculi lacrimantur, et circa thoracem dolores, si forte antefuerint, magis dolent; austrini uero dissoluunt corpora et humectant et capitis grauedinem et graues auditus et uertigines faciunt, in oculis et in corpore difficiles motus, et uentres humectant.<lb/>
+               <milestone unit="par" n="18"/> Secundum tempora quidem uerno et initio aestatis pueri et qui horum competunt aetatibus bene ualent et maxime sani sunt; aestate uero et autumno certo tempore senes, reliquum uero et hieme medii aetate <del>bene et optime transeunti</del>.<lb/>
+               <milestone unit="par" n="19"/> Aegritudines autem omnes quidem in omnibus temporibus fiunt, magis autem aliquae circa aliqua eorum efficiuntur et admonentur.<lb/>
+               <milestone unit="par" n="20"/> Et enim uerno melancoliae et maniae et epilempsiae et sanguinis fluxus, sinancae quoque et corizae et raucedines et tussis et leprae et zernae et maculae et ebullitiones uulnerum multae et pustulae et artreticae.<lb/>
+               <milestone unit="par" n="21"/> Aestate uero aliqua horum, et febres multae acutae continuae <del>et spasmi</del> et causi et tertianae febres et reiectationes et solutiones uentris et oculorum dolores et aurium et oris uulnerationes et putredines ueretrorum et desudationes.<lb/>
+               <milestone unit="par" n="22"/> Autumno uero aestiuorum multae febres: quartanae et errantes ab splene et hydropes, et ptysis et stranguiriae et disinteriae et lienteriae et sciades et sinancae et anelitus et ileus et epilempsiae et maniae et melancoliae.<lb/>
+               <milestone unit="par" n="23"/> Hieme uero pleuretides, peripleumoniae, corizae, brances, tussiculae, dolores laterum, pectorum, lumborum, capitis dolores, uertigines, apoplexiae.<lb/>
+               <milestone unit="par" n="24"/> In aetatibus uero accidunt: minoribus quidem et nouellis pueris apte, reiectationes, tussis, uigiliae, pauores, umbilici tumores, aurium humores.<lb/>
+               <milestone unit="par" n="25"/> Cum autem ad dentes uenerint, gingiuarum prurigines, febres, spasmi, solutiones uentrium, uel maxime, quando eiciunt caninos dentes, et crassioribus pueris et qui uentres duros habent.<lb/>
+               <milestone unit="par" n="26"/> Maioribus autem effectis tussillae, sponduli quod ad ineon, quod Greci <unclear>sosuisies</unclear> uocant, anelitus, cauculi, lumbrici rotundi, ascarides, uerrucae, satiriasis, scrofae et aliae pustulae.<lb/>
+               <milestone unit="par" n="27"/> Maioribus uero et ad iuuentam uenientibus horum plurimae, febres diuturnae magis et ex naribus sanguinis fluxus.<lb/>
+               <milestone unit="par" n="28"/> Plerumque pueris causae determinantur, aliquae in XL dies, aliae in septem menses, aliae in septem annos, aliae ad iuuentutem tendentibus; quaecumque autem forte permanserint pueris et non recesserint in iuuenta siue feminis circa menstruarum eruptiones, ueterescere solent.<lb/>
+               <milestone unit="par" n="29"/> luuenibus autem sanguinis sputum, ptysis, febres acutae, epilempsiae, et aliae aegritudines, maxime autem, quae memoratae sunt.<lb/>
+               <milestone unit="par" n="30"/> Qui autem ultra aetatem istam sunt, anelitus, pleuretides, peripleumoniae, litargia, frenesis, causi, cardiaca, diarriae diuturnae, colerica, disinteriae, lienteriae, emorroidae.<lb/>
+               <milestone unit="par" n="31"/> Horum maioribus dipsniae, catarrus, tussiculae, stranguiriae, dissuriae, articulorum dolores, nefretici, uertigines, apoplexiae, cacexiae, prurigines totius corporis, uigiliae, uentris solutiones, oculorum et narium humiditates, caligines, glaucosis, grauitas aurium.</p>
+         </div>
+         <div type="cap" n="4">
+            <p>
+               <milestone unit="par" n="1"/> Vtero grauidas medicaminibus purgare sic conuenit: a quattuor mensibus usque ad septem menses, minime, autem ab his, minora et prouecta uitare.<lb/>
+               <milestone unit="par" n="2"/> In purgationibus talia educere ex corpore, qualia spontanea procedunt, utile est, quae autem manant, statuere.<lb/>
+               <milestone unit="par" n="3"/> Si, qualia oportet purgari, purgentur, apte tolerant, quae autem contrariae, grauiter.<lb/>
+               <milestone unit="par" n="4"/> Purgare aestate magis superiores uentres, hieme uero inferiores.<lb/>
+               <milestone unit="par" n="5"/> Sub caniculares et ante caniculares molestae sunt purgationes.<lb/>
+               <milestone unit="par" n="6"/> Macilentos et facile reicientes susum purgare conuenit, uitantes hieme.<lb/>
+               <milestone unit="par" n="7"/> Difficile autem uomentes et medie crassos aestate uitantes.<lb/>
+               <milestone unit="par" n="8"/> Ptinodeas autem uitantes aestate.<lb/>
+               <milestone unit="par" n="9"/> Melancolicos uero fortius deiusum, eadem ratione contraria opponens.<lb/>
+               <milestone unit="par" n="10"/> Purgare ualde in acutis, si necesse est, ea die, remorari enim in huius modi malum est.<lb/>
+               <milestone unit="par" n="11"/> Quibus tortiones circa umbilicum et lumborum dolor non soluitur neque medicaminibus neque aliter, in ydropem siccum deducitur.<lb/>
+               <milestone unit="par" n="12"/> Et quibus uentres lienterici, hieme purgare susum, malum.<lb/>
+               <milestone unit="par" n="13"/> Ab <unclear>elleboro</unclear>, qui non facile susum purgantur, ante bibitionem praehumectare corpora plurimo cibo et resumere.<lb/>
+               <milestone unit="par" n="14"/> Cum biberit elleborum quis, ad commotionem corporis magis adducere, ad autem somnos et non motus minime, ostendit autem nauigatio, quoniam motus corpora exagitat<lb/>
+               <milestone unit="par" n="15"/> Cum uolueris magis educere elleborum, moue corpus, cum autem statuere, somnum fac et noli mouere.<lb/>
+               <milestone unit="par" n="16"/> Elleborum periculosum carnes sanas habentibus, spasmos enim facit.<lb/>
+               <milestone unit="par" n="17"/> Sine febribus constitutis ieiunium, stomachi morsus et tenebricationes et os amaricans: in superiora farmacia postulare significat.<lb/>
+               <milestone unit="par" n="18"/> Qui supra diafragma dolores sunt: superiora farmacia exposcere significat, qui autem inferius, inferiora.<lb/>
+               <milestone unit="par" n="19"/> Quicumque in farmaco positi non sitiunt, cum purgantur, non desinunt, antequam sitiant.<lb/>
+               <milestone unit="par" n="20"/> Sine febribus constitutis, si fuerit tormentum et geniculorum grauedo et lumbi dolor: inferius farmacia exposcere significat.<lb/>
+               <milestone unit="par" n="21"/> Egestiones nigrae, ueluti sanguis, sponte uenientes, et cum febribus et sine febribus, pessimae; et quando colores multos pessimos habuerint, peius malum est; cum medicamine autem, melius et, si plures colores, non est pessimum.<lb/>
+               <milestone unit="par" n="22"/> Aegritudinum quarumcumque initiantium, si colera nigra susum uel iusum manauerit, mortale est.<lb/>
+               <milestone unit="par" n="23"/> Quibus aegritudines acutae aut diuturnae, uel ex abscessu extenuatis, colera nigra susum uel iusum uelut sanguis niger manauerit, postera die morientur.<lb/>
+               <milestone unit="par" n="24"/> Disinteria si a colera nigra initiauerit, mortale est.<lb/>
+               <milestone unit="par" n="25"/> Sanguis susum quidem qualiscumque manauerit, malum,inferius autem, bonum.<lb/>
+               <milestone unit="par" n="26"/> Nigrae egestiones si ex disinteria capto quasi carnes exponantur, mortale.<lb/>
+               <milestone unit="par" n="27"/> In febribus sanguinis fluxus quantuscumque fuerit, in refectionibus huiusmodi uentres soluuntur.<lb/>
+               <milestone unit="par" n="28"/> Quibuscumque colerica egestio est, exsurdatione facta, desinit; et quibus surditas est, colerica egestione facta, soluitur.<lb/>
+               <milestone unit="par" n="29"/> Quibuscumque in febribus sexta die constitutis rigor fit, discreta.<lb/>
+               <milestone unit="par" n="30"/> Quibus accessiones fiunt, si ea hora qua dimiserit, in crastinum eadem admoneat, discreta.<lb/>
+               <milestone unit="par" n="31"/> Laboriosis in febribus in articulis et circa maxillas maxime apostasis nascuntur.<lb/>
+               <milestone unit="par" n="32"/> Quibus exurgentibus de morbis aliquid doluerit, illic apostasis fiunt.<lb/>
+               <milestone unit="par" n="33"/> Sed et si antedolens quis fuerit ante aegritudinem, illic infixus erit morbus.<lb/>
+               <milestone unit="par" n="34"/> Si febricitanti, tumore non constituto in faucibus, praefocatio subito superuenerit, mortale est.<lb/>
+               <milestone unit="par" n="35"/> Si febricitanti collum non conuertatur, ut uix gluttire possit,tumore non constituto in collo,mortale est.<lb/>
+               <milestone unit="par" n="36"/> Sudores febricitanti, si coeperint tertia die et quinta et septima et nona et undecima et XIIIIa et XVIIa et XXIa et XXXIa, hi sudores morbos determinant; qui autem non sic fiunt, dolorem significant et longas aegritudines et iterationes.<lb/>
+               <milestone unit="par" n="37"/> Frigidi sudores cum acuta febre mortem pronuntiant, cum molliore autem prolixitatem morbi.<lb/>
+               <milestone unit="par" n="38"/> Vbi in corpore sudor, illic indicai morbum.<lb/>
+               <milestone unit="par" n="39"/> Et ubi in corpore frigidus aut calidus, illic morbus.<lb/>
+               <milestone unit="par" n="40"/> Et ubi in omni corpore inmutationes, et aliquando corpus infrigdat et iterum calescit aut color alius ex alio fit, longitudinem morbi significat.<lb/>
+               <milestone unit="par" n="41"/> Sudor multus in somno sine aliqua causa factus ostendit, quia multo cibo utitur; si autem cibum non accipienti hoc fiat, inanitionem postulat.<lb/>
+               <milestone unit="par" n="42"/> Sudor multus frigidus aut calidus semper manans, frigidus maiorem, calidus minorem morbum significat.<lb/>
+               <milestone unit="par" n="43"/> Febres, quaecumque non deficiunt, tertia die fortiores fiunt et periculosae; quocumque modo defecerint, ostendit, quod sine periculo sint.<lb/>
+               <milestone unit="par" n="44/45"/> Quibus febres prolixae, his aut tumores aut in articulis dolores ex febribus nascuntur; hi cibis multis utuntur.<lb/>
+               <milestone unit="par" n="46"/> Si rigor obuenerit febre non deficiente iam debili, mortale est.<lb/>
+               <milestone unit="par" n="47"/> Excreationes in febribus non deficientibus, liuidae et sanguinolentae et grauis odoris et coloris, omnes malae; procedentes autem bene et optimae, et circa secessum et circa urinas; nisi quid ex utilibus reddatur de locis, malum.<lb/>
+               <milestone unit="par" n="48"/> In non deficientibus autem febribus, si quidem foris frigidi sint, intus autem ardeant et sitim habeant, mortale.<lb/>
+               <milestone unit="par" n="49"/> In non deficiente febre, si labium aut oculus aut supercilium aut naris torqueatur aut non uideat aut non audiat, debilis constitutus, si quid autem eorum factum fuerit, proxima mors.<lb/>
+               <milestone unit="par" n="50"/> Quibus forte in febre non deficiente suspirium nascitur et desipientia, mortale.<lb/>
+               <milestone unit="par" n="51"/> In febribus apostema non soluta ad primas crisis, longitudinem morbi significat.<lb/>
+               <milestone unit="par" n="52"/> Quotquot in febribus uel in aliis infirmitatibus uoluntarie lacrimantur, nihil molestum; quotquot inuiti, molestissimum.<lb/>
+               <milestone unit="par" n="53"/> Quibus in dentibus in febribus limositates fiunt, fortiores febres et periculosae erunt.<lb/>
+               <milestone unit="par" n="54"/> Quibus plurimum tussiculae siccae modice exagitantur in febribus urentibus, non ualde sitiunt.<lb/>
+               <milestone unit="par" n="55"/> Quae ex inguinibus febres, omnes malae, exceptis simplicibus.<lb/>
+               <milestone unit="par" n="56"/> Si febricitanti sudore superueniente non minuitur febris, malum, extenditur enim morbus et humorem plurimum significat.<lb/>
+               <milestone unit="par" n="47"/> De spasmo uel tetano possesso febris acuta superueniens soluit aegritudinem.<lb/>
+               <milestone unit="par" n="58"/> De causo laboranti rigore superueniente solutio.<lb/>
+               <milestone unit="par" n="59"/> Tertianus uerus determinatur in septem periodos, si tardius.<lb/>
+               <milestone unit="par" n="60"/> Quibuscumque autem in febribus aures insurdauerint, sanguis ex naribus fluens aut uenter turbatus soluit aegritudinem.<lb/>
+               <milestone unit="par" n="61"/> Febricitantem nisi cretica die dimiserit febris, iterare solet.<lb/>
+               <milestone unit="par" n="62"/> Quibuscumque in febribus hicter innascitur ante septem dies, malum.<lb/>
+               <milestone unit="par" n="63"/> Quibuscumque in febribus cotidie rigores fiunt, cotidie febres soluuntur.<lb/>
+               <milestone unit="par" n="64"/> Quibuscumque in febribus septima uel nona uel quarta decima hicterici nascuntur bonum, nisi praecordia dextra dura fuerint, sin minus, non utile.<lb/>
+               <milestone unit="par" n="65"/> In febribus circa uentrem cauma forte et praecordiorum dolor, malum.<lb/>
+               <milestone unit="par" n="66"/> In febre acuta spasmi et uiscerum dolores fortes, malum.<lb/>
+               <milestone unit="par" n="67"/> In febribus ex somno timor uel spasmus, malum.<lb/>
+               <milestone unit="par" n="68"/> In febribus spiritus deficiens, malum; spasmum enim significat.<lb/>
+               <milestone unit="par" n="69"/> Quibus urinae crassae et globosae, modicae, non sine febribus, copia ueniens extenuata, iuuat; maxime autem talia ueniunt, quibus ab initio aut percelerius ypostasis est.<lb/>
+               <milestone unit="par" n="70"/> Quibus urina inuoluta uelut in iumentis, his capitis dolores aut adsunt aut aderunt.<lb/>
+               <milestone unit="par" n="71"/> Quibus septima die determinantur, his quarta innubilatam habebunt et rubicundam urinam et alia secundum rationem.<lb/>
+               <milestone unit="par" n="72"/> Quibus urinae limpidae, albae, malignum; maxime autem in freneticis apparent.<lb/>
+               <milestone unit="par" n="73"/> Quibus praecordia extant, subrugientia, aut lumbi dolores superuenientes, uentres eis soluuntur, nisi eis uentositates eruperint aut urinae copia superuenerit; in febribus autem fiunt haec.<lb/>
+               <milestone unit="par" n="74"/> Quibus spes est in articulis erumpere, liberat ab apostasi urina pinguis multa et alba facta, quemadmodum in febribus laboriosis quattuor dierum incipit aliquibus fieri; si autem ex naribus sanguis manauerit, ualde celerius soluitur.<lb/>
+               <milestone unit="par" n="75"/> Si sanguinem uel pus minxerint, renum aut uisicae ulcerationem ostendit.<lb/>
+               <milestone unit="par" n="76"/> Quibuscumque in urina pingui carnes modicae uelut capilli simul exeunt, his de renibus feruntur.<lb/>
+               <milestone unit="par" n="77"/> Quibus in urina pingui constituta uelut furfures feruntur, his uisica scabiat.<lb/>
+               <milestone unit="par" n="78"/> Qui repente sanguinem meiant, his ex renibus uenulae eruptionem significat.<lb/>
+               <milestone unit="par" n="79"/> Quibus in urina arenosa resident, his aut uisica aut renes lithiasin habent.<lb/>
+               <milestone unit="par" n="80"/> Si sanguinem minxerint et trumbos, et stranguiriam habeant, et dolor occurrat ad subuentralem et pectinem, circa uisicam dolent.<lb/>
+               <milestone unit="par" n="81"/> Si sanguinem et pus meiant <supplied>et</supplied> lipidas, et odor grauis sit, uisicae ulcerationem ostendit.<lb/>
+               <milestone unit="par" n="82"/> Quibus in ueretro pustulae nascuntur, his, sanies facta et erumpens, solutio.<lb/>
+               <milestone unit="par" n="83"/> Urina nocte plurimum facta, modicum secessum ostendit.</p>
+         </div>
+         <div type="cap" n="5">
+            <p>
+               <milestone unit="par" n="1"/> Spasmus de elleboro, mortale.<lb/>
+               <milestone unit="par" n="2"/> In uulnere spasmus factus, mortale.<lb/>
+               <milestone unit="par" n="3"/> Sanguinem multum fluentem spasmus innatus aut singultus, malum.<lb/>
+               <milestone unit="par" n="4"/> In inmoderata purgatione spasmus aut singultus innatus, malum.<lb/>
+               <milestone unit="par" n="5"/> Si inebriatus subito obmutuerit, ut sine uoce fiat, spasmus innatus, moritur, nisi febris adueniat, aut, eadem hora ueniente, circa quam crapulae soluuntur, locutus fuerit.<lb/>
+               <milestone unit="par" n="6"/> Quotquot de tetano adprehenduntur, in quattuor dies pereunt, si autem istos euaserint, salui fiunt.<lb/>
+               <milestone unit="par" n="7"/> Epilempsiae, quibus ante iuuentam nascuntur, immutationem habent, quibus autem quinto et uicesimo anno fiunt, his plerumque commoriuntur.<lb/>
+               <milestone unit="par" n="8"/> Quotquot pleuretici facti non purgantur in quarta decima die, his in empyemata transit.<lb/>
+               <milestone unit="par" n="9"/> Ptysici maxime fiunt his aetatibus: ab octo et decem annorum usque ad triginta quinque.<lb/>
+               <milestone unit="par" n="10"/> Quibuscumque sinance refugit, ad pulmonem eis conuertitur et in septem dies moriuntur; si autem istos euaserint, in saniem conuertuntur.<lb/>
+               <milestone unit="par" n="11"/> His, qui de ptysin molestantur, si sputum, quod proiciunt, graue putet super carbones impositum et capilli de capite fluxerint, mortales.<lb/>
+               <milestone unit="par" n="12"/> Quibuscumque ptysicis capilli de capite ceciderint, hi diarria superueniente moriuntur.<lb/>
+               <milestone unit="par" n="13"/> Qui spumosum sanguinem expuunt, his de pulmone ascensus nascitur.<lb/>
+               <milestone unit="par" n="14"/> De ptysi laboranti solutio uentris facta, mortale.<lb/>
+               <milestone unit="par" n="15"/> Quotquot ex pleuretide empyici fiunt, si expurgati fuerint in XL dies, ex qua die eruptio facta fuerit, soluuntur; sin minus, in ptysin transeunt.<lb/>
+               <milestone unit="par" n="16"/> Calidum nocet frequenter utentibus, et carnium dissolutiones facit, neruorum incontinentiam, mentis stuporem, fluxum sanguinis, defectum spiritus, naec enim adducunt mortem.<lb/>
+               <milestone unit="par" n="17"/> Frigidum uero spasmos, tetanos, nigrores, rigores et febres.<lb/>
+               <milestone unit="par" n="18"/> Frigidum inimicum ossibus dentibus <del>et</del> neruis cerebro <del>et</del> miningis <del>et</del> spinae medullis, calidum uero aptum.<lb/>
+               <milestone unit="par" n="19"/> Quaecumque infrigdauerint, recalefacere, exceptis, quae sanguinant aut sanguinabunt.<lb/>
+               <milestone unit="par" n="20"/> Vulneribus frigidum quidem demordens, cutem indurat, dolorem sine sanie facit, nigrores facit, rigores febrium, spasmos et tetanos.<lb/>
+               <milestone unit="par" n="21"/> Est, quando in tetano sine uulnere in iuuene bene carnoso, aestate media, frigida multa perfusa uaporis reuocationem facit, uapor autem haec liberat.<lb/>
+               <milestone unit="par" n="22"/> Calidum saniem faciens, non in omni uulnere, magnum signum ad utilitatem: cutem commollit, attenuat, sine dolore, frigores, spasmos, tetanos mitigat, eorum, qui in capite, grauedinem capitis soluit, multum autem differt ossorum fractioni, maxime quidem nudatis eorum, uel maxime, qui in capite habent uulnera; et quaecumque ex frigido oriuntur uel uulnerantur, et herpetibus consumentibus, ano, ueretro, uisicae, matrici, his calidum <unclear>clarum</unclear> est et determinans, frigidum uero aduersum et occidens.<lb/>
+               <milestone unit="par" n="23"/> In his quidem oportet frigidum uti, unde sanguis fluit uel fluiturus est, non in eis, sed circa ea, unde manat; et quotquot tumores, inflationes in ruborem et sanguinolentum transeunt, recenti sanguine, in haec, nam uetera nigra facit, et erisipila non exulcerata, nam exulceratam nocet.<lb/>
+               <milestone unit="par" n="24"/> Frigidum sicut niues, cristallum pectori nociuum, tussim commouens sanguinolentam, catarrum faciens.<lb/>
+               <milestone unit="par" n="25"/> Articulorum tumores, sine uulnere, et podagrica et spasmata, horum plurima frigida multa infusa releuat et extenuat; stupor modicus dolorem minuit.<lb/>
+               <milestone unit="par" n="26"/> Aqua, quae cito calefit et cito infrigdatur, leuissima est.<lb/>
+               <milestone unit="par" n="27"/> Quibus oportet bibere nocte, si non ualde sitiunt, si super dormierint, optimum.<lb/>
+               <milestone unit="par" n="28"/> De mulieribus. Menstrua adducit ex aromatibus calefactio; aliquotiens autem et in ceteris utilis esset, nisi capitis grauedinem fecisset.<lb/>
+               <milestone unit="par" n="29"/>
+               <lb/>
+               <milestone unit="par" n="30"/> Mulier in utero habens, flebotomata, discutiet, et maxime, quibus maius pecus est.<lb/>
+               <milestone unit="par" n="31"/> Mulieri in utero habenti, de acuta aegritudine teneri, mortale.<lb/>
+               <milestone unit="par" n="32"/> Mulieri sanguinem uomenti menstruis erumpentibus, solutio.<lb/>
+               <milestone unit="par" n="33"/> Menstruis deficientibus sanguinem ex naribus fluere, bonum est.<lb/>
+               <milestone unit="par" n="34"/> Mulieri in utero habenti, si uenter cucurrerit plurimum, metus abortiendi.<lb/>
+               <milestone unit="par" n="35"/> Mulieri de matrice laboranti aut difficulter generanti, sternutatio superueniens, optimum.<lb/>
+               <milestone unit="par" n="36"/> Mulieri menstrua mali coloris et non secundum se uenientia, purgatione indigere, significat.<lb/>
+               <milestone unit="par" n="37"/> Mulieri in utero habenti, si mamillae subito siccauerint, abortit.<lb/>
+               <milestone unit="par" n="38"/> Mulieri in utero habenti, si altera mamilla siccauerit, geminos ferenti, alterum discutiet; et si quidem dextera siccauerit, masculum, si autem altera, feminam.<lb/>
+               <milestone unit="par" n="39"/> Mulier, quae neque conceperit, neque generauerit, si lac habeat, menstrua ei defecerunt.<lb/>
+               <milestone unit="par" n="40"/> Mulieri, <unclear>cui libet</unclear>, si in mamillis sanguis conuertitur, insanire significat.<lb/>
+               <milestone unit="par" n="41"/> Mulieri, si uelis scire, si concepit, quando dormitura est, mulsa da bibere, et si tortiones habuerit circa uentrem, concepit, sin autem, non concepit.<lb/>
+               <milestone unit="par" n="42"/> Mulier, si quidem masculum fert, rubicunda est, si autem feminam, pallet.<lb/>
+               <milestone unit="par" n="43"/> Si autem mulieri in utero habenti erisipila nata fuerit, mortale.<lb/>
+               <milestone unit="par" n="44"/> Quae extra naturam graciles constitutae conceperint, abortiunt, antequam incrassent.<lb/>
+               <milestone unit="par" n="45"/> Quae autem moderatum corpus habentes abortierint secundo uel tertio mense, nulla interueniente causa, his cotilidones muccilagine plenae sunt et non possunt retinere prae grauedine pecus, sed abrumpuntur.<lb/>
+               <milestone unit="par" n="46"/> Quae extra naturam crassae sunt, non concipiunt in utero, ex plenitudine orificium matricis obturatur et priusquam extenuetur, non concipiunt.<lb/>
+               <milestone unit="par" n="47"/> Si matrix ad uertebrum posita saniem fecerit, necesse est, emmotum fieri.<lb/>
+               <milestone unit="par" n="48"/> Infantes, masculi quidem in dextris, feminae autem in sinistris magis.<lb/>
+               <milestone unit="par" n="49"/> Matricum praecipitationes: ptarmicum apponens, adprehende nares et os mulieris.<lb/>
+               <milestone unit="par" n="50"/> Si uolueris menstrua retinere, cucurbitam maiorem sub mamillis appone.<lb/>
+               <milestone unit="par" n="51"/> Quae in utero habent, harum concluditur orificium matricum.<lb/>
+               <milestone unit="par" n="52"/> Si in utero habenti lac multum de mamillis manauerit, debilem significat pecus, sin uero solida ubera fuerint, salubrem significat pecus.<lb/>
+               <milestone unit="par" n="53"/> Infantes quaecumque corrupturae sunt, his ubera extenuantur; sin uero rursum dura fuerint, dolor erit in uberibus, aut in coxis, aut in oculis, et non discutiunt.<lb/>
+               <milestone unit="par" n="54"/> Quibus orificium matricum durum est, his necesse est orificium matricum concludi.<lb/>
+               <milestone unit="par" n="55"/> Quae in utero habentes a febribus corripiuntur et fortiter iactantur sine culpa euidenti, generant laboriose et periculose aut aborsae periclitantur.<lb/>
+               <milestone unit="par" n="56"/> In profluuio mulieris spasmus et animae defectio superuenit.<lb/>
+               <milestone unit="par" n="57"/> Menstruis multis uenientibus morbi accedunt, et non uenientibus, de matrice morbi oriuntur.<lb/>
+               <milestone unit="par" n="58"/> Circa anum tumentem et matricem tumentem stranguiria superuenit, et circa renes saniatos stranguiria superuenit, circa iecor tumens singultus innascitur; eis, quae corrupturae sunt, mamillae siccae fiunt.<lb/>
+               <milestone unit="par" n="59"/> Mulier, si non conceperit in utero, uelis autem scire, si conceptura est, contegens uestimentis et suffito deorsum gagatem lapidem et si peruenerit tibi odor per corpus ad os et nares, intellegis, quoniam haec non per se ipsam non generat.<lb/>
+               <milestone unit="par" n="60"/> Mulieri in utero habenti, si menstrua multa uenerint, inpossibile est pecus saluari.<lb/>
+               <milestone unit="par" n="61"/>Si mulieri purgatio non uenerit, neque obripilatione neque febre superueniente, si ei fastidium et anelitus euenerit, iudica hanc in utero habere.<lb/>
+               <milestone unit="par" n="62"/> Quae densas et frigidas matrices habent, non concipiunt; et quotquot humorosas matrices habent, non concipiunt; extinguitur enim semen; et quaecumque siccas et magis feruentes matrices habent, indigentia enim nutrimenti corrumpitur semen; quae autem ex utrisqde temperiem habent moderate, pariturae fiunt huiusmodi.<lb/>
+               <milestone unit="par" n="63"/> Similiter autem circa uiros; aut enim propter raritatem corporis spiritus foris exalat et non commiscetur semen, aut propter densitatem humorum non quantum oportet manat; aut propter frigdorem non ignescit ita, ut congregetur ad locum ipsum; aut propter uaporem hoc idem fit. <lb/>
+               <milestone unit="par" n="64"/> Lac dare caput dolentibus pessimum est et febricitantibus et quibus praecordia inflata rugiunt et siticulosis; malum autem et quibus colerici secessus sunt et in acutis febribus constitutis et quibus sanguinis egestio per uentrem multa facta est; conuenit autem ptysicis, non ualde febricitantibus dare et in febribus prolixis, lentis, nullo praedictorum signorum praesentibus, extra rationem autem tabefactis.<lb/>
+               <milestone unit="par" n="65"/> Quibus tumores in uulneribus apparent, non ualde spasmantur nec insaniunt, his autem exterminatis repente, aliquibus retro spasmi, tetani, aliquibus autem in priore insania, lateris dolor acutus, aut sanies aut sanies aut disinteria.<lb/>
+               <milestone unit="par" n="66"/> Si rubri fuerint tumores, uulnerationum si solidis et molestis constitutis tumor non appareat, magnum malum.<lb/>
+               <milestone unit="par" n="67"/> Molia apta, inmatura malum.<lb/>
+               <milestone unit="par" n="68"/> Posteriora capitis dolentis, quae in fronte directa uena est exsecta iuuat.<lb/>
+               <milestone unit="par" n="69"/> Rigores incipiunt mulieribus quidem ex lumbis magis per dorsum ad caput, sed et uiris a tergo magis quam in priore corpore, ueluti cubitorum, femorum, sed et cutis rara, manifestant autem capilli.<lb/>
+               <milestone unit="par" n="70"/> Qui de quartano exagitantur, de spasmo non facile mouentur, si autem moti fuerint prius et superuenerit quartana, desinunt.<lb/>
+               <milestone unit="par" n="71"/> Quibus corium extenditur siccum et durum, sine sudore consummant, quibus relaxatum et rarum, cum sudore consummant.<lb/>
+               <milestone unit="par" n="72"/> Qui hicterici sunt, non ualde inflationem habent.<lb/>
+            </p>
+         </div>
+         <div type="cap" n="6">
+            <p>
+               <milestone unit="par" n="1"/>In diuturna lienteria oxiremia, si acciderit, quae non fuit prius, signum bonum.<lb/>
+               <milestone unit="par" n="2"/> Quibus nares humidae naturaliter, et semen liquidum, sanis malum, aegrotis uero de contrario salubria.<lb/>
+               <milestone unit="par" n="3"/> In longa disinteria abstinentia cibi, malum, cum febribus, malignius.<lb/>
+               <milestone unit="par" n="4"/> Defluentia uulnera malitiosa.<lb/>
+               <milestone unit="par" n="5"/> Dolores, qui in latere et in pectore et in aliis, si multum differunt, discendum.<lb/>
+               <milestone unit="par" n="6"/>Nefretica et qui circa uisicam dolorem habent, laboriose sanantur.<lb/>
+               <milestone unit="par" n="7"/> Senioribus dolores circa uentrem nati, qui superiores, leuiores, et qui non superiores, fortiores.<lb/>
+               <milestone unit="par" n="8"/> Ydropicis, quae nascuntur uulnera in corpore, non facile sanantur.<lb/>
+               <milestone unit="par" n="9"/> Latae pustulae non ualde pruriginosae.<lb/>
+               <milestone unit="par" n="10"/> Caput dolenti et circumdolenti, sanies, uel humor fluens per nares, uel per os, soluit aegritudinem.<lb/>
+               <milestone unit="par" n="11"/> Melancolicis et nefreticis emorroidae innatae, bonum.<lb/>
+               <milestone unit="par" n="12"/> Emorroidae diuturnae curatae, visi una seruata fuerit, metus ydropem fieri aut ptysin.<lb/>
+               <milestone unit="par" n="13"/> Qui singultum patiuntur, sternutatio superueniens soluit singultum.<lb/>
+               <milestone unit="par" n="14"/> Qui ydropici sunt, per uenas in uentrem aqua fluente, solutio; si tussis aduenerit, sine spe fient.<lb/>
+               <milestone unit="par" n="15"/> De diarria possesso prolixa, uomitus spontaneus factus, soluit diarriam.<lb/>
+               <milestone unit="par" n="16"/> Pleuretin habenti, aut peripleumoniam, diarria superueniens, malum.<lb/>
+               <milestone unit="par" n="17"/> Oculos dolentem, diarria si occupauerit, bonum.<lb/>
+               <milestone unit="par" n="18"/> Visica exsecta, aut cerebrum, aut cor, aut diafragma, aut intestinorum gracilium aliquid, aut iecor, mortale.<lb/>
+               <milestone unit="par" n="19"/> Cui incisum fuerit os, aut cartilago, aut neruus, aut maxillae quod tenue est, aut praeputium, neque crescit, neque conglutinatur.<lb/>
+               <milestone unit="par" n="24"/> Intestinum, si concisum fuerit aliquod ex tenuioribus, non conglutinatur.<lb/>
+               <milestone unit="par" n="20"/> Si in uentriculum sanguis infusus fuerit extra naturam, necesse est in saniem conuerti.<lb/>
+               <milestone unit="par" n="21"/> Menomenis uarices aut emorroidae innatae, maniam soluunt.<lb/>
+               <milestone unit="par" n="22"/> Quaecumque ruptiones de dorso in cubitum transeunt, flebotomia soluit.<lb/>
+               <milestone unit="par" n="23"/> Si timorem aut anxiam habens multo tempore permanserit, melancolicus est huiusmodi.<lb/>
+               <milestone unit="par" n="25"/>Ignis acer foris incipiens, bonum; intro conuerti non bonum; de interiore autem foris, bonum.<lb/>
+               <milestone unit="par" n="26"/> Quibus in causo tremor nascitur, alienatio mentis soluit.<lb/>
+               <milestone unit="par" n="27"/> Quotquot empyici aut ydropici conburuntur, defluente sanie et aqua repente secedente, pereunt.<lb/>
+               <milestone unit="par" n="28"/> Eunuchi podagrici non sunt, neque calui fiunt.<lb/>
+               <milestone unit="par" n="29"/> Mulier non podagrat, nisi menstrua ei defecerint.<lb/>
+               <milestone unit="par" n="30"/> Puer non podagrat, antequam in uenerem coeat.<lb/>
+               <milestone unit="par" n="31"/> Dolores oculorum meraca potio, uel lauacrum, uaporatio, flebotomia, farmacia soluit.<lb/>
+               <milestone unit="par" n="32"/> Trauli de diarria maxime capiuntur.<lb/>
+               <milestone unit="par" n="33"/> Acidum ructantes non,ualde pleuretici efficiuntur.<lb/>
+               <milestone unit="par" n="34"/> Quotquot calui sunt, his uarices magni non nascuntur; quibus autem caluis uarices innascuntur, rursus capillantur.<lb/>
+               <milestone unit="par" n="35"/> Ydropicis tussis superueniens, malum.<lb/>
+               <milestone unit="par" n="36"/> Dissuriam flebotomia soluit: uena<supplied>m</supplied> incidere de talo interiorem.<lb/>
+               <milestone unit="par" n="37"/> De sinance capto tumores in gutture foris nasci, bonum est.<lb/>
+               <milestone unit="par" n="38"/> Quibus absconditi carcini nascuntur, non curare est melius; cum curantur enim, intereunt celerius; cum autem non curantur, multo tempore perseuerant.<lb/>
+               <milestone unit="par" n="39"/> Spasmus fit de repletione et de inanitione.<lb/>
+               <milestone unit="par" n="40"/> Quibus circa praecordia dolor fit sine feruore, his febris superueniens soluit dolorem.<lb/>
+               <milestone unit="par" n="41"/> Quibuscumque sanies facta in quocumque loco non manifestatur, his per soliditatem loci sanies non manifestatur.<lb/>
+               <milestone unit="par" n="42"/> In morbo regio iecor durum fieri, pessimum.<lb/>
+               <milestone unit="par" n="43"/> Si quis splenetici de disinteria exagitantur, his, superueniente disinteria prolixa, ydrops efficitur aut lienteria, et pereunt.<lb/>
+               <milestone unit="par" n="44"/> Quibus de stranguiria ileus innascitur, in septem dies pereunt huiusmodi, nisi febres superuenientes multum urina fluat.<lb/>
+               <milestone unit="par" n="45"/> Vulnera quaecumque annua nascuntur, aut longiore tempore tenuerint, necesse est ossa dimittere, et cicatrices concauas fieri.<lb/>
+               <milestone unit="par" n="46"/> Quibus gibbi ex anelitu uel tussis fiunt, pereunt priusquam pubescant.<lb/>
+               <milestone unit="par" n="47"/> Plerumque quibus farmacia aut flebotomia competit, hos uerno purgari et flebotomari.<lb/>
+               <milestone unit="par" n="48"/> Spleneticis disinteria superueniens non prolixa, bonum.<lb/>
+               <milestone unit="par" n="49"/> Quaecumque podagricae aegritudines fiunt, haec in quadraginta dies deferuescentes recedunt.<lb/>
+               <milestone unit="par" n="50"/> Quibuscumque cerebrum conciditur, necesse est et febrem et colerum proiectionem superuenire.<lb/>
+               <milestone unit="par" n="51"/> Quibuscumque sanis repente dolores nascuntur in capite, et continuo obmutescunt, stertentes, pereunt in septem dies, nisi febris obuenerit.<lb/>
+               <milestone unit="par" n="52"/> Contemplari autem oportet et indicia oculorum in somno; si enim aliquid apparuerit alboris in palpebris commissis, non ex diarria aut purgationibus constitutis, pessimum signum et mortale ualde.<lb/>
+               <milestone unit="par" n="53"/> Desipientiae, quaecumque cum risu fiunt, securiores, quae autem cum cogitatione, sollicitiores.<lb/>
+               <milestone unit="par" n="54"/> In acutis causis, quaecumque cum febribus, quae cum gemitu anelationes, malum.<lb/>
+               <milestone unit="par" n="55"/> Podagrici uerno et autumno mouentur.<lb/>
+               <milestone unit="par" n="56"/> Melancolicis morbis in haec periculosae eruptiones: aut apoplexiam corporis, aut spasmum, aut maniam, aut caecitatem facit.<lb/>
+               <milestone unit="par" n="57"/> Apoplectici autem maxime fiunt aetate a quadragesimo anno usque ad sexagesimum.<lb/>
+               <milestone unit="par" n="58"/> Si omentum proruperit, necesse est, ut putriat.<lb/>
+               <milestone unit="par" n="59"/> Quibus de sciade laborantibus exilit uertebrum, et iterum reuertitur, his muccores innascuntur.<lb/>
+               <milestone unit="par" n="60"/> Qui de sciade laborant diuturna, uertebrum resilit, his tabescit crus, et claudi fiunt, nisi inurantur.<lb/>
+            </p>
+         </div>
+         <div type="cap" n="7">
+            <p>
+               <milestone unit="par" n="1"/> In acutis morbis frigdor articulorum, malum.<lb/>
+               <milestone unit="par" n="2"/> In ossa languenti caro liuida, malum.<lb/>
+               <milestone unit="par" n="3"/> Circa uomitum singultus et oculi sanguinolenti, malum.<lb/>
+               <milestone unit="par" n="4"/> In sudore obripilatio, inutile.<lb/>
+               <milestone unit="par" n="5"/> In mania disinteria uel ydrops, extollentia, bonum est.<lb/>
+               <milestone unit="par" n="6"/> In aegritudine diuturna sine cibo, uiscidae egestiones, malum.<lb/>
+               <milestone unit="par" n="7"/> Ex uinolentia rigor et alienatio, malum.<lb/>
+               <milestone unit="par" n="8"/> In pustula intro rumpente, dissolutio, reiactatio, animi defectio nascitur.<lb/>
+               <milestone unit="par" n="9"/> Super sanguinis fluxum alienatio aut spasmus, malum.<lb/>
+               <milestone unit="par" n="10"/> In ileon reiactatio, singultus, spasmus et allenatio, malum.<lb/>
+               <milestone unit="par" n="11/12"/> Circa pleuretin peripleumonia, frenesis, malum.<lb/>
+               <milestone unit="par" n="13"/> Circa uulnera fortia spasmus aut tetanus, si uenerint, malum.<lb/>
+               <milestone unit="par" n="14"/> In uulneratione capitis extollentia et alienatio, malum.<lb/>
+               <milestone unit="par" n="15"/> Circa sanguinis sputum sanies, malum.<lb/>
+               <milestone unit="par" n="16"/> Circa ptysin sanies, et defluxio, et retentio saliuae; et cum saliua retinetur, moriuntur.<lb/>
+               <milestone unit="par" n="17"/> Circa feruorem iocineris singultus.<lb/>
+               <milestone unit="par" n="18"/> Circa uigilias spasmus et insaniae.<lb/>
+               <milestone unit="par" n="19"/> Circa ossi nudationem, erisipila.<lb/>
+               <milestone unit="par" n="20"/> Circa erisipilam putredo uel sanies.<lb/>
+               <milestone unit="par" n="21"/> Circa solidum feruoris pulsum in uulneribus, emorroida.<lb/>
+               <milestone unit="par" n="22"/> Circa dolorem multi temporis in concauitatibus, sanies.<lb/>
+               <milestone unit="par" n="23"/> In uiscida egestione, disinteria.<lb/>
+               <milestone unit="par" n="24"/> Circa ossi fractionem, desipientia, si in uacuum uenerit.<lb/>
+               <milestone unit="par" n="25"/> Ex medicaminis purgatione spasmus, mortale.<lb/>
+               <milestone unit="par" n="26"/> In dolore forti circa uentrem, si infrigdant articuli, malum.<lb/>
+               <milestone unit="par" n="27"/> In utero habenti tenismos innatus, abortire facit.<lb/>
+               <milestone unit="par" n="28"/> Quodcumque os, aut cartilago, aut neruus incisus fuerit in corpore, non crescit.<lb/>
+               <milestone unit="par" n="29"/> Si albo flegmate capto fluxus uentris superuenerit fortis, soluit aegritudinem.<lb/>
+               <milestone unit="par" n="30"/> Quibus spumosae egestiones in uentris fluxus, de capite defluit.<lb/>
+               <milestone unit="par" n="31"/> Quibuscumque febricitantibus in urinis crimnodis sedimina fiunt, prolixam aegritudinem significat.<lb/>
+               <milestone unit="par" n="32"/> Quibus autem colerica sedimina, susum autem tenuis, acutam aegritudinem ostendit.<lb/>
+               <milestone unit="par" n="33"/> Quibus autem instabiles urinae uidentur, his turbor solidus in corpore est.<lb/>
+               <milestone unit="par" n="34"/> Quibus autem in urina supernatant bullae aut urinae saliuosae sunt, freneticam ostendit et longam aegritudinem futuram.<lb/>
+               <milestone unit="par" n="35"/> Quibus pinguis sedimen multum, his nefreticam et acutam aegritudinem significat.<lb/>
+               <milestone unit="par" n="36"/> Quibus autem nefreticis constitutis praedicta signa eueniunt, dolores autem acuti circa musculos spinales fiunt, si quidem circa exteriora loca fiunt, apostema sperare futurum foris, sin uero magis dolores circa interiora loca sint et apostema spera futurum magis in interiora.<lb/>
+               <milestone unit="par" n="37"/> Quicumque sanguinem reiciunt, si quidem sine febre, salubre, si autem cum febre, malum; curare autem de stipticis et frigidis. Acutae causae soluuntur in quattuordecim dies.<lb/>
+               <milestone unit="par" n="38"/> Catarrus in superiore uentre in saniem conuertitur in dies duo et uiginti.<lb/>
+               <milestone unit="par" n="39"/> Si sanguinem minxerint et trumbus et stranguiria obuenerit, et dolor inruerit in peritoneon et pectinem, in uisica morbum ostendit.<lb/>
+               <milestone unit="par" n="40"/> Si lingua repente intemperata fuerit aut apoplecticum aliquid corporis, melancolicus huiusmodi fit.<lb/>
+               <milestone unit="par" n="41"/> Si ultra modum purgatis senioribus singultus superuenerit, non bonum.<lb/>
+               <milestone unit="par" n="42"/> Si febres non de colera fuerint, sudore multo et calido circa caput circumfuso, solutio febris fit.<lb/>
+               <milestone unit="par" n="43"/> Mulier ambas manus dextras habens non fit.<lb/>
+               <milestone unit="par" n="44"/> Quicumque empyici uruntur, si quidem sanies limpida cucurrerit et alba, euadunt, si autem cenulenta et male olens, moriuntur.<lb/>
+               <milestone unit="par" n="45"/> Quibuscumque iecor saniatur, comburuntur, si quidem sanies munda cucurrerit et alba, euadunt: in tunica enim haec sanies est; si uero ueluti amurca cucurrerit, pereunt.<lb/>
+               <milestone unit="par" n="46"/> Oculorum dolores, lauans calido multum, sincere potans, flebotoma.<lb/>
+               <milestone unit="par" n="47"/> Ydropicum si tussis exagitat, sine spe fit.<lb/>
+               <milestone unit="par" n="48"/> Stranguiriam repletio et flebotomia soluit, secare autem interiorem tali uenam.<lb/>
+               <milestone unit="par" n="49"/> De sinance laborante tumorem et ruborem in pectore natum bonum est: foris enim conuertitur aegritudo.<lb/>
+               <milestone unit="par" n="50"/> Quibus <unclear>forte resilierit cerebrum</unclear>, in triduo pereunt; si hos euaserint, salui fiunt.<lb/>
+               <milestone unit="par" n="51"/> Sternutatio fit de capite, recalefacto cerebro, aut infrigdato et humectato eo, quod in capite est uacuum; sonat autem, quia per angustum ei exitus est.<lb/>
+               <milestone unit="par" n="52"/> Quibuscumque iecor dolet, his febris innata soluit dolorem.<lb/>
+               <milestone unit="par" n="53"/> Quibus conuenit sanguinem detrahere de uenis, hos uerno oportet flebotomari.<lb/>
+               <milestone unit="par" n="54"/> Quibus inter praecordia et uentrem flegma concluditur et dolorem praebet, non habens exitum in neutro uentre, his, per uenas in uisica conuerso flegmate, solutio fit morbi.<lb/>
+               <milestone unit="par" n="55"/> Quibus autem iecor aqua plenum in omentum eruperit, his uenter aqua repletur et moriuntur.<lb/>
+               <milestone unit="par" n="56"/> Alices, oscitationes, obripilationes uinum modicum intus bibitum soluit.<lb/>
+               <milestone unit="par" n="57"/> Quibus in ueretro pustulae fiunt, his, sanie facta et erupta, soluitur dolor.<lb/>
+               <milestone unit="par" n="58"/> Quibus forte cerebrum commotum est, necesse est mutum fieri statim.<lb/>
+               <milestone unit="par" n="60"/> Corporibus, qui humidas carnes habent, famem adhibere: fames enim siccat corpora.<lb/>
+               <milestone unit="par" n="59"/> Si febricitanti, tumore non constituto in faucibus, praefocatio subito aduenerit et gluttire non potuerit nisi uix, mortale est.<lb/>
+               <milestone unit="par" n="59bis"/> Si febrem habenti collum contorqueatur et gluttire non possit, tumore non constituto in collo, mortale.<lb/>
+               <milestone unit="par" n="61"/> Et ubi in toto corpore inmutationes et si corpus infrigdet et iterum calescat aut colorem alium ex alio inmutet, longitudinem morbi significat.<lb/>
+               <milestone unit="par" n="62"/> Sudor multus, calidus aut frigidus, semper currens, ostendit humorem deducendum, forti ex superioribus, debili autem ex inferioribus. Sudor multus morbum significat, frigidus grandem, calidus minorem.<lb/>
+               <milestone unit="par" n="63"/> Quaecumque febres non deminuentes tertia die fortiores fiunt: periculosae; quocumque autem modo deminuerint, ostendit, quod innoxiae sint.<lb/>
+               <milestone unit="par" n="64/65"/> Quibuscumque febres prolixae, his aut pustulae diuturnae aut in articulis dolores ex febribus fiunt, hi cibis plurimis utuntur.<lb/>
+               <milestone unit="par" n="66"/> Si quis febricitanti cibum dederit, <unclear>sani</unclear> fortitudo, aegrotanti morbum.<lb/>
+               <milestone unit="par" n="67"/> Quae per uisicam manant, uideri oportet, si qualia sano manant; quae minime his similia, haec morbida, quae autem similia sanis, minime morbida.<lb/>
+               <milestone unit="par" n="68"/> Et quaecumque egeruntur <supplied>et</supplied>, si dimiseris requiescere et non commoueas, resident uelut rasurae – si pauca attulerit, modica aegritudo est, si multa, magna - his conuenit subpurgare uentrem; si autem non purgas et des sorbitiones, quantum plus dederis, magis noces.<lb/>
+               <milestone unit="par" n="69"/> Et quibus forte iusum indigesta secesserint, quia colera nigra sunt, si multum, plurimum, si minus, minime.<lb/>
+               <milestone unit="par" n="70"/> Excreationes in febribus non deficientibus liuidae et sanguinolentae et mali odoris et colericae, omnes malae; secedentes autem bene, optimae, et per uentrem et uisicam;: et ubi aliquid secessus retinetur non purgato, malum est.<lb/>
+               <milestone unit="par" n="71"/> Corpora oportet, cum uoluerit quis purgare, bene fluentia reddere, et si superiora uoluerit, retinere uentrem, si autem inferiora, relaxare et humectare uentrem.<lb/>
+               <milestone unit="par" n="72"/> Somnus et uigiliae, utraque amplius quam oportet, malum est; neque repletio neque fames nec aliud aliquid bonum est, quod excedit naturam.<lb/>
+               <milestone unit="par" n="73"/> In non deficientibus febribus, si quae quidem foris frigida sint, quae autem intro ardeant et sitem habeant et anxiam et febrem, mortale.<lb/>
+               <milestone unit="par" n="74"/> Et si in non deficientibus febribus labium aut nasum aut oculus aut supercilium contortum fuerit, aut non uideat aut non audiat, debili iam constituto, quodcumque eorum signorum fuerit, mortale est.<lb/>
+               <milestone unit="par" n="75"/> Circa album flegma ydrops innascitur.<lb/>
+               <milestone unit="par" n="76"/> Circa diarria disinteria.<lb/>
+               <milestone unit="par" n="77"/> Circa disinteriam lienteria innascitur.<lb/>
+               <milestone unit="par" n="78"/> Circa sfacilismon exclusio ossorum.<lb/>
+               <milestone unit="par" n="79/80"/> Circa sanguinis uomitum corruptio et sanies purgatio susum, in ptysin reuma de capite, circa reuma diarria, circa diarriam retentio superioris purgationis, circa retentionem mors.<lb/>
+               <milestone unit="par" n="81"/> Quemadmodum et circa uisicam et circa uentrem secessiones et ea, quae circa carnes et sicubi alibi naturae corpus euaporauerit, si modicum, modica aegritudo fit, si multum, magna, si ualde multum, mortale est huiusmodi.<lb/>
+               <milestone unit="par" n="82"/> Quotquot ultra XL annos frenetici fiunt, hi non ualde sanantur.<lb/>
+               <milestone unit="par" n="83"/> Quibus in aegritudine oculi lacrimantur uoluntarie, bonum est; quibus autem inuitis, pessimum.<lb/>
+               <milestone unit="par" n="84"/> Quibus in febribus quatriduanis constitutis sanguis de naribus fluit, pessimum.<lb/>
+               <milestone unit="par" n="85"/> Sudores periculosi, qui in creticis diebus fiunt, ualidi et uelociter expelluntur de fronte, uelut guttae fluentes, et frigidi ualde et multi; necesse est huiusmodi sudores pessimos esse, malignare cum uiolentia et laboris nimietate et defectione breuis temporis.<lb/>
+               <milestone unit="par" n="86"/> Circa diuturnam aegritudinem uentris deductio, malum.<lb/>
+               <milestone unit="par" n="87"/> Quotquot dieta non curantur, medicaminibus curantur; quod si medicaminibus non curantur, ferro curantur; quod ferro non curatum fuerit, igne curatur; quod igne non curatum fuerit, istud puta incurabile.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

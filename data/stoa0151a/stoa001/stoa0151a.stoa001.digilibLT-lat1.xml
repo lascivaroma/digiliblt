@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-  <teiHeader>
+   <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>Cosmographia</title>
@@ -30,7 +30,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+        <citeStructure match="./div" use="@n" unit="chapter" delim="."/>
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -42,8 +46,6 @@
             <p>Al cap. 30 è stato aggiunto un punto dopo milia CCCCXVI.</p>
             <p>Al cap. 46 è stato aggiunto un punto al termine del capitolo.</p>
             <p>Ai capitoli 13 e 41 per riportare l'elenco disposto su due colonne nell'edizione cartacea si è inserita una barretta verticale tra ciascun termine della prima colonna e della seconda colonna</p>
-        
-        
             <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
@@ -71,20 +73,17 @@
           [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
             </p>
          </editorialDecl>
-      
       </encodingDesc>
       <profileDesc>
          <langUsage>
             <language ident="la">Latino</language>
          </langUsage>
       </profileDesc>
-    
-  </teiHeader>
-
+   </teiHeader>
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0151a.stoa001.digilibLT-lat1">
          <head>COSMOGRAPHIA IVLII CAESARIS</head>
-         <div type="section">
+         <div type="section" n="1">
             <div type="cap" n="1">
                <p>Iulio Caesare et Marco Antoni<del>n</del>o consulibus omnis orbis peragratus est per sapientissimos et electos uiros quattuor: Nicodemo orientis, Didymo occidentalis, Theudoto septemtrionalis, Polyclito meridiani.</p>
             </div>
@@ -139,7 +138,7 @@
                <p>EXPLICIT EXPOSITIO</p>
             </div>
          </div>
-         <div type="section">
+         <div type="section" n="2">
             <head>EXCERPTA EIVS SPHAERAE VEL CONTINENTIA</head>
             <div type="cap" n="1">
                <p>Propter aliquos anfractus ne intellectum forte legentis perturbet et uitio nobis acrostichis esset, hic excerpendam esse credidimus.</p>
@@ -942,11 +941,11 @@
                </p>
             </div>
          </div>
-         <div type="section">
+         <div type="section" n="3">
             <head>Appendix</head>
             <div type="cap" n="45">
                <p>Fluuius Nilus, qui et Geon, de secretis promitur, sed in exordio in Aethiopia uidetur; et facit lacum magnum, id est stagnum, qui currit in circulo milia passuum CLIII; exiens ab eo loco peruenit ad cataractas ulteriores. Conficit milia passuum CCCCLXXIIII: inlustrans montem Panchaeum milia passuum CLXXXIII, et a monte Panchaeo usque ad caput fluminis Astroboris, unde nascitur et cum quo miscetur, milia passuum CCL. Cum magna magnitudine et mugitu miscentur et congeminatur, sed discolores currunt in unum per magnam anguilationem, et unam coronam faciunt, et ea corona includit omnem regionem Acarnaniae, et a corona usque ad Acarnaniam milia CCCLXXXII. Inibi coronae podismum in circuitu, et suo cursu descendunt ad Hyrcaniam et Scythiae regiones, et sunt ab Acarnania usque ad Hyrcaniam et Scythiam milia DXXV, et ab Scythia usque ad Meroen et Samson milia CLXX. Ascendunt simul non in paruum gradum et separantur ab inuicem Nilus fluuius a fluuio Astrobori defendentes colorem corporis sui inuicem, id est Astroboris fluuius tenuem habens nebulam et corpore gelido meat, Nilus uero arenosum colorem gustu suaui tepidum materia, et pergit contra meridianam plagam. Hic Astroboris a Nilo elongans efficit circulum inmensum, quod circulum includit magnitudinem terrarum, in qua est ciuitas metropolis, quae Meroe appellatur, a diuisione Nili uel a separatione fluuii Astroboris. Vsque ad Meroen oppidum milia CCLX. Et ad Meroen oppidum means item facit lacum angulis tribus. Huc usque milia LXXX. Currens contra oppidum Sebastopolim milia CXXX, inde currens ad Blemyas magnum oppidum currit milia CLXXXIII, ubi sunt cataractae. It quasi circulum coniungens, sed non coniungit, in uicem litterae C. In cuius litore sita sunt oppida uicina septem, quibus metropolis Oxyrynchum Heracleum. A Blemyis usque Oxyrynchum Heracleum milia CCCX. Hinc exiens Aegypto festinans in brachio Nili incidit ‒sunt milia CCXC‒ quod 'ceras' Nili uocitatur. Secat hunc brachium per magnam inundationem per milia XII, et currens meat in mare Rubrum ad oppidum, cui uocabulum est Ouilia, et Castra Moyseia. A brachio Nili usque Ouilia et Castra Moyseia milia CCCXL. Nam a separatione Nili et Astroboris fluuii superius dicti solus fluuius Nilus suo cursu meauit ab Hyrcania usque Chrysorroas per prouincias diuersas milia passuum DCCCXXV. Exhinc iam mitis per brachia diuisus meat inlustrans omnem Arabiam et Nampamonem prouinciam. Currit per milia DXX. Nullum ostendit diuerticulum, sed iter suum contentus pergit per Aegyptum. Deinde inlustrans Traianopolim <supplied>currit</supplied> milia LXXX; inde pyramides quae 'horrea Ioseph' dicuntur et palatium regis Thetharcis, id est Pharaonis, sunt milia CCXII; inde Carpathos milia L. Exhinc per diuersa camporum spatia <supplied>et</supplied> per octo brachia exiens effluit. Totam Aegyptiorum terram inrigat tendens Alexandriae, Chrysorroas et Pelusium oppida, et uergit partim Adriatico mari et partim mari Carpathio, ubi est insula Carpathos magna.</p>
-            </div> 
+            </div>
             <div type="cap" n="46">
                <p>Habet ramum de se exiens ab Aethiopia hic Nilus, quod meat ab Aegypto usque ad terminum Libyae (id est Africae), ubi est templum Neptuni inter Pentapolim et Tripolim, ubi est statua Libyae Epaphi filiae in similitudinem Africae, tenens frugem et calcans modium et manu sinistra ebur elefantinum. Haec Libya Epaphi filia a Neptuno conpressa <supplied>est</supplied> et post ibi senex humata regia dignitate. De eo flumine superius dicto capiuntur corcodrilli paruae magnitudinis, quos plerumque ad pigmentarios uidemus, ut certo sciant mortales, Nilus fluuium ad Aethiopiam Aegyptum Libyam Africam meare. Fluuius per diuersa spatia prouinciae meat et exitum nusquam habet; sed aestiuis temporibus magnam habet uirtutem, sed paruus uidetur quoniam a capite lenis meat. Qui Nilus fluuius currit <supplied>milia</supplied> sex milia DCLXXXVIII.</p>
             </div>
@@ -962,4 +961,4 @@
          </div>
       </body>
    </text>
-  </TEI>
+</TEI>

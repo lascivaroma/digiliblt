@@ -31,7 +31,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -178,7 +182,7 @@
             <p>Hic erat ordo re vera, ut de statibus protinus traderemus, si non esset a Zenonis vestigiis recedendum: sed professi sumus usuros nos <hi rend="italic">nostro</hi> esse iudicio, <hi rend="italic">si</hi> videbitur <hi rend="italic">res</hi> exigere aliquid inserendum esse de meo. Cum paulo supra de dispositionis partibus et naturali ordine diceremus, de partibus orationis fecimus mentionem, quod non placet suspensum et incertum relinquere. Reddemus igitur, neque ita multo post, quod ad status attinet: interim videamus, quod ad partes orationis attinet, quae in illis praecepta sunt. </p>
          </div>
    
-         <div type="cap" n="16">
+         <div type="cap" n="17">
             <p> 
                <hi rend="expanded">Partes orationis</hi> sunt, ut quidam volunt, quattuor: exordium, narratio, argumentatio, peroratio sive conclusio. Qui videntur plenius tradere, partes orationis faciunt <supplied>sex</supplied>: exordium, narrationem, partitionem, confirmationem, reprehensionem, perorationem. Hic animadvertimus partitionem additam solam, ceterum argumentationem in duas partes divisam, ut sit altera pars eius confirmatio, altera reprehensio. Verum ab initio singulas consideremus.</p>
             <p>

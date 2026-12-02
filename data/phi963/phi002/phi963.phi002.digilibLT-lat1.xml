@@ -39,16 +39,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="paragraph" matchPattern="(\w+).(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/tei:p/tei:seg[@n='$2'])">
-               <p>This pointer pattern extracts paragraphs</p>
-            </cRefPattern>
-            <cRefPattern n="section" matchPattern="(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
-               <p>This pointer pattern extracts sections</p>
-            </cRefPattern>
-         </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+        <citeStructure match="./p/seg" use="@n" unit="paragraph" delim="." />
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -101,7 +96,7 @@
          <div type="section" n="1">
             <head>I. De nomine</head>
             <p>
-               <milestone unit="row" n="riga 2 vol. V Keil"/>
+               <milestone unit="row" n="riga2vol.VKeil"/>
                <seg type="par" n="1"> Omnia nomina quinque vocalibus ablativo casu terminantur, ‛a’
                   ‛e’ ‛i’ ‛o’ ‛u’, id est quicquid declinaveris de nomine ablativum casum in has
                   litteras ducit, ut puta ‛haec Iulia ab hac Iulia’, ‛hic paries ab hoc pariete’,
@@ -129,7 +124,7 @@
                </seg>
                <seg type="par" n="6"> Sed ut colligas ablativus quando exeat in has litteras,
                   regulam genetivi singularis attende. Si in ‛ae’ exierit genetivus ablativum in
-                     <milestone unit="page" n="p. 534 vol. V Keil"/> ‛a’ mittit, ut ‛huius Iuliae ab
+                     <milestone unit="page" n="p.534vol.VKeil"/> ‛a’ mittit, ut ‛huius Iuliae ab
                   hac Iulia’, ‛huius Musae ab hac Musa’. </seg>
                <seg type="par" n="7">Genetivus si in ‛is’ exierit plerumque in ‛e’, aliquando in
                   ‛i’, numquam in ‛o’ mittit ablativum, ut puta ‛huius parietis ab hoc pariete’,
@@ -177,7 +172,7 @@
                <seg type="par" n="16"> deinde quia in his nominibus generis neutri ablativo casui
                   adici debet ‛a’ littera et statim fieri nominativus pluralis, ut puta ‛ab hoc
                   monili’, adice ‛a’, ‛monilia’, ‛ab hoc sedili’ adice ‛a’, <milestone unit="page"
-                     n="p. 535 vol. V Keil"/> ‛facilia’. Sic ergo per omnia observabis, in talibus
+                     n="p.535vol.VKeil"/> ‛facilia’. Sic ergo per omnia observabis, in talibus
                   dumtaxat nominibus. <lb/>
                </seg>
                <seg type="par" n="17"> Genus neutrum numquam in nominativo habet ‛a’ nisi in
@@ -233,7 +228,7 @@
                <seg type="par" n="26">Nunc regulam comparationis accipe.<lb/> Masculinum genus
                   comparatur per has syllabas: per ‛us’, per ‛er’, per ‛ex’; per ‛us’, ut ‛doctus
                   doctior doctissimus’; per ‛er’, ut ‛asper asperior asperrimus’, sic ‛niger nigrior
-                     <milestone unit="page" n="p. 536 vol. V Keil"/> nigerrimus’ et cetera talia;
+                     <milestone unit="page" n="p.536vol.VKeil"/> nigerrimus’ et cetera talia;
                   per ‛ex’ in genere masculino unum nomen est quod vadit per gradus, ut ‛senex
                   senior’; superlativum non habet, nec enim dicimus ‛senissimus’. <lb/>
                </seg>
@@ -282,7 +277,7 @@
                </seg>
                <seg type="par" n="36"> Quaestio est quando producimus ‛decoris’, quando corripimus.
                   A genere neutro corripimus ab eo quod est ‛decus’; a genere masculino producimus
-                  ab eo <milestone unit="page" n="p. 537 vol. V Keil"/> quod est ‛decor’. Producitur
+                  ab eo <milestone unit="page" n="p.537vol.VKeil"/> quod est ‛decor’. Producitur
                   enim ‛decoris’, quomodo ‛honoris’ ‛caloris’, ‛candoris’, ‛coloris’. <lb/>
                </seg>
                <seg type="par" n="37"> Omnia quae finem significant non diminuuntur, ut puta ipse
@@ -328,7 +323,7 @@
                </seg>
                <seg type="par" n="45"> Omnes litterae generis neutri sunt, numeri tantum singularis:
                   aptote declinantur ita: ‛hoc a, huius a, huic a, hoc a, o a, ab hoc a’; sic ‛b’,
-                  sic ‛c’, <milestone unit="page" n="p. 538 vol. V Keil"/> sic ‛d’, sic omnes; si
+                  sic ‛c’, <milestone unit="page" n="p.538vol.VKeil"/> sic ‛d’, sic omnes; si
                   vero adicias ‛littera’, fiunt generis feminini, ut dicas ‛a littera’, ‛b littera’,
                   ‛c littera’. <lb/>
                </seg>
@@ -377,7 +372,7 @@
                   facit, nec ‛i’ terminatur nec ‛ossia’ dicimus, remanet ‛ab osse’. Nec ablativus
                   ergo singularis exiret in ‛e’ nisi genetivus ‛is’ haberet. Genetivus ideo exit in
                   ‛is’ quia nominativus ‛os’ habet, non ‛um’. Vnde declinamus sic: ‛hoc os huius
-                  ossis huic <milestone unit="page" n="p. 539 vol. V Keil"/> ossi hoc os o os ab hoc
+                  ossis huic <milestone unit="page" n="p.539vol.VKeil"/> ossi hoc os o os ab hoc
                   osse’, et pluraliter ‛haec ossa horum ossuum his ossibus haec ossa o ossa ab his
                   ossibus’. </seg>
                <seg type="par" n="54"> Sed hoc nomen corripimus in nominativo singulari; ab eo vero
@@ -416,7 +411,7 @@
                <seg type="par" n="62"> ‛Is’ si fuerit nominativus, in genere masculino et in communi
                   in ‛i’ mittunt ablativum, in ‛e’ vero mittunt cum genus femininum fuerit, ut ‛lis
                   lite’, ‛vitis vite’, ‛cutis cute’, ‛cotis cote’. <milestone unit="page"
-                     n="p. 540 vol. V Keil"/>
+                     n="p.540vol.VKeil"/>
                </seg>
                <seg type="par" n="63"> ‛Os’ si fuerit nominativus, in ‛e’ mittunt ablativum, ut ‛dos
                   dote’, ‛mos more’, ‛os osse’. </seg>
@@ -463,7 +458,7 @@
                   ‛us’, in ‛u’ mittit ablativum tam in masculino quam in feminino. <lb/>
                </seg>
                <seg type="par" n="72"> Ergo quantum necessitas temporis passa est regulas non parvas
-                     <milestone unit="page" n="p. 541 vol. V Keil"/> nominum scripsimus. Pauca de
+                     <milestone unit="page" n="p.541vol.VKeil"/> nominum scripsimus. Pauca de
                   pronominibus dicamus, in quibus non ardua moles est.</seg></p>
          </div>
          <div type="section" n="2">
@@ -516,7 +511,7 @@
                   ‛iustus iusta iustum’, ‛doctus docta doctum’, ‛pius pia pium’, sic ex nominum
                   regula emanavit analogia et ad hoc pronomen, ut quia ‛ipsus’ dicebant antiqui,
                   fiat in feminino ‛ipsa’, in neutro ‛ipsum’, quomodo dicimus de nomine ‛iustus
-                  iusta iustum’. <milestone unit="page" n="p. 542 vol. V Keil"/>
+                  iusta iustum’. <milestone unit="page" n="p.542vol.VKeil"/>
                   <lb/>
                </seg>
                <seg type="par" n="9"> Pronomen quod dicitur ‛idem’ et masculino servit et neutro:
@@ -573,7 +568,7 @@
                   sunt activa, multa aeque passiva, non tanta neutralia nec communia nec deponentia.
                   Ac per hoc regula activorum passivorumque in immensum tenditur, ceterorum vero
                   verborum regulae a diligentibus colliguntur. <milestone unit="page"
-                     n="p. 543 vol. V Keil"/>
+                     n="p.543vol.VKeil"/>
                   <lb/>
                </seg>
                <seg type="par" n="6"> Ergo diximus de generibus verborum, quot sint; nunc dicendum
@@ -629,7 +624,7 @@
                   in secunda persona ante novissimam litteram. <lb/>
                </seg>
                <seg type="par" n="15">Infinitum vero modum corripit, ut ‛legere’, ‛scribere‛,
-                  ‛facere’, ‛ruere’, non, quem <milestone unit="page" n="p. 544 vol. V Keil"/>
+                  ‛facere’, ‛ruere’, non, quem <milestone unit="page" n="p.544vol.VKeil"/>
                   admodum superiores producunt. Quantum exixstimo apertius dictum est de tertia
                   correpta. <lb/>
                </seg>
@@ -685,7 +680,7 @@
                <seg type="par" n="24"> Diximus de prima coniugatione passivorum et communium
                   deponentiumque verborum, quae ante novissimam syllabam quaeritur. Nunc dicendum et
                   de secunda coniugatione ipsorum verborum, quae similiter illic quaeritur ubi et
-                  prima. In <milestone unit="page" n="p. 545 vol. V Keil"/> passivis, ut ‛moneor
+                  prima. In <milestone unit="page" n="p.545vol.VKeil"/> passivis, ut ‛moneor
                   moneris’: ante ‛ris’ ‛e’ invenimus, quae est secunda coniugatio, quae exit in
                   ‛bor’, ut ‛monebor moneberis monebitur monebimur monebimini monebuntur’;</seg>
                <seg type="par" n="25"> in communibus, ut ‛vereor vereris’, ante ‛ris’ ‛e’ invenis,
@@ -731,7 +726,7 @@
                <seg type="par" n="2"> et declinantur quomodo nomina, ut puta ‛hic legens huius
                   legentis huic legenti’; et sic per omnes casus declinas tam singulari quam in
                   plurali; sic et ‛lecturus’, ‛hic lecturus huius <milestone unit="page"
-                     n="p. 546 vol. V Keil"/> lecturi huic lecturo’ et cetera: ecce traxit a nomine
+                     n="p.546vol.VKeil"/> lecturi huic lecturo’ et cetera: ecce traxit a nomine
                   declinationem. <lb/>
                </seg>
                <seg type="par" n="3"> Sane omnia participia in praesenti tempore aut in ‛ans’
@@ -782,7 +777,7 @@
                   accusativu casu, ut dicat ‛in forum’ ‛in templumi’ ‛in balneum’. Si vero situs
                   est, et significat se fuisse alicubi, ablativo respondet, ut dicat ‛in foro fui’
                   non ‛in forum fui’, sic ‛in templo fui’, sic ‛in thermis fui’. Ergo tu sic
-                  attende, ut, si fuit iam alicubi, <milestone unit="page" n="p. 547 vol. V Keil"/>
+                  attende, ut, si fuit iam alicubi, <milestone unit="page" n="p.547vol.VKeil"/>
                   ablativo respondeat; si it adhuc, accusativo. </seg>
                <seg type="par" n="4"> Abunde dictum sit de praepositionibus. Iam cetera in artibus
                   habes plenissime dicta.</seg>

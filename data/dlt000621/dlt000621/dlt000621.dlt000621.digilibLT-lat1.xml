@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Edictum Theodorici regis</title>
+            <respStmt>
+               <resp>revisione del testo e codifica TEI</resp>
+               <name>Alberto Crotto</name>
+            </respStmt>
+            <author xml:id="AUT000000">
+               <persName type="usualname">Anonymus</persName>
+               <persName type="fullname">Anonymus</persName>
+               <date from="-0001" to="-0002"/>
+               <note type="bio" xml:lang="it">Autore anonimo</note>
+               <note type="bio" xml:lang="en">Anonymous author</note>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2020</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000621</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>
+                  <hi rend="italic">FIRA</hi>, II, (ed. J. Baviera) 2a ed., Firenze 1968, 681-710.</p>
+               <p>L’<hi rend="italic">Edictum Theoderici regis</hi> è una raccolta di leggi attribuita al re Teodorico il Grande, sovrano del regno ostrogoto in Italia dal 493 al 526. Il <hi rend="italic">corpus</hi> comprende leggi e regolamenti che riguardano sia il diritto pubblico sia il diritto penale e processuale. È senz’altro singolare la storia editoriale di questa raccolta di disposizioni giuridiche: l’<hi rend="italic">editio princeps</hi> fu pubblicata per le cure del brillante giurista e umanista Pierre Pithou nel 1579 sulla base di due manoscritti che poi, per ragioni ignote, scomparvero senza lasciare traccia; stando alla descrizione da lui fornita nella <hi rend="italic">praefatio</hi>, essi contenevano una miscellanea di testi tardoantichi e in effetti l’<hi rend="italic">Edictum</hi> è proposto all’interno di una ricca congerie di opere tratte da Cassiodoro, Ennodio e Giordane, accanto a diversi testi giuridici di varia provenienza. L’<hi rend="italic">Edictum</hi> fu attribuito al regno di Teodorico perché lo spirito delle leggi contenute presuppone l’osservanza del <hi rend="italic">ius publicum</hi> e delle <hi rend="italic">leges Romanae</hi>, e soprattutto perché le norme contenute vincolavano sia i Goti sia i Romani, conformemente al disegno politico che Teodorico aveva provato ad attuare durante il suo lungo regno. Allo stato attuale delle ricerche, gli storici del diritto e della storia romana non sono tutti propensi ad accettare l’attribuzione del <hi rend="italic">corpus</hi> all’età di Teodorico, e si oscilla tra varie posizioni: secondo l’ipotesi più cauta, esso sarebbe da attribuire alla volontà normativa non di Teodorico il Grande, ma di Teodorico I re dei Visigoti (in carica dal 419 al 451); altri sono propensi ad accettare una collocazione ai primissimi anni del VI secolo; l’ipotesi più estrema, argomentata da alcuni critici, è quella secondo cui il testo sarebbe un abile falso di età medievale, se non addirittura uscito dalla penna dello stesso Pithou. In mancanza dei due manoscritti, la questione non sembra poter essere risolta in maniera definitiva; una posizione più attenta alle stratificazioni del testo è quella proposta da Orazio Licandro, che riconosce e individua, all’interno di questa raccolta nata da una compilazione desultoria e non sistematica, una serie di nuclei tematici disparati, ascrivibili a un prontuario messo insieme da un anonimo giurista di VI secolo; a questo testo composito fu in seguito dato un crisma di autorevolezza con l’attribuzione a Teodorico. Il testo, costruito secondo una dinamica di aggregazione e consolidamento pluridirezionale, fu probabilmente opera di un anonimo giurista romano, poiché romano è il punto di vista con cui sono presentate le disposizioni, che dividono tra Romani e barbari (mentre Teodorico, nelle <hi rend="italic">Variae</hi> di Cassiodoro, ci tiene a rimarcare la distinzione tra i Goti, ormai compiutamente civilizzati, e l’indistinto universo barbarico). Il silenzio della <hi rend="italic">Pragmatica Sanctio</hi> giustinianea sull’Editto – come quello di Cassiodoro, di Procopio di Cesarea e dell’Anonimo Valesiano – è stato preso come una prova indiretta del fatto che esso non poteva provenire dalla cancelleria regale, ma era un testo di uso privato; lo stesso disordine tematico che caratterizza la successione delle leggi porta a non ritenere il testo come frutto di una regia centrale, dal momento che personaggi come Cassiodoro, Boezio o Simmaco, profondamente competenti in questioni di diritto, sarebbero sicuramente stati interpellati dal re e non avrebbero permesso che il testo fosse lasciato in questo stato. L’<hi rend="italic">Edictum</hi> si apre con un breve prologo, è composto da 154 <hi rend="italic">capita</hi> ed è chiuso da un breve epilogo; è possibile individuare sei gruppi tematici: 1) Diritto giudiziario; 2) Reati contro la pace pubblica; 3) Reati contro la proprietà; 4) Reati contro le donne e l’onore domestico; 5) Disposizioni sul testamento e la donazione; 6) Norme diverse. [D. Di Rienzo]</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference Edition:</p>
+               <p>
+                  <hi rend="italic">FIRA</hi>, II, (ed. J. Baviera) 2nd ed., Firenze 1968, 681-710.</p>
+               <p>The Edictum Theoderici regis is a collection of laws attributed to King Theodoric the Great, sovereign of the Ostrogothic Kingdom in Italy from 493 to 526. The <hi rend="italic">corpus</hi> includes laws and regulations concerning both public and criminal procedural law. The editorial history of this collection of legal provisions is undoubtedly unique: the <hi rend="italic">editio princeps</hi> was published under the care of the renowned jurist and humanist Pierre Pithou in 1579, based on two manuscripts which then, for unknown reasons, disappeared without a trace. According to his description in the <hi rend="italic">praefatio</hi>, they contained a miscellany of late antique texts, and indeed the <hi rend="italic">Edictum</hi> is presented within a rich collection of works drawn from Cassiodorus, Ennodius, and Jordanes, alongside many legal texts of various origins.</p>
+               <p>The <hi rend="italic">Edictum</hi> was attributed to the reign of Theodoric because the spirit of the contained laws presupposes adherence to <hi rend="italic">ius publicum</hi> and <hi rend="italic">leges Romanae</hi>, and especially because the contained norms bound both the Goths and the Romans, in accordance with the political design that Theodoric had attempted to implement during his long reign. At the current state of research, legal historians and scholars of Roman history are not all inclined to accept the attribution of the <hi rend="italic">corpus</hi> to the age of Theodoric, and there are various positions: according to the most cautious hypothesis, it would be attributed to the legislative will not of Theodoric the Great, but of Theodoric I, king of the Visigoths (in office from 419 to 451); others are inclined to accept a placement in the very early years of the VIth century; the most extreme hypothesis, argued by some critics, is that the text would be a medieval forgery, if not even by Pithou himself. In the absence of the two manuscripts, the issue does not seem to be able to be definitively resolved; a position more attentive to the stratifications of the text is proposed by Orazio Licandro, who recognizes and identifies, within this collection a series of thematic <hi rend="italic">nuclei</hi> attributable to a manual put together by an anonymous jurist of the VIth century; to this text authority was subsequently given by attributing it to Theodoric.</p>
+               <p>The text was probably the work of an anonymous Roman jurist, since the viewpoint from which the provisions are presented is Roman, dividing between Romans and barbarians (while Theodoric, in Cassiodorus's <hi rend="italic">Variae</hi>, is keen to emphasize the distinction between the Goths, now completely civilized, and the barbarians). The silence of the Justinian <hi rend="italic">Pragmatica Sanctio</hi> on the Edict - like that of Cassiodorus, Procopius of Caesarea, and the Anonymus Valesianus - has been taken as indirect evidence that it could not have come from the royal chancellery, but was a text for private use; the same thematic disorder that characterizes the succession of laws leads to not considering the text as the result of a central royal authority, since figures like Cassiodorus, Boethius, or Symmachus, deeply knowledgeable in legal matters, would surely have been consulted by the king and would not have allowed the text to be left in this state. The <hi rend="italic">Edictum</hi> opens with a brief prologue, consists of 154 <hi rend="italic">capita</hi>, and is closed by a short epilogue; it is possible to identify six thematic groups: 1) Judicial law; 2) Offenses against public peace; 3) Offenses against property; 4) Offenses against women and domestic honor; 5) Provisions on wills and donations; 6) Various norms. [D. Di Rienzo]</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">FIRA, II, (ed. J. Baviera) 2a ed., Firenze 1968, 681-710.</bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT</hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi> : grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici. <lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt; <lb/>
+               <hi rend="italic">loci desperati</hi> :  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo <lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...] <lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000012">
+                  <catDesc xml:lang="it">Diritto</catDesc>
+                  <catDesc xml:lang="en">Law</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0599" to="0599">500-526 d.C.</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000621.dlt000621.digilibLT-lat1">
+         <div type="praef">
+            <p>Querelae ad nos plurimae pervenerunt, intra provincias nonnullos legum praecepta calcare. Et quamvis nullum iniuste factum possit sub legum auctoritate defendere: nos tamen cogitantes generalitatis quietem et ante oculos habentes illa, quae possunt saepe contingere, pro huiusmodi casibus terminandis praesentia iussimus edicta pendere: ut salva iuris publici reverentia et legibus omnibus cunctorum devotione servandis, quae barbari Romanique sequi debeant super expressis articulis, edictis praesentibus evidenter cognoscant.</p>
+         </div>
+         <div type="cap" n="1">
+            <p>Priore itaque loco statuimus, ut si iudex acceperit pecuniam, quatenus adversum caput innocens contra leges et iuris publici cauta iudicaret, capite puniatur.</p>
+         </div>
+         <div type="cap" n="2">
+            <p>Iudex si pecuniam contra statum aut fortunas cuiuslibet ut sententiam proferret, acceperit et ex hac re sub iusta fuerit examinatione convictus, in quadruplum quod venalitatis studio accepit, exsolvat, illi profuturum contra quem redemptus docebitur tulisse sententiam.</p>
+         </div>
+         <div type="cap" n="3">
+            <p>Iudex quod immerito provincialibus rapuerit, amissa dignitate qua male usus est, in quadruplum reddat his duntaxat, quibus immerito constat ablatum: et si defunctus fuerit, ab eius heredibus haec poena poscatur.</p>
+         </div>
+         <div type="cap" n="4">
+            <p>Officium cuiuslibet iudicii, quod quid ultra quam iussum est exegerit, in quadruplum sub fustuaria poena cogatur exsolvere iis, quibus inclite monstrabuntur ablata.</p>
+         </div>
+         <div type="cap" n="5">
+            <p>Sententia non praesentibus partibus dicta nullius momenti sit, nisi adversus eum prolata doceatur, qui tertio conventus et edictis sollemniter inclamatus adesse contempserit.</p>
+         </div>
+         <div type="cap" n="6">
+            <p>Ut ad officium et sollicitudinem iudicis pertineat, quomodo in executionem mittantur iudicia Ad officium sollicitudinemque iudicis pertinet, ut ea scripto lata definiant, quae apud se aguntur, sententia: et in executionem mitti iubeant, quod fuerit iudicatum.</p>
+         </div>
+         <div type="cap" n="7">
+            <p>Iudex discussis utriusque partis suggestionibus atque documentis id solum iudicare debet, quod iuri et legibus viderit convenire.</p>
+         </div>
+         <div type="cap" n="8">
+            <p>Sine competentis iudicis praecepto nullus ingenuorum sustineat detentionis iniuriam, aut ad iudicium deducatur vel in privata habeatur cuiuslibet praesumptione custodia.</p>
+         </div>
+         <div type="cap" n="9">
+            <p>Si quis autem aliquid eorum admiserit, ad violentiae poenam, quae capitalis est, se non dubitet esse rapiendum.</p>
+         </div>
+         <div type="cap" n="10">
+            <p>Qualemcumque cuiuslibet rei possessorem conveniri iudiciaria auctoritate decernimus et expectari semper iustae cognitionis eventus. Quod si quis qualemcumque possessorem possessione deiecerit, amissionem pro tanta praesumptione vel bonae litis incurrat; reformata scilicet possessione, quam occupaverit, fructus quoque duplos pro tanta temeritate persolvat. Quod si illam possessionem occupaverit, quae eidem minime debebatur, hanc poenam habeat, ut et rem cum fructibus in eo statu domino reddat invasam et aestimationem rei pervasae subire cogatur fisci viribus profuturam. Cuius decreti iusti atque legitimi omnes per provincias iudices et urbe venerabili constitutos vel eorum officia iubemus esse custodes: ita ut si aliquid extiterit, quo se putent exigendae mulctae superius comprehensae pares esse non posse, relationem ad scrinia nostra transmittant, ut a nobis, si ratio poposcerit, districtius vindicetur.</p>
+         </div>
+         <div type="cap" n="11">
+            <p>Quod si possessor pulsatus legibus, non reddiderit rem petitam, et sub cognitionis eventu adversus eum legibus fuerit lata sententia, a die, qua per auctoritatem conventus est et dedit responsum, expensas litis vel sumptus victus exsolvat. Hoc remedio fiet, ut in mala causa nullum litigare delectet.</p>
+         </div>
+         <div type="cap" n="12">
+            <p>Qui per triginta annos quamlibet rem iugiter possidere fuerit adprobatus, neque publico neque privato nomine patiatur aliquam penitus quaestionem. Tali autem possessori etiam auctorum proauctorumque suorum tempora secundum legem proficere debere censemus: illud adiicientes ut si intra triginta annos mota lis fuerit, nec finita, superveniens conclusio XXX annorum eandem sine aliqua dubitatione consumat: quia cuivis satis credimus abundeque sufficere, intra XXX annos et actiones suas rite componere et eas publico iudicio vel privata definitione peragere; ita ut circa pupillarem aetatem privilegia antiquis vel novellis legibus concessa serventur, vel circa eos, qui ex quo competere poterant, post vicesimum et quintum annum intra tricesimum suas legibus proposuerint actiones. Cui casui quinquennii beneficium novella lege probamus adiectum.</p>
+         </div>
+         <div type="cap" n="13">
+            <p>Qui alterum quolibet crimine putaverit accusandum, non prius audiatur nec de exhibitione aliquid iubeatur, nisi se praemissae inscriptionis vinculis obligarit et istud caverit apud competentem iudicem, se eam poenam subiturum, si non probaverit quod intendit, quam possit reus convictus secundum leges excipere: et usque ad eventum iudicii, tam reus quam accusator aequali custodiae sorte teneantur. Nisi forte aut minora sint crimina, in quibus fideiussor praeberi debeat, aut reus adeo nobilis vel splendidi honoris sit, ut suae committi debeat dignitati.</p>
+         </div>
+         <div type="cap" n="14">
+            <p>Sub alterius nomine nullus accuset: quia improbum iudicamus, ut quis alienae utilitatis vel voluntatis, quasi sub specie accusationis executor existat.</p>
+         </div>
+         <div type="cap" n="15">
+            <p>Qui percussorem ad se venientem ferro repulerit, non habetur homicida: quia defensor propriae salutis videtur in nullo peccasse.</p>
+         </div>
+         <div type="cap" n="16">
+            <p>Qui ad possessionem alienam violentus advenerit cum multitudine congregata, si aut ipse aut aliquis ex eodem numero, casu, dum repellitur violentia, occisus fuerit, is qui per necessitatem hoc fecit, a metu poenae liber habeatur.</p>
+         </div>
+         <div type="cap" n="17">
+            <p>Raptorem ingenuae mulieris aut virginis, cum suis complicibus vel ministris, rebus probatis iuxta legem iubemus extingui, et si consenserit rapta raptori, pariter occidatur.</p>
+         </div>
+         <div type="cap" n="18">
+            <p>Si parentes raptae aut curator eius, quae minore aetate rapta est, exsequi et vindicare talis facti culpam forte neglexerit, pactum, quod non licet de hoc crimine faciendo, poenam patiantur exilii.</p>
+         </div>
+         <div type="cap" n="19">
+            <p>Servus vero, si querelam de raptu dissimulari a dominis et pactione crimen senserit definiri atque iudiciis prodiderit, libertate donetur.</p>
+         </div>
+         <div type="cap" n="20">
+            <p>Raptum intra quinquennium liceat omnibus accusare, post quinquennium vero nullus de hoc crimine faciat quaestionem, etiam si intra supra scriptum tempus egisse aliquid de legibus doceatur: maxime cum et filii de hoc matrimonio suscepti exacto quinquennio legitimorum et iure et privilegio muniantur.</p>
+         </div>
+         <div type="cap" n="21">
+            <p>Si quis ancillam alienam aut originariam violenter cum multitudine congregata rapuerit, si ingenuus est, raptoris poena feriatur, quia violentiae crimen admittit: si servus est aut colonus et sua hoc tantum voluntate commisit, simili ratione puniatur.</p>
+         </div>
+         <div type="cap" n="22">
+            <p>Si vero conscio conductore aut iubente aut connivente vel non prohibente hoc fecerit, etiam conductor ipse tamquam facti reus simili poena feriatur. Si autem domino sciente vel iubente hoc fecit, eandem possessionem, de qua raptor egressus est, fisco profuturam dominus incunctanter amittat.</p>
+         </div>
+         <div type="cap" n="23">
+            <p>Si quis intestatus mortuus fuerit, is ad eius successionem veniat, qui inter agnatos atque cognatos gradu vel titulo proximus invenitur, salvo iure filiorum ac nepotum.</p>
+         </div>
+         <div type="cap" n="24">
+            <p>Fiscus tunc agat, quando nec parentum nec filiorum nec nepotum nec agnatorum nec cognatorum nec uxoris et mariti, quae succedat, extare comperitur persona, secundum legum veterum constituta: ita ut fiscus quotiens locum successionis invenerit vel aliqua sibi competentia repetit, actionem, remota titulorum vel officii praesumptione proponat, quia tunc fiscus unamquamque rem merito potest et sine oppressionis alienae iniuria vindicare, dum intercedente sententia pro ipso fuerit iudicatum. Nobis enim, sicut et principes voluerunt, ius cum privatis volumus esse commune.</p>
+         </div>
+         <div type="cap" n="25">
+            <p>Unumquemque possessorem fisci nomine apud competentem iudicem statuimus debere pulsari.</p>
+         </div>
+         <div type="cap" n="26">
+            <p>Clericos religiosasque personas intestatas deficientes, quotiens defuerit qui iure succedat, locum ecclesiae suae secundum leges facere debere praecipimus.</p>
+         </div>
+         <div type="cap" n="27">
+            <p>Curialis si sine successore, quem leges vocant, intestatus defecerit, excluso fisco curiae suae locum faciat.</p>
+         </div>
+         <div type="cap" n="28">
+            <p>Faciendorum testamentorum omnibus quos testari leges permittunt, damus late licentiam: ita ut septem aut quinque testes ingenui ac puberes in conspectu testatoris, uno tempore, eodem rogante subscribant.</p>
+         </div>
+         <div type="cap" n="29">
+            <p>Quod si testator aut literas ignorando aut per necessitatem vicinae mortis propriam subscriptionem non potuerit commodare, tunc octavus testis pro testatore adhibeatur huiusmodi, de cuius fide dubitari omnino non possit: scituris testibus et scriptore praecipue testamenti, quod si quis falsitatis extiterit, sub cognitione decursa se supplicium evadere non posse, quod circa falsarios legum dictat auctoritas.</p>
+         </div>
+         <div type="cap" n="30">
+            <p>Sciat autem scriptus heres vel legatarius aut libertus, quod si eis conniventibus aut scientibus, tale aliquid temptatum fuerit, se non solum emolumento ipso vel fructu eius scripturae esse privandos, verum etiam falsi poenam declinare non posse. In hoc reatu erit quisquis operam aut studium faciendis adhibuerit talius testamentis: cum voluntates velimus esse liberas mortuorum et nihil ibi sibi aliena debeat persuasio vindicare.</p>
+         </div>
+         <div type="cap" n="31">
+            <p>Ne quis voluntatem suam facere volenti aut testes quolibet nomine deterreat aut contradictor existat: cum, si quid actionis fuerit, eam legibus adversum haeredem possit exercere.</p>
+         </div>
+         <div type="cap" n="32">
+            <p>Barbaris, quos certum est reipublicae militare, quomodo voluerint et potuerint, faciendi damus licentiam testamenti, sive domi sive in castris fuerint constituti.</p>
+         </div>
+         <div type="cap" n="33">
+            <p>Is qui ab intestato defuncti sperat hereditatem, si volentem testatorem prohibeat facere testamentum, tanquam ab indigno eius hereditas auferatur.</p>
+         </div>
+         <div type="cap" n="34">
+            <p>Nemo, aut Romanus, aut Barbarus, rem petat alienam, quam si per subreptionem impetraverit, non valebit, et eam se non dubitet cum fructibus redditurum. Salvo eo quod super hac parte superiora nostra edicta ius sanciunt.</p>
+         </div>
+         <div type="cap" n="35">
+            <p>Is qui quasi sub specie utilitatis publicae, ut sic necessarie faciat, delator existit, quem tamen nos execrari omnino profitemur, quamvis vel vera dicens, legibus prohibeatur audiri: tamen si ea, quae ad aures publicas detulerit, inter acta constitutus non potuerit adprobare, flammis debet absumi.</p>
+         </div>
+         <div type="cap" n="36">
+            <p>Si quis ad nuptias non legitimas aspiraverit, legum censuram penitus non evadat; qui nec iustum matrimonium nec filios sciat se habere legitimos.</p>
+         </div>
+         <div type="cap" n="37">
+            <p>Intra annum mortis mariti si mulier nupserit Intra annum mortis mariti nulla ad secundas nuptias migret: sed nec furtim se misceat illi, cuius post annum erit uxor futura, quia leges videtur circumscribere voluisse. Idcirco utramque personam stupri ream esse praecipimus. Quam querelam damus tantum filiis et propinquis, ut quod in talibus causis legibus competit, exsequantur.</p>
+         </div>
+         <div type="cap" n="38">
+            <p>Adulteri et adulterae, intra iudicia convicti, interitum non evadant; ministris eiusdem criminis aut consciis pariter puniendis.</p>
+         </div>
+         <div type="cap" n="39">
+            <p>Qui ut adulterium fieret, domum vel casam praebuit; quive mulieri, ut adulterio consentiret, suasit, capite puniatur.</p>
+         </div>
+         <div type="cap" n="40">
+            <p>Qui falsum nesciens allegavit, ad falsi poenam minime teneatur.</p>
+         </div>
+         <div type="cap" n="41">
+            <p>Qui falsum fecerit, vel sciens falso usus fuerit, aut alterum facere suaserit, aut coegerit, capitali poena feriatur.</p>
+         </div>
+         <div type="cap" n="42">
+            <p>Qui varium aut falsum testimonium dixerint, aut utrique parti prodiderint, in exilium dirigantur.</p>
+         </div>
+         <div type="cap" n="43">
+            <p>Nullus ad potentem Romanum aut Barbarum proprias quolibet titulo transferat actiones. Quod si fecerit, iacturam litis iurgator incurrat, et is qui susceperit, medietatem pretii rei aestimatae fisco cogatur inferre. Qua poena teneri praecipimus etiam eos, qui rem in lite positam in huiusmodi crediderint transferendam esse personam; quoniam volumus, ut remota persona potentioris, aequa iurgantes sorte confligant. Litigantibus vero post caussae terminum, largiendi quod vicerint, cui voluerint personae, concedimus potestatem.</p>
+         </div>
+         <div type="cap" n="44">
+            <p>Nullus se potens Romanus aut Barbarus tanquam defensor aut suffragator negotio misceat.</p>
+         </div>
+         <div type="cap" n="45">
+            <p>Nullus alienae rei vel suae titulos prorsus adfigat: cum soli fisco hoc privilegium, his quae possidet iure vel corpore, videatur esse concessum.</p>
+         </div>
+         <div type="cap" n="46">
+            <p>Is qui in ea re quam possidet, iudicis praeceptione conventus, titulum potentis nomine adfixum adversario suo crediderit opponendum, eius possessionis aut casae, quam sub hac fraude vindicare temptaverit, amissione mulctetur: nec repetendae actionis, etsi competere possit, habeat facultatem.</p>
+         </div>
+         <div type="cap" n="47">
+            <p>Ille vero qui possessa ab aliis praedia titulis occupaverit, capite puniatur.</p>
+         </div>
+         <div type="cap" n="48">
+            <p>Libertos originarios aut servos contra patronos suos eorumque liberos non audiri Libertos originarios, vel servos, dominos aut patronos suos eorumque liberos deferentes, in quolibet negotio prohibemus audiri: quia huiusmodi personae neque in civilibus neque in criminalibus causis contra patronos aut dominos eorumque liberos, etiamsi pro his dicant, vocem possunt habere legitimam; quos in huiusmodi facto deprehensos, in ipso actionis exordio gladiis oportet extingui.</p>
+         </div>
+         <div type="cap" n="49">
+            <p>Hoc etiam de familiaribus servari deberi censemus, qui cuiuslibet familiaritati vel domui inhaerentes, delatores aut accusatores emerserint: excepto tamen crimine maiestatis.</p>
+         </div>
+         <div type="cap" n="50">
+            <p>Occultis secretisque delationibus nihil credi debet: sed eum qui aliquid defert, ad iudicium venire convenit; ut si quod detulit, non potuerit adprobare, capitali subiaceat ultioni.</p>
+         </div>
+         <div type="cap" n="51">
+            <p>Donationes sub hac sollemnitate praecipimus celebrari. Quod si cuiuslibet pretii res mobiles fortasse donetur, vel certe mancipium, sola traditione largientis sit perfecta donatio; quae tamen scripturae fide possit ostendi, cui testium subscriptio adiecta monstretur.</p>
+         </div>
+         <div type="cap" n="52">
+            <p>Si vero praedium rusticum aut urbanum quisquam libero arbitrio conferre voluerit, scriptura munificentiae etiam testium subscriptionibus roborata gestis municipalibus allegetur; ita ut confectioni gestorum praesentes adhibeantur tres curiales, et magistratus, et pro magistratu defensor civitatis cum tribus curialibus aut duumviri vel quinquennales: qui si defuerint, in alia civitate, quae haec habuerit, allegationis firmitas impleatur, aut apud iudicem eiusdem provinciae, quod donatum fuerit, allegetur.</p>
+         </div>
+         <div type="cap" n="53">
+            <p>De traditione vero quam semper in locis secundum leges fieri necesse est, si magistratus, defensor, aut duumviri quinquennales forte defuerint, ad conficienda introductionem gesta tres sufficiant curiales: dummodo vicinis scientibus impleatur corporalis introductionis effectus.</p>
+         </div>
+         <div type="cap" n="54">
+            <p>Ideo uxor a marito, aut maritus ab uxore, nisi probatis causis, quas leges comprehendunt, omisso repudio, a iugali vinculo non recedant. Causae autem debent esse divortii: si maritus aut homicida, aut maleficus, aut sepulchrorum violator ab uxore in examine fuerit adprobatus. Maritus quoque his criminibus convictam merito dimittat uxorem, si adulteram, vel maleficam, vel etiam quam vulgus adpellat aggagulam, in iudicio potuerit adprobare. Quibus edoctis, maritus, et dotem lucretur, et sponsalitiam recipiat vel sibi habeat largitatem, et tituli utriusque proprietatem secundum leges filiis eum iubemus servare communibus. Pari etiam modo, si mulier maritum superioribus criminibus involutum a iudicatione convicerit, et dotem recipiat, et sponsalitiam lucro habeat largitatem. Cuius tamen sponsalitiae tantum donationis proprietatem liberis communibus etiam ipsa conservet: et nubendi vel non nubendi licentiam pro constitutis veteribus sortiatur.</p>
+         </div>
+         <div type="cap" n="55">
+            <p>Omnes appellationes suscipiant ii provinciarum iudices, a quibus provocari potest: quando optimae conscientiae conveniat etiam superfluam appellationem sine dubitatione suscipere, dum de appellationis merito sacer possit perpensis legibus cognitor iudicare. Quod si iudex suam absentiam procuravit, ne appellatorios libellos accipiat: in locis celeberrimis, qui appellare voluerit, libellum de absentia iudicis et de sua appellatione exhibere debere censemus. Iudex autem, qui aut suscipere appellationem contempserit, aut certe in custodiam dederit, aut verberaverit, aut aliquo dispendio laeserit appellantem, decem librarum auri amissione feriatur, quas fisci compendiis cura sacri cognitoris praecipimus aggregari; officium quoque, cuius interest, mulctae legitimae subiacebit.</p>
+         </div>
+         <div type="cap" n="56">
+            <p>.Abactor animalium vel gregum atque pecorum alienorum, sive ea de stabulis, sive de pascuis abegerit, gladio puniatur, et in quadruplum amittentis damno de eius substantia consulatur. Quod si servus aut originarius fuerit, dominus pro his conventus legibus, si maluerit, aut, ut supra diximus, satisfaciat, aut impetitos ad poenam mortis iudici publico tradere non moretur.</p>
+         </div>
+         <div type="cap" n="57">
+            <p>Abactor si usque ad unum equum, duas equas, totidemque boves, et usque ad decem capras, et quinque porcos tulisse tam de stabulis, quam de pascuis fuerit adprobatus, sive per surreptionem, sive ea violenter abduxerit, severissime puniatur: quidquid vero intra suprascriptum numerum animalium vel porcorum a quocunque sublatum fuerit, tanquam furtum sub quadrupli poena solvatur.</p>
+         </div>
+         <div type="cap" n="58">
+            <p>Qui bovem, vel equum errantem, vel aliud pecus abduxerit, furti magis reus tenendus est, et in quadruplum animalia vel pecora sublata restituat: nisi ea ab eo die quo invenerit, septem diebus continuis in publicis celeberrimisque locis, aut ante praetorium iudicis, proposuerit: hoc enim facto nullius poenae damna sustineat.</p>
+         </div>
+         <div type="cap" n="59">
+            <p>Qui ingenuam virginem per vim corruperit, si idoneo patrimonio gratulatur, et est genere nobilis et eandem accipere cogatur uxorem; ita ut ei sponsalitiae titulo largitatis quintam partem patrimonii sui noverit conferendam. Quod si iam habens uxorem ista commiserit, tertiam partem patrimonii sui illi, quam per vim corruperit, sub idonea et solemni scriptura dare cogatur; ut illa quae per eum iacturam pudoris incurrit, honestum possit invenire coniugium. Si autem nullo patrimonio aut nobilitate fulcitur oppressor et violator pudoris ingenui, supplicio adficiatur extremo.</p>
+         </div>
+         <div type="cap" n="60">
+            <p>Si quis viduae stuprum violenter intulerit, cuiuslibet loci corruptor adulterii poena depereat.</p>
+         </div>
+         <div type="cap" n="61">
+            <p>Si quis vero servus, etiamsi cum volente et adquiescente vidua hoc crimen admiserit, flammis ultricibus exuratur: illa quoque adulterii poena damnnda, quae non erubuit servili subiacere libidini.</p>
+         </div>
+         <div type="cap" n="62">
+            <p>Si matrona vidua alicuius libidine volens corrupta sit, stuprum admittitur; nisi forte vilis vulgarisque sit mulier. Cum his enim viduis adquiescentibus si quis concubuerit, quas artis operam, aut ministerii laborem publice exercere constiterit, hoc crimine nec ipse nec illae teneantur obnoxii.</p>
+         </div>
+         <div type="cap" n="63">
+            <p>Si servus alienus aut originarius ingenuam virginem per vim corruperit, aut stuprum viduae per vim intulerit, convento domino, rebus discussis atque patefactis, capite feriatur.</p>
+         </div>
+         <div type="cap" n="64">
+            <p>Ancillam alienam virginem vel originariam cuiuslibet aetatis, quisquis ingenuus, nulli tamen quolibet modo obnoxius civitati, corruperit, si dominus voluerit, aut corruptor ipse rogaverit, et apud gesta professus fuerit, mansurus in domini mulieris potestate, eius quam vitiavit contubernium non relinquat, nec, eadem mortua, discedendi habeat facultatem. Quod si dominus ancillae non consenserit, aut ille profiteri noluerit, tunc aut huius meriti duo mancipia domino tradat, eius iuri profutura, si eius substantia patiatur: aut si hoc implere non potuerit, caesus districtissime fustibus vicinae civitatis collegio deputetur: quod iudex eiusdem loci, periculi sui memor, implere et custodire debebit.</p>
+         </div>
+         <div type="cap" n="65">
+            <p>Quotiens se ancillae ingenuus, aut originarius, aut servus forte miscuerit, necesse est ut omnis matrem sequatur agnatio, id est, filii omnes ad dominum ancillae pertineant.</p>
+         </div>
+         <div type="cap" n="66">
+            <p>Quotiens vero se originariae servus alienus ingenuusve miscuerit, nihilominus omnes filii matrem sequantur.</p>
+         </div>
+         <div type="cap" n="67">
+            <p>Si vero originarius alienus se originariae fortasse coniunxerit, duas filiorum partes originarii dominus, et tertiam sobolis originariae dominus consequatur.</p>
+         </div>
+         <div type="cap" n="68">
+            <p>Originaria ex quo de ingenuo solo discesserit, intra vicennii spatia repetatur. Quod si originaria, expletis viginti annis, domino sub hac praescriptione perierit, simul eius agnatio, intra viginti annos suscepta a domino mulieris servato novellae legis tenore non pereat.</p>
+         </div>
+         <div type="cap" n="69">
+            <p>Quisquis curialem, aut collegiatum, aut servum, per triginta annos possederit, qui nullam patriae suae collationem subisse monstratur, eos praediorum dominis iubemus adquiri: quia in nullo tricennalis legis saluberrimum constitutum sub qualibet patimur occasione turbari: quam sive adversus privatum, sive adversus fiscum, suam, quemadmodum leges praecipiunt, obtinere convenit firmitatem. Et quia frequenter scimus tales calumnias in perniciem dominorum, conniventibus rusticis aut curialibus excitari, quo conlationem praestitisse dicantur: hoc eatenus valebit, si sciente possessionis domino, et non reluctante, aut certe procuratore, conductoreque eius, cum dominus in transmarinis fuerit regionibus constitutus, conlationem praestitam, fuerit adprobatum.</p>
+         </div>
+         <div type="cap" n="70">
+            <p>Si servus cuiuslibet nationis ad quamlibet ecclesiam confugerit, statim domino veniam promittente reddatur: nec enim ultra unum diem ibidem residere praecipimus. Qui si exire noluerit, vir religiosus archidiaconus eiusdem ecclesiae, vel presbyter atque clerici, eundem ad dominum suum exire compellant, et domino indulgentiam praestanti sine dilatione contradant. Quod si hoc suprascriptae religiosae personae facere forte noluerint, aliud mancipium eiusdem meriti domino dari cogantur: ita ut etiam illud mancipium quod in ecclesiae latebris commoratur, si extra ecclesiam potuerit comprehendi, a domino protinus vindicetur.</p>
+         </div>
+         <div type="cap" n="71">
+            <p>Si quis in causa publici debiti ad ecclesiam quamlibet convolaverit, archidiaconus eum compellat egredi, ad edenda legibus ratiocinia sua: aut si hoc facere noluerit, eius substantiam, quam ad ecclesiam detulit, sine mora contradat. Quod nisi fecerit, quanti interest utilitatis publicae, archidiaconus cogatur exsolvere.</p>
+         </div>
+         <div type="cap" n="72">
+            <p>Testamenta, sicut leges praecipiunt, allegentur: hoc modo fides voluntatis alienae titubare non poterit.</p>
+         </div>
+         <div type="cap" n="73">
+            <p>Auctoritates quorumlibet iudicium, vel praecepta cuiuslibet sedis ac potestatis, sola publica servata civitate exequantur officia: et conventum sufficiat promittere, se ad iudicium esse venturum, nihil ultra praesumat apparitor. Et illius sedis apparitor executiones suscipiat, unde praecepta manaverint. Quod si alterius miles, alterius iudicis auctoritatem exsequi forte temptaverit, amissionem cinguli, fustibus caesus, incurrat: litigator autem negotium incunctanter amittat.</p>
+         </div>
+         <div type="cap" n="74">
+            <p>Si petitor improbe litem cuiuscunque rei alteri forte commoverit, et fuerit sub iusta examinatione convictus, ex die plantati solemniter iurgii, sumptus et litis expensas, quas se pulsatus immerito sustinuisse docuerit, a petitore recipiat, sub aestimatione scilicet iudicis, aut bonorum virorum ex delegatione noscentium: quorum iustitiae et deliberationis erit, quales sumptus litis et expensas eum, qui importune alterum ad publicum deduxerit examen, redhibere conveniat.</p>
+         </div>
+         <div type="cap" n="75">
+            <p>Qui etiam armatis hominibus, ferro, fuste, lapide, de possessione quemquam domo, villa expulerit, expugnaverit, obsederit, clauserit, aut si forte propter hanc rem homines suos praestiterit, locaverit, conduxerit, turbam, seditiones, incendium fecerit, ad violentiae poenam, quae est superius adscripta, teneatur. Si quis autem sepeliri mortuum, quasi debitorem suum adserens, prohibuerit, honestiores bonorum suorum partem tertiam perdant, et in quinquennale exilium dirigantur: humiliores caesi fustibus, perpetui exilii damna sustineant.</p>
+         </div>
+         <div type="cap" n="76">
+            <p>Illis res occupata per violentiam intra annum momenti iure, salva proprietatis causa reddetur, qui eandem rem, quam alterius praesumptione perdidit, nec violenter, nec abscondite, nec precario possidet.</p>
+         </div>
+         <div type="cap" n="77">
+            <p>Si servi de irrogata violentia convicti fuerint, aut certe confessi, et hoc domini praecepto factum sub iusta et diligenti cognitione constiterit, domino ad violentiae poenam retento, pervasa reddantur, servis nihilominus extremo supplicio puniendis, si violentiam eos sua temeritate commisisse claruerit.</p>
+         </div>
+         <div type="cap" n="78">
+            <p>Qui ingenuum plagiando, id est sollicitando, in alia loca translatum aut vendiderit, aut donaverit, vel suo certe servitio vindicandum crediderit, occidatur.</p>
+         </div>
+         <div type="cap" n="79">
+            <p>Qui ingenuum in servitute tenet, nec conditioni potest obnoxium comprobare, et calumniae et iniuriarum reus teneatur adstrictus.</p>
+         </div>
+         <div type="cap" n="80">
+            <p>Qui mancipium alienum sollicitaverit, tres alios eiusdem meriti, et ipsum domino cum peculio suo reddat. Quod si quis a quolibet bona fide suscipitur quo se dicat ingenuum, suscipientis haec debet esse cautela, ut eum ducat ad gesta, et se profiteatur ingenuum: quo facto dum a domino servus aut originarius postulatus fuerit et probatus, solus sine retinentis incommoditate reddatur.</p>
+         </div>
+         <div type="cap" n="81">
+            <p>Si quis nesciens a plagiatore mancipia comparaverit, reatu plagii non potest obligari.</p>
+         </div>
+         <div type="cap" n="82">
+            <p>Si ingenuus distrahatur, nullum praeiudicium sui status incurrit, nisi forte tacendo de ingenuitate sua, emptoris ignorantiam maior aetate circumvenerit. Nam de plagio adversus venditorem pro defensione vel iniuria agere potuit nisi pretium quod pro eo datum fuerit, cum suo voluerit venditore partiri. Tunc enim praeiudicium conditionis incurret, quod sibi ipse dissimulando et consentiendo pepererit.</p>
+         </div>
+         <div type="cap" n="83">
+            <p>Qui ingenuum celaverint, vendiderint, vel scientes comparaverint, humiliores fustibus caesi in perpetuum dirigantur exilium; honestiores confiscata tertia parte bonorum suorum, poenam patiantur nihilominus quinquennalis exilii.</p>
+         </div>
+         <div type="cap" n="84">
+            <p>Quisquis servum sive colonum alienum sciens fugitivum susceperit aut occultaverit, ipsum domino cum mercedibus et peculio eius et eiusdem meriti alterum reddat. Quod si secundo aut tertio eundem fugitivum idem apud quem fuerat, suscipiendum esse crediderit, praeter ipsum, cum mercedibus, tres alios domino eius tradat. Mancipium tamen ipsum, ne forte propter capiendum lucrum callide et dolose a domino ad domum eius, qui susceperat, immissum fuerit, oportet in examinatione torqueri: ut si per interrogationem in quaestionem positi constiterit a domino suo ad domum alterius fraudulenter immissum, fisci protinus compendiis adplicetur.</p>
+         </div>
+         <div type="cap" n="85">
+            <p>Servos sollicitatos ab altero vel furto ablatos, si scientes alii susceperunt, non tantum de his susceptis conveniri et eos reddere debent, sed etiam ad poenalem actionem furti detinendi sunt.</p>
+         </div>
+         <div type="cap" n="86">
+            <p>Qui servum alienum invito domino apud se tenuerit, furti est actione pulsandus.</p>
+         </div>
+         <div type="cap" n="87">
+            <p>In fuga positus servus nec vendi, nec donari potest.</p>
+         </div>
+         <div type="cap" n="88">
+            <p>Si abactor sollicitator ac fur, antequam per auctoritatem iudicis convincatur, mortuus fuerit, haeredes eius pro delicto auctoris sui in nullo teneantur obnoxii, nisi ob earum tantum rerum repetitionem, quas ad eos pervenisse constiterit.</p>
+         </div>
+         <div type="cap" n="89">
+            <p>Si quis sibi, ut aliquem terreat, militiam confinxerit, vel adsumpserit quam non habeat potestatem, viliores fustibus caesi perpetuae relegationis mala sustineant, honestiores exilii patiantur incommoda.</p>
+         </div>
+         <div type="cap" n="90">
+            <p>Qui testamentum, codicillum, tabulas, rationes, gesta, libellos, cautiones, epistolas in fraudem alterius, quocumque loco deleverint, mutaverint, subiecerint, subrepserint, incenderint, raserint, aut aes, argentum, vel ferrum inauratum scientes pro auro dederint, vel vendiderint, vel subposuerint, quique pro argento stamnum subiecerint, vel exteriorem circulum solidi praeciderint, quive, ut id fieret, iusserint operamve dederint, poenam sustineant falsi crimini constitutam.</p>
+         </div>
+         <div type="cap" n="91">
+            <p>Qui testibus pecuniam dederit, ut falsum testimonium dicant, vel certe quod sciunt taceant, aut non exprimant veritatem, vel iudici praemium dederint, ut sententiam contra iustitiam dicat, vel non iudicet, humiliores <supplied>capite</supplied> puniantur, honestiores bonorum suorum amissione multentur.</p>
+         </div>
+         <div type="cap" n="92">
+            <p>Si sponsa pervasa a sponso ad eius domum non tradita venerit, sponsus raptoris crimine non teneatur.</p>
+         </div>
+         <div type="cap" n="93">
+            <p>Invitus pater familiam suam in matrimonium nulli dare compellatur.</p>
+         </div>
+         <div type="cap" n="94">
+            <p>Parentes qui cogente necessitate filios suos alimentorum gratia vendiderint, ingenuitati eorum non praeiudicant; homo enim liber pretio nullo aestimatur.</p>
+         </div>
+         <div type="cap" n="95">
+            <p>Nec pro pignore filii a parentibus alicui dari possunt: et si sciens creditor ingenuos pro pignore a parentibus susceperit, in exilium dirigetur. Operas enim tantum parentes filiorum, quos in potestate habuerint, locare possunt.</p>
+         </div>
+         <div type="cap" n="96">
+            <p>Qui in libertate degens ad servitutem vocatur, rei partes sustinet: ideo petitori eius, vel illi qui se dominum dicet, incumbet servum suum docere. Si vero ex possessione servitutis in libertatem reclamet, defensori eius necesse est liberum comprobare.</p>
+         </div>
+         <div type="cap" n="97">
+            <p>Qui casam, domum, aut villam alienam inimicitiarum causa incenderit: si servus, colonus, ancilla, originarius fuerit, incendio concremetur: si ingenuus hoc fecerit, restituat quidquid dispendii acciderit per illud, quod commovit, incendium, aedificiumque renovet, et aestimationem insuper consumptarum rerum pro poena talis facti cogatur exsolvere; aut si hoc sustinere pro tenuitate nequiverit, fustibus caesus perpetui exilii relegatione plectatur.</p>
+         </div>
+         <div type="cap" n="98">
+            <p>Ex eo vero incendio, quod incaute servus aut colonus in domini sui agro supponit, si vicini forte arbores frugiferas, aut sylvas, vineta, vel segetem laeserit, sive aliud quodlibet dispendium adtulerit, aut aestimatione habita dominus eius, per quem vicino damnum continget, sarciat atque compenset: aut ipsum qui ignem supposuit, si hoc magis elegerit, pro facti culpa tradat iudici puniendum.</p>
+         </div>
+         <div type="cap" n="99">
+            <p>Qui hominem sine audientia, et sine potestate vel iurisdictione iudicis competentis immerito iusserit vel suaserit occidi, tanquam reus homicidii occidatur.</p>
+         </div>
+         <div type="cap" n="100">
+            <p>Servus alienus in alterius caput torqueri non potest: nisi delator, aut accusator, cuius interest probare quod intendit, precium eius, quantum dominus taxaverit, inferre paratus sit.</p>
+         </div>
+         <div type="cap" n="101">
+            <p>Qui servum ideo comparavit, ne adversus se torqueretur, restituto pretio resoluta venditione, adversus eum qui fraudulenter emerat, debet subiici quaestioni.</p>
+         </div>
+         <div type="cap" n="102">
+            <p>Si servus ad hoc fuerit manumissus ne torqueatur, quaestio de eo nihilominus haberi potest.</p>
+         </div>
+         <div type="cap" n="103">
+            <p>Ubi quod facinus commissum dicitur, ibi deferendum et vindicandum est. Hi enim qui accusantur, de provincia ad aliam provinciam transferri non debent, ne per longum iter eripiantur, aut fugiant: nec interest si ingenui, vel liberti, vel servi sint, qui aliquid criminosum commisisse dicuntur.</p>
+         </div>
+         <div type="cap" n="104">
+            <p>Qui effodiunt terminos, vel exarant limites, finem scilicet designantes, aut arbores terminales evertunt, si servi sunt aut coloni, et sine conscientia vel iussu domini fecerint, [capite] puniantur. Si vero hoc imperante domino factum esse constiterit, idem dominus tertiam partem bonorum suorum perdat, fisci iuribus profuturam: servo ipso aut colono nihilominus capite puniendo.</p>
+         </div>
+         <div type="cap" n="105">
+            <p>Qui limites inter duos fundos debeant observari Eos terminos observandos, quos duorum fundorum dominus inter utrumque praedium, cum ex his unum alienaret, servari debere constituit; non eos, qui singulos fundos antiqua institutione separabant.</p>
+         </div>
+         <div type="cap" n="106">
+            <p>Quotiens aliquod negotium consensu litigantium aut sententia iudicis sacramentis fuerit diffinitum, retractari non poterit: nec de periurio agere cuiquam vel movere permittitur quaestionem.</p>
+         </div>
+         <div type="cap" n="107">
+            <p>Qui auctor seditionis vel in populo vel in exercitu fuerit, incendio concremetur.</p>
+         </div>
+         <div type="cap" n="108">
+            <p>De his, qui pagano ritu sacrificaverint Si quis pagano ritu sacrificare fuerit deprehensus, arioli etiam atque umbrarii, si reperti fuerint, sub iusta aestimatione convicti, capite puniantur; malarum artium conscii, id est malefici, nudati rebus omnibus, quas habere possunt, honesti perpetuo damnantur exilio, humiliores capite puniendi sunt.</p>
+         </div>
+         <div type="cap" n="109">
+            <p>Si servus aut colonus domino nesciente violenter aliqua rapiat, dominus eius intra annum in quadruplum, post annum in simplum convenietur: aut pro noxia certe, si hoc magis elegerit, ipsum servum vel colonum noverit ad poenam iudici contradendum: ita ut, quod ad eum ex ipsa servi violentia pervenisse constiterit, reddat. At si conventus eum fugisse dixerit, executionem eius conquerenti dedisse sufficiat.</p>
+         </div>
+         <div type="cap" n="110">
+            <p>Qui sepulchrum destruxerit, occidatur.</p>
+         </div>
+         <div type="cap" n="111">
+            <p>Qui intra urbem Romam cadavera sepelierit, quartam partem patrimonii sui fisco sociare cogatur: si nihil habuerit, caesibus fustibus civitate pellatur.</p>
+         </div>
+         <div type="cap" n="112">
+            <p>Damnatorum ex quibuslibet criminibus bona filiis primum ac parentibus, vel propinquis usque ad tertium gradum proficiant: quod si eos non habuerint, fisco omnia solvantur.</p>
+         </div>
+         <div type="cap" n="113">
+            <p>Si curialis damnatus filios reliquerit, totum, quod dimisit, ipsi capiant: si non habuerit filios, ad curiam eius perveniant facultates; excepta causa maiestatis, in qua omnium damnatorum bona nec ad filios, si habeant, sed ad solum fiscum, secundum legum cauta, necesse est pervenire.</p>
+         </div>
+         <div type="cap" n="114">
+            <p>Si addictos damnatosque iudiciis clerici vel quilibet alii violenter eruerint, ipsi ad poenam, vel ad dispendia teneantur, quae sententia in convictos prolata statuisse monstrabitur: et si conniventia iudicis vel conludio hoc claruerit perpetratum, quinque auri libras idem iudex cogatur exsolvere.</p>
+         </div>
+         <div type="cap" n="115">
+            <p>Qui pecuniam fisco vel publicis rationibus competentem furandi studio tulerit, eam reddat in quadruplum.</p>
+         </div>
+         <div type="cap" n="116">
+            <p>Qui sciens ex rapinis aliqua a raptore, id est a fure, servanda susceperit, eadem qua raptor poena teneatur.</p>
+         </div>
+         <div type="cap" n="117">
+            <p>Servus si furtum fecerit, vel damnum cuilibet dederit, nisi eius dominus hoc pro sua qualitate reddere vel sarcire paratus sit, noxae eum dare cogitur: quod et de animalibus faciet, si alicui damna generaverint.</p>
+         </div>
+         <div type="cap" n="118">
+            <p>Si propter furtum servi dominus conventus furem ipsum magis tradere, quam defendere eum in iudicio voluerit, illa etiam quae ad eum ex ipso furtu pervenisse constiterit, pariter debebit exsolvere.</p>
+         </div>
+         <div type="cap" n="119">
+            <p>Si quid de taberna vel stabulo perierit, ab his qui locis talibus praesunt, vel qui in his negotiantur, repetendum est, ita ut praestent sacramenta de conscientia sua suorumque: et si hoc fecerint, nihil cogantur exsolvere; aut certe quantum petitor iuraverit se in eo loco perdidisse, restituant.</p>
+         </div>
+         <div type="cap" n="120">
+            <p>Si servus furtum fecerit, et manumissus a domino fuerit, vel venditus alteri, vel donatus, causam de furto tum ipse manumissus dicat, vel ille qui eum emit, aut cui donatus est. Noxa enim semper caput sequitur. Et non solum is qui furtum fecit, sed etiam is cuius opera vel consilio furtum factum fuerit, furti actione tenebitur.</p>
+         </div>
+         <div type="cap" n="121">
+            <p>Si procuratori vel conductori, sive colono vel servo alicuius, invito vel nesciente domino, mutuam pecuniam quis dederit, nec ipsi domino, nec rei eius aliquod praeiudicium comparetur: sed ex peculio servi vel coloni, considerata vel servata prius indemnitate domini, consulatur petitionibus creditoris.</p>
+         </div>
+         <div type="cap" n="122">
+            <p>Amittant repetitionem debiti creditores, qui cautiones debitorum suorum potentibus tradiderint, et per eos magis exactionem mutuae pecuniae voluerint procurare.</p>
+         </div>
+         <div type="cap" n="123">
+            <p>Capiendorum pro suo arbitrio pignorum unicuique licentiam denegamus: ita ut, si probabile fuerit, hoc agendi iudicis praestet auctoritas.</p>
+         </div>
+         <div type="cap" n="124">
+            <p>Creditor si debitori suo res sibi non obligatas violenter rapiat, intra annum criminis admissi conventus, sub poena quadrupli praesumpta restituat: post annum vero in simplum debebit exsolvere. Quod etiam de fructibus violenter ablatis servari debere legum ratio persuadet.</p>
+         </div>
+         <div type="cap" n="125">
+            <p>Si quis de ecclesiis, id est locis religiosis, homines traxerit, vel aliquid violenter crediderit auferendum, capite puniatur.</p>
+         </div>
+         <div type="cap" n="126">
+            <p>Nullus post haec curialium, sive tabulariorum aut susceptorum, in ecclesia residens pictacia delegationis emittat, sed si quem fisco debitorem novit, exponat eum extra ecclesiam constitutus, aut certe deleget facturus cum eo, qui se debitorem negaverit, publice rationem. Quod si invitum quis, cum sibi delegatur, et se non debere clamaverit, violenter crediderit exigendum, in quadruplum extorta restituat.</p>
+         </div>
+         <div type="cap" n="127">
+            <p>Delegari nemo debet invitus: sed si is, qui a creditore suo delegatur, consensum delegationi praebens, debere se fateatur, et redditurum spondeat, quod promisit, cogatur exsolvere.</p>
+         </div>
+         <div type="cap" n="128">
+            <p>Filius in potestae patris positus, vel servus aut colonus, si a patre vel domino in qualibet culpa non defendantur de ipso delicto vel crimine, tradendi sunt iudici competenti: nisi forte filius familias ipse defendere pro delicto, quo impetretur, in iudicio se voluerit.</p>
+         </div>
+         <div type="cap" n="129">
+            <p>Qui per mendacium vel subreptionem aliquid impetraverit, nec ipsi prosit, nec alterum laedat.</p>
+         </div>
+         <div type="cap" n="130">
+            <p>Si quid promissum est, ut fur comprehenderetur Quod promissum fuisse constiterit, ut fur comprehendatur, merito debetur, et oportet exsolvi.</p>
+         </div>
+         <div type="cap" n="131">
+            <p>Qui de debito in iudicio convicti vel condemnati fuerint, intra duos menses a die latae sententiae solutionem procurare debent: quod si non fecerint, per auctoritatem iudicis, ad eius petitionem qui vincet, capi eorum pignora debent et distrahi: ut quod sententia iuste lata constituit, possit impleri.</p>
+         </div>
+         <div type="cap" n="132">
+            <p>Qui possessor ad iudicium venit, non est cogendus dicere unde tenet, nec onus ei debet probationis imponi: quia hoc magis petitoris officium est, ut rem quam repetit, doceat ad se pertinere.</p>
+         </div>
+         <div type="cap" n="133">
+            <p>Mulier etiamsi per cautionem alienum debitum se redditurum spondeat, non tenetur.</p>
+         </div>
+         <div type="cap" n="134">
+            <p>Amittat sortem debiti creditor, qui ultra legitimam centesimam crediderit a debitore poscendum.</p>
+         </div>
+         <div type="cap" n="135">
+            <p>Fideiussor qui redimendo pignora eius debitoris, pro quo fidem dixerat, a creditore liberavit, oblata sibi debita pecunia restituere pignora debitori compellatur.</p>
+         </div>
+         <div type="cap" n="136">
+            <p>Si quisquam rem suam nesciens a possessore conduxerit, nihil sibi praeiudicat: sed de proprietate ipsius agere poterit.</p>
+         </div>
+         <div type="cap" n="137">
+            <p>Si quis nesciens alienam aream esse, aedificium in ea construxerit, sumptus quos fecit, recipiat: sed amittat, quam in solo alieno fecerat mansionem.</p>
+         </div>
+         <div type="cap" n="138">
+            <p>Si una res a duobus temporibus diversis comparetur, ille potior erit et dominium eius magis acquiret, cui traditam fuisse claruerit.</p>
+         </div>
+         <div type="cap" n="139">
+            <p>Auctor venditionis etiamsi privilegium habeat sui iudicis, tamen defensurus venditionem suam, forum sequatur emptoris.</p>
+         </div>
+         <div type="cap" n="140">
+            <p>Qui de re comparata pertulerit quaestionem, ipsi petitori respondere compellitur, nec ad auctorem suum proponentem repellit: quem necesse est hoc tantum ipse commoneat, ut factum suum in venditione defendat.</p>
+         </div>
+         <div type="cap" n="141">
+            <p>Quicunque fugere solitum vendiderit ignoranti, si emptorem quoque fugerit, et precium venditor reddat et damna sarciat, quae per eundem contigerint fugitivum.</p>
+         </div>
+         <div type="cap" n="142">
+            <p>Liceat unicuique domino ex praediis, quae corporaliter et legitimo iure possidet, rustica utriusque sexus mancipia, etiamsi originaria sint, ad iuris sui loca transferre, vel urbanis ministeriis adplicare, ita ut et illis praediis adquirantur, ad quae voluntate domini migrata fuisse constiterit, et inter urbanos famulos merito censeantur: nec de eiusmodi factis atque ordinationibus, velut sub oppositione originis, quaestio ulla nascatur. Alienare etiam supradictae conditionis liceat dominis, absque terrae aliqua portione, sub scripturae adtestatione, vel cedere, vendere cui libuerit vel donare.</p>
+         </div>
+         <div type="cap" n="143">
+            <p>Circa Iudaeos privilegia legibus delata serventur: quos inter se iurgantes, et suis viventes legibus, eos iudices habere necesse est, quos habent observantiae praeceptores.</p>
+         </div>
+         <div type="cap" n="144">
+            <p>Quicunque susceptores fuerint fiscalium titulorum, in emittendis possessorum securitatibus nomina singularum possessionum, professionem earum evidenter designent: acceptam quoque pro earum functione exponant pecuniae quantitatem. Quod si aliquis professionem locorum, nomina summamque praeceptae pecuniae, in securitatibus a se factis comprehendere forte noluerit, et huius culpae reus in iudicio fuerit adprobatus, quadruplum eius pecuniae, quam possessor se dedisse probaverit, eidem cogatur exsolvere. Quod etiam circa discussores similiter convenit custodire, si de quibus titulis quas summas a praesumptoribus vel reliquatoribus exegerint, in securitatibus emittendis signare noluerint.</p>
+         </div>
+         <div type="cap" n="145">
+            <p>Si quis barbarorum tertio competentis iudicis auctoritate conventus, et edictis solemniter inclamatus, ad iudicem, cuius praeceptione conventus est, venire neglexerit, merito sub discussione causae sententiam excipiet contumaciae, adeo ut iudicetur de quo conventus est, perdidisse negotium: dummodo tertio quemlibet capillatorum fuisse conventum, aut cautionis ab eodem emissae fides ostendat, aut ingenuorum vel honestorum testium dicta confirment, quibus manifeste clareat, auctoritate pulsatum, contempsisse dare responsum nec voluisse ad iudicium convenire.</p>
+         </div>
+         <div type="cap" n="146">
+            <p>De frugibus ab aliquo ex fundo cuiuslibet sublatis, tam colonus, quam dominus, quia utriusque interest, agere potest.</p>
+         </div>
+         <div type="cap" n="147">
+            <p>Placita bona fide et definita venditio a venditore rescindi non potest: sed pretium, quod ab emptore debetur, repetendum est.</p>
+         </div>
+         <div type="cap" n="148">
+            <p>Servi aut coloni ab hostibus capti et reversi, domino restituantur: si non sunt ante ab altero, vendentibus hostibus, in commercio comparati.</p>
+         </div>
+         <div type="cap" n="149">
+            <p>Si quis exactorum, vel susceptorum, maiorem mensuram, vel maius pondus adhibuerit, dum fiscales traduntur species, quam publicae ordinationis moderatio antiquitus provisa constituit, ad iudicem continuo cum ipsis mensuris et ponderibus deducatur: ut si fuerit de eorum iniquitate convictus, inde quadruplum pro utilitate illius, quem gravavit, male susceptarum specierum damna sustineat. Quod etiam circa negociatores observari deberi censemus, in commerciis si iniusta pondera vel mensuras adhibuisse fuerint adprobati.</p>
+         </div>
+         <div type="cap" n="150">
+            <p>Nulli liceat invito <supplied>domino</supplied> rustico alieno operas aut obsequium imperare, nec eius mancipio aut bove uti, nisi hoc forte idem rusticus aut conductor ipsius, vel dominus sua voluntate praestiterit. Qui contra fecerit det pro unius rustici, vel unius bovis diurna opera, quam praesumpsit, auri solidum unum.</p>
+         </div>
+         <div type="cap" n="151">
+            <p>Sive seges aliena, sive quaelibet arbor cuiusque dolo deiecta fuerit, aut aliquid damni provenerit, in quadruplum eius nomine, qui hoc fecerit, addicatur.</p>
+         </div>
+         <div type="cap" n="152">
+            <p>Si alienus servus ab aliquo vel rusticus occidatur, in potestate habet dominus eius aut criminaliter de obnoxii sui morte agere, et homicidam capitaliter accusare; aut de damno certe amissi mancipii civiliter actionem proponere, ita ut pro uno servo occiso duos tales recipiat.</p>
+         </div>
+         <div type="cap" n="153">
+            <p>Uxor pro marito non debet conveniri: res eius aut sponsalis munificentia pro mariti obnoxietate poscatur, legum prudentia et moderatione servata.</p>
+         </div>
+         <div type="cap" n="154">
+            <p>Die solis, qui dominicus nuncupatur, sed et diebus paschalibus, nullum praecipimus conveniri; qui contra fecerit, sacrilegii reus habeatur. Haec quantum occupationes nostrae admittere, vel quae nobis ad praesens occurrere potuerunt, cunctis tam barbaris, quam Romanis, sumus profutura complexi: quae omnium barbarorum, sive Romanorum debet servare devotio. Quae comprehendere nos vel edicti brevitas, vel curae publicae non siverunt, quoties oborta fuerint, custodito legum tramite terminentur. Nec cuiuslibet dignitatis, aut substantiae, aut potentiae, aut cinguli vel honoris persona, contra haec, quae salubriter statuta sunt, quolibet modo credat esse veniendum; quae ex novellis legibus ac veteris iuris sanctimonia pro aliqua parte collegimus: scituris cognitoribus universis ac iura dictantibus, quod si in aliquo haec edicta fuerint violata, se proscriptionis deportationisque poena merito esse feriendos. Quod si forsitan persona potentior, aut eius procurator, vel vicedominus ipsius, aut certe conductor, seu barbari, seu Romani, in aliquo genere causae praesentia non permiserint edicta servari, et iudex, cuius intererit obsistere aut vindicare aut obviare non potuerit, in nostram illico, si sibi consulit, instructa ex omnibus relatione dirigat, deposita totius formidinis suspicione, notitiam. Haec enim sola ratione a culpa esse poterit absolutus. Quia quod pro omnium provincialium securitate provisum est, universitatis debet servare devotio.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

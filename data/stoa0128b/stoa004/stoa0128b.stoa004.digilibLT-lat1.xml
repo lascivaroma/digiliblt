@@ -35,17 +35,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/tei:div[@n='$2'])">
-               <p>This pointer pattern extracts chapters</p>
-            </cRefPattern>
-            <cRefPattern n="book" matchPattern="(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
-               <p>This pointer pattern extracts books</p>
-            </cRefPattern>
-
-         </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="book">
+        <citeStructure match="./div" use="@n" unit="chapter" delim="." />
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -101,7 +95,7 @@
 
             <div type="pr" n="0">
                <p>
-                  <milestone unit="page" n="p. 3 Helm"/> Quamuis inefficacem petat studium res quae
+                  <milestone unit="page" n="p.3Helm"/> Quamuis inefficacem petat studium res quae
                   caret effectum et ubi emolumentum deest negotii causa cessat inquiri — hoc
                   uidelicet pacto, quia nostri temporis erumnosa miseria non dicendi petat studium,
                   sed uiuendi fleat ergastulum nec famae adsistendum poeticae, sed fami sit
@@ -115,7 +109,7 @@
                   anilibus ordior fabulam, quam nuper Attica saporante salsura, nocturna praesule
                   lucerna commentus sum, ita somniali figmento delusam, quo non poetam furentem
                   aspicias, sed onirocretam soporis nugas ariolantem aduertas. Neque enim illas
-                  Eroidarum arbitreris lucernas meis praesules <milestone unit="page" n="p. 4 Helm"
+                  Eroidarum arbitreris lucernas meis praesules <milestone unit="page" n="p.4Helm"
                   /> libris, quibus aut Sulpicillae procacitas aut Psices curiositas declarata est,
                   neque illam quae ui maritum Fedriam in tumulum duxit aut Leandricos natatus
                   intercepit, sed quae nostrum achademicum rethorem ita usque ad uitalem circulum
@@ -129,7 +123,7 @@
                   iurgiorum classicis quibus me galagetici quassauerant impetus defecatam silentio
                   uitam agere creditabam, ni me illuc quoque memorum angina inprobior sequeretur
                   felicitatisque nouerca fortuna, quae amarum quiddam humanis interserit semper
-                  negotiis, me quasi <milestone unit="page" n="p. 5 Helm"/> pedisequa sectaretur.
+                  negotiis, me quasi <milestone unit="page" n="p.5Helm"/> pedisequa sectaretur.
                   Nam tributaria in dies conuentio conpulsantium pedibus limen proprium triuerat
                   noua indictionum ac momentanea proferens genera, quo, si Mida rex ex homine
                   uerterer, ut locupletes tactus rigens auri materia sequeretur, credo etiam Pactoli
@@ -146,7 +140,7 @@
                   confractos exoptata reduces excepit ripa et velut parietum indumentis exuti post
                   domesticas stationes ambulare potius discimus quam progredimur et Maroneo uersu
                   consimiles ‘tandem liber equus campo potitur aperto’ intuemur arua, quibus
-                     <milestone unit="page" n="p. 6 Helm"/> adhuc inpressae bellantium plantae
+                     <milestone unit="page" n="p.6Helm"/> adhuc inpressae bellantium plantae
                   mauricatos quod aiunt sigillaverunt gressus et formidine menti nondum extersa
                   hostes in uestigiis pauebamus; terrorem enim pro sui memoria miles hostis heredem
                   relinquerat. Sed Troadum in morem ostentabamus alterutrum loca quorum
@@ -162,7 +156,7 @@
                   successit. Deuertor arborei beneficium umbraculi praesumens, quo me erranti
                   foliorum intextu Phoebi torridis defensaret optutibus et circumfluo ramorum
                   recurrentium nexu umbram quam propriis radicibus praeberet mihi etiam concederet
-                  esse communem. Nam me <milestone unit="page" n="p. 7 Helm"/> auium quaedam
+                  esse communem. Nam me <milestone unit="page" n="p.7Helm"/> auium quaedam
                   uernulitas, quae fragili quadam dulcedine crispantes sibilos corneis edunt
                   organulis, ad hoc opus allexerat et laboris tam subita requies melos quoddam
                   carminis expectabat:</p>
@@ -191,7 +185,7 @@
                   <l>Maro silua Mantuae,</l>
                   <l>quod Meonius ranarum</l>
                   <l>
-                     <milestone unit="page" n="p. 8 Helm"/> cachinnauit proelio,</l>
+                     <milestone unit="page" n="p.8Helm"/> cachinnauit proelio,</l>
                   <l>Pharrasia candicanti</l>
                   <l>dente lyra concrepet;</l>
                   <l>ad meum uetusta carmen</l>
@@ -211,7 +205,7 @@
                   quaenam esset liquebat, cur uenisset inquiro. Tum illa: Vna, inquit, sum e
                   uirginali Eliconiadum curia, Iouis albo conscripta, quam olim Atheneam ciuem
                   Romanus ordo colendam exceperat, ubi nouellos ita frutices edidi, quo eorum
-                  cacumina summis <milestone unit="page" n="p. 9 Helm"/> astris insererem, ita uitae
+                  cacumina summis <milestone unit="page" n="p.9Helm"/> astris insererem, ita uitae
                   famam linquentes heredem, quo maius celebriorem obitum protelarent. Ast ubi me
                   Romuleae arcis conuentu bellicus uiduauit incursus, Alexandriae conciliabula urbis
                   exulata possederam uariis dogmatum inbutamentis lasciua Grecorum praestruens corda
@@ -228,7 +222,7 @@
                   penatibus, cum barbarorum morem auscultauerim ita litterarios mercatos penitus
                   abdicare, ut hos qui primis elementorum figuris uel proprium discripserint nomen
                   cassata inquisitione mutum in carnificina reptarent. Tum ego: Non ita est, inquam,
-                  ut ‘audieras, sed fama <milestone unit="page" n="p. 10 Helm"/> fuit’. Nam ‘carmina
+                  ut ‘audieras, sed fama <milestone unit="page" n="p.10Helm"/> fuit’. Nam ‘carmina
                   tantum nostra ualent’, Musa, ‘tela inter Martia, quantum’ ‘dulcis aquae salientis
                   sitim restinguere riuo’. Et ut suum me amplius familiarem rescisset, illud etiam
                   Terentianum adieci: ‘Olim isti fuit generi quondam questus aput saeclum prius’.
@@ -246,7 +240,7 @@
                   cuius te uisceribus interstingi poposceris. Tum ego: Index te libelli fefellit,
                   generosa loquacitas; non mihi cornutus adulter arripitur nec imbre mendaci lusa
                      <del>Danae</del> uirgo cantatur, dum suo iudicio <milestone unit="page"
-                     n="p. 11 Helm"/> deus sibi pecudem praetulit et hanc auro decepit quam
+                     n="p.11Helm"/> deus sibi pecudem praetulit et hanc auro decepit quam
                   potestate nequiuit; non suillo canimus morsu depastum amantis iuuenis femur nec in
                   meis libellulis sub falsa alite puerilis pependit lasciuia; non olorinis reptantem
                   adulterum plumis, oua pulligera uirginibus inculcantem quam semina puerigena
@@ -263,7 +257,7 @@
                   Dum enim saeculis intacta exquiris, ostendis te sapienter scire quod nescis. Cui
                   ego: Si his, quibus ignorare aliquid contingit, ne ipsut quidem nescire suum scire
                   contingerit, quanto satius erat eis etiam non <milestone unit="page"
-                     n="p. 12 Helm"/> nasci contingere quam nasci inefficaciter uenire. Primum
+                     n="p.12Helm"/> nasci contingere quam nasci inefficaciter uenire. Primum
                   itaque ego scientiae uestibulum puto scire quod nescias. Ad haec illa: Tam
                   secretis misticisque rebus uiuaciter pertractandis ampliora sunt auctoritatum
                   quaerenda suffragia; neque enim quippiam ludicrum quaeritur, quo ludibundo pede
@@ -281,7 +275,7 @@
                   terque pulsu palmulae femore: Nescis, inquit, Fulgenti, rudis accola Pieridum,
                   quantum Satyram matronae formident; licet mulierum uerbialibus undis et causidici
                   cedant nec grammatici muttiant, rethor taceat et clamorem praeco conpescat, sola
-                  est quae modum <milestone unit="page" n="p. 13 Helm"/> inponit furentibus, licet
+                  est quae modum <milestone unit="page" n="p.13Helm"/> inponit furentibus, licet
                   Petroniana subit Albucia. Hac etenim alludente et Plautinae Saureae dominatus
                   obdormit et Sulpicillae Ausonianae loquacitas deperit Sallustianaeque Semproniae
                   quamuis praesens sit Catilina melos cantandi raucescit.</p>
@@ -304,7 +298,7 @@
                   iacentem repperiens marcentia languore somni lepido lumina rapido atque admodum
                   splendifice intermicanti quodam sui uultus coruscamine perpulit; erat enim ultra
                   solitum eminens mortalitatis aspectum. Denique pigrae adhuc quietis indicium
-                  rotatis naribus <milestone unit="page" n="p. 14 Helm"/> ruptuantem repentina ostii
+                  rotatis naribus <milestone unit="page" n="p.14Helm"/> ruptuantem repentina ostii
                   crepitatione turbauit. Hanc praeibat florali lasciuiens uirguncula petulantia,
                   hedera largiori circumflua, improbi uultus et ore contumeliarum sarcinis grauido,
                   cuius ironicum lumen tam rimabunda uernulitate currebat quo mentes etiam penitus
@@ -321,7 +315,7 @@
                   ponderationis grauidine uenerandus. Tunc Calliope prouinciam loquacitatis
                   ingressa: His te, inquit, Fulgenti, tutricibus spondideram largiturum; quarum
                   sequax si fueris, celeri te raptu ex mortali caelestem efficient astrisque te, non
-                  ut Neronem poeticis <milestone unit="page" n="p. 15 Helm"/> laudibus, sed ut
+                  ut Neronem poeticis <milestone unit="page" n="p.15Helm"/> laudibus, sed ut
                   Platonem misticis interserent rationibus. Neque enim illos de his expectas
                   effectus, quos aut poema ornat aut deflet tragoedia aut spumat oratio aut
                   cachinnat satyra aut ludit comedia, sed in quibus et Carneadis resudat elleborum
@@ -341,7 +335,7 @@
             <div type="cap" n="1">
                <head>I. Vnde idolum.</head>
                <p>Diophantus Lacedemonum auctor libros scripsit antiquitatum quattuordecim, in
-                  quibus ait Sirophanem Aegyptium <milestone unit="page" n="p. 16 Helm"/> familia
+                  quibus ait Sirophanem Aegyptium <milestone unit="page" n="p.16Helm"/> familia
                   substantiaque locupletem filium genuisse; quem, uelut inormis substantiae
                   successorem, ineffabili ultra quam paternitas exigebat affectu erga filium deditum
                   is qui dum adversis fortunae incursibus raperetur, quo patri crudelem geminae
@@ -358,7 +352,7 @@
                   domini adolatione aut coronas plectere aut flores inferre aut odoramenta simulacro
                   succendere consuerat. Nonnulli etiam seruorum culpabiles domini furiam euitantes
                   ad simulacrum profugi ueniam merebantur et quasi salutis certissimo conlatori
-                  florum <milestone unit="page" n="p. 17 Helm"/> atque turis offerebant munuscula
+                  florum <milestone unit="page" n="p.17Helm"/> atque turis offerebant munuscula
                   timoris potius effectu quam amoris affectu. Denique huius rei non inmemor et
                   Petronius ait: ‘Primus in orbe deos fecit timor’; nam et Mintanor musicus in
                   crumatopoion libro artis musicae quem descripsit ait: ‘Deum doloris quem prima
@@ -376,7 +370,7 @@
                   ferret edicta est. Polluris etiam filius siue a pollendo siue a pollucibilitate
                   quam nos humanitatem dicimus. Vnde et Plautus in comedia Epidici ait: ‘Bibite,
                   pergregamini pollucibiliter’. Velato uero capite ideo fingitur, quod omnes fructus
-                  foliorum obnupti tegantur umbraculo. <milestone unit="page" n="p. 18 Helm"/>
+                  foliorum obnupti tegantur umbraculo. <milestone unit="page" n="p.18Helm"/>
                   Filios uero suos comedisse fertur, quod omne tempus quodcumque gignat consumit;
                   falcem etiam fert non inmerito, siue quod omne tempus in se reuergat ut curuamina
                   falcium siue fructuum propter; unde etiam et castratus dicitur, quod omnes
@@ -396,7 +390,7 @@
                   Iunonem quasi aerem, unde et Era Grece dicitur; et quamuis aerem masculum ponere
                   debuerunt, tamen ideo sororem Iouis, quod haec duo elementa sibi sint ualde
                   consocia, ideo Iouis et coniugem, quod maritatus aer igne <milestone unit="page"
-                     n="p. 19 Helm"/> feruescat. Nam et Teopompus in Cipriaco carmine et Ellanicus
+                     n="p.19Helm"/> feruescat. Nam et Teopompus in Cipriaco carmine et Ellanicus
                   in dios politia quam descripsit ait Iunonem ab Ioue uinctam catenis aureis et
                   degrauatam incudibus ferreis, illud nihilominus dicere uolentes quod aer igni
                   caelesti coniunctior duobus deorsum elementis misceatur, id est aquae et terrae,
@@ -415,7 +409,7 @@
                   omnibus tribus elementis aqua conclusa sit, id est sit in caelo, sit in aere id
                   est in nubibus, et in terra, ut sunt fontes uel putei.</p>
                <p>
-                  <milestone unit="page" n="p. 20 Helm"/>
+                  <milestone unit="page" n="p.20Helm"/>
                </p>
             </div>
 
@@ -444,7 +438,7 @@
                <head>VII. Fabula de Furiis.</head>
                <p>Huic quoque etiam tres Furias deseruire dicunt, quarum prima Allecto
                      <supplied>secunda Tisiphone, tertia Megera</supplied>; <milestone unit="page"
-                     n="p. 21 Helm"/> Allecto enim Grece inpausabilis dicitur; Tisiphone autem quasi
+                     n="p.21Helm"/> Allecto enim Grece inpausabilis dicitur; Tisiphone autem quasi
                   tuton phone, id est istarum vox; Megera autem quasi megale eris, id est magna
                   contentio. Primum est ergo non pausando furiam concipere, secundum est in uoce
                   erumpere, tertium iurgium protelare. </p>
@@ -465,7 +459,7 @@
                   Oquipete, tertia Celeno — arpage enim Grece rapina dicitur — ideo uirgines, quod
                   omnis rapina arida sit et sterilis, ideo plumis circumdatae, quia quicquid rapina
                   inuaserit celat, ideo uolatiles, quod omnis rapina ad uolandum sit celerrima.
-                  Aello enim <milestone unit="page" n="p. 22 Helm"/> Grece quasi edon allon, id est
+                  Aello enim <milestone unit="page" n="p.22Helm"/> Grece quasi edon allon, id est
                   alienum tollens, Oquipete id est citius auferens, Celenum uero nigrum Grece
                   dicitur, unde et Homerus prima Iliados rhapsodia: <foreign xml:lang="grc">αἶψά τοι
                      αἷμα κελαινὸν ἐρωήσει περὶ δουρί</foreign>, id est: Statim niger tuus sanguis
@@ -487,7 +481,7 @@
                <head>XI. Fabula Cereris.</head>
                <p>Hanc etiam mater cum lampadibus raptam inquirere dicitur, unde et lampadarum dies
                   Cereri dedicatus est, illa uidelicet ratione quod hoc tempore cum lampadibus, id
-                     <milestone unit="page" n="p. 23 Helm"/> est cum solis feruore, seges ad
+                     <milestone unit="page" n="p.23Helm"/> est cum solis feruore, seges ad
                   metendum cum gaudio requiratur. </p>
             </div>
 
@@ -507,7 +501,7 @@
                   centratum conscenderit circulum, Filogeus Grece terram amans dicitur quod horae
                   nonae procliuior uergens occasibus pronus incumbat.</p>
                <p>
-                  <milestone unit="page" n="p. 24 Helm"/>
+                  <milestone unit="page" n="p.24Helm"/>
                </p>
             </div>
 
@@ -533,7 +527,7 @@
                   Serapion Ascalonites promittant in libris suis quod laurum si dormientibus ad
                   caput posueris, uera somnia esse uisuros.</p>
                <p>
-                  <milestone unit="page" n="p. 25 Helm"/>
+                  <milestone unit="page" n="p.25Helm"/>
                </p>
             </div>
 
@@ -555,7 +549,7 @@
                   unde et Homerus: <foreign xml:lang="grc">κλέος οἶον ἀκούσαμεν</foreign>, id est:
                   famam solam audiuimus, et alio in loco: <foreign xml:lang="grc">πεύθετο γὰρ
                      Κύπρονδε μέγα κλέος</foreign>, et quoniam nullus scientiam quaerit <milestone
-                     unit="page" n="p. 26 Helm"/> nisi in qua famae suae protelet dignitatem, ob
+                     unit="page" n="p.26Helm"/> nisi in qua famae suae protelet dignitatem, ob
                   hanc rem prima Clio appellata est, id est cogitatio quaerendae scientiae —,
                   secunda Euterpe quod nos Grece bene delectans dicimus, quod primum sit scientiam
                   quaerere, secundum sit delectari quod quaeras, tertia Melpomene quasi
@@ -572,7 +566,7 @@
                      xml:lang="grc">ἐκ κόρου τροφῆς ἢ ἐκ κούφου σώματος</foreign>, id est: absque
                   instructione escae et uacuo corpore, ergo post inuentionem oportet te etiam
                   discernere ac diiudicare, quod inuenies, Vrania octaua, id est caelestis — post
-                     <milestone unit="page" n="p. 27 Helm"/> enim diiudicationem eligis quid dicas,
+                     <milestone unit="page" n="p.27Helm"/> enim diiudicationem eligis quid dicas,
                   quid despuas; eligere enim utile caducumque despuere caeleste ingenium est —, nona
                   Calliope, id est optimae uocis, unde et Homerus ait: <foreign xml:lang="grc">θεᾶς
                      ὄπα φωνησάσης</foreign>, id est deae uocem clamantis. Ergo hic erit ordo:
@@ -593,7 +587,7 @@
                   feruoris incendio consumantur. Huius etiam sorores <del>Arethusa, Lampetusa</del>
                   quae gemmeis ac tralucentibus fraterna deplorant guttis incendia sucinaque
                   diruptis iaciunt inaurata corticibus; soror enim totius <milestone unit="page"
-                     n="p. 28 Helm"/> germinis arbor est, quae una eademque feruoris humorisque
+                     n="p.28Helm"/> germinis arbor est, quae una eademque feruoris humorisque
                   iugalitate gignuntur. Itaque istae arbores quae sucinum sudant, dum maturatis
                   frugibus solis feruor torrentibus ipsis Iunio Iulioque mensibus incendiosior
                   cancri atque leonis tetigerit metas, tunc istae arbores aestu ualido fissis
@@ -613,7 +607,7 @@
                <p>Quia occidendo et renascendo semper est iuuenior siue quod numquam in sua uirtute
                   deficiat ut luna, quae crescit aut minuit.</p>
                <p>
-                  <milestone unit="page" n="p. 29 Helm"/>
+                  <milestone unit="page" n="p.29Helm"/>
                </p>
             </div>
 
@@ -636,7 +630,7 @@
                   Gallum quoque in eius ponunt tutelam, siue quod omnis negotiator semper inuigilet
                   seu quod ab eius cantu surgant ad peragenda negotia.</p>
                <p>
-                  <milestone unit="page" n="p. 30 Helm"/> Quare Ermes.</p>
+                  <milestone unit="page" n="p.30Helm"/> Quare Ermes.</p>
                <p>Ermes quoque Grece dicitur ab eo, quod est ermeneuse quod nos Latine disserere
                   dicimus, illa uidelicet causa quod negotiatori linguarum sit disertio necessaria.
                   Vtraque etiam regna permeare dicitur, superna atque inferna, quod modo uentis in
@@ -652,7 +646,7 @@
                <p>Denique etiam Argum luminum populositate conseptum interemisse dicitur, dum
                   oculorum inmensam unius corporis segetem ubique uiua circumspectione florentem
                   singularis uulneris recussu falcifero messuisset curuamine. Quid sibi ergo tam
-                  fabulosum Greciae commentum <milestone unit="page" n="p. 31 Helm"/> uelit, nisi
+                  fabulosum Greciae commentum <milestone unit="page" n="p.31Helm"/> uelit, nisi
                   quod etiam centum custodes totidemque astutos sine negotiatione uacuos — unde et
                   Argus Grece uacuus dicitur — et furantis astutia et negotiantis circumuenit astuta
                   falcataque cautela. Solet igitur adludere his speciebus et honeste mendax Grecia
@@ -679,7 +673,7 @@
                   habentem, et Isidem in uacca, similiter in nauem huiusce picturae. Denique ut hoc
                   certius esse cognoscas, nauigium Isidis Aegyptus colit.</p>
                <p>
-                  <milestone unit="page" n="p. 32 Helm"/>
+                  <milestone unit="page" n="p.32Helm"/>
                </p>
             </div>
 
@@ -700,7 +694,7 @@
                   unde in montem conuersus esse dicitur. Tamen quid hac sibi tam subtili sub imagine
                   ornatrix Grecia sentire uoluerit, edicamus. Gorgonas dici uoluerunt tres, id est
                   tria terroris genera; primus quippe terror est qui mentem debilitat, secundus qui
-                  profundo quodam terrore <milestone unit="page" n="p. 33 Helm"/> mentem spargit,
+                  profundo quodam terrore <milestone unit="page" n="p.33Helm"/> mentem spargit,
                   tertius qui non solum mentis intentum, uerum etiam caliginem ingerat uisus — unde
                   et nomina tres Gorgones acceperunt, <del>prima Stenno,</del> Stenno enim Grece
                   debilitas dicitur, unde et astenian infirmitatem dicimus, secunda Euriale id est
@@ -721,7 +715,7 @@
                <head>XXII. Fabula Admeti et Alcestae. </head>
                <p>Sicut nihil benigna superius coniuge, ita nihil infesta crudelius muliere. Quanto
                   enim sapiens pro uiri <del>sui</del> salute suam opponit animam pigneri, tanto
-                  maligna ad <milestone unit="page" n="p. 34 Helm"/> mariti mortem etiam suam uitam
+                  maligna ad <milestone unit="page" n="p.34Helm"/> mariti mortem etiam suam uitam
                   reputat nihili; ergo coniunx quantum iure coniunctior, tantum est aut morum
                   dulcedine mellea aut felle malitiae toxicata, est quippe aut perpetuale refugium
                   aut perenne tormentum. Admetus rex Greciae Alcestam in coniugio petit; cuius pater
@@ -739,7 +733,7 @@
                      ἀλκή</foreign>, hoc est: non est aliqua uirtus in mentibus neque aliqua
                   praesumptio. Ergo mens praesumptionem sperans sibi coniungi duas feras
                      <del>dispares</del> suo currui subiungat, id est suae uitae duas uirtutes
-                     <milestone unit="page" n="p. 35 Helm"/> asciscat, animi et corporis, leonem ut
+                     <milestone unit="page" n="p.35Helm"/> asciscat, animi et corporis, leonem ut
                   uirtutem animi, aprum ut uirtutem corporis. Denique et Apollinem et Herculem sibi
                   propitiat, id est sapientiam et uirtutem. Ergo praesumptio semet ipsam ad mortem
                   pro anima obicit ut Alcesta, quam praesumptionem quamuis in periculo mortis
@@ -762,7 +756,7 @@
                   amplius sapis, lauda mentem purissimam quae quod habuit non negauit, si haec ante
                   nescieras, habes arenam nostri studii ubi tui exerceas palestram ingenii.</p>
                <p>
-                  <milestone unit="page" n="p. 36 Helm"/>
+                  <milestone unit="page" n="p.36Helm"/>
                </p>
             </div>
 
@@ -783,7 +777,7 @@
                   expediat, ubi intercedit quod rapiat; denique ideo non perstat stabile, quia non
                   uenit honeste; hanc enim uitam penes antiquos aliqui tyranni, penes nos mundus
                   omnis gerit. Voluptaria uero uita est quae libidinis tantummodo noxia nullum
-                  honestum reputat bonum, sed <milestone unit="page" n="p. 37 Helm"/> solam uitae
+                  honestum reputat bonum, sed <milestone unit="page" n="p.37Helm"/> solam uitae
                   adpetens corruptelam aut libidine mollitur aut homicidiis cruentatur aut rapina
                   succenditur aut liuoribus rancidatur; sed hoc penes illos Epicurei ac voluptarii,
                   penes nos uero huiusmodi uita natura, non crimen est; et quia bonum nemo gerit,
@@ -803,7 +797,7 @@
                   ideo de Iouis uertice natam dicunt, quia ingenium in cerebro positum sit, ideo
                   armatam, quod munita sit. Gorgonam etiam huic addunt in pectore quasi terroris
                   imaginem, ut uir sapiens terrorem contra aduersarios gestet in pectore. Cristam
-                  cum galea <milestone unit="page" n="p. 38 Helm"/> ponunt, ut cerebrum sapientis et
+                  cum galea <milestone unit="page" n="p.38Helm"/> ponunt, ut cerebrum sapientis et
                   armatum sit et decorum; unde et Plautus in Trinummo ait: ‘Hic fungino certe est
                   capite, totum se tegit’. Triplici etiam ueste subnixa est, seu quod omnis
                   sapientia sit multiplex siue etiam quod celata. Longam etiam hastam fert, quod
@@ -822,7 +816,7 @@
                   quoque in tutelam pauum ponunt, quod omnis uita potentiae petax in aspectum sui
                   semper quaerat ornatum; sicut enim pauus stellatum caudae curuamine concauans
                   antrum faciem ornet posterioraque turpiter nudet, ita <milestone unit="page"
-                     n="p. 39 Helm"/> diuitiarum gloriaeque appetitus momentaliter ornat, postrema
+                     n="p.39Helm"/> diuitiarum gloriaeque appetitus momentaliter ornat, postrema
                   tamen nudat; unde et Teofrastus in moralibus ait: <foreign xml:lang="grc">τὰ λοιπὰ
                      γνῶθι</foreign>, id est: reliqua considera, et Salomon: ‘In obitu hominis
                   nudatio operum eius’. Huic etiam Irim quasi arcum pacis adiungunt, quod sicut ille
@@ -837,7 +831,7 @@
                   ueniat, siue quod concitatio ipsa seminis spumosa sit. Denique ferunt poetae quod
                   exsectis falce Saturni uirilibus atque in mare proiectis exinde Venus nata sit,
                   illud nihilominus ostendere uolens poetica uanitas quod Saturnus Grece Cronos
-                  dicitur; chronos enim Grece tempus <milestone unit="page" n="p. 40 Helm"/>
+                  dicitur; chronos enim Grece tempus <milestone unit="page" n="p.40Helm"/>
                   uocatur. Abscisae ergo uires temporis, id est fructus, falce quam maxime atque in
                   humoribus uiscerum uelut in mari proiectae libidinem gignant necesse est.
                   Saturitatis enim abundantia libidinem creat, unde et Terentius ait: ‘Sine Cerere
@@ -856,7 +850,7 @@
                   huius generis animal toto corpore simul aperto in coitu misceatur, sicut Iuba in
                   fisiologis refert.</p>
                <p>
-                  <milestone unit="page" n="p. 41 Helm"/>
+                  <milestone unit="page" n="p.41Helm"/>
                </p>
             </div>
 
@@ -878,7 +872,7 @@
                   Grece umbilicum dicitur; libido enim in umbilico dominatur mulieribus, sicut lex
                   diuina dicit: ‘Non est praecisus umbilicus tuus’, quasi si diceret: peccatum tuum
                   non est amputatum; nam et matrix illuc catenata constringitur, <milestone
-                     unit="page" n="p. 42 Helm"/> unde et epomfalia eodem loco firmandis fetibus
+                     unit="page" n="p.42Helm"/> unde et epomfalia eodem loco firmandis fetibus
                   opponuntur. Ostendit ergo quod libido quamuis etiam inuictam possit superare
                   uirtutem. </p>
             </div>
@@ -900,7 +894,7 @@
                   absconditur, quod numquam malignitas aperta liberior fronte sit; sed uirtus et
                   malos interficit et sua uindicat.</p>
                <p>
-                  <milestone unit="page" n="p. 43 Helm"/>
+                  <milestone unit="page" n="p.43Helm"/>
                </p>
             </div>
 
@@ -925,7 +919,7 @@
                <head>V. Fabula Teresiae. </head>
                <p>Teresias serpentes duos concumbentes uidit, quos cum uirga percussisset, in
                   feminam conuersus est. Iterum post temporis seriem eos concumbentes uidit,
-                  similiterque <milestone unit="page" n="p. 44 Helm"/> percussis iterum est in
+                  similiterque <milestone unit="page" n="p.44Helm"/> percussis iterum est in
                   pristinam naturam conuersus. Ideoque dum de amoris qualitate certamen Iuno et
                   Iuppiter habuissent, eum iudicem quaesierunt. Ille dixit tres uncias amoris habere
                   uirum et nouem feminam; Iuno irata ei lumen ademit, Iuppiter uero diuinitatem ei
@@ -945,7 +939,7 @@
                   aer enim et maritat in glebis et producit in foliis et grauidat in folliculis, sol
                   uero maturare tantum nouit in granis. Nam, ut hoc certum sit, cecatur etiam a
                   Iunone, illa uidelicet causa, quod hiemis tempus aeris nubilo caligante nigrescat,
-                     <milestone unit="page" n="p. 45 Helm"/> Iuppiter uero occultis uaporibus
+                     <milestone unit="page" n="p.45Helm"/> Iuppiter uero occultis uaporibus
                   conceptionalem factum ei futuri germinis subministrat, id est quasi praescientiam;
                   nam ob hac re etiam Ianuarius bifrons pingitur, quod et praeterita respiciat et
                   futura. </p>
@@ -965,7 +959,7 @@
                   ferulam Foebiacis applicans rotis ignem furatus est, quem pectusculo hominis
                   applicans animatum reddit corpus. Itaque ligatum eum ferunt uulturi iecur perenne
                   praebentem. Et quamuis Nicagorus in distemistea libro quem scripsit primum illum
-                  formasse idolum referat et, quod uulturi <milestone unit="page" n="p. 46 Helm"/>
+                  formasse idolum referat et, quod uulturi <milestone unit="page" n="p.46Helm"/>
                   iecor praebeat, liuoris quasi pingat imaginem, unde et Petronius Arbiter ait:</p>
                <lg>
                   <l>‘cui uoltur iecor intimum pererratet</l>
@@ -986,7 +980,7 @@
                   cessare ab eius alimentis aliquatenus possit. Denique Pandoram dicitur formasse;
                   Pandora enim Grece dicitur omnium munus, quod anima munus sit omnium generale.</p>
                <p>
-                  <milestone unit="page" n="p. 47 Helm"/>
+                  <milestone unit="page" n="p.47Helm"/>
                </p>
             </div>
 
@@ -1007,7 +1001,7 @@
                   uisum, id est quasi pasinfanon, quod nos Latine omnibus apparentem dicimus — uisus
                   enim reliquos quattuor inspicit sensus, quia et eum qui clamat uidet et palpanda
                   notat et degustata aspicit et odoranda intendit —, secundam Medeam quasi auditum
-                     <milestone unit="page" n="p. 48 Helm"/> hoc est medenidean quod nos Latine
+                     <milestone unit="page" n="p.48Helm"/> hoc est medenidean quod nos Latine
                   nullam uisionem dicimus — uox enim corpore nuda est —, tertia Circe tactui
                   similis, id est quasi si diceret cironcr<supplied>in</supplied>e Grece, quod nos
                   Latine manuum iudicium dicimus, quarta Fedra quasi odoratus, uelut si dicat
@@ -1028,7 +1022,7 @@
                   agnouit et iudicauit, et tamen transiit. Nihilominus ideo et quia auditae sunt,
                   mortuae sunt; in sensu enim sapientis omnis affectus emoritur; ideo uolatiles,
                   quia amantum mentes celeriter permeant; inde gallinaceos pedes, quia libidinis
-                  affectus <milestone unit="page" n="p. 49 Helm"/> omnia quae habet spargit; nam
+                  affectus <milestone unit="page" n="p.49Helm"/> omnia quae habet spargit; nam
                   denique et Sirenes dictae sunt; sirene enim Grece trahere dicitur. </p>
             </div>
 
@@ -1048,7 +1042,7 @@
                   odisse dicitur. Circe ut ante dictum est manus diiudicatio uel operatio nuncupatur
                   quasi cironcr<supplied>in</supplied>e. Laborem enim manuum et operationem
                   libidinosa mulier non diligit, sicut Terentius ait: ‘Ab labore procliua ad
-                  libidinem accepit <milestone unit="page" n="p. 50 Helm"/> condicionem, dehinc
+                  libidinem accepit <milestone unit="page" n="p.50Helm"/> condicionem, dehinc
                   quaestu occipit’. Hanc etiam Vlixes innocuus transit, quia sapientia libidinem
                   contemnit; unde et uxorem habere dicitur Penelopam castissimam, quod omnis
                   castitas sapientiae coniungatur. </p>
@@ -1071,7 +1065,7 @@
                   Mida enim Grece quasi medenidon, id est nihil sciens; auarus enim tantum stultus
                   est, ut sibi prodesse non norit.</p>
                <p>
-                  <milestone unit="page" n="p. 51 Helm"/>
+                  <milestone unit="page" n="p.51Helm"/>
                </p>
             </div>
 
@@ -1093,7 +1087,7 @@
                   potest, unde et Tales Milesius ait: <foreign xml:lang="grc">ὁ φθόνος δόξης
                      κοσμικῆς φθαρσία</foreign>, id est: inuidia mundanae gloriae consumptio. Et
                   quidnam aliut subripiens furor sapientiae generare poterat nisi certamen
-                     <milestone unit="page" n="p. 52 Helm"/> inuidiae. Quod quidem sapientia, id est
+                     <milestone unit="page" n="p.52Helm"/> inuidiae. Quod quidem sapientia, id est
                   Minerua abscondit in cista, id est in corde celat; omnis enim sapiens furorem suum
                   in corde celat. Ergo Minerua draconem custodem adponit, id est perniciem; quem
                   quidem duabus commendat uirginibus, id est Aclauro et Pandorae. Pandora enim
@@ -1114,7 +1108,7 @@
                   Semele quattuor sorores appellatae sunt, Ino, Autonoe, Semele et Agaue. Quid sibi
                   haec fabula mistice sentiat, exquiramus. Quattuor sunt ebrietatis genera, id est
                   prima uinolentia, secunda rerum obliuio, tertia libido, quarta insania; unde et
-                  nomina <milestone unit="page" n="p. 53 Helm"/> haec quattuor Baccae acceperunt:
+                  nomina <milestone unit="page" n="p.53Helm"/> haec quattuor Baccae acceperunt:
                   Baccae dictae sunt quasi uino baccantes, prima Ino — inos enim Grece uinum dicimus
                   —, secunda Autonoe quasi autenunoe, id est se ipsam non cognoscens, tertia Semele
                   quasi somalion quod nos Latine corpus solutum dicimus, unde et ipsa genuisse
@@ -1132,7 +1126,7 @@
                   numquam ebrietas matura est; ideo etiam nudus, seu quod omnis ebriosus
                   interuertendo nudus remaneat aut mentis suae secreta ebriosus nudet.</p>
                <p>
-                  <milestone unit="page" n="p. 54 Helm"/>
+                  <milestone unit="page" n="p.54Helm"/>
                </p>
             </div>
 
@@ -1155,7 +1149,7 @@
                   quia sicut in ouo omnis sordities, quae pur<del>g</del>ari potest in genere,
                   continetur intrinsecus, ita etiam in effectus iniuriae omnis est inmunditia. Sed
                   ex hoc ouo generantur tres, Castor, Pollux et Helena, nihilominus <milestone
-                     unit="page" n="p. 55 Helm"/> seminarium scandali et discordiae, sicut ante
+                     unit="page" n="p.55Helm"/> seminarium scandali et discordiae, sicut ante
                   diximus, ‘et geminum luctu concussit adultera mundum’. Castorem uero et Pollucem
                   quasi in modum perditionis ponunt, unde et in mari Castorum signa dixerunt quae
                   periculum creant; nam ob hanc rem etiam ambos alternatim resurgere atque occidere
@@ -1174,7 +1168,7 @@
                   Centauros genuit. Sicut nihil Latina gratiosius ueritate, ita nihil Greca
                   falsitate ornatius. Denique Ixionem dici uoluerunt quasi Axionem; axioma enim
                   Grece dignitas dicitur. Dea uero regnorum Iuno est, ut pridem diximus; ergo
-                  dignitas <milestone unit="page" n="p. 56 Helm"/> regnum adfectans nubem meretur,
+                  dignitas <milestone unit="page" n="p.56Helm"/> regnum adfectans nubem meretur,
                   id est similitudinem regni; regnum enim illud est quod perenniter duraturum est.
                   At uero cui temporis fugitiua uis inuidet pinnatisque celerrima raptibus,
                   momentaneae felicitatis figuras potius quam ueritatem ostendenti, uentositatis
@@ -1193,7 +1187,7 @@
                   uiolentiam regnum adfectant subito erectiones, subito elisiones sustineant sicut
                   rota quae stabile non habet ali quando cacumen.</p>
                <p>
-                  <milestone unit="page" n="p. 57 Helm"/>
+                  <milestone unit="page" n="p.57Helm"/>
                </p>
             </div>
 
@@ -1222,7 +1216,7 @@
                   eius et augmenta non solum terra, sed et lapides uel cerebra animantium et quod
                   maius incredibile sit etiam letamina sentiant, quae in lunae crementis eiecta
                   uermiculos parturiant hortis. Ipsam etiam Dianam nemoribus <milestone unit="page"
-                     n="p. 58 Helm"/>
+                     n="p.58Helm"/>
                   <del>praeesse</del> uolunt simili modo, quod arborum et fructicum suco augmenta
                   inculcet. Denique crementis lunae abscisa ligna furfuraceis tinearum
                   terebraminibus fistulescunt. Nemoribus quoque adesse dicitur, quod omnis uenatio
@@ -1246,7 +1240,7 @@
                   commisi iudicio, fretus quia quicquid absurde digestum est non ut inuidus
                   detrahis, sed ut doctissimus corrigis.</p>
                <p>
-                  <milestone unit="page" n="p. 59 Helm"/>
+                  <milestone unit="page" n="p.59Helm"/>
                </p>
             </div>
 
@@ -1268,7 +1262,7 @@
                   enim Grece contrarium dicitur, sicut antichristus dicimus quasi <foreign
                      xml:lang="grc">ἐναντίον τοῦ Χριστοῦ</foreign>, id est contrarius Christo. Vide
                   itaque cuius uxor Antia dicatur; nihilominus Priti. Pritos Panfila lingua sordidus
-                     <milestone unit="page" n="p. 60 Helm"/> dicitur, sicut Esiodus in bucolico
+                     <milestone unit="page" n="p.60Helm"/> dicitur, sicut Esiodus in bucolico
                   carmine scribit dicens: <foreign xml:lang="grc">βεβριθὼς σταφυλῆς εὖ
                         <supplied>λε</supplied>λακτισμένης αἱμορρόῳ</foreign>, id est: sordidus
                   uuarum bene calcatarum sanguineo rore. Et cuius uxor libido est nisi sordis. At
@@ -1286,7 +1280,7 @@
                   cymeron, id est fluctuatio amoris, unde et Homerus ait: <foreign xml:lang="grc"
                      >κῦμα κελ<supplied>αιν</supplied>ὸν κορθύεται</foreign>. Ideo etiam triceps
                   Cymera pingitur, quia amoris tres modi sunt, hoc est incipere, <milestone
-                     unit="page" n="p. 61 Helm"/> perficere et finire. Dum enim amor nouiter uenit,
+                     unit="page" n="p.61Helm"/> perficere et finire. Dum enim amor nouiter uenit,
                   ut leo feraliter inuadit, unde et Epicarmus comicus ait: <foreign xml:lang="grc"
                      >δαμαστὴς ἔρως λεοντείᾳ δυνάμει θαλερός</foreign>, id est: domitor cupido
                   leontea uirtute praesumptior; nam et Virgilius in georgicis tetigit dicens:
@@ -1308,7 +1302,7 @@
                   ferunt uenatorem esse; qui quidem matris amore correptus, dum utrumque et
                   inmodesta libido ferueret et uerecundia noui facinoris reluctaret, consumptus
                   atque ad extremam tabem deductus esse dicitur. Primus <milestone unit="page"
-                     n="p. 62 Helm"/> etiam serram inuenit, sicut Virgilius ait: ‘Nam primum cuneis
+                     n="p.62Helm"/> etiam serram inuenit, sicut Virgilius ait: ‘Nam primum cuneis
                   scindebant fissile lignum’. Sed ut Fenestella in archaicis scribit, hic primum
                   uenator fuit; cui cum ferinae cedis cruenta uastatio et solitudinum uagabunda
                   errando cursilitas displiceret, plusquam etiam uidens contiroletas suos, id est
@@ -1330,7 +1324,7 @@
                   periculis, id est quasi nudam artis suae rationem uidens timidus factus est; inde
                   et cor cerui habens, unde et Homerus ait: <foreign xml:lang="grc">οἰνοβαρὲς κυνὸς
                      ὄμματ’ ἔχων</foreign>
-                  <milestone unit="page" n="p. 63 Helm"/>
+                  <milestone unit="page" n="p.63Helm"/>
                   <foreign xml:lang="grc">κραδίην δ’ ἐλάφοιο</foreign>, id est: ebriose, oculos
                   canis habens et cor cerui. Sed dum periculum uenandi fugiret, affectum tamen canum
                   non dimisit, quos inaniter pascendo pene omnem substantiam perdidit; ob hanc rem a
@@ -1352,7 +1346,7 @@
                   in humorem frigidae senectutis; omne enim caloratae iuuentutis igniculum torpidae
                   ueternositatis algescit in senio.</p>
                <p>
-                  <milestone unit="page" n="p. 64 Helm"/>
+                  <milestone unit="page" n="p.64Helm"/>
                </p>
             </div>
 
@@ -1373,7 +1367,7 @@
                   demos enim Grece populus dicitur, is dicitur unus, et quia populos subdere
                   cupiebant et soli super populos esse demones dicti sunt. Ideo et apud Romanos
                   indigetes quasi nihil indigentes. Ergo Berecinthiam <milestone unit="page"
-                     n="p. 65 Helm"/> montibus praeesse dixerunt quasi uerniquintos; quintos enim
+                     n="p.65Helm"/> montibus praeesse dixerunt quasi uerniquintos; quintos enim
                   Attica lingua flos nuncupatur, unde et iacintos dicitur quasi hioscintos, quod nos
                   Latine solus flos dicimus, quasi omnibus perfectior. Nam <del>et</del> Epicarmus
                   ita ait: <foreign xml:lang="grc">κυνθοειδὴς στεφηφόρος καὶ ῥανθεὶς προβέβηκε
@@ -1389,7 +1383,7 @@
                   ornata sit; sceptrum etiam fert, quod regno uicina sit omnis potentia. Ob hanc rem
                   etiam mater deum dicta est, illud nihilominus ostendere uolentes, quod siue
                   indigetes siue dii siue demones aput antiquos a diuitiis dicti sunt, ergo potentia
-                     <milestone unit="page" n="p. 66 Helm"/> diuitum mater est; unde et Homerus
+                     <milestone unit="page" n="p.66Helm"/> diuitum mater est; unde et Homerus
                   Agamemnonem considerans ait: <foreign xml:lang="grc">ὦ μά<supplied>κα</supplied>ρ’
                      Ἀτρείδη μοιρηγενὲς ὀλβιόδαιμον</foreign>, nec non et Euripides consimilans
                   Tantalum Ioui in tragoedia Electrae ait:</p>
@@ -1418,7 +1412,7 @@
                <p>Apuleius in libris metamorfoseon hanc fabulam planissime designauit dicens esse in
                   quadam ciuitate regem et reginam, habere tres filias, duas natu maiores esse
                   temperata specie, iuniorem uero tam magnificae esse figurae quae crederetur Venus
-                  esse terrestris. Denique duabus <milestone unit="page" n="p. 67 Helm"/> maioribus
+                  esse terrestris. Denique duabus <milestone unit="page" n="p.67Helm"/> maioribus
                   quae temperata erant specie conubia euenere; illam uero ueluti deam non quisquam
                   amare ausus quam uenerari pronus atque hostiis sibimet deplacare. Contaminata ergo
                   honoris maiestate Venus succensa inuidia Cupidinem petit, ut in contumacem formam
@@ -1436,7 +1430,7 @@
                   sorores adueniunt montisque conscenso cacumine germanum lugubri uoce flagitabant
                   uocabulum, et quamuis ille coniux lucifuga sororios ei comminando uetaret
                   aspectus, tamen consanguineae caritatis inuincibilis ardor maritale obumbrauit
-                     <milestone unit="page" n="p. 68 Helm"/> imperium. Zephyri ergo flabrantis aurae
+                     <milestone unit="page" n="p.68Helm"/> imperium. Zephyri ergo flabrantis aurae
                   anhelante uectura ad semet sororios perducit affectus, earumque uenenosis
                   consiliis de mariti forma quaerenda consentiens curiositatem, suae salutis
                   nouercam, arripuit et facillimam credulitatem, quae semper deceptionum mater est,
@@ -1455,7 +1449,7 @@
                   congeriem enarrauit et Aristofontes Atheneus in libris qui disarestia nuncupantur
                   hanc fabulam inormi uerborum circuitu discere cupientibus prodidit, ob hanc rem
                   superuacuum duximus ab aliis digesta nostris libris inserere, ne nostra opera
-                     <milestone unit="page" n="p. 69 Helm"/> aut a propriis exularemus officiis aut
+                     <milestone unit="page" n="p.69Helm"/> aut a propriis exularemus officiis aut
                   alienis addiceremus negotiis. Sed dum is qui hanc fabulam legerit in nostra haec
                   transeat sciturus quid sibi illorum falsitas sentire uoluerit: Ciuitatem posuerunt
                   quasi in modum mundi, in qua regem et reginam uelut deum et materiam posuerunt.
@@ -1475,7 +1469,7 @@
                   configit maculam. Ergo quasi cupiditate nudata et potenti fortuna priuatur et
                   periculis iactatur et regia domo expellitur. Sed nos, quia longum est ut dixi
                   omnia persequi, tenorem dedimus sentiendi. Si quis uero in Apuleio ipsam fabulam
-                  legerit, nostra <milestone unit="page" n="p. 70 Helm"/> expositionis materia quae
+                  legerit, nostra <milestone unit="page" n="p.70Helm"/> expositionis materia quae
                   non diximus ipse reliqua recognoscit. </p>
             </div>
 
@@ -1496,7 +1490,7 @@
                   quod uideas, non est quod comedas, sicut cupiditas nouit habere, non nouit frui.
                   Omnes etiam deos Iuppiter ad nuptias dicitur conuocasse illa de causa, quod
                   putarent pagani singulas partes in homine deos singulos obtinere, <milestone
-                     unit="page" n="p. 71 Helm"/> ut Iouem caput, Mineruam oculos, Iunonem brachia,
+                     unit="page" n="p.71Helm"/> ut Iouem caput, Mineruam oculos, Iunonem brachia,
                   pectus Neptunum, cinctum Martis, renes et inguina Veneris, pedes Mercurio, sicut
                   Dromocrites in fisiologumenon scripsit; unde et Homerus ait:</p>
                <lg>
@@ -1518,7 +1512,7 @@
                   Africanus hiatrosofistes uocauit pollici et talo inponendum praecepit. Nam et
                   Orfeus illum esse principalem libidinis indicat locum; nam denique et
                   enterocelicis in isdem locis cauteria ponenda praecipiunt. Ergo monstrat quod
-                  humana uirtus quamuis ad <milestone unit="page" n="p. 72 Helm"/> omnia munita
+                  humana uirtus quamuis ad <milestone unit="page" n="p.72Helm"/> omnia munita
                   tamen libidinis ictibus subiacet patula; unde et ad Licomedis regiam datur quasi
                   ad luxoriae regnum. Licomeden enim Grece quasi gliconmeden, id est dulce nihilum;
                   omnis enim libido et dulcis est et nihil est. Denique et amore Polixenae perit et
@@ -1538,7 +1532,7 @@
                   dicebant, cuius opitulatu cuncta germinum adolescit maturitas, ideo et patrem
                   amasse dicitur; dumque iam grandioris fuerit roboris, solis ardoribus crepans
                   ragades efficit, per quas sucum desudat — quod mirra dicitur — et redolentibus
-                  lacrimosa guttulis fletus suaues <milestone unit="page" n="p. 73 Helm"/> scissuris
+                  lacrimosa guttulis fletus suaues <milestone unit="page" n="p.73Helm"/> scissuris
                   hiantibus iaculatur. Vnde et Adonem genuisse fertur; adon enim Grece suauitas
                   dicitur; et quia haec species odore suauis est, Adonem dicitur genuisse. Ideo
                   autem Venerem eum amasse dicunt, quod hoc genus pigmenti sit ualde feruidum; unde
@@ -1558,7 +1552,7 @@
                   tantum ostendit praecipiens ei ut, si crimen eius celaret, eum participem regni
                   efficeret. Ille in terram fodiuit et secretum domini sui in defosso terrae dixit
                   et operuit; in eodem loco calamus natus est, unde sibi pastor tibiam faciens —
-                  quae cum percutiebatur <milestone unit="page" n="p. 74 Helm"/> dicebat: Mida rex
+                  quae cum percutiebatur <milestone unit="page" n="p.74Helm"/> dicebat: Mida rex
                   aures asininas habet, nihilominus quod ex terra conceperat <del>calamus
                      canebat</del>. Vnde et Petronius Arbiter ait:</p>
                <lg>
@@ -1576,7 +1570,7 @@
                   subrigere et parallelos concordare et distonias mollire et ptongos iugare et
                   ornare quilismata. Sequitur secunda cithara; quamuis enim de his rebus quas musici
                   disafexis dicunt, sicut Mariandes scribit, multa <milestone unit="page"
-                     n="p. 75 Helm"/> de his faciat, tamen aliqua non implet quae uiua uox potest;
+                     n="p.75Helm"/> de his faciat, tamen aliqua non implet quae uiua uox potest;
                   limmata enim facta non erigit, quilismata in se catenata non implet. At uero tibia
                   artis musicae partem extremam poterit adimplere. Cithara enim simfoniarum gradus
                   habet quinque, secundum quod Pithagoras ait, dum numerorum arithmeticos modulos ad
@@ -1589,7 +1583,7 @@
                   nouenarium limitem, quia decimus alterius ordinis primus gradus est, contingit
                   ergo ut habeat quintam simphoniam quae armonia nuncupatur, id est VIII ad IX;
                   nullum enim ultra numerum coniunctiorem inuenies. Habet igitur musica partes
-                  septem, <milestone unit="page" n="p. 76 Helm"/> id est genera, diastemata,
+                  septem, <milestone unit="page" n="p.76Helm"/> id est genera, diastemata,
                   systemata, ptongos, tonos, metabolas et melopias; unde et Virgilius in sexto
                   ait:</p>
                <lg>
@@ -1609,7 +1603,7 @@
                   Grece quasi morosis, id est stultus solus, qui in arte musica tibiam praeponere
                   uoluit citharae; unde et cum porcina pingitur cauda. Sed his duobus certantibus
                   Mida rex residet; Mida enim Grece quasi medenidon dicitur, quod nos Latine nihil
-                  sciens dicimus. Ideo etiam et <milestone unit="page" n="p. 77 Helm"/> asininis
+                  sciens dicimus. Ideo etiam et <milestone unit="page" n="p.77Helm"/> asininis
                   auribus dicitur, quia omnis discernendi ignarus nihil differt ab asino. Ob hanc
                   rem etiam et seruum eius auriculas referunt prodidisse. Ingenium enim nostrum
                   seruum habere debemus ad omnia quae uolumus obsequentem et nostra secreta
@@ -1628,7 +1622,7 @@
                   uox, Euridice uero profunda diiudicatio. In omnibus igitur artibus sunt primae
                   artes, sunt secundae; ut in puerilibus litteris prima abecetaria, secunda nota, in
                   grammaticis prima lectio, secunda articulatio, in rethoricis prima rethorica,
-                  secunda dialectica, in geometricis prima <milestone unit="page" n="p. 78 Helm"/>
+                  secunda dialectica, in geometricis prima <milestone unit="page" n="p.78Helm"/>
                   geometrica, secunda arithmetica, in astrologicis prima mathesis, secunda
                   astronomia, in medicinis prima gnostice, secunda dinamice, in aruspicinis prima
                   aruspicina, secunda parallaxis, in musicis prima musica, secunda apotelesmatice.
@@ -1647,7 +1641,7 @@
                   dicitur —, tanto ipsa ars communionem hominum uitat. Quae quidem serpentis ictu
                   moritur quasi astutiae interceptu, secretis uelut inferis transmigratur. Sed post
                   hanc artem exquirendam atque eleuandam uox canora descendit <milestone unit="page"
-                     n="p. 79 Helm"/> et quia apotelesmatica fonascica omnia praebet et modulis
+                     n="p.79Helm"/> et quia apotelesmatica fonascica omnia praebet et modulis
                   tantum ui secreta latentibus uoluptatum reddit effectus; dicere enim possumus quod
                   Dorius tonus aut Frigius Saturno coiens feras mulceat, si Ioui, aues oblectet. At
                   uero si rei expositio quaeritur cur hoc fiat, uestigandae rationis captus
@@ -1668,7 +1662,7 @@
                   miscetur; ideo Aquilonis uenti filii, quia bona inquisitio spiritalis est, non
                   carnalis. Ergo ueniente bonitate omnis rapina fugatur.</p>
                <p>
-                  <milestone unit="page" n="p. 80 Helm"/>
+                  <milestone unit="page" n="p.80Helm"/>
                </p>
             </div>
 

@@ -40,17 +40,13 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
-           <refsDecl n="CTS">
-              <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']//tei:div[@type='section' and @n='$2']//tei:div[@type='cap' and @n='$3'])">
-                  <p>This pointer pattern extracts chapter</p>
-               </cRefPattern>
-              <cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']//tei:div[@type='section' and @n='$2'])">
-                    <p>This pointer pattern extracts chapter</p>
-                </cRefPattern>
-              <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
-                    <p>This pointer pattern extracts book</p>
-                </cRefPattern>
-            </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="book">
+        <citeStructure match=".//div[@type='section']" use="@n" unit="chapter" delim=".">
+          <citeStructure match=".//div[@type='cap']" use="@n" unit="section" delim="." />
+        </citeStructure>
+      </citeStructure>
+      </refsDecl>
             <projectDesc>
                 <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
                 <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -12265,7 +12261,7 @@
                     </div>
                 </div>
             </div>
-            <milestone unit="page" n="232 M."/>
+            <milestone unit="page" n="232M."/>
             <div type="lib" n="IV">
                 <head>IV. INCIPIT DE VARIA SIGNIFICATIONE SERMONVM PER LITTERAS.</head>
                 <div type="section">
@@ -12296,7 +12292,7 @@
                         intellegi potest'.</p>
                     <p>ANIMA est secundum consuetudinem spiritus quo vivimus. Vergilius Georg. lib.
                         IV (238):</p>
-                    <l>animasque in <milestone unit="page" n="233 M."/> vulnere ponunt.</l>
+                    <l>animasque in <milestone unit="page" n="233M."/> vulnere ponunt.</l>
                     <p><hi rend="expanded">Anima</hi> rursum alitus oris et odor. Vergilius Georg.
                         lib. II (134):</p>
                     <lg>
@@ -12346,7 +12342,7 @@
                         <l>atque animosam</l>
                         <l>Thessalam et indomitam frenis subigantque domentque.</l>
                     </lg>
-                    <p><hi rend="expanded">Anima</hi>, ventus. Vergilius lib. VIII (403): <milestone unit="page" n="234 M."/></p>
+                    <p><hi rend="expanded">Anima</hi>, ventus. Vergilius lib. VIII (403): <milestone unit="page" n="234M."/></p>
                     <l>quantum ignes animaeque valent.</l>
                     <p>Lucretius lib. V (236):</p>
                     <l>aurarumque leves animae calidique vapores.</l>
@@ -12399,7 +12395,7 @@
                     <p>Vergilius Georg. lib. III (168):</p>
                     <lg>
                         <l>ipsis e torquibus aptos</l>
-                        <l>iunge pares. <milestone unit="page" n="235 M."/></l>
+                        <l>iunge pares. <milestone unit="page" n="235M."/></l>
                     </lg>
                     <p>Accius <unclear/> Demer (660):</p>
                     <l>hinc colomen ala <unclear/> géminis aptum córnibus.</l>
@@ -12450,7 +12446,7 @@
                         <l>patrís cognatum atque aéqualem <del>te</del> Arcidémiden</l>
                         <l>nostín?</l>
                     </lg>
-                    <p>M. Tullius de Officiis lib. III (1): 'P. <milestone unit="page" n="236 M."/>
+                    <p>M. Tullius de Officiis lib. III (1): 'P. <milestone unit="page" n="236M."/>
                         Scipionem, Marce fili, eum qui primus Africanus appellatus sit, dicere
                         solitum scripsit Cato, qui fuit fere eius aequalis'. ― et de Senectute (46):
                         'ego vero propter sermonis delectationem temperius quoque conviviis
@@ -12488,7 +12484,7 @@
                     </lg>
                     <p>idem Aeneidos lib. VIII (681):</p>
                     <l>patriumque aperitur vertice sidus.</l>
-                    <p>Varro Meleagris (301): 'non modo suris apertis, sed paene <milestone unit="page" n="237 M."/> natibus apertis ambulans'. </p>
+                    <p>Varro Meleagris (301): 'non modo suris apertis, sed paene <milestone unit="page" n="237M."/> natibus apertis ambulans'. </p>
                     <p>AVTVMARE est dicere. Pacuvius Periboea (308):</p>
                     <l>fléxa, non falsa aútumare díctio Delphís solet.</l>
                     <p>idem Hermiona (169):</p>
@@ -12543,7 +12539,7 @@
                     <p>M. Tullius de Suppliciis (Verr. II, V, 30): 'in ipso aditu atque ore portus'.
                             <hi rend="expanded">Aditus</hi> rursum adventus.</p>
                     <p>Accius Medea (417):</p>
-                    <l>tun ália <milestone unit="page" n="238 M."/> Mede's et cuius áditum expectans
+                    <l>tun ália <milestone unit="page" n="238M."/> Mede's et cuius áditum expectans
                         pervixi úsque adhuc?</l>
                     <p>M. Tullius ad Caesarem Iuniorem lib. I (fr. 1): 'et aut ad consules aut ad te
                         aut ad Brutum adissent, his fraudi ne esset, quod cum Antonio fuissent'.</p>
@@ -12585,7 +12581,7 @@
                         <l>temporibus geminis canebat sparsa senectus.</l>
                     </lg>
                     <p>et lib. VI (173):</p>
-                    <l>aemulus exceptum Triton. <milestone unit="page" n="239 M."/></l>
+                    <l>aemulus exceptum Triton. <milestone unit="page" n="239M."/></l>
                     <p><hi rend="expanded">Aemulus</hi> est sectator vel imitator. M. Tullius pro
                         Marco Marcello (2): 'illo aemulo atque imitatore studiorum meorum ac
                         laborum'. ― Sallustius Historiarum lib. III (88): 'sed Pompeius a prima
@@ -12630,7 +12626,7 @@
                     <p><hi rend="expanded">Accipere</hi>, concipere. Vergilius lib. VIII (449):</p>
                     <lg>
                         <l>alii ventosis follibus auras</l>
-                        <l>accipiunt redduntque. <milestone unit="page" n="240 M."/></l>
+                        <l>accipiunt redduntque. <milestone unit="page" n="240M."/></l>
                     </lg>
                     <p><hi rend="expanded">Accipere</hi>, audire. M. Tullius (Verr. II, II, 82):
                         'accipite nunc aliud eius facinus nobile'. ― Lucilius lib. XXX (112):</p>
@@ -12689,7 +12685,7 @@
                     </lg>
                     <p><hi rend="expanded">Acre</hi>, austerum, acidum, asperum, acerbum. M. Tullius
                         in Hortensio (89): 'quod alterius ingenium sicut acetum Aegyptium, alterius
-                        sic acre ut mel Hymettium dicimus'. ― Varro Parmenone (394): <milestone unit="page" n="241 M."/></p>
+                        sic acre ut mel Hymettium dicimus'. ― Varro Parmenone (394): <milestone unit="page" n="241M."/></p>
                     <l>demítis acris pectóre curas cantú castaque poési.</l>
                     <p><hi rend="expanded">Acre</hi>, severum. M. Tullius de Officiis lib. I (114):
                         'suum quisque igitur noscat ingenium acremque se et bonorum et malorum
@@ -12738,7 +12734,7 @@
                     </lg>
                     <p><hi rend="expanded">Amarum</hi>, acerbum. Vergilius Aeneidos lib. IV
                         (203):</p>
-                    <l>isque amens animi et rumore accensus amaro. <milestone unit="page" n="242 M."/></l>
+                    <l>isque amens animi et rumore accensus amaro. <milestone unit="page" n="242M."/></l>
                     <p>ADMONERE est conmonefacere. M. Tullius in Verrem, de signis (II, IV, 5):
                         'recte admones. Polycletum esse dicebant'. <hi rend="expanded">Admonere</hi>, percutere. Vergilius lib. X (586):</p>
                     <lg>
@@ -12786,7 +12782,7 @@
                     <p>M. Tullius in Verrem, de suppliciis (II, V, 169): 'Italia autem alumnum suum
                         servitutis extremo summoque supplicio fixum videret'. ― Varro Sesqueulixe
                         (476): 'ubi quod lupam alumni fellarunt olim'. ― idem in Eumenidibus (141):
-                            <milestone unit="page" n="243 M."/></p>
+                            <milestone unit="page" n="243M."/></p>
                     <lg>
                         <l>ét ecce de inprovíso ad nos accédit cena Véritas,</l>
                         <l>Attices philosóphiae alumna.</l>
@@ -12851,7 +12847,7 @@
                     <l>id quidem ago et tacitus, Lycida, mecum ipse voluto.</l>
                     <p><hi rend="expanded">Agere</hi>, urguere, inpellere. M. Tullius in Verrem
                         actione II (I, 7): 'agunt eum praecipitem poenae civium Romanorum'.</p>
-                    <p>ASPERVM significat insuave. Terentius<milestone unit="page" n="244 M."/>
+                    <p>ASPERVM significat insuave. Terentius<milestone unit="page" n="244M."/>
                         Heautontimorumeno (458):</p>
                     <lg>
                         <l>ásperum,</l>
@@ -12894,7 +12890,7 @@
                         lib. III (43): 'tantum dabit amicitiae, ut veram amici causam esse malit, ut
                         orandae litis tempus, quoad per leges liceat, adcommodet'. ― et de Senectute
                         (70): 'ceterum <unclear/> et tempora metendis frugibus et percipiendis
-                        adcommodata sunt'. <milestone unit="page" n="245 M."/></p>
+                        adcommodata sunt'. <milestone unit="page" n="245M."/></p>
                     <p>ARIDVM dicitur siccum. Vergilius Aen. lib. I (175): </p>
                     <lg>
                         <l>atque arida circum</l>
@@ -12948,7 +12944,7 @@
                     <p><hi rend="expanded">Argutari</hi>, sussilire. Titinius Fullonia (28):</p>
                     <lg>
                         <l>terra haec est, nón aqua, ubi tu sólitu's argutárier,</l>
-                        <l>pédibus cretam dúm conpescis, véstimenta quî laves. <milestone unit="page" n="246 M."/></l>
+                        <l>pédibus cretam dúm conpescis, véstimenta quî laves. <milestone unit="page" n="246M."/></l>
                     </lg>
                     <p>ADTOLLERE significat erigere, fundere. Vergilius Aeneidos lib. III (552):</p>
                     <l>adtollit se diva Lacinia contra.</l>
@@ -13043,7 +13039,7 @@
                     </lg>
                     <p>et lib. VII (71):</p>
                     <lg>
-                        <l>praeterea, castis adolet cum <milestone unit="page" n="248 M."/> altaria
+                        <l>praeterea, castis adolet cum <milestone unit="page" n="248M."/> altaria
                             taedis.</l>
                         <l>ab <hi rend="expanded">olescere</hi>, crescere: unde <hi rend="expanded">adolescentem</hi> dicimus.</l>
                     </lg>
@@ -13085,7 +13081,7 @@
                         actione II (I, 27): 'calumniatores ex sinu suo obposuit, qui illam
                         hereditatem Veneri Erycinae conmissam esse dicerent'. <hi rend="expanded">Conmittere</hi>, facere. M. Tullius in Verrem actione III (Div. 35):
                         'ego etiam quae tu sine Verre conmisisti Verri crimini daturus sum'. ―
-                        Vergilius Aen. lib. I (231): <milestone unit="page" n="249 M."/></p>
+                        Vergilius Aen. lib. I (231): <milestone unit="page" n="249M."/></p>
                     <l>quid meus Aeneas in te conmittere tantum?</l>
                     <p>Lucilius lib. XXVIII (48):</p>
                     <l>cónmovet se núsquam neque conmíttet ut pereát sibi.</l>
@@ -13118,7 +13114,7 @@
                         Troiani'. <hi rend="expanded">Condere</hi>, consecrare. Vergilius Aen. lib.
                         III (67):</p>
                     <lg>
-                        <l>animamque <milestone unit="page" n="250 M."/> sepulchro</l>
+                        <l>animamque <milestone unit="page" n="250M."/> sepulchro</l>
                         <l>condimus.</l>
                     </lg>
                     <p><hi rend="expanded">Condi</hi>, potiri. Vergilius lib. VII (303):</p>
@@ -13188,7 +13184,7 @@
                     <p>et lib. XII (17):</p>
                     <l>aut habeat victos, cedat Lavinia coniunx.</l>
                     <p><hi rend="expanded">Cedere</hi>, recedere. Lucilius lib. XXVIII (18):</p>
-                    <l>vel si <milestone unit="page" n="251 M."/> álio opus sit, fóre, si hinc
+                    <l>vel si <milestone unit="page" n="251M."/> álio opus sit, fóre, si hinc
                         aliquo césseris.</l>
                     <p><hi rend="expanded">Cedere</hi>, obsequi. Vergilius Aen. lib. III (188):</p>
                     <l>cedamus Phoebo et moniti meliora sequamur.</l>
@@ -13231,7 +13227,7 @@
                         vindicare, punire. Vergilius lib. VI (567):</p>
                     <l>castigatque auditque dolos subigitque fateri.</l>
                     <p><hi rend="expanded">Castigare</hi>, expedire. Vergilius lib. IV (407):</p>
-                    <l>castigantque moras: opera omnis semita fervet. <milestone unit="page" n="252 M."/></l>
+                    <l>castigantque moras: opera omnis semita fervet. <milestone unit="page" n="252M."/></l>
                     <p>CARPERE, adtenuare, aperire. Vergilius Georg. lib. I (390):</p>
                     <lg>
                         <l>ne nocturna quidem carpentes pensa puellae</l>
@@ -13295,7 +13291,7 @@
                         leves.</l>
                     <p><hi rend="expanded">Capere</hi> est tollere, tenere. Vergilius Georg. lib.
                         III (420):</p>
-                    <l>cape <milestone unit="page" n="253 M."/> saxa manu, cape robora, pastor.</l>
+                    <l>cape <milestone unit="page" n="253M."/> saxa manu, cape robora, pastor.</l>
                     <p>et lib. IV (396):</p>
                     <l>hic tibi, nate, prius vinclis capiundus.</l>
                     <p>Varro Meleagris (298): 'quem idcirco terra non cepit et caelum recepit'. ―
@@ -13338,7 +13334,7 @@
                         'quid hic venator non cepit?' <hi rend="expanded">Capere</hi>, satiare.
                         Vergilius Georg. lib. IV (332):</p>
                     <l>tanta meae si te ceperunt taedia laudis.</l>
-                    <p><hi rend="expanded">Capere</hi>, accipere. Vergilius Aen. <milestone unit="page" n="254 M."/> lib. II (717):</p>
+                    <p><hi rend="expanded">Capere</hi>, accipere. Vergilius Aen. <milestone unit="page" n="254M."/> lib. II (717):</p>
                     <l>tu, genitor, cape sacra manu patriosque penates.</l>
                     <p>et lib. III (488):</p>
                     <l>cape dona extrema tuorum.</l>
@@ -13389,7 +13385,7 @@
                         (548):</p>
                     <lg>
                         <l>officio nec te certasse priorem</l>
-                        <l>paeniteat. <milestone unit="page" n="255 M."/></l>
+                        <l>paeniteat. <milestone unit="page" n="255M."/></l>
                     </lg>
                     <p>CREPARE est sonare. Plautus in Menaechmis (909):</p>
                     <lg>
@@ -13430,7 +13426,7 @@
                     <p>Plautus in Asinaria (668):</p>
                     <l>prehénde auriculis, cónpara labélla cum labéllis.</l>
                     <p><hi rend="expanded">Conparare</hi>, adaequare. M. Tullius ad Caesarem
-                            <milestone unit="page" n="256 M."/>
+                            <milestone unit="page" n="256M."/>
                         <del>iuniorem</del> lib. I (fr. 4): 'neminem tibi profecto hominem ex
                         omnibus aut anteposuissem umquam aut etiam conparassem'. ― Terentius in
                         Eunucho (680):</p>
@@ -13485,7 +13481,7 @@
                     <p><hi rend="expanded">Conparare</hi>, adparare. M. Tullius in Verrem actione II
                         (I, 65): 'ut erat inter suos copiosus, convivium conparat'. <hi rend="expanded">Conparare</hi>, dare. M. Tullius in Verrem, de
                         suppliciis (II, V, 118): 'ex omni gemitu ac dolore certa merces
-                        conparabatur'. <milestone unit="page" n="257 M."/></p>
+                        conparabatur'. <milestone unit="page" n="257M."/></p>
                     <p>CONPONERE, finire. Vergilius Aen. lib. I (374):</p>
                     <l>ante diem clauso conponet Vesper Olympo.</l>
                     <p>et in Bucolicis (III, 108):</p>
@@ -13559,7 +13555,7 @@
                     <l>néscis num eri mei ómnem melius cálluerint rem quám volo.</l>
                     <p>Pacuvius Atalanta (74):</p>
                     <lg>
-                        <l>…omnes quí, tamquam nos, sérviunt <milestone unit="page" n="258 M."/></l>
+                        <l>…omnes quí, tamquam nos, sérviunt <milestone unit="page" n="258M."/></l>
                         <l>sub régno, callent dómiti imperium métuere.</l>
                     </lg>
                     <p>Serenus in Opusculis (13):</p>
@@ -13615,7 +13611,7 @@
                         <l>huncin ego umquam Hyacintho hominem, cortinipotentis</l>
                         <l>deliciis, contendi? </l>
                     </lg>
-                    <p>Caecilius Titthe (221): <milestone unit="page" n="259 M."/></p>
+                    <p>Caecilius Titthe (221): <milestone unit="page" n="259M."/></p>
                     <lg>
                         <l>egon vitám meam</l>
                         <l>Atticam conténdam cum istac rústicana Sýra?...</l>
@@ -13661,7 +13657,7 @@
                     </lg>
                     <p>Varro Serrano, <foreign xml:lang="grc">περὶ ἀρχαιρεσιῶν</foreign> (450): </p>
                     <l>et petere imperium populi et contendere honores.</l>
-                    <p>M. Tullius de Officiis lib. II (71): 'extremum <milestone unit="page" n="260 M."/> autem praeceptum in beneficiis operaque danda, nequid
+                    <p>M. Tullius de Officiis lib. II (71): 'extremum <milestone unit="page" n="260M."/> autem praeceptum in beneficiis operaque danda, nequid
                         contra aequitatem contendas'. <hi rend="expanded">Contendit</hi> proripuit
                         vel direxit significat. Vergilius lib. V (520):</p>
                     <l>qui tamen aerias telum contendit in auras.</l>
@@ -13690,7 +13686,7 @@
                     <p>Varro Quinquatrubus (445):</p>
                     <lg>
                         <l>quí Tarentinúm tuum </l>
-                        <l>ad Héracliden Pónticon conténderet. <milestone unit="page" n="261 M."/></l>
+                        <l>ad Héracliden Pónticon conténderet. <milestone unit="page" n="261M."/></l>
                     </lg>
                     <p>CERNERE significat videre. Vergilius Aeneidos lib. III (677):</p>
                     <l>cernimus adstantes nequiquam lumine torvo.</l>
@@ -13740,7 +13736,7 @@
                         <l>pró cerrita círcumferri.</l>
                     </lg>
                     <p>Vergilius lib. VI (229):</p>
-                    <l>idem ter socios pura circumtulit unda. <milestone unit="page" n="262 M."/></l>
+                    <l>idem ter socios pura circumtulit unda. <milestone unit="page" n="262M."/></l>
                     <p>CONFIDENTIA est fiducia. Vergilius Aen. lib. I (452):</p>
                     <l>et adflictis melius confidere rebus.</l>
                     <p><hi rend="expanded">Confidentia</hi>, duritia, patientia. Plautus in Asinaria
@@ -13791,7 +13787,7 @@
                     <p>idem Duloreste (155):</p>
                     <lg>
                         <l>únde exoritur? quó praesidio frétus? auxiliís quibus?</l>
-                        <l>quó consilio cónsternatur? quá vi? cuius cópiis? <milestone unit="page" n="263 M."/></l>
+                        <l>quó consilio cónsternatur? quá vi? cuius cópiis? <milestone unit="page" n="263M."/></l>
                     </lg>
                     <p>CVRRICVLVS, ut consuetudo fert (a curru diminutio est), dicitur brevissimum
                         vehiculi biroti genus. <hi rend="expanded">Curriculus</hi>, cursus. Varro in
@@ -13824,7 +13820,7 @@
                     <p>Vergilius lib. VII (736): </p>
                     <lg>
                         <l>patriis sed non et filius arvis</l>
-                        <l>contentus. <milestone unit="page" n="264 M."/></l>
+                        <l>contentus. <milestone unit="page" n="264M."/></l>
                     </lg>
                     <p>Terentius in Eunucho (121):</p>
                     <lg>
@@ -13875,7 +13871,7 @@
                         <l>coégi.</l>
                     </lg>
                     <p>M. Tullius ad M. Catonem (ad Fam. XV, IV, 2): 'coactoque in unum exercitu
-                            <milestone unit="page" n="265 M."/> castra in Lycaonia aput Iconium
+                            <milestone unit="page" n="265M."/> castra in Lycaonia aput Iconium
                         faceret'. ― Vergilius in Bucolicis (VI, 85):</p>
                     <l>cogere donec oves stabulis.</l>
                     <p>Lucilius lib. XXVI (39):</p>
@@ -13924,7 +13920,7 @@
                         provocare. M. Tullius de Divinatione (II, 5): 'quorum studio legendi non
                         scribendi studium vehementius in dies citant?' <hi rend="expanded">Citare</hi>, laudare. M. Tullius de Officiis lib. I (75): 'citeturque
                         Salamis clarissimae victoriae, quae anteponatur consilio Solonis'.
-                            <milestone unit="page" n="266 M."/></p>
+                            <milestone unit="page" n="266M."/></p>
                     <p>CADERE est ruere. Vergilius Georg. lib. I (109):</p>
                     <lg>
                         <l>illa cadens raucum per levia murmur</l>
@@ -13960,7 +13956,7 @@
                     <p>CANDET, ignitum est. M. Tullius de Officiis lib. II (25): 'candenti carbone
                         adurebat capillum'. <hi rend="expanded">Candet</hi>, candidum est. Vergilius
                         Aen. lib. IV (61):</p>
-                    <l>candentis vaccae media <milestone unit="page" n="267 M."/> inter cornua
+                    <l>candentis vaccae media <milestone unit="page" n="267M."/> inter cornua
                         fundit.</l>
                     <p>Varro <foreign xml:lang="grc">Γνῶθι σεαυτόν</foreign> (203):</p>
                     <l>candéns córpore taúrús Triviaé lúmine Lúnaé.</l>
@@ -14011,7 +14007,7 @@
                     <p><hi rend="expanded">Coicere</hi>, agere. Afranius Materteris (216):</p>
                     <lg>
                         <l>causam coícere hodie ad té volo:</l>
-                        <l>ambón adestis? prófuturos árbitror. <milestone unit="page" n="268 M."/></l>
+                        <l>ambón adestis? prófuturos árbitror. <milestone unit="page" n="268M."/></l>
                     </lg>
                     <p><hi rend="expanded">Coicere</hi>, furari, auferre. Afranius Incendio
                         (189):</p>
@@ -14053,7 +14049,7 @@
                         confectus'. <hi rend="expanded">Conficere</hi>, frangere.</p>
                     <p>Lucilius lib. XXVIII (XXIX, 35):</p>
                     <l>malo hércle vestro cónfectores cárdinum.</l>
-                    <p><hi rend="expanded">Conficere</hi>, colligere. <milestone unit="page" n="269 M."/> Terentius Phormione (38):</p>
+                    <p><hi rend="expanded">Conficere</hi>, colligere. <milestone unit="page" n="269M."/> Terentius Phormione (38):</p>
                     <l>…id ut confícerem. confeci: ádfero.</l>
                     <p>M. Tullius ad Caesarem iuniorem lib. I (fr. 5): 'in singulas tegulas
                         inpositis <del>sescenti</del> sescenties confici posse'. ― et in Verrem
@@ -14094,7 +14090,7 @@
                         fugienda esse concedant'.</p>
                     <p><hi rend="expanded">Concedere</hi>, credere vel consentire. Terentius
                         Phormione (805):</p>
-                    <p>numquamne hódie concedés <milestone unit="page" n="270 M."/> mihi</p>
+                    <p>numquamne hódie concedés <milestone unit="page" n="270M."/> mihi</p>
                     <l>neque intélleges?</l>
                     <p>Lucilius lib. XXVII (48):</p>
                     <l>íd concedere únum atque in eo dáre quo superatúr manus.</l>
@@ -14146,7 +14142,7 @@
                     </lg>
                     <p><hi rend="expanded">Convenire</hi>, videre. M. Tullius de Senectute (83):
                         'neque vero eos solum convenire aveo quos ipse cognovi, sed illos etiam de
-                            <milestone unit="page" n="271 M."/> quibus audivi et legi et ipse
+                            <milestone unit="page" n="271M."/> quibus audivi et legi et ipse
                         conscripsi'. ― Plautus in Asinaria (274):</p>
                     <l>aétatem velím servire, Líbanum ut conveniám modo.</l>
                     <p><hi rend="expanded">Convenire</hi>, colligi, coire. Vergilius Aen. lib. I
@@ -14183,7 +14179,7 @@
                         ne attigisti quidem, aut eius partes quasi membra quaedam caedenda'. <hi rend="expanded">Caedere</hi>, occidere vel mactare. Vergilius Georg.
                         (II, 380):</p>
                     <lg>
-                        <l>non aliam ob <milestone unit="page" n="272 M."/> culpam Baccho caper
+                        <l>non aliam ob <milestone unit="page" n="272M."/> culpam Baccho caper
                             omnibus aris</l>
                         <l>caeditur.</l>
                     </lg>
@@ -14237,7 +14233,7 @@
                     <p><hi rend="expanded">Constat</hi>, conpositum est. Lucilius lib. XXVI
                         (24):</p>
                     <lg>
-                        <l>príncipio <milestone unit="page" n="273 M."/> physici ómnes constare
+                        <l>príncipio <milestone unit="page" n="273M."/> physici ómnes constare
                             hóminem ex anima et córpore</l>
                         <l>dícunt.</l>
                     </lg>
@@ -14283,7 +14279,7 @@
                     </lg>
                     <p>CONTINENS est abstinens, integer. M. Tullius ad M. Catonem (ad Fam. XV, 3,
                         2): 'ut, quae copiis et opibus ferre vix possumus, ea mansuetudine et
-                        continentia nostra, <milestone unit="page" n="274 M."/> sociorum fidelitate
+                        continentia nostra, <milestone unit="page" n="274M."/> sociorum fidelitate
                         teneamus'. <hi rend="expanded">Continens</hi>, coniunctum, continuum. M.
                         Tullius in epistula ad Senatum (ad Fam. XV, 2, 2): 'itaque cum exercitu per
                         Cappadociae partem eam, quae cum Cilicia continens est, iter feci'. ― et in
@@ -14322,7 +14318,7 @@
                         <l>quae mare navigerum, quae terras frugiferentes</l>
                         <l>concelebras.</l>
                     </lg>
-                    <p><hi rend="expanded">Concelebrare</hi>, diffamare: <milestone unit="page" n="275 M."/> dictum a celebritate.</p>
+                    <p><hi rend="expanded">Concelebrare</hi>, diffamare: <milestone unit="page" n="275M."/> dictum a celebritate.</p>
                     <p>Lucilius lib. XXX (7):</p>
                     <l>multis indu locis sermonibu' concelebrarunt.</l>
                     <p>CREDERE est fidem habere dictis vel factis. Lucilius lib. XXVIII (21):</p>
@@ -14362,7 +14358,7 @@
                     <l>nunc quo quamque modo possis cognoscere dicam.</l>
                     <p>M. Tullius in Hortensio (26): 'unde autem facilius quam ex annalium
                         monumentis aut bellicae res aut omnis rei publicae disciplina cognoscitur?'
-                        ― idem <del>et</del> de <milestone unit="page" n="276 M."/> Senectute (83):
+                        ― idem <del>et</del> de <milestone unit="page" n="276M."/> Senectute (83):
                         'neque vero eos <supplied>solum convenire aveo quos</supplied> ipse cognovi,
                         sed illos etiam de quibus <del>et</del> audivi et legi et ipse conscripsi'.
                             <hi rend="expanded">Cognoscere</hi>, agnoscere.</p>
@@ -14400,7 +14396,7 @@
                     </lg>
                     <p>Accius Armorum Iudicio (153): </p>
                     <l>maiór erit luctus, cúm me damnatum aúdiet. </l>
-                    <p>M. Tullius in Verrem actione I (2): 'reus in iudicium <milestone unit="page" n="277 M."/> adductus est Verres, homo vita atque factis omnium iam
+                    <p>M. Tullius in Verrem actione I (2): 'reus in iudicium <milestone unit="page" n="277M."/> adductus est Verres, homo vita atque factis omnium iam
                         opinione damnatus'. <hi rend="expanded">Damnare</hi> et <hi rend="expanded">Condemnare</hi> pro liberare positum est. Titinius Veliterna (152):</p>
                     <lg>
                         <l>fortasse vótum fuisse, quó die libér foret.</l>
@@ -14449,7 +14445,7 @@
                     </lg>
                     <p>Accius in Achille (1):</p>
                     <l>qua re ália ex crimine ínimicorum effúgere possis, délica.</l>
-                    <p>DELENITVS, ad nostram consuetudinem: placatus. <milestone unit="page" n="278 M."/></p>
+                    <p>DELENITVS, ad nostram consuetudinem: placatus. <milestone unit="page" n="278M."/></p>
                     <p>Turpilius in Demetrio (29):</p>
                     <lg>
                         <l>vide mírum ingenium ac délenificam múlierem!</l>
@@ -14500,7 +14496,7 @@
                     </lg>
                     <p>Terentius in Heautontimorumeno (10):</p>
                     <l>nunc, quam ób rem has partim dídicerim, paucís dabo.</l>
-                    <p>Lucilius <milestone unit="page" n="279 M."/> lib. XXX (12):</p>
+                    <p>Lucilius <milestone unit="page" n="279M."/> lib. XXX (12):</p>
                     <l>si liceat facere et iam hoc versibu' reddere quod do.</l>
                     <p>et lib. XXVIII (XXIX, 39):</p>
                     <l>persuáde et transi, vél da, quam ob rem tránseas.</l>
@@ -14554,7 +14550,7 @@
                     </lg>
                     <p>DESTITVI est desolari. <hi rend="expanded">Destitui</hi> rursum statui.
                         Naevius in Gymnastico (52):</p>
-                    <l>in álto navem iúbeat <milestone unit="page" n="280 M."/> destitui
+                    <l>in álto navem iúbeat <milestone unit="page" n="280M."/> destitui
                         ánchoris.</l>
                     <p>Caecilius in Symbolo (195):</p>
                     <l>destítuit omnes sérvos ad mensam ánte se.</l>
@@ -14598,7 +14594,7 @@
                     <p>Varro Mysteriis (330): 'init virgo, dos a femina ut auferatur. quae mihi
                         posteaquam ad Concordiam dicta est'. <hi rend="expanded">Dicere</hi>, dare.
                         M. Tullius de Officiis lib. II (69): 'conmode autem, quicumque dixit
-                        pecuniam'. <milestone unit="page" n="281 M."/></p>
+                        pecuniam'. <milestone unit="page" n="281M."/></p>
                     <p>DIGNATVS significat dignus habitus. Vergilius <del>lib. III</del> (475):</p>
                     <l>coniugio, Anchisa, Veneris dignate superbo.</l>
                     <p>Accius in Neoptolemo (474):</p>
@@ -14638,7 +14634,7 @@
                         'dominum convivi, vinum aliudve quid mi laudato'. ― Sallustius Hist. lib.
                         III (83): 'alter scriba Maecenas in imo, medius inter Tarquitium et dominum
                         Perpennam'. ― M. Tullius in Verrem, Frumentaria (II, III, 9): 'ornari
-                            <milestone unit="page" n="282 M."/></p>
+                            <milestone unit="page" n="282M."/></p>
                     <p>argento dominia vestra'. ― Varro in Endymionibus (102): 'discumbimus murrati.
                         dominus maturo ovo cenam committit'. <hi rend="expanded">Domini</hi> etiam
                         mulierum amatores.</p>
@@ -14681,7 +14677,7 @@
                         <l>Centaurusque locum tendunt superare priorem.</l>
                     </lg>
                     <p>DVCI, delectari vel avocari. M. Tullius de Finibus Bonorum et Malorum lib.V
-                        (42): 'dantque se ad ludendum fabellarumque <milestone unit="page" n="283 M."/> auditione ducuntur'. <hi rend="expanded">Ducere</hi>, pati.
+                        (42): 'dantque se ad ludendum fabellarumque <milestone unit="page" n="283M."/> auditione ducuntur'. <hi rend="expanded">Ducere</hi>, pati.
                         Vergilius Aen. lib. IV (560):</p>
                     <l>nate dea, potes hoc sub casu ducere somnos?</l>
                     <p><hi rend="expanded">Ducere</hi>, nudare, exerere. Vergilius lib. XII
@@ -14731,7 +14727,7 @@
                         <l>quas aérifice duxtí. </l>
                     </lg>
                     <p><hi rend="expanded">Ducere</hi>, trahere, differre. M. Tullius ad Caesarem
-                        iuniorem lib. I (fr. 7): 'ne <milestone unit="page" n="284 M."/> res
+                        iuniorem lib. I (fr. 7): 'ne <milestone unit="page" n="284M."/> res
                         duceretur, fecimus ut Hercules Antianus in alium locum transferretur'. ―
                         idem de Officiis lib. III (79): 'aput populum Romanum criminatus est, bellum
                         illum ducere'. <hi rend="expanded">Ducere</hi>, proprium pro temporibus
@@ -14779,7 +14775,7 @@
                         XXVII (17):</p>
                     <l>tamen <unclear/> aliti verruca aut cicatrix mediu' papulae differunt.</l>
                     <p>M. Tullius in Hortensio (37): 'quantum inter se homines studentes moribus,
-                        omni vitae ratione <milestone unit="page" n="285 M."/> differant'.</p>
+                        omni vitae ratione <milestone unit="page" n="285M."/> differant'.</p>
                     <p>DVRVM, solidum. Vergilius Aen. lib. IV (366):</p>
                     <lg>
                         <l>sed duris genuit te cautibus horrens</l>
@@ -14823,7 +14819,7 @@
                     <l>cornibus inter se subigit decernere amantis. </l>
                     <p>M. Tullius Philippicarum lib. III (33): 'quam ne serviamus animis armisque
                         decernere'. </p>
-                    <p>DIMISSVM, abiectum. M. Tullius de <milestone unit="page" n="286 M."/>
+                    <p>DIMISSVM, abiectum. M. Tullius de <milestone unit="page" n="286M."/>
                         Officiis lib. III (115): 'perspicuum est enim ea quae timido animo, humili,
                         dimisso <supplied>fractoque fiant</supplied>' <del>…</del>
                     </p>
@@ -14870,7 +14866,7 @@
                         <l>discere, ne te res ipsa ac ratio ipsa refellat.</l>
                     </lg>
                     <p>Vergilius lib. XII (435):</p>
-                    <l>disce, puer, <milestone unit="page" n="287 M."/> virtutem ex me.</l>
+                    <l>disce, puer, <milestone unit="page" n="287M."/> virtutem ex me.</l>
                     <p><hi rend="expanded">Discere</hi>, temptare. Vergilius lib. V (222):</p>
                     <l>et fractis discentem currere remis.</l>
                     <p>DEFVNCTVM dicimus consuetudine mortuum. Vergilius lib. VI (306):</p>
@@ -14907,7 +14903,7 @@
                     </lg>
                     <p>DETRAHERE dicitur derogare. M. Tullius de signis (in Verr. II, IV, 53): 'et
                         si quaeritis, ut ipse de me detraham, illos ego accussatores puto'. <hi rend="expanded">Detrahere</hi>,</p>
-                    <p>tollere. <milestone unit="page" n="288 M."/> Terentius Heantontimorumeno
+                    <p>tollere. <milestone unit="page" n="288M."/> Terentius Heantontimorumeno
                         (124):</p>
                     <l>adsído: adcurrunt sérvi, <del>i</del> soccos détrahunt.</l>
                     <p>Vergilius Georg. lib. IV (513):</p>
@@ -14946,7 +14942,7 @@
                         <l>deíciam, qui prope ad óstium aspiráverint.</l>
                     </lg>
                     <p><hi rend="expanded">Deicere</hi>, praecipitare. M. Tullius in Verrem actione
-                        I (23): 'si me aedilitate deiecissent'. ― <milestone unit="page" n="289 M."/> Lucilius lib. XXIX (5):</p>
+                        I (23): 'si me aedilitate deiecissent'. ― <milestone unit="page" n="289M."/> Lucilius lib. XXIX (5):</p>
                     <l>detrúsus tota ví deiectusque Ítalia.</l>
                     <p><hi rend="expanded">Deicere</hi>, avertere. M. Tullius in Philippicis (I, 1):
                         'nec vero usquam <supplied>discedebam</supplied> nec a re publica deiciebam
@@ -14997,7 +14993,7 @@
                     </lg>
                     <p>DOCERE significat disciplinam vel artem quampiam magisterio dare. Vergilius
                         Aen. lib. V (523):</p>
-                    <l>docuit <milestone unit="page" n="290 M."/> post exitus ingens.</l>
+                    <l>docuit <milestone unit="page" n="290M."/> post exitus ingens.</l>
                     <p><hi rend="expanded">Docere</hi>, dicere. Lucilius lib. XXIX (107):</p>
                     <lg>
                         <l>at non sunt similes, neque dant. quid? sin dare vellent,</l>
@@ -15037,7 +15033,7 @@
                     <p><hi rend="expanded">Exigere</hi> est excludere. Plautus in Aulularia
                         (412):</p>
                     <l>itaque ómnis exegít foras… </l>
-                    <p>Terentius <milestone unit="page" n="291 M."/> in Andria (27): </p>
+                    <p>Terentius <milestone unit="page" n="291M."/> in Andria (27): </p>
                     <l>spectándae an exigéndae sint vobís pius. </l>
                     <p>Afranius Fratriis (165): </p>
                     <lg>
@@ -15091,7 +15087,7 @@
                     </lg>
                     <p><hi rend="expanded">Elidere</hi>, suffocare vel occidere. Vergilius lib.VIII
                         (289):</p>
-                    <l>geminasque premens <milestone unit="page" n="292 M."/> eliserit angues.</l>
+                    <l>geminasque premens <milestone unit="page" n="292M."/> eliserit angues.</l>
                     <p>EXANCLARE significat exaurire. Plautus <del>in</del> Sticho (272):</p>
                     <lg>
                         <l>ne iste édepol vinum póculo pausíllulo</l>
@@ -15141,7 +15137,7 @@
                         potest tandem esse non miser?'</p>
                     <p><hi rend="expanded">Elidere</hi>, deicere. M. Tullius de Republica lib. II
                         (68): 'ut auriga indoctus e curru trahitur, opteritur, laniatur, eliditur'.
-                            <milestone unit="page" n="293 M."/></p>
+                            <milestone unit="page" n="293M."/></p>
                     <p>EVADERE, exire, tendere. Terentius Phormione (111):</p>
                     <l>scín quam? quo evadát vide.</l>
                     <p>Lucilius lib. XXVII (XXVI, 7):</p>
@@ -15210,7 +15206,7 @@
                     </lg>
                     <p><hi rend="expanded">Excipere</hi>, captare. Cicero de Oratore lib. II (32):
                         'quaedam dari exacuta ad pertractandos animos hominum et ad excipiendas
-                        eorum voluntates'. <milestone unit="page" n="294 M."/></p>
+                        eorum voluntates'. <milestone unit="page" n="294M."/></p>
                     <p>EXPLORARE est intentius observare. Vergilius Aen. lib. IX (169):</p>
                     <lg>
                         <l>nec non trepidi formidine portas</l>
@@ -15237,7 +15233,7 @@
                     <p><hi rend="expanded">Exercere</hi> est exagitare vel conmovere. M. Tullius de
                         Officiis lib. I (88): 'exercenda etiam est facilitas et altitudo animi'.
                         Vergilius Aeneidos lib. III (182):</p>
-                    <l>nate <milestone unit="page" n="295 M."/> Iliacis exercite fatis.</l>
+                    <l>nate <milestone unit="page" n="295M."/> Iliacis exercite fatis.</l>
                     <p><hi rend="expanded">Exercere</hi>, insequi. Vergilius Aeneidos lib. IV
                         (622):</p>
                     <lg>
@@ -15286,7 +15282,7 @@
                         <l>experti.</l>
                     </lg>
                     <p>et Terentius in Hecyra (489):</p>
-                    <l>nam fuísse erga me míro ingenio expértu' sum. <milestone unit="page" n="296 M."/></l>
+                    <l>nam fuísse erga me míro ingenio expértu' sum. <milestone unit="page" n="296M."/></l>
                     <p><hi rend="expanded">Experiri</hi>, temptare. Vergilius Aeneidos lib. IV
                         (415):</p>
                     <l>nequid inexpertum frustra moritura relinquat.</l>
@@ -15346,7 +15342,7 @@
                     <l>téque hoc crimine éxpedi.</l>
                     <p><supplied>M. Tullius in Verrem, actione II</supplied> (II, 106):
                             '<supplied>videte ut, dum expedi</supplied> re se vult, induat'. Sisenna
-                        Historiarum lib. IV (84): <milestone unit="page" n="297 M."/> 'funis
+                        Historiarum lib. IV (84): <milestone unit="page" n="297M."/> 'funis
                         expediunt, claustra foribus inposita periclitantur'. <hi rend="expanded">Expedire</hi>, proferre. Vergilius Aeneidos lib. I (701):</p>
                     <lg>
                         <l>Cereremque canistris</l>
@@ -15401,7 +15397,7 @@
                     <l>extulit haec Decios, Marios.</l>
                     <p>Lucilius lib. XXVI (79):</p>
                     <l>nón idcirco extóllitur <supplied>nec</supplied> vítae vegrandí datur.</l>
-                    <p>M. Tullius in Hortensio (21): 'praeter ceteros nostra <milestone unit="page" n="298 M."/> extulit civitas'. <hi rend="expanded">Efferre</hi>,
+                    <p>M. Tullius in Hortensio (21): 'praeter ceteros nostra <milestone unit="page" n="298M."/> extulit civitas'. <hi rend="expanded">Efferre</hi>,
                         extollere. M. Tullius de signis (in Verr. II, IV, 124): 'nimium forsitan
                         haec illi mirentur atque ecferant'. ― Lucilius lib. XXIX (89):</p>
                     <l>ómnia alia, in quíbus ecferimur rébus, ne ego multís loquar.</l>
@@ -15441,7 +15437,7 @@
                     <l>excussi manibus radii revolutaque pensa. </l>
                     <p>Lucilius lib. XXX (51): </p>
                     <l>ipso cum domino calce omnis excutiamus. </l>
-                    <p><hi rend="expanded">Excutere</hi>, eligere. M. Tullius <milestone unit="page" n="299 M."/> Philippicarum lib. XII (16): 'iuventutem omnem ex tota
+                    <p><hi rend="expanded">Excutere</hi>, eligere. M. Tullius <milestone unit="page" n="299M."/> Philippicarum lib. XII (16): 'iuventutem omnem ex tota
                         Italia excussimus'. </p>
                     <p>EXPONERE, ostendere. M. Tullius, de signis (in Verr. II, IV, 62): 'vocat ad
                         cenam deinde ipse praetorem; exponit suas copias omnis'. <hi rend="expanded">Exponere</hi> est deponere.</p>
@@ -15483,7 +15479,7 @@
                         alienas utilitatis porrigit atque explicat'. ― Varro Sesqueulixe (465):</p>
                     <lg>
                         <l>viás stelligeras aétheris</l>
-                        <l>éxplicans aeré cavo sonitum hic ín <milestone unit="page" n="300 M."/>
+                        <l>éxplicans aeré cavo sonitum hic ín <milestone unit="page" n="300M."/>
                             cothurnis…</l>
                     </lg>
                     <p><hi rend="expanded">Explicare</hi>, exserere. M.Tullius de Officiis lib. III
@@ -15539,7 +15535,7 @@
                         lib. XI (648):</p>
                     <l>exultat Amazon.</l>
                     <p>M. Tullius in Hortensio (72): 'inbecillis autem est pudoris magister timor;
-                        qui <milestone unit="page" n="301 M."/> si quando paululum aberravit, statim
+                        qui <milestone unit="page" n="301M."/> si quando paululum aberravit, statim
                         spe inpunitatis exultat'. ― et de Senectute (10): 'et Hannibalem iuveniliter
                         exultantem patientia sua molliebat'. <hi rend="expanded">Exultare</hi>,
                         supra modum exilire et ecferri. M. Tullius de Republica (III, inc. 1): 'est
@@ -15570,7 +15566,7 @@
                 <div type="section">
                     <head>INCIPIT PER F LITTERAM.</head>
                     <p>FELIX dicitur fortunatus, beatus. Vergilius Aen. lib. III (321):</p>
-                    <l>o felix una ante alias Priameia virgo! <milestone unit="page" n="302 M."/></l>
+                    <l>o felix una ante alias Priameia virgo! <milestone unit="page" n="302M."/></l>
                     <p><hi rend="expanded">Felix</hi>, propitius. Aen. lib. I (329):</p>
                     <lg>
                         <l>an Phoebi soror an nympharum sanguinis una?</l>
@@ -15622,7 +15618,7 @@
                         <l>alii rapiunt incensa feruntque</l>
                         <l>Pergama.</l>
                     </lg>
-                    <p><hi rend="expanded">Ferre</hi>, dicere, nominare. <milestone unit="page" n="303 M."/> Vergilius Aen. II (229):</p>
+                    <p><hi rend="expanded">Ferre</hi>, dicere, nominare. <milestone unit="page" n="303M."/> Vergilius Aen. II (229):</p>
                     <lg>
                         <l>et scelus expendisse merentem</l>
                         <l>Laucoonta ferunt.</l>
@@ -15675,7 +15671,7 @@
                     </lg>
                     <p>et in VII Aeneidos (50):</p>
                     <lg>
-                        <l>filius <milestone unit="page" n="304 M."/> huic fato divûm prolesque
+                        <l>filius <milestone unit="page" n="304M."/> huic fato divûm prolesque
                             virilis</l>
                         <l>nulla.</l>
                     </lg>
@@ -15732,7 +15728,7 @@
                     <l>ac frena ferox spumantia mandit.</l>
                     <p>M. Tullius de Officiis lib. I (90): 'ut equos propter crebras contentiones
                         proeliorum ferocitate exultantes domitoribus tradere solent'. ― Terentius in
-                        Eunucho (415): <milestone unit="page" n="305 M."/></p>
+                        Eunucho (415): <milestone unit="page" n="305M."/></p>
                     <l>eone és ferox, quia habés imperium in béluas?</l>
                     <p><hi rend="expanded">Ferox</hi> sum illa re dicitur, ut: illa re sum fretus
                         vel adrogans. Titinius Fullonibus (18):</p>
@@ -15780,7 +15776,7 @@
                     <p>Turpilius Paedio (160):</p>
                     <lg>
                         <l>quaéso, omitte ac désere</l>
-                        <l>hanc méretricem, quae <milestone unit="page" n="306 M."/> té semel nacta
+                        <l>hanc méretricem, quae <milestone unit="page" n="306M."/> té semel nacta
                             sémper studuit pérdere,</l>
                         <l>detégere, despoliáre obplereque ádeo fama ac flágitîs.</l>
                     </lg>
@@ -15830,7 +15826,7 @@
                     <p>Pacuvius Teucro (342):</p>
                     <l>té repudio néc recipio; náturam abdicó. facesse!</l>
                     <p>item (326):</p>
-                    <l>facéssite omnes hínc parumper; tú mane. <milestone unit="page" n="307 M."/>
+                    <l>facéssite omnes hínc parumper; tú mane. <milestone unit="page" n="307M."/>
                     </l>
                     <p>Cicero de Legibus lib. I (39): 'paulisper facessant rogemus'. ― Afranius
                         Liberto (203):</p>
@@ -15891,7 +15887,7 @@
                     <p>idem lib. IV (565):</p>
                     <l>non fugis hinc praeceps, dum praecipitare potestas?</l>
                     <p>idem in III (268): </p>
-                    <l>tendunt <milestone unit="page" n="308 M."/> vela noti; fugimus spumantibus
+                    <l>tendunt <milestone unit="page" n="308M."/> vela noti; fugimus spumantibus
                         undis.</l>
                     <p>Plautus in Asinaria (157):</p>
                     <l>rémigio velóque, quantum pótis es, festina ét fuge.</l>
@@ -15942,7 +15938,7 @@
                     <p>Varro Cato vel de liberis educandis (9): 'magnum est enim, ut Ariston
                         scribit, in primordio pueruli. quemadmodum incipiat fingi, ad id quasi
                         evadat'. <hi rend="expanded">Fingere</hi>, effigiare vel formare et facere.
-                        M. Tullius de Republica lib. IV (5): 'ego <milestone unit="page" n="309 M."/> vero eodem, quo ille Homerum, redimitum coronis et delibutum unguentis
+                        M. Tullius de Republica lib. IV (5): 'ego <milestone unit="page" n="309M."/> vero eodem, quo ille Homerum, redimitum coronis et delibutum unguentis
                         emittit ex ea urbe, quam sibi ipse fingit'. ― idem de Deorum Natura lib. II
                         (149): 'deinde in ore sita lingua est, finita dentibus: ea vocem inmoderate
                         profusam fingit et terminat'.</p>
@@ -15983,7 +15979,7 @@
                     <l>nón fit sine períclo facinus mágnum nec memorábile.</l>
                     <p>M. Tullius de Officiis lib. III (95): 'promissum potius non faciendum quam
                         taetrum facinus admittendum fuit'. ― et de Senectute (40): 'nullum denique
-                            <milestone unit="page" n="310 M."/> scelus, nullum malum esse facinus,
+                            <milestone unit="page" n="310M."/> scelus, nullum malum esse facinus,
                         ad quod suscipiendum non lubido voluptatis inpelleret'. ― Plautus in
                         Aulularia (587):</p>
                     <l>hóc est servi fácinus!</l>
@@ -16022,7 +16018,7 @@
                     </lg>
                     <p>et Lucretius (IV, 219):</p>
                     <lg>
-                        <l>frigus ut a fluviis, calor ab <milestone unit="page" n="311 M."/> sole,
+                        <l>frigus ut a fluviis, calor ab <milestone unit="page" n="311M."/> sole,
                             aestus ab undis</l>
                         <l>aequoris.</l>
                     </lg>
@@ -16083,7 +16079,7 @@
                     <p><hi rend="expanded">Fovere</hi>, tueri. Vergilius lib. IX (56):</p>
                     <lg>
                         <l>non obvia ferre</l>
-                        <l>arma viros, sed castra fovere. <milestone unit="page" n="312 M."/></l>
+                        <l>arma viros, sed castra fovere. <milestone unit="page" n="312M."/></l>
                     </lg>
                     <p>FETVM significat plenum. Vergilius Aen. lib. I (51):</p>
                     <l>loca feta furentibus austris.</l>
@@ -16145,7 +16141,7 @@
                     <p>Cicero Tusculanarum lib. V (37): 'ut aut flores aut fruges fundant aut
                         bacas'. <hi rend="expanded">Fundere</hi>, dicere. Vergilius Aen. lib. III
                         (344):</p>
-                    <l>talia fundebat lacrimans. <milestone unit="page" n="313 M."/></l>
+                    <l>talia fundebat lacrimans. <milestone unit="page" n="313M."/></l>
                     <p>Plautus Asinaria (896):</p>
                     <l>ne ílla ecastor fénerato fúndit…</l>
                     <p><hi rend="expanded">Fundere</hi>, fugare. Vergilius Aen. lib. II (420):</p>
@@ -16196,7 +16192,7 @@
                         <l>Marte gravis.</l>
                     </lg>
                     <p><hi rend="expanded">Grave</hi>, plenum. Vergilius in Bucolicis (I, 49):</p>
-                    <l>non insueta gravis temptabunt <milestone unit="page" n="314 M."/> pabula
+                    <l>non insueta gravis temptabunt <milestone unit="page" n="314M."/> pabula
                         fetas.</l>
                     <p>et Georg. lib. III (317):</p>
                     <l>et gravido superant vix ubere limen.</l>
@@ -16246,7 +16242,7 @@
                     <l>úbi graves pascántur atque alántur pavonúm greges.</l>
                     <p><hi rend="expanded">Grave</hi>, grandaevum. Vergilius lib. V (387):</p>
                     <l>hic gravis Entellum dictis castigat Acestes.</l>
-                    <p><hi rend="expanded">Grave</hi>, molestum. <milestone unit="page" n="315 M."/>
+                    <p><hi rend="expanded">Grave</hi>, molestum. <milestone unit="page" n="315M."/>
                         M. Tullius de Senectute (4): 'quod numquam tibi senectutem gravem esse
                         senserim'. ― in eodem (67): 'facilius in morbos incidunt
                             <del>adulescentes</del>, gravius aegrotant, tristius curantur'. ―
@@ -16287,7 +16283,7 @@
                         <l>habeásque <supplied>in</supplied> animo mi ádmodum causám gravem</l>
                         <l>fore, quaé me ab ullo cómmodo abducát tuo.</l>
                     </lg>
-                    <p>GRASSARI dicitur supra modum saevire. <milestone unit="page" n="316 M."/>
+                    <p>GRASSARI dicitur supra modum saevire. <milestone unit="page" n="316M."/>
                         <hi rend="expanded">Grassari</hi> etiam dicimus ambulare. Titinius Veliterna
                         (140):</p>
                     <lg>
@@ -16335,7 +16331,7 @@
                     <p>GRADVS consuetudine sunt per quod ad altiora domorum et aedificiorum omnium
                         scanditur. Vergilius Aen. lib. I (448):</p>
                     <l>aerea cui gradibus surgebant limina.</l>
-                    <p><hi rend="expanded">Gradus</hi>, pedum gradientium vicissitudo. <milestone unit="page" n="317 M."/> Vergilius Georg. lib. III (191):</p>
+                    <p><hi rend="expanded">Gradus</hi>, pedum gradientium vicissitudo. <milestone unit="page" n="317M."/> Vergilius Georg. lib. III (191):</p>
                     <lg>
                         <l>gradibusque sonare</l>
                         <l>conpositis.</l>
@@ -16386,7 +16382,7 @@
                     </lg>
                     <p><hi rend="expanded">Habere</hi> rursus habitare. Sallustius in Catilinae
                         bello (52, 13): 'credo, falsa existimans ea quae de inferis memorantur:
-                            <milestone unit="page" n="318 M."/> diverso itinere malos a bonis loca
+                            <milestone unit="page" n="318M."/> diverso itinere malos a bonis loca
                         taetra, inculta, foeda atque formidulosa habere'. ― Vergilius lib. VII
                         (131):</p>
                     <l>quae loca quive habeant homines.</l>
@@ -16425,7 +16421,7 @@
                     </lg>
                     <p>et Aeneidos lib. VI (498): </p>
                     <l>inceptus clamor frustratur hiantis.</l>
-                    <p>Varro Marcipore (277): <milestone unit="page" n="319 M."/> 'quid? qui vident
+                    <p>Varro Marcipore (277): <milestone unit="page" n="319M."/> 'quid? qui vident
                         et circumstant, non rident?' ― 'credo ridere: hiantis video, ridentis non
                         audio'.</p>
                     <p>HORRENDVM significat vitabile et terribile. Vergilius lib. VI (99):</p>
@@ -16477,7 +16473,7 @@
                         <l>et medium sol igneus orbem</l>
                         <l>auserat.</l>
                     </lg>
-                    <p>HONOR est dignitas. M. Tullius Epistularum <milestone unit="page" n="320 M."/> ad Caesarem lib. I (1): 'tu cum ea, quae es ab senatu summo cum honore
+                    <p>HONOR est dignitas. M. Tullius Epistularum <milestone unit="page" n="320M."/> ad Caesarem lib. I (1): 'tu cum ea, quae es ab senatu summo cum honore
                         tuo consecutus'. <hi rend="expanded">Honor</hi>, gratia, pulchritudo.
                         Vergilius Georg. lib. II (404):</p>
                     <l>frigidus et silvis aquilo decussit honorem.</l>
@@ -16533,7 +16529,7 @@
                         <l>celeri certare sagitta</l>
                         <l>invitat qui forte velint et praemia ponit.</l>
                     </lg>
-                    <p>Terentius Heautontimorumeno (185): <milestone unit="page" n="321 M."/></p>
+                    <p>Terentius Heautontimorumeno (185): <milestone unit="page" n="321M."/></p>
                     <l>quam véllem Menedemum ínvitatum, ut nóbiscum esset ámplius!</l>
                     <p>M. Tullius in Verrem actione II (I, 65): 'rogat Rubrium ut quos ei conmodum
                         siet invitet'. ― Lucilius lib. XXX (116):</p>
@@ -16571,7 +16567,7 @@
                     <p>IVXTA est proxume. Vergilius Aen. lib. IV (255):</p>
                     <l>humilis volat aequora iuxta.</l>
                     <p><hi rend="expanded">Iuxta</hi>, <del>est</del> coniunctim. Varro de Vita Pop.
-                        Rom. lib. I: <milestone unit="page" n="322 M."/> 'cum interea in lucubrando
+                        Rom. lib. I: <milestone unit="page" n="322M."/> 'cum interea in lucubrando
                         faceret iuxta ancillas lanam'. <hi rend="expanded">Iuxta</hi> rursum
                         similiter. Sallustius in Iugurtae Bello (85, 33): 'hiemem atque aestatem
                         iuxta pati'.</p>
@@ -16615,7 +16611,7 @@
                         natura.</p>
                     <p>Naevius Lycurgo (21):</p>
                     <lg>
-                        <l>vos quí regalis <milestone unit="page" n="323 M."/> córporis
+                        <l>vos quí regalis <milestone unit="page" n="323M."/> córporis
                             custódias</l>
                         <l>agitátis, ite actútum in frundiferós locos,</l>
                         <l>ingénio arbusta ubi náta sunt, non óbsitu.</l>
@@ -16656,7 +16652,7 @@
                     <l>ut semel in Caeli pugnas te invadere vidi.</l>
                     <p><hi rend="expanded">Invadere</hi> rursum quasi in vadum ruere. Accius
                         Athamante (192):</p>
-                    <l>ut <milestone unit="page" n="324 M."/> prófugiens hostem ínimici invadam ín
+                    <l>ut <milestone unit="page" n="324M."/> prófugiens hostem ínimici invadam ín
                         manus?</l>
                     <p>IVBERE est cogere aliquid ut fiat. Vergilius lib. IX (233):</p>
                     <l>ac Nisum dicere iussit.</l>
@@ -16701,7 +16697,7 @@
                         60): 'accedit mors, quae, quasi saxum Tantalo, semper inpendet; tum
                             <supplied>superstitio</supplied>, qua qui est inbutus, quietus esse
                         numquam potest'.</p>
-                    <p>ILICO significat statim, mox. Pacuvius Medo (235): <milestone unit="page" n="325 M."/></p>
+                    <p>ILICO significat statim, mox. Pacuvius Medo (235): <milestone unit="page" n="325M."/></p>
                     <l>repúdio auspicium: régrediundum est ílico.</l>
                     <p>Caecilius Notho Nicasione (117):</p>
                     <l>ílico ánte óstium híc érimus.</l>
@@ -16746,7 +16742,7 @@
                     <p>INDVLGERE, augere. Lucilius lib. XXIX (26): </p>
                     <lg>
                         <l>tú qui iram indulgés nimis,</l>
-                        <l>manús a muliere ábstinere <milestone unit="page" n="326 M."/> mélius
+                        <l>manús a muliere ábstinere <milestone unit="page" n="326M."/> mélius
                             est.</l>
                     </lg>
                     <p><hi rend="expanded">Indulgere</hi> est veniam dare. Vergilius lib. X
@@ -16800,7 +16796,7 @@
                     <p><hi rend="expanded">Iacet</hi>, sordet, neclectus est. Lucilius lib. XXX
                         (3):</p>
                     <l>et sua perciperet retro rellicta iacere.</l>
-                    <p>Lucretius <milestone unit="page" n="327 M."/> lib. I (62):</p>
+                    <p>Lucretius <milestone unit="page" n="327M."/> lib. I (62):</p>
                     <lg>
                         <l>humana ante oculos foede cum vita iaceret</l>
                         <l>in terris.</l>
@@ -16847,7 +16843,7 @@
                     <p><hi rend="expanded">Iactare</hi>, plagis sternere. M. Tullius in Verrem
                         actione II (I, 67): 'iactatur domi suae vir primarius et homo honestissimus;
                         pro se quisque manus adfert'. <hi rend="expanded">Iactare</hi>, fatigare.
-                        Vergilius <milestone unit="page" n="328 M."/> Aen. lib. I (29):</p>
+                        Vergilius <milestone unit="page" n="328M."/> Aen. lib. I (29):</p>
                     <lg>
                         <l>iactatos aequore toto</l>
                         <l>Troas.</l>
@@ -16897,7 +16893,7 @@
                     <l>finemque inponere curis.</l>
                     <p>INTENTVM, sollicitum, suspensum. Vergilius lib.V (137):</p>
                     <l>intenti expectant signum.</l>
-                    <p><hi rend="expanded">Intentum</hi>, <milestone unit="page" n="329 M."/>
+                    <p><hi rend="expanded">Intentum</hi>, <milestone unit="page" n="329M."/>
                         extensum. Vergilius lib. V (136):</p>
                     <l>considunt transtris intentaque brachia remis.</l>
                     <p><hi rend="expanded">Intendere</hi>, innectere, inligare. Vergilius Aen. lib.
@@ -16944,7 +16940,7 @@
                     <l>intenti expectant signum.</l>
                     <p><hi rend="expanded">Intendere</hi>, extendere. M. Tullius de suppliciis (in
                         Verr. II, V, 30): 'tabernacula carbaseis intenta velis conlocabat'. ― et de
-                        Senectute (37): 'intentum enim animum, tanquam arcum, habebat <milestone unit="page" n="330 M."/> nec languens succumbebat senectuti'.</p>
+                        Senectute (37): 'intentum enim animum, tanquam arcum, habebat <milestone unit="page" n="330M."/> nec languens succumbebat senectuti'.</p>
                     <p>INMITTERE demittere ad prolixitatem. Lucilius lib. XXX (118):</p>
                     <l>neque barbam inmiseris istam.</l>
                     <p>Vergilius Aen. lib. III (593):</p>
@@ -16981,7 +16977,7 @@
                     <l>"píscium magnam átque altilium vim ínterfecisti." ― "haút nego."</l>
                     <p>INTERPELLARE, adire, conmonere. <hi rend="expanded">Interpellare</hi>,
                         dicere, docere. Lucilius lib. XXVIII (XXIX, 42):</p>
-                    <l>verúm <milestone unit="page" n="331 M."/> tu quid agis? ínterpella me, út
+                    <l>verúm <milestone unit="page" n="331M."/> tu quid agis? ínterpella me, út
                         sciam.</l>
                     <p>IRE est ambulare. Vergilius Georg. lib. III (517):</p>
                     <l>it tristis arator.</l>
@@ -17030,7 +17026,7 @@
                         Vergilius in Bucolicis (IV, 26):</p>
                     <lg>
                         <l>at simul heroum laudes et facta parentis</l>
-                        <l>iam legere. <milestone unit="page" n="332 M."/></l>
+                        <l>iam legere. <milestone unit="page" n="332M."/></l>
                     </lg>
                     <p><hi rend="expanded">Legere</hi>, accedere. Vergilius Georg. lib. II (44):</p>
                     <l>ades et primi lege litoris oras.</l>
@@ -17092,7 +17088,7 @@
                         <l>séd leno egreditúr foras:</l>
                         <l>hinc éx occulto sérmonatus súblegam.</l>
                     </lg>
-                    <p><hi rend="expanded">Legere</hi> rursum videre. <milestone unit="page" n="333 M."/>
+                    <p><hi rend="expanded">Legere</hi> rursum videre. <milestone unit="page" n="333M."/>
                         <supplied>ab</supplied> hoc et <hi rend="expanded">aquilegi</hi>. Vergilius
                         Aen. lib. VI (33):</p>
                     <lg>
@@ -17143,7 +17139,7 @@
                     </lg>
                     <p>LIMARE, exquirere et delinire, secundum consuetudinem, a <hi rend="expanded">lima</hi> dictum. Plautus Menaechmis (85):</p>
                     <l>ánum lima praéterunt.</l>
-                    <p>idem Bacchidibus (fr. XVIII): <milestone unit="page" n="334 M."/></p>
+                    <p>idem Bacchidibus (fr. XVIII): <milestone unit="page" n="334M."/></p>
                     <l>limacés viri;</l>
                     <p>quod adterant et consumant. <hi rend="expanded">Limare</hi> etiam dicitur
                         coniungere. Plautus Bacchidibus (fr. XVII):</p>
@@ -17193,7 +17189,7 @@
                     <p>Nevius Lycurgo (48):</p>
                     <l>iam sólis aestu cándor cui liquésceret.</l>
                     <p><hi rend="expanded">Liquerit</hi> significat et reliquerit. Accius Stasiastis
-                        (605): <milestone unit="page" n="335 M."/></p>
+                        (605): <milestone unit="page" n="335M."/></p>
                     <l>tum si ibi dé dolore hoc ánima corpus líquerit.</l>
                     <p>Naevius Belli Poenici lib. I (24):</p>
                     <lg>
@@ -17251,7 +17247,7 @@
                     <p><hi rend="expanded">Lustrare</hi>, perspicere, agnoscere. Vergilius lib. VIII
                         (152):</p>
                     <l>ille os oculosque loquentis</l>
-                    <p>iamdudum <milestone unit="page" n="336 M."/> et totum lustrabat lumine
+                    <p>iamdudum <milestone unit="page" n="336M."/> et totum lustrabat lumine
                         corpus.</p>
                     <p>M. Tullius de Officiis lib. I (57): 'sed cum omnia ratione animoque
                         lustraveris'.</p>
@@ -17295,7 +17291,7 @@
                     <l>íllos suapte indúxit virtus: tú laudem illorúm levas?</l>
                     <p>Varro <foreign xml:lang="grc">περὶ ἐξαγωγῆς</foreign> (405):</p>
                     <l>quemnám te ésse dícám, ferá quí manú córporís férvidós fóntium áperís lacús
-                        sánguinís téque vitá levás férreo énsí? <milestone unit="page" n="337 M."/></l>
+                        sánguinís téque vitá levás férreo énsí? <milestone unit="page" n="337M."/></l>
                     <p>Vergilius Georg. lib. II (400):</p>
                     <lg>
                         <l>omne levandum</l>
@@ -17342,7 +17338,7 @@
                         instituisset'.</p>
                     <p>LENTVM significat tardum. M. Tullius de Republica lib. V (10): 'Marcellus ut
                         acer et pugnax, Maximus ut consideratus et lentus'. ― et in Hortensio (22):
-                        'hunc Crassum, qui lentius, ut scitis, dicere solebat, <milestone unit="page" n="338 M."/> ad imitationem quasi nostri generis
+                        'hunc Crassum, qui lentius, ut scitis, dicere solebat, <milestone unit="page" n="338M."/> ad imitationem quasi nostri generis
                         contendisse'. <hi rend="expanded">Lentum</hi>, securum, otiosum. Vergilius
                         in Bucolicis (I, 4):</p>
                     <l>nos patriam fugimus; tu, Tityre, lentus in umbra.</l>
@@ -17383,7 +17379,7 @@
                         <l>qualem virgineo demessum pollice florem</l>
                         <l>seu mollis violae seu languentis hyacinthi.</l>
                     </lg>
-                    <p>LONGVM est per planum porrectum. Vergilius <milestone unit="page" n="339 M."/> Georg. lib. III (54):</p>
+                    <p>LONGVM est per planum porrectum. Vergilius <milestone unit="page" n="339M."/> Georg. lib. III (54):</p>
                     <l>tunc longo nullus lateri modus.</l>
                     <p><hi rend="expanded">Longum</hi>, altum, erectum. Vergilius Aen. lib. IX
                         (229):</p>
@@ -17427,7 +17423,7 @@
                     <p><hi rend="expanded">Luxuria</hi>, intempestiva abundantia. Vergilius Georg.
                         lib. I (112):</p>
                     <l>luxuriem segetum tenera depascit in herba.</l>
-                    <p>M. Tullius de Oratore lib. II (96): <milestone unit="page" n="340 M."/> 'ei
+                    <p>M. Tullius de Oratore lib. II (96): <milestone unit="page" n="340M."/> 'ei
                         omnis luxuries <del>eium</del> stilo depascenda'. ― Vergilius Georg. lib. I
                         (191):</p>
                     <l>at si luxuria foliorum exuberat umbra.</l>
@@ -17475,7 +17471,7 @@
                     <p><hi rend="expanded">Laetum</hi>, gratia plenum. Vergilius Aen. lib. I
                         (590):</p>
                     <lg>
-                        <l>lumenque iuventae <milestone unit="page" n="341 M."/></l>
+                        <l>lumenque iuventae <milestone unit="page" n="341M."/></l>
                         <l>purpureum et laetos oculis afflarat honores.</l>
                     </lg>
                     <p><hi rend="expanded">Laetum</hi>, plenum, distentum. Vergilius Georg. lib. III
@@ -17533,7 +17529,7 @@
                     <l>ita, ut dixi, mácte his armis, mácte virtuteí patris.</l>
                     <p>Lucilius Satyrarum lib. V (1):</p>
                     <l>macte, inquam, virtute simulque his versibus esto.</l>
-                    <p>Turpilius <milestone unit="page" n="342 M."/> Boethuntibus (7):</p>
+                    <p>Turpilius <milestone unit="page" n="342M."/> Boethuntibus (7):</p>
                     <l>mácte virtute ésto.</l>
                     <p>Pacuvius Duloreste (146):</p>
                     <l>macte ésto virtute óperaque! omenque ádprobo.</l>
@@ -17583,7 +17579,7 @@
                         rempublicam, quae ex tribus generibus illis, regali et optumati et populari,
                         confusa modice nec puniendo inritet animum inmanem ac ferum'. ― Varro
                             <foreign xml:lang="grc">Ἒχω σε, περὶ τύχης</foreign> (172): 'sapiens
-                            <milestone unit="page" n="343 M."/> et bonum ferre potest modice et
+                            <milestone unit="page" n="343M."/> et bonum ferre potest modice et
                         malum fortiter aut leviter'. ― idem Tithono, <foreign xml:lang="grc">περὶ
                             γήρως</foreign> (548): 'risi multum, lusi modice <del>iambis</del>'. ―
                         Sallustius in Iugurtino Bello (63, 2): 'animus belli ingens, domi modicus,
@@ -17622,7 +17618,7 @@
                     <lg>
                         <l>et lambere matrem </l>
                         <l>inpavidos;</l>
-                        <l>id est nutricem. <milestone unit="page" n="344 M."/></l>
+                        <l>id est nutricem. <milestone unit="page" n="344M."/></l>
                     </lg>
                     <p>MERVM est solum. Terentius in Phormione (146):</p>
                     <l>…níhil habet nisi spém meram.</l>
@@ -17677,7 +17673,7 @@
                         <l>annos hic terra iam plures miles Hibera</l>
                         <l>nobiscum meret.</l>
                     </lg>
-                    <p>|| Varro de Vita Pop. Rom. lib. III: 'qui in exercitu donati <milestone unit="page" n="345 M."/> essent et equo publico mererent'. <hi rend="expanded">Meret</hi>, humillimum et sordidissimum quaestum capit
+                    <p>|| Varro de Vita Pop. Rom. lib. III: 'qui in exercitu donati <milestone unit="page" n="345M."/> essent et equo publico mererent'. <hi rend="expanded">Meret</hi>, humillimum et sordidissimum quaestum capit
                         (Varro Rerum Humanarum lib. XX: 'qui in ordine erat, is aes militare
                         merebat') et ob mercedem laborem vel infamiam corporis locat. ― Lucilius
                         lib. I (36):</p>
@@ -17713,7 +17709,7 @@
                     <p>MALIGNVM significat consuetudine malevolum. <hi rend="expanded">Malignum</hi>, obscurum. Vergilius Aen. lib. VI (270):</p>
                     <lg>
                         <l>quale per incertam lunam sub luce maligna</l>
-                        <l>est <milestone unit="page" n="346 M."/> iter in silvis.</l>
+                        <l>est <milestone unit="page" n="346M."/> iter in silvis.</l>
                     </lg>
                     <p><hi rend="expanded">Malignum</hi>, gracile, minus ferax. Vergilius Georg.
                         lib. II (179):</p>
@@ -17761,7 +17757,7 @@
                     <p>item (Aen. IV, 293):</p>
                     <lg>
                         <l>et quae mollissima fandi</l>
-                        <l>tempora. <milestone unit="page" n="347 M."/></l>
+                        <l>tempora. <milestone unit="page" n="347M."/></l>
                     </lg>
                     <p><hi rend="expanded">Molle</hi>, leve, contemnendum. Vergilius Georg. lib. III
                         (41):</p>
@@ -17807,7 +17803,7 @@
                         micando victus alteri cedet'. ― Varro Parmenone (396): 'micandum erit cum
                         Graeco, utrum ego illius numerum an ille meum sequatur'. <hi rend="expanded">Micare</hi>, per vices sine ordine moveri. Vergilius Georg. lib. III
                         (84):</p>
-                    <l>micat auribus <milestone unit="page" n="348 M."/> et tremit artus.</l>
+                    <l>micat auribus <milestone unit="page" n="348M."/> et tremit artus.</l>
                     <p>idem lib. X (396):</p>
                     <l>semianimesque micant digiti ferrumque retractant.</l>
                     <p>et Georg. libro III (439):</p>
@@ -17855,7 +17851,7 @@
                     </lg>
                     <p>M. Tullius de Officiis lib. II (3): 'deinde <del>tertius</del> ipsis scriptis
                         non ea quae nunc, sed actiones nostras mandaremus, ut saepe fecimus'.</p>
-                    <p>MATVRVM dicitur celer. Vergilius Aen. lib. I (137): <milestone unit="page" n="349 M."/></p>
+                    <p>MATVRVM dicitur celer. Vergilius Aen. lib. I (137): <milestone unit="page" n="349M."/></p>
                     <l>maturate fugam regique haec dicite vestro.</l>
                     <p>Accius Melanippo (428):</p>
                     <l>ést res aliqua, <supplied>quám</supplied> praesente his príu' maturare
@@ -17899,7 +17895,7 @@
                         (26):</p>
                     <l>manet alta mente repostum.</l>
                     <p>Plautus in Asinaria (592):</p>
-                    <l>…"vale!" ― "aliquanto ámplius valérem, si hic manéres." <milestone unit="page" n="350 M."/></l>
+                    <l>…"vale!" ― "aliquanto ámplius valérem, si hic manéres." <milestone unit="page" n="350M."/></l>
                     <p>MONSTRVM dicitur horrenda magnitudo. Vergilius Aen. lib. III (658):</p>
                     <l>monstrum horrendum, informe, ingens.</l>
                     <p><hi rend="expanded">Monstrum</hi>, monstrationem. Vergilius Aen. lib. III
@@ -17943,7 +17939,7 @@
                     <p><hi rend="expanded">Maestum</hi>, enectum fame. Lucilius lib. XXIX (119):</p>
                     <lg>
                         <l>ventrem alienum</l>
-                        <l>maestum fovere ex molito hordeo uti cataplasma. <milestone unit="page" n="351 M."/></l>
+                        <l>maestum fovere ex molito hordeo uti cataplasma. <milestone unit="page" n="351M."/></l>
                     </lg>
                     <p>MVTARE, derelinquere. Lucilius lib. XXVI (15):</p>
                     <l>míhi quidem non pérsuadetur púlices mutém meos.</l>
@@ -17992,7 +17988,7 @@
                         <l>est locus Italiae medio sub montibus altis,</l>
                         <l>nobilis.</l>
                     </lg>
-                    <p>M. Tullius in Verrem <milestone unit="page" n="352 M."/> actione II (I, 63):
+                    <p>M. Tullius in Verrem <milestone unit="page" n="352M."/> actione II (I, 63):
                         'oppidum est in Hellesponto Lamsacum, iudices, in primis Asiae provinciae
                         clarum et nobile'. ― Lucilius lib. XXIX (56):</p>
                     <l>tum illúd <foreign xml:lang="grc">ἐπιφώνει</foreign>, quód etiamnum nóbile
@@ -18032,7 +18028,7 @@
                     <p>Varro Cato vel de liberis educandis (6): 'ut qui contra celeriter erant nati
                         fere Numerios praenominabant: quod qui cito facturum quid se ostendere
                         volebat, dicebat numero id fore; quo etiam in partu precabantur Numeriem,
-                        quam deam solent indigitare etiam pontifices'. <hi rend="expanded">Numeros</hi>, modos. <milestone unit="page" n="353 M."/> Vergilius in
+                        quam deam solent indigitare etiam pontifices'. <hi rend="expanded">Numeros</hi>, modos. <milestone unit="page" n="353M."/> Vergilius in
                         Bucolicis (IX, 45):</p>
                     <l>numeros memini, si verba tenerem.</l>
                     <p>M. Tullius de Officiis lib. III (14): 'perfectum atque absolutum est et, ut
@@ -18083,7 +18079,7 @@
                         Iugurtae filia Boccho nupserat; verum ea necessitudo <supplied>apud Numidas
                             Maurosque levis ducitur</supplied>'. <hi rend="expanded">Necessitudo</hi>, necessitas. ― Sallustius in Catilina (58, 19):
                         'praeterea necessitudo, quae etiam</p>
-                    <p>timidos fortis facit'. ― idem <del>in</del> Iugurta (48, 1): <milestone unit="page" n="354 M."/> 'coactus rerum necessitudine statuit armis
+                    <p>timidos fortis facit'. ― idem <del>in</del> Iugurta (48, 1): <milestone unit="page" n="354M."/> 'coactus rerum necessitudine statuit armis
                         certare'. ― Varro Modio (316): 'asse vinum, asse pulmentarium, secundas, quo
                         natura aurigatur, non necessitudo'. ― Sisenna Hist. lib. IV (98): 'id me
                         neque metu neque calamitatis necessitudine inductum facere'.</p>
@@ -18116,7 +18112,7 @@
                 <div type="section">
                     <head>INCIPIT PER O LITTERAM.</head>
                     <p>OCCVPATVS, inpeditus; ut graece dicitur <foreign xml:lang="grc">ἀσχολεῖ</foreign>. id est: vacuus non est. Plautus in Amphitryone (fr.
-                        II): <milestone unit="page" n="355 M."/></p>
+                        II): <milestone unit="page" n="355M."/></p>
                     <l>erus Amphitryo occupatus.</l>
                     <p>Cicero Tusculanarum lib. I (5): 'ut, si occupati profuimus aliquid civibus
                         nostris, prosimus etiam, si possumus, otiosi'. <hi rend="expanded">Occupare</hi> est proprie praevenire. Cicero Tusculanarum lib. V (27):
@@ -18160,7 +18156,7 @@
                         <l>occupat.</l>
                     </lg>
                     <p>Varro Eumenidibus (142): 'cum in eo essem occupatus atque in schola
-                        «curarer», ut scribit Scantius, «horno per Dionysia»'. <hi rend="expanded">Occupare</hi> est etiam invenire, <milestone unit="page" n="356 M."/>
+                        «curarer», ut scribit Scantius, «horno per Dionysia»'. <hi rend="expanded">Occupare</hi> est etiam invenire, <milestone unit="page" n="356M."/>
                         tenere vel possidere. Plautus Trinummo (1135):</p>
                     <l>fámiliam optimam óccupavit.</l>
                     <p>Vergilius Aen. lib. VI (424):</p>
@@ -18195,7 +18191,7 @@
                     <p>OBSCENVM est inmundum. Vergilius Aen. lib. III (241):</p>
                     <l>obscaenas pelagi ferro foedare volucres.</l>
                     <p>M. Tullius de Officiis lib. I (104): 'alter ne libero quidem, si rerum
-                        turpitudo adhibetur aut verborum <milestone unit="page" n="357 M."/>
+                        turpitudo adhibetur aut verborum <milestone unit="page" n="357M."/>
                         obscenitas'. || Varro Agathone (10): 'pueri obscenis verbis novae nuptulae
                         aures returant'. <hi rend="expanded">Obscenum</hi>, vitabile. Vergilius Aen.
                         lib. III (367):</p>
@@ -18241,7 +18237,7 @@
                     <p><hi rend="expanded">Olim</hi> temporis futuri. Vergilius Aen. lib. I
                         (289):</p>
                     <lg>
-                        <l>hunc tu olim caelo spoliis Orientis <milestone unit="page" n="358 M."/>
+                        <l>hunc tu olim caelo spoliis Orientis <milestone unit="page" n="358M."/>
                             onustum</l>
                         <l>accipies secura.</l>
                     </lg>
@@ -18286,7 +18282,7 @@
                         homines in eo neque moleste ferebant'. ― Lucilius lib. XXVII (53):</p>
                     <lg>
                         <l>nam híc quidem </l>
-                        <l>réditum talem pórtendebant néque alia in re <unclear/> ulla <milestone unit="page" n="359 M."/></l>
+                        <l>réditum talem pórtendebant néque alia in re <unclear/> ulla <milestone unit="page" n="359M."/></l>
                         <l>óffendere.</l>
                     </lg>
                     <p><hi rend="expanded">Offendere</hi>, invenire. Pacuvius IIiona (204):</p>
@@ -18319,7 +18315,7 @@
                         'sicuti aliquo honore aut imperio affectos observare et colere debemus'. <hi rend="expanded">Observare</hi>, celare et intus retegere. Plautus
                         Aulularia (15):</p>
                     <lg>
-                        <l>ubi is óbiit mortem quí mihi id aurum <milestone unit="page" n="360 M."/>
+                        <l>ubi is óbiit mortem quí mihi id aurum <milestone unit="page" n="360M."/>
                             crédidit,</l>
                         <l>coepi óbservare.</l>
                     </lg>
@@ -18375,7 +18371,7 @@
                         48):</p>
                     <l>obducet pascua iunco.</l>
                     <p>ORARE est precibus poscere. M. Tullius Verrinarum in Divinatione (3): 'rogare
-                        et orare, ne <milestone unit="page" n="361 M."/> eos supplices aspernarer'.
+                        et orare, ne <milestone unit="page" n="361M."/> eos supplices aspernarer'.
                             <hi rend="expanded">Orare</hi>, agere. M. Tullius de Officiis lib. III
                         (43): 'ut veram amici causam esse malit; ut orandae litis tempus, quoad per
                         leges liceat, accommodet'.</p>
@@ -18419,7 +18415,7 @@
                     <l>da propriam, Thymbraee, domum.</l>
                     <p>Terentius in Andria (959):</p>
                     <lg>
-                        <l>ego deorum <milestone unit="page" n="362 M."/> vitam propterea
+                        <l>ego deorum <milestone unit="page" n="362M."/> vitam propterea
                             sempiternam arbitror,</l>
                         <l>quód voluptates eórum propriae súnt.</l>
                     </lg>
@@ -18466,7 +18462,7 @@
                         <l>comá promissa, rása barba, pállia</l>
                         <l>trahéntes.</l>
                     </lg>
-                    <p>PROTELARE est percutere, perturbare. Terentius <milestone unit="page" n="363 M."/> in Phormione (213):</p>
+                    <p>PROTELARE est percutere, perturbare. Terentius <milestone unit="page" n="363M."/> in Phormione (213):</p>
                     <l>né te iratus suís saevidicis díctis protelét…</l>
                     <p>Sisenna Hist. lib. III (27): 'Romanos inpetu suo protelant, <unclear/>
                         prolettus persecuntur'. ― Lucilius Satyrarum lib. VI (33):</p>
@@ -18512,7 +18508,7 @@
                     </lg>
                     <p>M. Tullius de suppliciis in Verrem (II, V, 36): 'ius imaginis ad memoriam
                         posteritatemque prodendam'. ― et de Senectute (25): 'non accipere modo haec
-                        a maioribus voluerunt, sed etiam posteris prodere'. <milestone unit="page" n="364 M."/></p>
+                        a maioribus voluerunt, sed etiam posteris prodere'. <milestone unit="page" n="364M."/></p>
                     <p>PERICVLVM est salutis discrimen. Vergilius <del>Aen.</del> lib. III
                         (367):</p>
                     <l>obscenamque famem. quas prima pericula vito?</l>
@@ -18553,7 +18549,7 @@
                     <l>hac fugerent Grai, premeret Troiana inventus.</l>
                     <p><hi rend="expanded">Premere</hi>, urgere. Vergilius Georgicon lib. III
                         (413):</p>
-                    <l>ingentem clamore <milestone unit="page" n="365 M."/> premes ad retia
+                    <l>ingentem clamore <milestone unit="page" n="365M."/> premes ad retia
                         cervum</l>
                     <p>et lib. VII (368):</p>
                     <l>Faunique premunt te iussa parentis.</l>
@@ -18620,7 +18616,7 @@
                     </lg>
                     <p>M. Tullius Verrinarum actione II (I, 7): 'et parentis pretium pro sepultura
                         liberûm posceret'. ― Lucilius lib. XXVIII (44):</p>
-                    <l>nec parvo catulo pretio. <milestone unit="page" n="366 M."/></l>
+                    <l>nec parvo catulo pretio. <milestone unit="page" n="366M."/></l>
                     <p><hi rend="expanded">Pretium</hi>, pro praemio. Sallustius in Iugurtae Bello
                         (16, 1): 'vicit tamen in senatu pars illa quae vero pretium aut gratiam
                         anteferebat'. ― Naevius Danae (8):</p>
@@ -18666,7 +18662,7 @@
                     <p>Lucilius lib. XXVII (54):</p>
                     <l>rérum exploratórem mittam, míserum mendicúm petam.</l>
                     <p><hi rend="expanded">Petere</hi>, abducere. Vergilius lib. VI (395): </p>
-                    <l>Tartareum ille manu custodem in vincla petivit. <milestone unit="page" n="367 M."/></l>
+                    <l>Tartareum ille manu custodem in vincla petivit. <milestone unit="page" n="367M."/></l>
                     <p><hi rend="expanded">Petere</hi>, inquirere. Vergilius lib. VIII (119):</p>
                     <l>Euandrum petimus.</l>
                     <p><hi rend="expanded">Petere</hi>, eligere. Vergilius Georg. lib. IV (8):</p>
@@ -18709,7 +18705,7 @@
                         iussit adsidere'. ― Varro Sesqueulixe (470): 'quod Minerva propter stet, id
                         significare eum propter doctrinam'. ― idem Eumenidibus (165): 'propter eam
                         porticum situm erat dolium'. ― Sisenna Hist. lib. III (22): 'partem
-                        cohortium propter mare conlocat in litore'. <milestone unit="page" n="368 M."/></p>
+                        cohortium propter mare conlocat in litore'. <milestone unit="page" n="368M."/></p>
                     <p>PONERE est deponere. Vergilius Aen. lib. I (302):</p>
                     <lg>
                         <l>ponuntque ferocia Poeni</l>
@@ -18768,7 +18764,7 @@
                         <l>tunsa per integram solvuntur viscera pellem.</l>
                     </lg>
                     <p>M. Tullius de suppliciis (in Verr. II, V, 140): 'plagis confectum dico a
-                        lictoribus tuis civem Romanum ante oculos <milestone unit="page" n="369 M."/> tuos concidisse'. <hi rend="expanded">Plagae</hi> vulnera. Vergilius lib.
+                        lictoribus tuis civem Romanum ante oculos <milestone unit="page" n="369M."/> tuos concidisse'. <hi rend="expanded">Plagae</hi> vulnera. Vergilius lib.
                         XII (299):</p>
                     <lg>
                         <l>et venienti Ebyso plagamque ferenti</l>
@@ -18820,7 +18816,7 @@
                     <l>recté putas.</l>
                     <p>M. Tullius in Epistulis ad Caesarem lib. I (6): 'quod sapientis homines ac
                         boni putant'. ― Lucilius lib. XXIX (71):</p>
-                    <l>pérge, amabo; ac sí potes, face dígnam me ut vobís putem. <milestone unit="page" n="370 M."/></l>
+                    <l>pérge, amabo; ac sí potes, face dígnam me ut vobís putem. <milestone unit="page" n="370M."/></l>
                     <p>PIARE dicitur impiare, contaminare. Vergilius lib. VI (569):</p>
                     <l>distulit in seram conmissa piacula mortem.</l>
                     <p><hi rend="expanded">Piare</hi>, expiaxe, purefacere. Vergilius lib. VI
@@ -18867,7 +18863,7 @@
                     <l>pars mihi pacis erit dextram tetigisse tyranni.</l>
                     <p><hi rend="expanded">Pax</hi>, venia. Vergilius in Aen. lib. III (261):</p>
                     <l>sed votis precibusque iubent exposcere pacem.</l>
-                    <p><hi rend="expanded">Pax</hi>, <milestone unit="page" n="371 M."/>
+                    <p><hi rend="expanded">Pax</hi>, <milestone unit="page" n="371M."/>
                         propitiatio. Vergilius Aen. lib. III (370):</p>
                     <l>exorat pacem divûm.</l>
                     <p>PRAESTARE, fecere. M. Tullius de Officiis lib. III (66): 'emptorem indemnem
@@ -18904,7 +18900,7 @@
                     <l>di meliora piis! </l>
                     <p><hi rend="expanded">Pium</hi>, castum. Vergilius lib. VI (662):</p>
                     <l>quique pii vates.</l>
-                    <p>PRAECIPERE est iubere vel monere. Vergilius <milestone unit="page" n="372 M."/> lib. XI (328):</p>
+                    <p>PRAECIPERE est iubere vel monere. Vergilius <milestone unit="page" n="372M."/> lib. XI (328):</p>
                     <lg>
                         <l>ipsi numerumque modumque carinis</l>
                         <l>praecipiant.</l>
@@ -18954,7 +18950,7 @@
                     <p><hi rend="expanded">Producere</hi>, instituere. Terentius in Adelphis
                         (314):</p>
                     <l>seni ánimam primum extínguerem ipsi, qui íllud produxít scelus.</l>
-                    <p>Lucilius <milestone unit="page" n="373 M."/> lib. XXVI (88):</p>
+                    <p>Lucilius <milestone unit="page" n="373M."/> lib. XXVI (88):</p>
                     <l>dúcunt uxorés, producunt quíbus haec faciant líberos.</l>
                     <p><hi rend="expanded">Producere</hi>, deducere. Terentius in Adelphis
                         (402):</p>
@@ -19000,7 +18996,7 @@
                         1): 'quid hoc senatus consultum facit? clam te ex urbe proieceris'.</p>
                     <p>PRAESTRINGERE, obtenebrare. Plautus in Milite Glorioso (4):</p>
                     <l>praestríngat oculorum áciem in acie hóstibus.</l>
-                    <p><hi rend="expanded">Praestringere</hi>, attingere. M. Tullius <milestone unit="page" n="374 M."/> de signis (in Verr. II, IV, 105): 'ignoscite:
+                    <p><hi rend="expanded">Praestringere</hi>, attingere. M. Tullius <milestone unit="page" n="374M."/> de signis (in Verr. II, IV, 105): 'ignoscite:
                         rei magnitudo me breviter praestringere atrocitatem criminis non sinit'. <hi rend="expanded">Praestringere</hi>, radere. M. Tullius in Philippicis
                         lib. II (102): 'cuius quidem vomere portam Capuae paene praestrinxti'.</p>
                     <p>POSCERE, accipere. Varro Parmenone (399): 'in quibus partibus, in argumentis
@@ -19035,7 +19031,7 @@
                         <l>sí tris mensae sínt in aede, út pariter dispértiam.</l>
                     </lg>
                     <p>Afranius Abducta (2):</p>
-                    <l>dispertiantur <milestone unit="page" n="375 M."/> patris <unclear/> bona.</l>
+                    <l>dispertiantur <milestone unit="page" n="375M."/> patris <unclear/> bona.</l>
                     <p><hi rend="expanded">Pariter</hi>, convenienter. Titinius Prilia (79):</p>
                     <l>ne tu istum edepol <unclear/> media extulisti pariter ut dignus fuit.</l>
                     <p><hi rend="expanded">Pariter</hi>, similiter. Afranius Omine (226):</p>
@@ -19073,7 +19069,7 @@
                         convincere?'</p>
                     <p>PROTINVS ubicumque lectum est contra usum intellectus conmunis, quo statim
                         significare creditur, positum invenitur ut sit <hi rend="expanded">protinus</hi> porro ac sine intermissione, continuo; quod iunctum <hi rend="expanded">tenus</hi> eius significantiam confirmat adverbii.
-                        Vergilius <milestone unit="page" n="376 M."/> namque in quocumque loco <hi rend="expanded">protinus</hi> posuit, sub hoc sensu intellegendum
+                        Vergilius <milestone unit="page" n="376M."/> namque in quocumque loco <hi rend="expanded">protinus</hi> posuit, sub hoc sensu intellegendum
                         reliquit. et quoniam nonnulli veterum pro eo quod <hi rend="expanded">protinus</hi> est <hi rend="expanded">protinam</hi> vel <hi rend="expanded">protinis</hi> converterunt, exempla de his necessaria
                         decerpenda sunt. Afranius Epistula (107):</p>
                     <lg>
@@ -19118,7 +19114,7 @@
                         acceptum protinus antiqui memoriae tradiderunt'. ― Vergilius lib. X
                         (338):</p>
                     <lg>
-                        <l>huic frater subit <milestone unit="page" n="377 M."/> Alcanor fratremque
+                        <l>huic frater subit <milestone unit="page" n="377M."/> Alcanor fratremque
                             ruentem</l>
                         <l>sustentat dextra; traiecto missa lacerto</l>
                         <l>protinus hasta fugit servatque cruenta tenorem.</l>
@@ -19182,7 +19178,7 @@
                         <l>et pulcro pectore virgo</l>
                         <l>pube tenus.</l>
                     </lg>
-                    <p>PLAGA, spatium amplissimum vel caeli vel <milestone unit="page" n="378 M."/>
+                    <p>PLAGA, spatium amplissimum vel caeli vel <milestone unit="page" n="378M."/>
                         agri.</p>
                     <p>Vergilius lib. VII (227):</p>
                     <l>in medio dirimit plaga solis iniqui.</l>
@@ -19241,7 +19237,7 @@
                     <p>M. Tullius de Finibus Bonorum et Malorum (V, 74): 'nullam quaerentes
                         voluptatem Stoici restant'.</p>
                     <p>RELIGIO est deorum cultura. Vergilius Aen. lib. VII (II, 715):</p>
-                    <l>religione patrum multos servata per annos. <milestone unit="page" n="379 M."/></l>
+                    <l>religione patrum multos servata per annos. <milestone unit="page" n="379M."/></l>
                     <p><hi rend="expanded">Religiosos</hi> quoque dies infames vel infaustos lib. XI
                         Conmentariorum Grammaticorum (fr. IV) Nigidius appellavit. ― M. Tullius ad
                         Atticum IX (5, 2): 'maiores nostri funestiorem diem esse voluerunt Aliensis
@@ -19285,7 +19281,7 @@
                         II (290):</p>
                     <l>ruit alto a culmine Troia.</l>
                     <p>M. Tullius de suppliciis (in Verr. II, V, 12): 'quae cum accidunt, nemo est
-                        quin intellegat <milestone unit="page" n="380 M."/> ruere illam rem
+                        quin intellegat <milestone unit="page" n="380M."/> ruere illam rem
                         publicam'. <hi rend="expanded">Ruere</hi>, effundi. Vergilius lib. VI
                         (44):</p>
                     <lg>
@@ -19344,7 +19340,7 @@
                     <p>Vergilius lib. XI (425):</p>
                     <lg>
                         <l>multa dies variusque labor mutabilis aevi</l>
-                        <l>rettulit in melius. <milestone unit="page" n="381 M."/></l>
+                        <l>rettulit in melius. <milestone unit="page" n="381M."/></l>
                     </lg>
                     <p>REDDERE, reponere. Plautus Mostellaria (108):</p>
                     <lg>
@@ -19402,7 +19398,7 @@
                         videretur, tollere incipiunt, ut referrent'. ― idem de Officiis lib. II
                         (77): 'uti eo, unde digressa est, referat'. ― Plautus in Asinaria (158):</p>
                     <l>quo magi' te capessis, aéstus te in portúm refert.</l>
-                    <p><hi rend="expanded">Referre</hi>, reddere. Vergilius lib. <milestone unit="page" n="382 M."/> VIII (560):</p>
+                    <p><hi rend="expanded">Referre</hi>, reddere. Vergilius lib. <milestone unit="page" n="382M."/> VIII (560):</p>
                     <lg>
                         <l>o mihi praeteritos referat si Iuppiter annos,</l>
                         <l>qualis eram.</l>
@@ -19462,7 +19458,7 @@
                     <p>ROGARE, poscere. Lucilius lib. XXVI (92):</p>
                     <lg>
                         <l>férri tantum sí roget me, nón dem, quantum aurí petit;</l>
-                        <l>sí secubitet, síc quoque a me, quaé roget, non ímpetret. <milestone unit="page" n="383 M."/></l>
+                        <l>sí secubitet, síc quoque a me, quaé roget, non ímpetret. <milestone unit="page" n="383M."/></l>
                     </lg>
                     <p>Plautus in Asinaria (778):</p>
                     <l>spéctandum necui ánulum det néque roget.</l>
@@ -19506,7 +19502,7 @@
                         <l>condidit adsurgenti et multa morte recepit.</l>
                     </lg>
                     <p><hi rend="expanded">Recipere</hi> dictum est datum accipere. <hi rend="expanded">Recipere</hi>, accipere. M. Tullius de Officiis lib. III
-                        (48): 'Cyrsilum <milestone unit="page" n="384 M."/> quendam, suadentem ut in
+                        (48): 'Cyrsilum <milestone unit="page" n="384M."/> quendam, suadentem ut in
                         urbe manerent Xersemque reciperent, lapidibus obruerunt'. ― Varro Meleagris
                         (298): 'quem idcirco terra non cepit et caelum recepit'. <hi rend="expanded">Recipere</hi>, revocare. Lucilius lib. XXIX (45):</p>
                     <lg>
@@ -19548,7 +19544,7 @@
                     <p>Varro Andabatis (28):</p>
                     <l>mortáles multi rúrsus ae prorsús meant.</l>
                     <p>Ennius Andromeda (104):</p>
-                    <l>…rúrsus prorsus réciprocat <milestone unit="page" n="385 M."/> fluctús
+                    <l>…rúrsus prorsus réciprocat <milestone unit="page" n="385M."/> fluctús
                         feram.</l>
                     <p>RVMOR, ut plerumque, opinio est. Sallustius Hist. lib. II (15): 'ad hoc
                         rumoribus adversa in pravitatem, secunda in casum, fortunam temeritatem
@@ -19598,7 +19594,7 @@
                         <l>sublata.</l>
                     </lg>
                     <p>M. Tullius in Hortensio (45): 'eloquentia tueri, quam tu in caelum, Hortensi,
-                        credo, ut ipse cum ea simul ascenderes, sustulisses'. <milestone unit="page" n="386 M."/></p>
+                        credo, ut ipse cum ea simul ascenderes, sustulisses'. <milestone unit="page" n="386M."/></p>
                     <p>SVFFICIT significat consuetudine sat est. Vergilius Aen. lib. XII (738):</p>
                     <lg>
                         <l>idque diu, dum terga dabant palantia Teucri,</l>
@@ -19658,7 +19654,7 @@
                         <l>en age, segnes</l>
                         <l>rumpe moras.</l>
                     </lg>
-                    <p><hi rend="expanded">Segne</hi>, dissimile. <milestone unit="page" n="387 M."/> Vergilius Aen. lib. IV (149):</p>
+                    <p><hi rend="expanded">Segne</hi>, dissimile. <milestone unit="page" n="387M."/> Vergilius Aen. lib. IV (149):</p>
                     <lg>
                         <l>haut illo segnior ibat</l>
                         <l>Aeneas.</l>
@@ -19722,7 +19718,7 @@
                     <l>centum quae silvas, centum quae flumina servant.</l>
                     <p>et (Georg. IV. 458):</p>
                     <lg>
-                        <l>inmanem ante pedes hydrum <milestone unit="page" n="388 M."/> moritura
+                        <l>inmanem ante pedes hydrum <milestone unit="page" n="388M."/> moritura
                             puella</l>
                         <l>servantem ripas.</l>
                     </lg>
@@ -19775,7 +19771,7 @@
                         <l>satis una superque</l>
                         <l>vidimus excidia et captae superavimus urbi.</l>
                     </lg>
-                    <p><hi rend="expanded">Superare</hi>, superesse. Vergilius <milestone unit="page" n="389 M."/> Georg. lib. III (63):</p>
+                    <p><hi rend="expanded">Superare</hi>, superesse. Vergilius <milestone unit="page" n="389M."/> Georg. lib. III (63):</p>
                     <l>praeterea superat gregibus cum laeta iuventus.</l>
                     <p><hi rend="expanded">Superare</hi>, ascendere. Vergilius in Georg. lib. III
                         (270):</p>
@@ -19820,7 +19816,7 @@
                         proelium valde secundum, in his autem potius adversum'. <hi rend="expanded">Secundum</hi>, lene vel placidum. Vergilius Georg. lib. III (447):</p>
                     <l>mersusque secundo defluit amni.</l>
                     <p>SVBMISSVM significat humile. M. Tullius de Officiis lib. I (124): 'neque
-                        submissum et abiectum neque <milestone unit="page" n="390 M."/> se
+                        submissum et abiectum neque <milestone unit="page" n="390M."/> se
                         ecferentem'. ― Vergilius Aen. lib. III (93):</p>
                     <l>submissi petimus terram et vox fertur.</l>
                     <p><hi rend="expanded">Submittere</hi>, subdere, subponere. Lucilius lib. XXVIII
@@ -19868,7 +19864,7 @@
                         IV (55):</p>
                     <l>solvitque pudorem.</l>
                     <p><hi rend="expanded">Solvere</hi>, excipere. Vergilius lib. X (111):</p>
-                    <l>nec populos solvo. <milestone unit="page" n="391 M."/></l>
+                    <l>nec populos solvo. <milestone unit="page" n="391M."/></l>
                     <p>SVPERBVM, adrogans, truculentum, asperum. Vergilius in Aen. lib. III
                         (326):</p>
                     <l>stirpis Achilleae fastus iuvenemque superbum.</l>
@@ -19929,7 +19925,7 @@
                     <l>stat sua cuique dies.</l>
                     <p>et lib. II (750):</p>
                     <l>stat casus renovare omnes.</l>
-                    <p><hi rend="expanded">Stat</hi> etiam plenum <milestone unit="page" n="392 M."/> est. Lucilius Satyrarum lib. V (4):</p>
+                    <p><hi rend="expanded">Stat</hi> etiam plenum <milestone unit="page" n="392M."/> est. Lucilius Satyrarum lib. V (4):</p>
                     <l>interea stat sentibu' pectus.</l>
                     <p>Vergilius in Bucolicis (VII, 53):</p>
                     <l>stant et iuniperi et castaneae hirsutae.</l>
@@ -19980,7 +19976,7 @@
                         emorimur. vix duo homines decem mensibus edolatum unum reddunt puerum;
                         contra una pestilentia aut hostica acies puncto temporis inmanis acervos
                         facit'. ― et Periplu lib. II, <foreign xml:lang="grc">περὶ
-                            φιλοσοφίας</foreign> (418): 'et ne erraremus, <milestone unit="page" n="393 M."/> ectropas esse multas; omnino tutum esse, sed spissum iter'.
+                            φιλοσοφίας</foreign> (418): 'et ne erraremus, <milestone unit="page" n="393M."/> ectropas esse multas; omnino tutum esse, sed spissum iter'.
                         ― Pacuvius Hermiona (179):</p>
                     <lg>
                         <l>…hábet hoc <del>senectus</del> in se cúm pigra est</l>
@@ -20029,7 +20025,7 @@
                         <l>post homines natos gladiator qui fuit unus.</l>
                     </lg>
                     <p>Afranius Fratriis (164):</p>
-                    <l>cónmemorabo, osténdam illius fácta et spurcitiam ínprobi. <milestone unit="page" n="394 M."/></l>
+                    <l>cónmemorabo, osténdam illius fácta et spurcitiam ínprobi. <milestone unit="page" n="394M."/></l>
                     <p>idem Divortio (52):</p>
                     <lg>
                         <l>o dígnum facinus! ádulescentis óptumas,</l>
@@ -20077,7 +20073,7 @@
                     <l>síccum, frugi, cóntinentem, amántem uxoris máxime.</l>
                     <p>idem Pseudolo (184): </p>
                     <l>vino modo cupidae estis:</l>
-                    <p>eo vos vestrosque adeo pantices <milestone unit="page" n="395 M."/>
+                    <p>eo vos vestrosque adeo pantices <milestone unit="page" n="395M."/>
                         madefactatis, cum ego sim hic siccus.</p>
                     <p>Cicero Academicorum lib. II (fr. 9): 'alius adultis, alius valentibus, alius
                         aegris, alius siccis, alius vinulentis'. ― Varro Cato vel de liberis
@@ -20113,7 +20109,7 @@
                         desideremus?'</p>
                     <p>SVMERE est accipere, tollere. Vergilius lib. V (533):</p>
                     <l>sume, pater.</l>
-                    <p>Sallustius in Iugurtae Bello (71, 4): <milestone unit="page" n="396 M."/>
+                    <p>Sallustius in Iugurtae Bello (71, 4): <milestone unit="page" n="396M."/>
                         'epistulam super caput in pulvino temere positam sumit'. ― M. Tullius de
                         signis (in Verr. II, IV, 63): 'iste unumquodque vas sumere in manus,
                         laudare, mirari'.</p>
@@ -20160,7 +20156,7 @@
                     <p>Accius Myrmidonibus (17): </p>
                     <l>égo me non peccásse plane osténdam aut poenas súfferam.</l>
                     <p><hi rend="expanded">Sufferre</hi> significat dedere vel subponere. Plautus
-                        Casina (949): <milestone unit="page" n="397 M."/></p>
+                        Casina (949): <milestone unit="page" n="397M."/></p>
                     <lg>
                         <l>íntro ad uxorém meam</l>
                         <l>súfferámque eí meúm térgum ob íniúriám?</l>
@@ -20217,7 +20213,7 @@
                         <l>lenó.</l>
                     </lg>
                     <p>Varro Lege Maenia (240): 'signa tum sacra esse desierunt, posteaquam homines
-                        sunt facti'. <milestone unit="page" n="398 M."/></p>
+                        sunt facti'. <milestone unit="page" n="398M."/></p>
                     <p>SAVCII dicuntur proprie vulnerati, non maesti, sicuti vult consuetudo. Accius
                         Phoenissis (597):</p>
                     <lg>
@@ -20257,7 +20253,7 @@
                             <del>insula</del> hoc genus artis polleat. Lucilius Satyrarum lib. VII
                         (21):</p>
                     <l>hanc ubi vult male habere, ulcisci pro scelere eius,</l>
-                    <p>testam sumit homo Samiam; ibi "anu noceo" <milestone unit="page" n="399 M."/>
+                    <p>testam sumit homo Samiam; ibi "anu noceo" <milestone unit="page" n="399M."/>
                         inquit; praeceidit caulem testisque una amputat ambo.</p>
                     <p>SPERNERE, fastidire. Vergilius Aen. lib. IV (677):</p>
                     <lg>
@@ -20306,7 +20302,7 @@
                         <l>antíquorum hominum súbductis supércilis</l>
                         <l>dicám: <foreign xml:lang="grc">γαμήσω νοῦν ἔχων</foreign>;</l>
                     </lg>
-                    <p>Sallustius in Iug. (98, 4): <milestone unit="page" n="400 M."/> 'dein cunctos
+                    <p>Sallustius in Iug. (98, 4): <milestone unit="page" n="400M."/> 'dein cunctos
                         pleno gradu in collem subducit'. ― Vergilius in Bucolicis (IX, 7):</p>
                     <lg>
                         <l>qua se subducere colles</l>
@@ -20344,7 +20340,7 @@
                         habere. Vergilius in Aen. lib. I (266):</p>
                     <l>ternaque transierint Rutulis hiberna subactis.</l>
                     <p>Sisenna Hist. lib. IV (96): 'terrore perturbatam multitudinem subigunt'. <hi rend="expanded">Subigere</hi>, exarare. M. Tullius de Senectute (59):
-                        'cum autem admiraretur <milestone unit="page" n="401 M."/> Lysander
+                        'cum autem admiraretur <milestone unit="page" n="401M."/> Lysander
                         proceritatem arborum et derectos ordines et humum subactam atque puram'. <hi rend="expanded">Subigere</hi>, mollire vel exercere.</p>
                     <p>Vergilius Georg. lib. II (50):</p>
                     <l>aut scrobibus mandet mutata subactis. </l>
@@ -20395,7 +20391,7 @@
                             <hi rend="expanded">Summum</hi>, gloriosum, laudabile. Vergilius lib. IX
                         (199):</p>
                     <lg>
-                        <l>mene igitur socium <milestone unit="page" n="402 M."/> summis adiungere
+                        <l>mene igitur socium <milestone unit="page" n="402M."/> summis adiungere
                             rebus,</l>
                         <l>Nise, fugis?</l>
                     </lg>
@@ -20438,7 +20434,7 @@
                     <p><hi rend="expanded">Stringere</hi>, nudare vel exerere. Vergilius in Aen.
                         lib. X (577):</p>
                     <l>strictum rotat acer Lucagus ensem.</l>
-                    <p><hi rend="expanded">Stringere</hi>, <milestone unit="page" n="403 M."/>
+                    <p><hi rend="expanded">Stringere</hi>, <milestone unit="page" n="403M."/>
                         rarefacere, excidere. Vergilius in Bucolicis (IX, 60):</p>
                     <lg>
                         <l>hic ubi densas</l>
@@ -20497,7 +20493,7 @@
                         Georg. lib. I (180):</p>
                     <l>ne subeant herbae neu pulvere victa fatiscat. </l>
                     <p><hi rend="expanded">Subire</hi>, adgredi, succedere. Vergilius lib. IX (344):
-                            <milestone unit="page" n="404 M."/></p>
+                            <milestone unit="page" n="404M."/></p>
                     <l>Fadumque Herbesumque subit.</l>
                     <p><hi rend="expanded">Subire</hi>, respondere, resistere. M. Tullius in Verrem,
                         Divinatione (46): 'poterisne eius orationi subire?'</p>
@@ -20534,7 +20530,7 @@
                         <l>sanguineos.</l>
                     </lg>
                     <p>idem lib. IV (Aen., 486):</p>
-                    <l>spargens umida <milestone unit="page" n="405 M."/> mella soporiferumque
+                    <l>spargens umida <milestone unit="page" n="405M."/> mella soporiferumque
                         papaver.</l>
                     <p><hi rend="expanded">Spargere</hi>, madefacere. Lucilius lib. XXIX (Ennius
                         Thyest. 310):</p>
@@ -20584,7 +20580,7 @@
                     <p>TANDEM significat vix; ut apud Ciceronem (Catil. II, 1): 'tandem aliquando,
                         Quirites'. ― Vergilius in Aen. lib. III (278):</p>
                     <l>ergo insperata tandem tellure potiti.</l>
-                    <p><hi rend="expanded">Tandem</hi> significat <milestone unit="page" n="406 M."/> et tamen. Titinius <del>in</del> Gemina (58):</p>
+                    <p><hi rend="expanded">Tandem</hi> significat <milestone unit="page" n="406M."/> et tamen. Titinius <del>in</del> Gemina (58):</p>
                     <l>sín forma odiosá sum tandem, ut móribus placeám viro.</l>
                     <p>TAMEN ipsum significat statim. Plautus Rudente (533):</p>
                     <lg>
@@ -20631,7 +20627,7 @@
                     <l>et mulcere dedit fluctus et tollere vento.</l>
                     <p><del>item in X</del>:</p>
                     <l>tollit se adrectum quadrupes.</l>
-                    <p>M. Tullius Philippicarum lib. XI (24): 'vel in caelum <milestone unit="page" n="407 M."/> vos, si fieri poterit, umeris nostris tollemus'. ― Lucilius
+                    <p>M. Tullius Philippicarum lib. XI (24): 'vel in caelum <milestone unit="page" n="407M."/> vos, si fieri poterit, umeris nostris tollemus'. ― Lucilius
                         lib. XXVIII (61):</p>
                     <l>tanti se emporiis montes <foreign xml:lang="grc">εἰς αἰθέρα</foreign>
                         tollent.</l>
@@ -20675,7 +20671,7 @@
                     <l>iám qua tempestáte vivo, chrésin ad me récipio.</l>
                     <p>Pacuvius Teucro (319):</p>
                     <l>quam té post multis túeor tempestátibus!</l>
-                    <p>M. Tullius de Senectute (33): 'cursus est <milestone unit="page" n="408 M."/>
+                    <p>M. Tullius de Senectute (33): 'cursus est <milestone unit="page" n="408M."/>
                         certus aetatis et una via naturae eaque simplex; suaque cuique parti aetatis
                         tempestivitas est data'. ― Varro Endymionibus (103): 'dum sermone cenulam
                         variamus, interea «tonuit bene tempestate serena»'.</p>
@@ -20723,7 +20719,7 @@
                     <p>Lucilius lib. XXX (127):</p>
                     <l>et Musconi' manum perscribere posse tagacem.</l>
                     <p>Pomponius Aleonibus (7):</p>
-                    <l>át ego rusticátim <milestone unit="page" n="409 M."/> tangam; úrbanatim
+                    <l>át ego rusticátim <milestone unit="page" n="409M."/> tangam; úrbanatim
                         néscio.</l>
                     <p><hi rend="expanded">Tangere</hi>, contingere. M. Tullius in Verrem actione II
                         (I, 27): 'Verres simul ac tetigit provinciam'.</p>
@@ -20774,7 +20770,7 @@
                     <l>aut tonsum tristi contingunt corpus amurca.</l>
                     <p><hi rend="expanded">Tristis</hi>, iratus. Afranius Epistula (120):</p>
                     <lg>
-                        <l>"iactábit sese." ― "iáctet." ― <milestone unit="page" n="410 M."/> "mihi
+                        <l>"iactábit sese." ― "iáctet." ― <milestone unit="page" n="410M."/> "mihi
                             erit trístior";</l>
                         <l>id est, iratior. ― idem in eadem (121):</l>
                         <l>id ést, natura trístiori paúlulo.</l>
@@ -20822,7 +20818,7 @@
                         <l>tendimus in Latium.</l>
                     </lg>
                     <p>idem lib. II (405):</p>
-                    <l>ad caelum tendens <milestone unit="page" n="411 M."/> ardentia lumina.</l>
+                    <l>ad caelum tendens <milestone unit="page" n="411M."/> ardentia lumina.</l>
                     <p>Lucretius lib. I (66):</p>
                     <lg>
                         <l>primum Graius homo mortalis tendere contra</l>
@@ -20873,7 +20869,7 @@
                     <l>ni refugis tenuisque piget cognoscere curas.</l>
                     <p>TENET, sicuti est usu, significat conprehendit, detinet.</p>
                     <p>Vergilius Georg. lib. IV (405):</p>
-                    <l>verum ubi correptum <milestone unit="page" n="412 M."/> manibus vinclisque
+                    <l>verum ubi correptum <milestone unit="page" n="412M."/> manibus vinclisque
                         tenebis.</l>
                     <p>M. Tullius in Verrem, Divinatione (52): 'non te, sed hunc librum esse
                         responsurum, quem monitor tuus hic tenet'. <hi rend="expanded">Tenet</hi>,
@@ -20927,7 +20923,7 @@
                     </lg>
                     <p><hi rend="expanded">Temptare</hi>, adgredi. Vergilius Aen. lib. II (176):</p>
                     <l>extemplo temptanda fuga canit aequora Calchas.</l>
-                    <p><hi rend="expanded">Temptare</hi>, petere <del>dare</del>. <milestone unit="page" n="413 M."/> Vergilius Aen. lib. III (145):</p>
+                    <p><hi rend="expanded">Temptare</hi>, petere <del>dare</del>. <milestone unit="page" n="413M."/> Vergilius Aen. lib. III (145):</p>
                     <lg>
                         <l>unde laborum</l>
                         <l>temptare auxilium iubeat.</l>
@@ -20976,7 +20972,7 @@
                     <l>succedunt variantque vices, quod cuique tuendum est. </l>
                     <p><hi rend="expanded">Tueri</hi>, videre. Vergilius lib. V (575):</p>
                     <lg>
-                        <l>excipiunt plausu pavidos <milestone unit="page" n="414 M."/> gaudentque
+                        <l>excipiunt plausu pavidos <milestone unit="page" n="414M."/> gaudentque
                             tuentes</l>
                         <l>Dardanidae.</l>
                     </lg>
@@ -21022,7 +21018,7 @@
                     <l>humilis volat aequora iuxta.</l>
                     <p><hi rend="expanded">Volare</hi>, celeriter currere. Terentius Hecyra
                         (438):</p>
-                    <l>ne frustra íllic expectét, <milestone unit="page" n="415 M."/> vola.</l>
+                    <l>ne frustra íllic expectét, <milestone unit="page" n="415M."/> vola.</l>
                     <p>Vergilius lib. V (324):</p>
                     <l>ecce volat calcemque terit iam calce Diores.</l>
                     <p>VASTVM est magnum. Vergilius <del>in</del> Aen. (III, 191):</p>
@@ -21066,7 +21062,7 @@
                         <l>coeperit inter se vesci per nomina rerum.</l>
                     </lg>
                     <p>Pacuvius Chryse (108):</p>
-                    <l>fúgimus qui arte hac <milestone unit="page" n="416 M."/> véscimur.</l>
+                    <l>fúgimus qui arte hac <milestone unit="page" n="416M."/> véscimur.</l>
                     <p>idem Armorum Iudicio (22):</p>
                     <l>quí viget, vescátur armis; íd percipiat praémium.</l>
                     <p>Novius Macco Exule (52):</p>
@@ -21106,7 +21102,7 @@
                         Tullius de Officiis lib. I (150): 'nihil enim proficiant, nisi admodum
                         mentiantur; nec vero est quicquam turpius vanitate'. ― Cicero Tusculanarum
                         lib. III (2): 'tum ita variis inbuimur erroribus, ut vanitati veritas et
-                        opinioni confirmatae <milestone unit="page" n="417 M."/> natura ipsa cedat'.
+                        opinioni confirmatae <milestone unit="page" n="417M."/> natura ipsa cedat'.
                             <hi rend="expanded">Vanum</hi>, insidiosum, subdolum. Vergilius Aen.
                         lib. II (79):</p>
                     <lg>
@@ -21142,7 +21138,7 @@
                         in animo ponerent'. </p>
                     <p>VRGVERE, insistere. Lucilius lib. XXIX (47): </p>
                     <l>caede óstium, Gnatho; úrgue. restant: périimus! </l>
-                    <p>Quadrigarius <milestone unit="page" n="418 M."/> Annali lib. IV (51): 'sed
+                    <p>Quadrigarius <milestone unit="page" n="418M."/> Annali lib. IV (51): 'sed
                         circiter horas duas gravi proelio urserunt; deinde in fugam sunt coniecti'.
                             <hi rend="expanded">Vrguere</hi> est premere, cogere. Vergilius Georg.
                         lib. III (522):</p>
@@ -21198,7 +21194,7 @@
                         lib. III (258):</p>
                     <l>quid iuvenis, magnum cui versat in ossibus ignem?</l>
                     <p>idem Aen. lib. VI (362):</p>
-                    <l>nunc me fluctus habet versantque in litore venti. <milestone unit="page" n="419 M."/></l>
+                    <l>nunc me fluctus habet versantque in litore venti. <milestone unit="page" n="419M."/></l>
                     <p>VINDICARE est malefactum defendere. M. Tullius de Officiis lib. III (61):
                         'atque iste dolus malus et legibus erat vindicatus'. <hi rend="expanded">Vindicare</hi>, liberare, trahere.</p>
                     <p>Vergilius Aen. lib. IV (228):</p>
@@ -21233,7 +21229,7 @@
                     <p>VENIRE claram habet significationem. Vergilius lib. VI (687):</p>
                     <l>venisti tandem.</l>
                     <p><hi rend="expanded">Venire</hi>, inminere. Vergilius lib. VII (470):</p>
-                    <l>se satis ambobus Teucrisque venire Latinisque. <milestone unit="page" n="420 M."/></l>
+                    <l>se satis ambobus Teucrisque venire Latinisque. <milestone unit="page" n="420M."/></l>
                     <p>VERRERE est trahere. Vergilius lib. I (59):</p>
                     <l>quippe ferant rapidi secum verrantque per auras.</l>
                     <p><hi rend="expanded">Verrere</hi>, ferire, pervertere. Vergilius in Aen. lib.
@@ -21281,7 +21277,7 @@
                     <p><hi rend="expanded">Vis</hi>, celeritas. Lucretius lib. III (7):</p>
                     <lg>
                         <l>aut quidnam tremulis facere artubus haedi</l>
-                        <l>consimile in cursu possint ac fortis equi vis? <milestone unit="page" n="421 M."/></l>
+                        <l>consimile in cursu possint ac fortis equi vis? <milestone unit="page" n="421M."/></l>
                     </lg>
                     <p>VIX, cum labore. Vergilius lib. V (263):</p>
                     <l>vix illam famuli Phegeus Sagarisque ferebant.</l>

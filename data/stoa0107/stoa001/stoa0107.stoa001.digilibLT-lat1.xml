@@ -1,86 +1,84 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <?oxygen RNGSchema="file:teilite.rnc" type="compact"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-    <teiHeader>
-        <fileDesc>
-            <titleStmt>
-                <title>De excidio Troiae historia</title>
-                <author>Dares Phrygius</author>
-                <respStmt>
-                    <resp>Correzione linguistica</resp>
-                    <name>Giancarlo Bessi</name>
-                </respStmt>
-                <respStmt>
-                    <resp>Codifica XML</resp>
-                    <name>Simona Musso</name>
-                </respStmt>
-            </titleStmt>
-            <publicationStmt>
-                <publisher>digilibLT</publisher>
-                <pubPlace>Vercelli</pubPlace>
-                <date>2011</date>
-                <availability>
-                    <p>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>De excidio Troiae historia</title>
+            <author>Dares Phrygius</author>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Giancarlo Bessi</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Simona Musso</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2011</date>
+            <availability>
+               <p>
                   <ref target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
                </p>
-                </availability>
-                <idno>dlt000115</idno>
-            </publicationStmt>
-            <sourceDesc>
-                <p>Daretis Phrygii, De excidio Troiae historia, recensuit F. Meister, Lipsiae 1873, ed. stereotypa 1991 (Bibliotheca scriptorum Graecorum et Romanorum Teubneriana</p>
-            </sourceDesc>
-        </fileDesc>
-        <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
-            <projectDesc>
-                <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
-                <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
-            </projectDesc>
-            <editorialDecl>
-                
-                
-                <p>
+            </availability>
+            <idno>dlt000115</idno>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Daretis Phrygii, De excidio Troiae historia, recensuit F. Meister, Lipsiae 1873, ed. stereotypa 1991 (Bibliotheca scriptorum Graecorum et Romanorum Teubneriana</p>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
-                <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone
                     l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note
                     e commenti e ogni altro contenuto redatto da editori moderni. </p>
-                <p> I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima
+            <p> I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima
                     correttezza di trascrizione</p>
-                <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la
                     distinzione u/v minuscole.</p>
-                <p> Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
-                <p> Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>:
+            <p> Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p> Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>:
                     grassetto, corsivo, spaziatura espansa.</p>
-                <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni:
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni:
                     &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
-                    <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo
                     si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza
                     [...]<lb/> lacuna integrata dagli editori:
                     &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;
                 </p>
-                <p>Sono stati marcati i termini in lingua greca
+            <p>Sono stati marcati i termini in lingua greca
                     &lt;foreign xml:lang="grc"&gt;αγβ&lt;/foreign&gt;
                 </p>
-                <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi
                     [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
             </p>
-            </editorialDecl>
-           
-        </encodingDesc>
-        <profileDesc>
-            <langUsage>
-                <language ident="la">Latino</language>
-            </langUsage>
-        </profileDesc>
-    </teiHeader>
-
-    <text>
-        <body xml:lang="lat" n="urn:cts:latinLit:stoa0107.stoa001.digilibLT-lat1">
-            <div type="pr" n="pr">
-                <head>Praefatio</head>
-                <salute>Cornelius Nepos Sallustio Crispo suo salutem.</salute>
-                <p>Cum multa ago Athenis curiose, inveni historiam Daretis Phrygii ipsius manu
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:stoa0107.stoa001.digilibLT-lat1">
+         <div type="pr" n="pr">
+            <head>Praefatio</head>
+            <salute>Cornelius Nepos Sallustio Crispo suo salutem.</salute>
+            <p>Cum multa ago Athenis curiose, inveni historiam Daretis Phrygii ipsius manu
                     scriptam, ut titulus indicat, quam de Graecis et Troianis memoriae mandavit.
                     Quam ego summo amore conplexus continuo transtuli. Cui nihil adiciendum vel
                     diminuendum rei <supplied>re</supplied>formandae causa putavi, alioquin mea
@@ -92,13 +90,13 @@
                     est, quam bellum hoc gestum est. De qua re Athenis iudicium fuit, cum pro insano
                     haberetur, quod deos cum hominibus belligerasse scripserit. Sed hactenus ista:
                     nunc ad pollicitum revertamur.</p>
-            </div>
+         </div>
+         <lb/>
+         <div type="section">
+            <head>DARETIS PHRYGII DE EXCIDIO TROIAE HISTORIA.</head>
             <lb/>
-            <div type="section">
-                <head>DARETIS PHRYGII DE EXCIDIO TROIAE HISTORIA.</head>
-                <lb/>
-                <div type="cap" n="1">
-                    <p> Pelias rex <del>in Peloponneso</del> Aesonem fratrem habuit. Aesonis filius
+            <div type="cap" n="1">
+               <p> Pelias rex <del>in Peloponneso</del> Aesonem fratrem habuit. Aesonis filius
                         erat Iason virtute praestans, et qui sub regno eius erant, omnes hospites
                         habebat et ab eis validissime amabatur. Pelias rex ut vidit Iasonem tam
                         acceptum esse omni homini, veritus est, ne sibi iniurias faceret et se regno
@@ -120,9 +118,9 @@
                         claritatem Graeciae et ipsis factura videbatur. Demonstrare eos qui cum
                         Iasone profecti sunt non videtur nostrum esse: sed qui volunt eos
                         cognoscere, Argonautas legant.</p>
-                </div>
-                <div type="cap" n="2">
-                    <p>Iason ubi ad Phrygiam venit, navim admovit ad portum Simoenta: deinde omnes
+            </div>
+            <div type="cap" n="2">
+               <p>Iason ubi ad Phrygiam venit, navim admovit ad portum Simoenta: deinde omnes
                         de navi exierunt in terram. Laomedonti regi nuntiatum est mirandam navim in
                         portum Simoenta intrasse et in ea multos iuvenes de Graecia venisse. Vbi
                         audivit Laomedon rex, commotus est: consideravit commune periculum esse, si
@@ -134,9 +132,9 @@
                         conarentur permanere, ne obprimerentur, cum ipsi non essent parati ad
                         proeliandum: navim conscenderunt et a terra recesserunt, Colchos profecti
                         sunt, pellem abstulerunt, domum reversi sunt.</p>
-                </div>
-                <div type="cap" n="3">
-                    <p> Hercules graviter tulit a rege Laomedonte contumeliose se tractatum et eos
+            </div>
+            <div type="cap" n="3">
+               <p> Hercules graviter tulit a rege Laomedonte contumeliose se tractatum et eos
                         qui una profecti erant Colchos cum Iasone, Spartam ad Castorem et Pollucem
                         venit, agit cum his, ut secum suas iniurias defendant, ne Laomedon inpune
                         ferat, quod illos a terra et portu prohibuisset: multos adiutores futuros,
@@ -164,9 +162,9 @@
                         erat, ubi eum Laomedon eius pater exercitui praefecerat. Hercules et qui cum
                         eo venerant praedam magnam fecerunt et ad naves deportaverunt. Inde domum
                         proficisci decreverunt, Telamon Hesionam secum convexit.</p>
-                </div>
-                <div type="cap" n="4">
-                    <p>Hoc ubi Priamo nuntiatum est patrem occisum, cives direptos, praedam
+            </div>
+            <div type="cap" n="4">
+               <p>Hoc ubi Priamo nuntiatum est patrem occisum, cives direptos, praedam
                             <supplied>d</supplied>evectam, Hesionam sororem dono datam, graviter
                         tulit tam contumeliose Phrygiam tractatam esse a Grais, Ilium petit cum
                         uxore Hecuba et liberis Hectore Alexandro Deiphobo Heleno Troilo Andromacha
@@ -183,9 +181,9 @@
                         graves sibi iniurias ab his qui cum exercitu venerant factas in Laomedontis
                         patris nece et abductione Hesionae: quae omnia tamen aequo se animo
                         passurum, si Hesiona ei reddatur.</p>
-                </div>
-                <div type="cap" n="5">
-                    <p>Antenor, ut Priamus imperavit, navim conscendit et profectus venit Magnesiam
+            </div>
+            <div type="cap" n="5">
+               <p>Antenor, ut Priamus imperavit, navim conscendit et profectus venit Magnesiam
                         ad Peleum: quem Peleus hospitio triduo recepit, die quarto rogat eum, quid
                         venerit. Antenor dicit quae a Priamo mandata erant, ut Graios postularet, ut
                         Hesiona redderetur. Haec ubi Peleus audivit, graviter tulit et quod haec ad
@@ -205,9 +203,9 @@
                         navim conscendit, domum reversus est. Priamo regi demonstrat, quid
                         unusquisque responderit et quomodo ab illis tractatus sit simulque hortatur
                         Priamum, ut eos bello persequatur.</p>
-                </div>
-                <div type="cap" n="6">
-                    <p>Continuo Priamus filios vocari iubet et omnes amicos suos Antenorem Anchisen
+            </div>
+            <div type="cap" n="6">
+               <p>Continuo Priamus filios vocari iubet et omnes amicos suos Antenorem Anchisen
                         Aenean Vcalegonta Bucolionem Panthum Lamponem et omnes filios, qui ex
                         concubinis nati erant. Qui ut convenerunt, dixit eis se Antenorem legatum in
                         Graeciam misisse, ut hi sibi satisfacerent quod patrem suum necassent,
@@ -222,9 +220,9 @@
                         sed vereri, ne perficere non possent quod conati essent: multos adiutores
                         Graeciae futuros, Europam bellicosos homines habere, Asiam semper in desidia
                         vitam exercuisse et ob id classem non habere.</p>
-                </div>
-                <div type="cap" n="7">
-                    <p>Alexander cohortari coepit, ut classis praepararetur et in Graeciam
+            </div>
+            <div type="cap" n="7">
+               <p>Alexander cohortari coepit, ut classis praepararetur et in Graeciam
                         mitteretur: se <supplied>eius</supplied> rei principem futurum, si pater
                         velit: in deorum benignitate se confidere, victis hostibus laude adepta de
                         Graecia domum rediturum esse. Nam sibi in Ida silva, cum venatum abisset, in
@@ -240,9 +238,9 @@
                         adduxisset. Troilus minimus natu non minus fortis quam Hector bellum geri
                         suadebat et non debere terreri metu verborum Heleni. <supplied>Ob</supplied>
                         quod omnibus placuit classem conparare et in Graeciam proficisci.</p>
-                </div>
-                <div type="cap" n="8">
-                    <p>Priamus Alexandrum et Deiphobum in Paeoniam misit, ut milites legerent. Ad
+            </div>
+            <div type="cap" n="8">
+               <p>Priamus Alexandrum et Deiphobum in Paeoniam misit, ut milites legerent. Ad
                         concionem populum venire iubet, commonefacit filios, ut maiores natu
                         minoribus imperarent, monstravit quas iniurias Graeci Troianis fecissent: ob
                         hoc Antenorem legatum in Graeciam misisse, ut sibi Hesionam sororem
@@ -266,9 +264,9 @@
                         misit, ut exercitum pararet <del>et ita paratus est</del>. Cassandra
                         postquam audivit patris consilium, dicere coepit quae Troianis futura
                         essent, si Priamus perseveraret classem in Graeciam mittere.</p>
-                </div>
-                <div type="cap" n="9">
-                    <p>Interea tempus supervenit: naves aedificatae sunt, milites supervenerunt,
+            </div>
+            <div type="cap" n="9">
+               <p>Interea tempus supervenit: naves aedificatae sunt, milites supervenerunt,
                         quos Alexander et Deiphobus in Paeonia elegerant. Et ubi visum est navigari
                         posse, Priamus exercitum alloquitur, Alexandrum imperatorem exercitui
                         praeficit, mittit cum eo Deiphobum Aenean Polydamantem imperatque Alexandro,
@@ -287,9 +285,9 @@
                         interrogabant ab illis, qui cum Alexandro venerant, qui essent, quid
                         venissent. Responderunt illi a Priamo rege Alexandrum legatum missum ad
                         Castorem et Pollucem, ut eos conveniret.</p>
-                </div>
-                <div type="cap" n="10">
-                    <p>At Helena vero Menelai uxor, cum Alexander in insula Cytherea esset, placuit
+            </div>
+            <div type="cap" n="10">
+               <p>At Helena vero Menelai uxor, cum Alexander in insula Cytherea esset, placuit
                         ei eo ire. Qua de causa ad litus processit. Oppidum ad mare est Helaea, ubi
                         Dianae et Apollinis fanum est. Ibi rem divinam Helena facere disposuerat.
                         Quod ubi Alexandro nuntiatum est Helenam ad mare venisse, conscius formae
@@ -308,9 +306,9 @@
                         patri rei gestae nuntium mittit. Menelao postquam nuntiatum est Pylum, cum
                         Nestore Spartam profectus est, ad Agamemnonem fratrem misit Argos rogans, ut
                         ad se veniat.</p>
-                </div>
-                <div type="cap" n="11">
-                    <p>Interea Alexander ad patrem suum cum magna praeda pervenit et rei gestae
+            </div>
+            <div type="cap" n="11">
+               <p>Interea Alexander ad patrem suum cum magna praeda pervenit et rei gestae
                         ordinem refert. Priamus gavisus est sperans Graecos ob causam recuperationis
                         Helenae sororem Hesionam reddituros et ea quae inde a Troianis abstulerunt.
                         Helenam maestam consolatus est et eam Alexandro coniugem dedit. Quam ut
@@ -329,9 +327,9 @@
                         exorta nusquam eos conparuisse creditum est, postea dictum est eos
                         inmortales factos, itaque Lesbios navibus eos usque ad Troiam quaesitum isse
                         neque eorum usquam vestigium inventum domum renuntiasse.</p>
-                </div>
-                <div type="cap" n="12">
-                    <p>Dares Phrygius, qui hanc historiam scripsit, ait se militasse usque dum Troia
+            </div>
+            <div type="cap" n="12">
+               <p>Dares Phrygius, qui hanc historiam scripsit, ait se militasse usque dum Troia
                         capta est, hos se vidisse, cum indutiae essent, partim proelio interfuisse,
                         a Dardanis autem audisse qua facie et natura fuissent Castor et Pollux.
                         Fuerunt autem alter alteri similis capillo flavo oculis magnis facie pura
@@ -353,9 +351,9 @@
                         altam formosam collo longo oculis venustis capillis flavis et longis
                         conpositam membris digitis prolixis cruribus rectis pedibus optimis, quae
                         forma sua omnes superaret, animo simplici largam dapsilem.</p>
-                </div>
-                <div type="cap" n="13">
-                    <p>Agamemnonem albo corpore magnum membris valentibus facundum prudentem nobilem
+            </div>
+            <div type="cap" n="13">
+               <p>Agamemnonem albo corpore magnum membris valentibus facundum prudentem nobilem
                         divitem. Menelaum mediocri statura rufum formosum acceptum gratum. Achillem
                         pectorosum ore venusto membris valentibus <supplied>et</supplied> magnis
                         iubatum bene crispatum clementem in armis acerrimum vultu hilari largum
@@ -376,9 +374,9 @@
                         alta statura candidam capillo flavo et molli superciliis iunctis oculis
                         venustis corpore aequali blandam affabilem verecundam animo simplici
                         piam.</p>
-                </div>
-                <div type="cap" n="14">
-                    <p>Deinde ornati cum classe Graeci Athenas convenerunt: Agamemnon ex Mycenis cum
+            </div>
+            <div type="cap" n="14">
+               <p>Deinde ornati cum classe Graeci Athenas convenerunt: Agamemnon ex Mycenis cum
                         navibus numero C, Menelaus ex Sparta cum navibus numero LX, Arcesilaus et
                         Prothoenor ex Boeotia cum navibus numero L, Ascalaphus et Ialmenus ex
                         Orchomeno cum navibus numero XXX, Epistrophus et Schedius ex Phocide cum
@@ -400,9 +398,9 @@
                         numero XL, Agapenor ex Arcadia navibus numero XL, Menestheus ex Athenis
                         navibus numero L. Hi fuerunt duces Graecorum numero XLVIIII, qui adduxerunt
                         naves numero mille CXXX.</p>
-                </div>
-                <div type="cap" n="15">
-                    <p>Postquam Athenas venerunt, Agamemnon duces in consilium vocat, conlaudat
+            </div>
+            <div type="cap" n="15">
+               <p>Postquam Athenas venerunt, Agamemnon duces in consilium vocat, conlaudat
                         hortatur, ut quam primum iniurias suas defendant. Rogat, si cui quid placeat
                         suadetque, ut, antequam proficiscerentur, Delphos ad Apollinem consulendum
                         mitterent: cui omnes adsentiunt. Cui rei praeficitur Achilles, hic cum
@@ -426,9 +424,9 @@
                         classem ad oppidum quod sub imperio Priami regis erat, et id expugnant,
                         praedaque facta proficiscuntur. Veniunt Tenedum, ubi omnes occidunt.
                         Agamemnon praedam divisit, consilium convocavit.</p>
-                </div>
-                <div type="cap" n="16">
-                    <p>Inde legatos ad Priamum mittit, si velit Helenam reddere et praedam quam
+            </div>
+            <div type="cap" n="16">
+               <p>Inde legatos ad Priamum mittit, si velit Helenam reddere et praedam quam
                         Alexander fecit restituere. Legati eleguntur Diomedes et Vlixes, hi ad
                         Priamum proficiscuntur. Dum legati mandatis parent, mittuntur Achilles et
                         Telephus ad praedandam Mysiam. Ad Teuthrantem regem veniunt praedamque
@@ -446,18 +444,18 @@
                         iret. Itaque Telephus remanet. Achilles cum magno praedae commercio ad
                         exercitum Tenedum revertitur, Agamemnoni rem gestam narrat, Agamemnon
                         adprobat conlaudat.</p>
-                </div>
-                <div type="cap" n="17">
-                    <p>Interea legati missi ad Priamum veniunt. Vlixes mandata Agamemnonis refert,
+            </div>
+            <div type="cap" n="17">
+               <p>Interea legati missi ad Priamum veniunt. Vlixes mandata Agamemnonis refert,
                         postulat, ut Helena et praeda reddatur satisque Graecis fiat, ut pacifice
                         discedant. Priamus iniurias Argonautarum commemorat, patris interitum,
                         Troiae expugnationem et Hesionae sororis servitutem, denique Antenorem
                         legatum cum miserit, quam contumeliose ab eis tractatus sit, pacem repudiat,
                         bellum indicit, Graecorum legatos de finibus repelli iubet. Legati in castra
                         Tenedum revertuntur renuntiantes responsum. Res consulto geritur.</p>
-                </div>
-                <div type="cap" n="18">
-                    <p>Aderant vero ad auxilium Priamo adversus Graecos ducatores hi cum exercitibus
+            </div>
+            <div type="cap" n="18">
+               <p>Aderant vero ad auxilium Priamo adversus Graecos ducatores hi cum exercitibus
                         suis, quorum nomina et provincias insinuandas esse duximus: de Zelia
                         Pandarus Amphius Adrastus, de Colophonia M<supplied>opsus, de
                             Phrygia</supplied> Asius, de Caria Amphimachus Nastes, de Lycia Sarpedon
@@ -472,9 +470,9 @@
                         navibus XXX. Ille excusavit se morbo adfectum Athenas venire non potuisse:
                         quod venerit, cum primum potuerit, gratias agunt rogantque eum in consilio
                         esse.</p>
-                </div>
-                <div type="cap" n="19">
-                    <p>Deinde cum Argivis non constaret exeundum ad Troiam clam noctu an interdiu
+            </div>
+            <div type="cap" n="19">
+               <p>Deinde cum Argivis non constaret exeundum ad Troiam clam noctu an interdiu
                         foret, Palamedes suadet et rationem reddit luce in Troiam escensionem fieri
                         oportere et manum hostium deduci. Itaque omnes ei adsentiunt. Consulte
                         Agamemnonem praeficiunt. Legatos ad Mysiam ceterisque locis mittunt, ut
@@ -498,9 +496,9 @@
                         sanguine suo, erat enim de Hesiona sorore Priami natus. Quo pacto Hector a
                         navibus ignem removeri iussit et utrique se invicem remuneraverunt, et amici
                         discesserunt.</p>
-                </div>
-                <div type="cap" n="20">
-                    <p>Postera die Graiugenae indutias petunt. Achilles Patroclum plangit,
+            </div>
+            <div type="cap" n="20">
+               <p>Postera die Graiugenae indutias petunt. Achilles Patroclum plangit,
                         Graiugenae suos. Agamemnon Protesilaum magnifico funere effert ceterosque
                         sepeliendos curat. Achilles Patroclo ludos funebres facit. Dum indutiae
                         sunt, Palamedes non cessat seditionem facere: indignum regem Agamemnonem
@@ -517,9 +515,9 @@
                         proelium dirimit. Agamemnon noctu in consilium omnes duces convocat suadet
                         hortatur, ut omnes in aciem prodeant et maxime Hectorem persequantur, quia
                         de his aliquos duces fortissimos occidit.</p>
-                </div>
-                <div type="cap" n="21">
-                    <p>Mane facto Hector Aeneas Alexander exercitum educunt. Omnes duces Achivorum
+            </div>
+            <div type="cap" n="21">
+               <p>Mane facto Hector Aeneas Alexander exercitum educunt. Omnes duces Achivorum
                         prodeunt. Fit magna caedes. Multa milia invicem Orco dimittuntur. Menelaus
                         Alexandrum persequi coepit: quem respiciens Alexander sagitta Menelai femur
                         transfigit. Ille dolore commotus pariter cum Aiace Locro non cessant eum
@@ -534,9 +532,9 @@
                         revertuntur. Agamemnon sollicitus duces in consilium vocavit, hortatur, ut
                         fortiter pugnarent neque desisterent, quoniam maior pars ex suis superata
                         sit, sperare se exercitum ex Mysia cotidie superventurum.</p>
-                </div>
-                <div type="cap" n="22">
-                    <p>Postera die Agamemnon totum exercitum et omnes duces in pugnam prodire
+            </div>
+            <div type="cap" n="22">
+               <p>Postera die Agamemnon totum exercitum et omnes duces in pugnam prodire
                         coegit. Contra Troiani. Fit magna caedes, acriter ex utraque parte pugnatur,
                         multa milia hinc et inde cadunt nec differebatur pugna, ita ut continuis
                         LXXX diebus animose pugnatum sit. Agamemnon ut vidit multa milia cotidie
@@ -553,9 +551,9 @@
                         imperat, quid cuique videatur. Omnibus placitum est indutias in triennium
                         dare. Interim Troiani moenia renovant, suos quisque saucios
                             <supplied>curant</supplied>, mortuos cum ingenti honore sepeliunt.</p>
-                </div>
-                <div type="cap" n="23">
-                    <p>Tempus pugnae post triennium supervenit. Hector et Troilus exercitum educunt.
+            </div>
+            <div type="cap" n="23">
+               <p>Tempus pugnae post triennium supervenit. Hector et Troilus exercitum educunt.
                         Agamemnon Menelaus Achilles et Diomedes etiam ipsi exercitum educunt. Fit
                         magna caedes. Hector in prima acie Phidippum et Antiphum duces interficit,
                         Achilles Lycaonem et Phorcyn occidit et ex cetera plebe multa milia ex
@@ -567,9 +565,9 @@
                         curatione moriuntur. Agamemnon mittit ad Priamum legatos et triginta dierum
                         indutias postulat, ut funerare mortuos suos possit. Priamus consulte
                         fecit.</p>
-                </div>
-                <div type="cap" n="24">
-                    <p>At ubi tempus pugnae supervenit, Andromacha uxor Hectoris in somnis vidit
+            </div>
+            <div type="cap" n="24">
+               <p>At ubi tempus pugnae supervenit, Andromacha uxor Hectoris in somnis vidit
                         Hectorem non debere in pugnam procedere: et cum ad eum visum referret,
                         Hector muliebria verba abicit. Andromacha maesta misit ad Priamum, ut ille
                         prohiberet, ne ea die pugnaret. Priamus Alexandrum Helenum Troilum et Aenean
@@ -596,9 +594,9 @@
                         restitit. Et inter se acriter pugnaverunt, laesi utrique discesserunt. Nox
                         proelium dirimit. Achilles saucius de bello rediit. Noctu Troiani Hectorem
                         lamentantur, Graiugenae suos.</p>
-                </div>
-                <div type="cap" n="25">
-                    <p>Postera die Memnon Troianos educit contra Graecorum exercitum. Agamemnon
+            </div>
+            <div type="cap" n="25">
+               <p>Postera die Memnon Troianos educit contra Graecorum exercitum. Agamemnon
                         exercitum consulit suadetque indutias duum mensium postulari, ut suos
                         quisque sepelire possit. Legati ad Priamum Troiam proficiscuntur, venientes
                         desiderium prosecuti sunt, duum mensium indutias accipiunt. Priamus Hectorem
@@ -612,9 +610,9 @@
                         quid placeat. Palamedes prodit, suum ingenium ostendit. Itaque Argivi
                         libenter ei imperium tradunt. Palamedes Argivis agit gratias, imperium
                         accipit administrat. Achilles vituperat imperii commutationem.</p>
-                </div>
-                <div type="cap" n="26">
-                    <p>Interea indutiae exeunt. Palamedes ornatum paratumque exercitum educit
+            </div>
+            <div type="cap" n="26">
+               <p>Interea indutiae exeunt. Palamedes ornatum paratumque exercitum educit
                         instruit hortatur: contra Deiphobus. Pugnatur acriter a Troianis. Sarpedon
                         Lycius cum suis inpressionem in Argivos facit caedit prosternit. Obvius ei
                         fit Tlepolemus Rhodius, sed diu stando pugnandoque male vulneratus cadit.
@@ -632,9 +630,9 @@
                         onerandas curat Palamedes, castra munit, turribusque circumdat. Troiani
                         exercitum exercent, murum diligenter instaurant, fossam et vallum addunt,
                         cetera diligenter conparant.</p>
-                </div>
-                <div type="cap" n="27">
-                    <p>Postquam anni dies venit, quo Hector sepultus est, Priamus et Hecuba et
+            </div>
+            <div type="cap" n="27">
+               <p>Postquam anni dies venit, quo Hector sepultus est, Priamus et Hecuba et
                         Polyxena ceterique Troiani ad Hectoris sepulcrum profecti sunt. Quibus
                         obvius fit Achilles: Polyxenam contemplatur, figit animum, amare vehementer
                         eam coepit. Tunc ardore conpulsus odiosam in amore vitam consumit et aegre
@@ -657,9 +655,9 @@
                         Graeciam et Europam convocatam esse, tanto tempore tot milia hominum
                         perisse, libertatem in ancipiti esse, unde oportere pacem fieri, exercitum
                         reducere.</p>
-                </div>
-                <div type="cap" n="28">
-                    <p>Annus circumactus est. Palamedes exercitum educit instruit, Deiphobus contra.
+            </div>
+            <div type="cap" n="28">
+               <p>Annus circumactus est. Palamedes exercitum educit instruit, Deiphobus contra.
                         Achilles iratus in proelium non prodit. Palamedes occasionem nactus,
                         inpressionem in Deiphobum facit, eumque obtruncat. Proelium acre insurgit,
                         acriter ab utrisque pugnatur, multa milia hominum cadunt. Palamedes in prima
@@ -673,9 +671,9 @@
                         proelium dirimit. Argivi in castris Palamedis scientiam aequitatem
                         clementiam bonitatem lamentantur. Troiani Sarpedonem et Deiphobum
                         deflent.</p>
-                </div>
-                <div type="cap" n="29">
-                    <p>Nestor qui maior natu erat noctu ductores in consilium vocat suadet hortatur,
+            </div>
+            <div type="cap" n="29">
+               <p>Nestor qui maior natu erat noctu ductores in consilium vocat suadet hortatur,
                         ut imperatorem praeficiant et si eis videatur eundem Agamemnonem minima cum
                         discordia fieri posse. Item commemorat, dum ille imperator fuit, res
                         prospere cessisse, felicem fuisse exercitum: si cui quid aliud videatur
@@ -688,9 +686,9 @@
                         Argivorum Troilus interfecit. Pugnatur continuis diebus VII. Agamemnon
                         indutias petit in duos menses. Palamedem magnifico funere effert, ceterosque
                         duces ac milites utrique sepeliendos curant.</p>
-                </div>
-                <div type="cap" n="30">
-                    <p>Agamemnon dum indutiae sunt mittit ad Achillem Vlixen Nestorem et Diomedem,
+            </div>
+            <div type="cap" n="30">
+               <p>Agamemnon dum indutiae sunt mittit ad Achillem Vlixen Nestorem et Diomedem,
                         ut rogent eum in bellum prodire. Abnegat Achilles maestus, quod iam
                         destinaverat in bellum non prodire ob id quod promiserat Hecubae, aut certe
                         se minus pugnaturum eo quod Polyxenam valde amabat: coepit male eos accipere
@@ -707,9 +705,9 @@
                         fortissimum esse. Diomedi et Vlixi Menelaus resistens bellum geri suadebat.
                         Calchas ex augurio respondit debere pugnare nec vereri quod modo superiores
                         Troiani fuerint.</p>
-                </div>
-                <div type="cap" n="31">
-                    <p>Tempus pugnae supervenit. Agamemnon Menelaus Diomedes Aiax exercitum educunt.
+            </div>
+            <div type="cap" n="31">
+               <p>Tempus pugnae supervenit. Agamemnon Menelaus Diomedes Aiax exercitum educunt.
                         Contra Troiani. Fit magna caedes, pugnatur acriter, uterque exercitus inter
                         se saeviunt. Troilus Menelaum sauciat, multos interficit, ceteros paulatim
                         persequitur. Nox proelium dirimit. Postera die Troilus cum Alexandro
@@ -729,9 +727,9 @@
                         conqueri coepit, quod Agamemnoni nihil negare possit: tamen cum tempus
                         pugnae supervenisset, se milites suos missurum, ipsum excusatum haberet.
                         Agamemnon ei gratias egit.</p>
-                </div>
-                <div type="cap" n="32">
-                    <p>Tempus pugnae supervenit. Troiani exercitum educunt. Contra Argivi prodeunt.
+            </div>
+            <div type="cap" n="32">
+               <p>Tempus pugnae supervenit. Troiani exercitum educunt. Contra Argivi prodeunt.
                         Achilles primo Myrmidones instruit, ad Agamemnonem paratos mittit. Fit pugna
                         maior, acriter saevitur. Troilus in prima acie Argivos caedit, Myrmidones
                         fugat, inpressionem usque in castra facit, multos occidit, plurimos sauciat.
@@ -742,9 +740,9 @@
                         parte cadunt. Troilus Myrmidones persequitur sternit fugat. Agamemnon ut
                         vidit ex sua parte multos occisos, indutias in dies triginta petit, ut suos
                         funerare possit. Priamus indutias dedit. Suos quisque sepeliendos curat.</p>
-                </div>
-                <div type="cap" n="33">
-                    <p>Tempus pugnae supervenit. Troiani exercitum educunt. Contra Agamemnon omnes
+            </div>
+            <div type="cap" n="33">
+               <p>Tempus pugnae supervenit. Troiani exercitum educunt. Contra Agamemnon omnes
                         duces in pugnam cogit. Proelio commisso fit magna caedes, acriter saevitur.
                         Postquam primum diei tempus transiit, prodit in primo Troilus caedit
                         prosternit: Argivi fugam cum clamore fecerunt. Achilles ut animadvertit
@@ -769,9 +767,9 @@
                         dierum XX indutias peterent, quod continuo Agamemnon concedit. Priamus
                         igitur Troilum Memnonemque magnifico funere effert: ceterosque milites
                         utrique sepeliendos curant.</p>
-                </div>
-                <div type="cap" n="34">
-                    <p>Hecuba maesta, quod duo filii eius fortissimi Hector et Troilus ab Achille
+            </div>
+            <div type="cap" n="34">
+               <p>Hecuba maesta, quod duo filii eius fortissimi Hector et Troilus ab Achille
                         interfecti essent, consilium muliebre temerarium iniit ad ulciscendum
                         dolorem. Alexandrum filium arcessit orat hortatur, ut se et fratres suos
                         vindicaret, insidias Achilli faceret et eum nec opinantem occidat, quoniam
@@ -794,9 +792,9 @@
                         Argivi in castra ferunt. Agamemnon eos magnifico funere effert Achillique
                         sepulchrum ut faciat a Priamo indutias petit ibique ludos funebres
                         facit.</p>
-                </div>
-                <div type="cap" n="35">
-                    <p>Deinde consilium convocat, Argivos alloquitur. Placet omnibus, ut ea quae
+            </div>
+            <div type="cap" n="35">
+               <p>Deinde consilium convocat, Argivos alloquitur. Placet omnibus, ut ea quae
                         Achillis essent Aiaci propinquo eius commendarentur atque ita Aiax ait: cum
                         filius Neoptolemus ei supersit, neminem aequius super Myrmidones principatum
                         habere quam eum, oportere eum ad pugnam accersiri eique universa quae patris
@@ -817,9 +815,9 @@
                         honorifice tractata est. Quam Priamus et Hecuba ut filiam aspexerunt et
                         diligenter curaverunt, quod numquam Troianos despexisset Argivosque non
                         desiderasset.</p>
-                </div>
-                <div type="cap" n="36">
-                    <p>Postera die Agamemnon coepit exercitum ante portas instruere et Dardanos ad
+            </div>
+            <div type="cap" n="36">
+               <p>Postera die Agamemnon coepit exercitum ante portas instruere et Dardanos ad
                         proelium provocare. Priamus subsistere, urbem munire et quiescere, usque dum
                         Penthesilea cum Amazonibus superveniret. Penthesilea postea supervenit,
                         exercitum contra Agamemnomem educit. Fit proelium ingens, per aliquot dies
@@ -839,9 +837,9 @@
                         ductricem Penthesileam obtruncat. Eo facto totum exercitum Troianorum in
                         fugam convertit, in urbem victi refugiunt, Argivi cum exercitu murum
                         circumdant, ut foras Troiani exire non possent.</p>
-                </div>
-                <div type="cap" n="37">
-                    <p>Hoc postquam Troiani viderunt, Antenor Polydamas Aeneas ad Priamum veniunt,
+            </div>
+            <div type="cap" n="37">
+               <p>Hoc postquam Troiani viderunt, Antenor Polydamas Aeneas ad Priamum veniunt,
                         agunt cum eo, ut consilium convocet et deliberet quid de fortunis
                             <supplied>suis</supplied> futurum sit. Priamus consilium convocat. Qui
                         postulaverunt sibi loquendi facultatem dari, iubet eis dicere, quid
@@ -858,9 +856,9 @@
                         dum vincant aut victi pro patria occumbant. Postquam is finem fecit, Aeneas
                         exurgit, lenibus mitibusque dictis Amphimacho repugnat, ab Argivis pacem
                         petendam magnopere suadet: Polydamas eadem suadet.</p>
-                </div>
-                <div type="cap" n="38">
-                    <p>Postquam dicendi finis factus est, Priamus magno animo surgit, ingerit multa
+            </div>
+            <div type="cap" n="38">
+               <p>Postquam dicendi finis factus est, Priamus magno animo surgit, ingerit multa
                         mala Antenori et Aeneae. Eos belli appetendi auctores fuisse, ut legati in
                         Graeciam mitterentur, Antenorem quidem obiurgat, quia pacem suadeat, cum
                         ipse quoque legatus ierit et renuntiaverit se contumeliose tractatum esse et
@@ -877,9 +875,9 @@
                         solet rem divinam facturum eosque ad cenam vocaturum, tunc Amphimachus cum
                         armatis inruptionem faciat eosque interimat. Amphimachus consilium eius
                         approbat seque hoc facturum promittit. Atque ita ab eo discedit.</p>
-                </div>
-                <div type="cap" n="39">
-                    <p>Eodemque die clam conveniunt Antenor Polydamas Vcalegon Dolon, dicunt se
+            </div>
+            <div type="cap" n="39">
+               <p>Eodemque die clam conveniunt Antenor Polydamas Vcalegon Dolon, dicunt se
                         mirari regis pertinaciam, qui inclusus cum patria et comitibus perire malit
                         quam pacem facere. Antenor ait se invenisse quod sibi et illis in commune
                         proficiat, quod quo pacto fieri possit dicturum, si sibi fides servaretur.
@@ -892,9 +890,9 @@
                         ex his minime invidiosus erat ad Agamemnonem clam mittunt. Polydamas in
                         castra Argivorum pervenit, Agamemnonem convenit, dicit ei quae suis
                         placuerint.</p>
-                </div>
-                <div type="cap" n="40">
-                    <p>Agamemnon clam noctu omnes duces in consilium convocat eadem refert, quid
+            </div>
+            <div type="cap" n="40">
+               <p>Agamemnon clam noctu omnes duces in consilium convocat eadem refert, quid
                         cuique videatur dicere imperat. Omnibus placitum est, ut fides proditoribus
                         servaretur. Vlixes et Nestor dixerunt se vereri hanc rem subire, Neoptolemus
                         hos refutat, dum inter se certant, placitum est signum a Polydamante exigi
@@ -910,9 +908,9 @@
                         portam Scaeam adducant, ubi extrinsecus caput equi sculptum est, ibi
                         praesidia habere noctu Antenorem et Anchisen, exercitui Argivorum portam
                         reseraturos eisque lumen prolaturos, id signum eruptionis fore.</p>
-                </div>
-                <div type="cap" n="41">
-                    <p>Postquam pacta dicta demonstrata sunt, Polydamas in oppidum redit, rem
+            </div>
+            <div type="cap" n="41">
+               <p>Postquam pacta dicta demonstrata sunt, Polydamas in oppidum redit, rem
                         peractam nuntiat dicitque Antenori et Aeneae ceterisque quibus placitum
                         erat, uti suos omnes in eam partem adducant, noctu Scaeam portam aperiant,
                         lumen ostendant, exercitum inducant. Antenor et Aeneas noctu ad portam
@@ -925,9 +923,9 @@
                         ei, quam Aeneas ad patrem Anchisen abscondit. Andromacha et Cassandra se in
                         aede Minervae occultant. Tota nocte non cessant Argivi devastare praedasque
                         facere.</p>
-                </div>
-                <div type="cap" n="42">
-                    <p>Postquam dies inluxit, Agamemnon universos duces in arce convocat, diis
+            </div>
+            <div type="cap" n="42">
+               <p>Postquam dies inluxit, Agamemnon universos duces in arce convocat, diis
                         gratias agit, exercitum conlaudat, omnem praedam iubet in medio reponendam,
                         quam cum omnibus partitus est simulque consulit exercitum, an placeat
                         Antenori et Aeneae et his qui una patriam prodiderint, fidem servari.
@@ -941,9 +939,9 @@
                         sententia libertas concessa est. Interea praedam omnem exercitui ut decuit
                         divisit, diis gratias egit, hostias immolavit. Quinta die domum reverti
                         constituunt.</p>
-                </div>
-                <div type="cap" n="43">
-                    <p>Vt dies profectionis advenit, tempestates magnae exortae sunt et per aliquot
+            </div>
+            <div type="cap" n="43">
+               <p>Vt dies profectionis advenit, tempestates magnae exortae sunt et per aliquot
                         dies remanserunt. Calchas respondit inferis satis factum non esse.
                         Neoptolemo in mentem venit Polyxenam cuius causa pater eius perierat, in
                         regia non esse inventam. Agamemnonem poscit conqueritur, exercitum accusat,
@@ -957,9 +955,9 @@
                         dies maesta magis quam quando venerat domum reportatur cum suo Menelao.
                         Helenus cum Cassandra sorore et Andromacha Hectoris fratris uxore et Hecuba
                         matre Cherronensum petit.</p>
-                </div>
-                <div type="cap" n="44">
-                    <p>Hactenus Dares Phrygius mandavit litteris, nam is ibidem cum Antenoris
+            </div>
+            <div type="cap" n="44">
+               <p>Hactenus Dares Phrygius mandavit litteris, nam is ibidem cum Antenoris
                         factione remansit. Pugnatum est annis decem mensibus sex diebus duodecim ad
                         Troiam. Ruerunt ex Argivis, sicut acta diurna indicant quae Dares
                         descripsit, hominum milia DCCCLXXXVI et ex Troianis ruerunt usque ad oppidum
@@ -967,9 +965,8 @@
                         Alexander in Graeciam ierat, numero viginti duabus: quem omnis aetas hominum
                         secuta est in milibus tribus et quadringentis. Antenorem secuti sunt duo
                         milia quingenti, Helenum et Andromacham mille ducenti.</p>
-                </div>
             </div>
-        </body>
-    </text>
-
+         </div>
+      </body>
+   </text>
 </TEI>

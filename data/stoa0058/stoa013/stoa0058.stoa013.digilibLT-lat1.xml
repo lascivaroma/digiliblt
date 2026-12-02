@@ -30,7 +30,12 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body//p" use="position()" unit="paragraph"/>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -88,7 +93,7 @@
     quae est maxima partiendi. Quare, quoniam maximus usus est facillimaque doctrina, ego id quoque
     sicut pleraque, omnia Romanis auribus tradens, introductionis modo habitaque in eamdem rem et
     competenti subtilique tractatione et moderata breuitate perscripsi, ut nec anxietas decisae
-    orationis et non perfectae sententiae legentium <milestone unit="page" n="p. 6 Magee"/> mentibus
+    orationis et non perfectae sententiae legentium <milestone unit="page" n="p.6Magee"/> mentibus
     ingeratur; nec putet superuacuam loquacitatem harum rerum inexperiens, rudis, insolensque noui
     audientium mentes habere aequum, nec ullus liuor id quod et arduum natura est et ignotum
     nostris, nobis autem magno et labore et legentium utilitate digestum, obliquis morsibus
@@ -107,7 +112,7 @@
     sectionem. Praeter has autem tres est alia diuisio quae secundum accidens fieri dicitur. Huius
     triplex modus est: unus cum subiectum in accidentia separamus, alius cum accidens in subiecta
     diuidimus, tertius cum accidens in accidentia secamus (hoc ita fit si utraque eidem subiecto
-    inesse uideantur). Sed <milestone unit="page" n="p. 8 Magee"/> harum omnium exempla subdenda sunt
+    inesse uideantur). Sed <milestone unit="page" n="p.8Magee"/> harum omnium exempla subdenda sunt
     quatenus totius huius ratio diuisionis eluceat.</p>
          <p>Genus diuidimus in species cum dicimus ''animalis alia sunt rationabilia, alia irrationabilia;
     rationabilium alia mortalia, alia immortalia'' uel cum dicimus ''coloris alia quidem sunt alba,
@@ -130,7 +135,7 @@
     quam Graeci amphiboliam dicunt, ita ut nomen multa significans aequiuocum, oratio uero multa
     designans amphibola atque ambigua praedicetur.</p>
          <p>
-            <milestone unit="page" n="p. 10 Magee"/> Eorum autem quae secundum accidens diuiduntur subiecti
+            <milestone unit="page" n="p.10Magee"/> Eorum autem quae secundum accidens diuiduntur subiecti
     in accidentia diuisio est ut cum dicimus ''omnium hominum alii sunt nigri, alii candidi, alii
     medii coloris'', haec enim accidentia sunt hominibus, non hominum species, et homo his
     subiectum, non horum genus est. Accidentis uero in subiecta sectio euenit ut est ''omnium quae
@@ -156,7 +161,7 @@
     uocis et generis totiusque diuisio secundum se diuisio nuncupatur, reliquae uero tres in
     accidentis distributione ponuntur. Secundum se autem diuisionis huiusmodi differentia est.
     Differt enim diuisio generis a uocis diuisione quod uox quidem in proprias semper
-    significationes <milestone unit="page" n="p. 12 Magee"/> separatur, genus non in significationes
+    significationes <milestone unit="page" n="p.12Magee"/> separatur, genus non in significationes
     sed in quasdam a se quodammodo creatione disiungitur, et genus semper speciei propriae totum est
     ut uniuersalius in natura, aequiuocatio uero uniuersalior quidem significata re dicitur, tantum
     uoce non etiam totum est in natura. Illo quoque a uocis distributione diuiditur, quod nihil
@@ -177,7 +182,7 @@
     speciebus, totum autem partibus propriis posterius; partes sunt quae totum iungunt, compositi
     sui perfectionem alias natura tantum, alias ratione quoque temporis antecedunt, unde fit ut
     genus in posteriora, totum uero in priora soluamus. Hinc quoque illud uere dicitur: si genus
-    interimatur statim species deperire, si species <milestone unit="page" n="p. 14 Magee"/> interempta
+    interimatur statim species deperire, si species <milestone unit="page" n="p.14Magee"/> interempta
     sit non peremptum genus in natura consistere. Contra euenit in toto, nam si pars totius perit
     totum non erit, cuius pars una sit interempta; sin totum pereat partes permanent distributae, ut
     si de integra domo quis abstulerit tectum, totum quod ante fuit intercipit, sed pereunte toto
@@ -199,7 +204,7 @@
     permaneat.</p>
          <p>Nunc ergo quoniam secundum se diuisionis differentiae dictae sunt generis distributio
     pertractetur. Primum quid genus sit definiendum est: genus est quod de pluribus specie
-    differentibus in eo quod <milestone unit="page" n="p. 16 Magee"/> quid sit praedicatur, species
+    differentibus in eo quod <milestone unit="page" n="p.16Magee"/> quid sit praedicatur, species
     uero quam sub genere collocamus, differentia qua aliud ab alio distare proponimus. Et est quidem
     genus quod interroganti quid quaeque res sit conuenit responderi, differentia quae ad qualis
     percontationem rectissime respondetur; nam cum quis interrogatur ''quid est homo?'' recte
@@ -219,7 +224,7 @@
     nam diuisionibus iunctis una componitur definitio. Sed quoniam alia sunt aequiuoca, alia
     uniuoca, et quae sunt uniuoca ipsa in generum suscipimus sectiones, quae uero sunt aequiuoca in
     his diuisio sola significationis est, uidendum prius est quid sit uniuocum quid aequiuocum ne,
-    cum ista fefellerint, aequiuocum nomen quasi in species ita in significatiuas <milestone unit="page" n="p. 18 Magee"/> uoces resoluamus. Vnde fit ut rursus ad diuisionem necessaria sit
+    cum ista fefellerint, aequiuocum nomen quasi in species ita in significatiuas <milestone unit="page" n="p.18Magee"/> uoces resoluamus. Vnde fit ut rursus ad diuisionem necessaria sit
     definitio, quid enim sit aequiuocum quid uniuocum definitione colligimus.</p>
          <p>Sunt autem differentiae aliae per se, aliae uero per accidens, et harum aliae consequentes,
     aliae statim relinquentes. Statim relinquentes sunt huiusmodi, dormire uel sedere uel stare uel
@@ -237,7 +242,7 @@
     sunt genere quae statim relinquunt, ut sedere quidem frequentius separatur et actu ipso a
     subiecto diuiditur. Quae uero ratione sola a subiecto diuiduntur ea sunt consequentium
     differentiarum, ut glaucis oculis esse a subiecto ratione seiungimus, ut cum dico ''est animal
-    quidem luminibus glaucis, ut quilibet homo'', quod si hic non esset huiusmodi non eum <milestone unit="page" n="p. 20 Magee"/> res aliqua esse hominem prohiberet. Aliud rursus est quod ratione
+    quidem luminibus glaucis, ut quilibet homo'', quod si hic non esset huiusmodi non eum <milestone unit="page" n="p.20Magee"/> res aliqua esse hominem prohiberet. Aliud rursus est quod ratione
     separari non possit, quod si separatum sit species interimatur, ut cum dicimus inesse homini ut
     solus numerare possit uel geometriam discere. Quod si haec possibilitas ab homine seiungatur,
     homo ipse non permanet; sed haec non statim earum sunt quae in substantia insunt, nam non
@@ -257,7 +262,7 @@
     aegritudo, uigilatio somnus, lux tenebrae, sed haec alias, nunc autem de reliquis oppositionibus
     dicendum est. Tertia oppositio est quae est secundum affirmationem et negationem, ut ''Socrates
     uiuit'', ''Socrates non uiuit''; quarta secundum relationem, ut pater filius, dominus seruus.
-    Secundum quas igitur harum quattuor <milestone unit="page" n="p. 22 Magee"/> oppositionum diuisio
+    Secundum quas igitur harum quattuor <milestone unit="page" n="p.22Magee"/> oppositionum diuisio
     generis sit rectissima ratione monstrandum est, manifestum est enim et oppositiones esse
     quattuor et species et genera per opposita separari. Nunc ergo dicendum est secundum quam
     oppositionem harum quattuor uel quemadmodum species a genere disiungi conueniat.</p>
@@ -280,7 +285,7 @@
     docueris, quales non sint primi mox auditor intelliget. Sin uero e contrario feceris, aut neutra
     subito aut tardius utraque cognoscet, diuisio uero quae propter apertissimam generis naturam
     reperta est debet potius ad intelligibiliora deducere. Amplius quoque prior affirmatio est,
-    posterior negatio, quod autem primum <milestone unit="page" n="p. 24 Magee"/> est, in diuisione
+    posterior negatio, quod autem primum <milestone unit="page" n="p.24Magee"/> est, in diuisione
     quoque oportet primitus ordinari. Necesse est quoque semper finita infinitis esse priora, ut
     aequale inaequali, uirtutem uitiis, certum incerto, stabile fixumque mutabili. Sed omnia quae
     aut definita parte orationis aut affirmatione proferuntur plus finita sunt quam aut nomen cum
@@ -305,7 +310,7 @@
     ''aequum'' et ''inaequale'', sed in his ''aequum'' et ''finitum'' in diuisione prima ponenda
     sunt, priuationes secundae.</p>
          <p>Ac de oppositione quidem priuationis et habitus haec dicta sufficiant, contrariorum uero
-    oppositio dubitatur fortasse an secundum <milestone unit="page" n="p. 26 Magee"/> priuationem et
+    oppositio dubitatur fortasse an secundum <milestone unit="page" n="p.26Magee"/> priuationem et
     habitum esse uideatur, ut album et nigrum, an album quidem priuatio nigri sit, nigrum uero albi,
     sed hoc alias, nunc autem ita tractandum est tanquam si sit aliud oppositionis genus, sicut est
     in <hi rend="italic">Praedicamentis</hi> ab ipso quoque Aristotele dispositum. In contrariis
@@ -326,7 +331,7 @@
     semper in duos terminos secatur manifestum est si quis generi et differentiae cum deest nomen
     imponat, ut cum dicimus ''figurarum quae sunt trilaterae aliae sunt aequilaterae, aliae duo
     latera habentes aequa, aliae totae inaequales''. Trina igitur ista diuisio si sic proferretur
-    fieret duplex: ''figurarum quae trilaterae <milestone unit="page" n="p. 28 Magee"/> sunt aliae
+    fieret duplex: ''figurarum quae trilaterae <milestone unit="page" n="p.28Magee"/> sunt aliae
     aequales, aliae inaequales; inaequalium aliae sunt duo latera tantum aequa habentes, aliae tria
     inaequalia'', id est omnia; et cum dicimus ''rerum omnium alia sunt bona, alia mala, alia
     indifferentia'', quae nec bona sunt scilicet nec mala, si ita diceretur gemina diuisio
@@ -350,7 +355,7 @@
     naturam diuisionis et secundum definitionem in proprias species semper fieri generis
     disgregationem (sed hoc interdum fieri nequit propter eam quam supra reddidimus causam, multis
     enim speciebus non sunt nomina) atque ideo, quoniam quaedam sunt prima genera, quaedam ultima,
-    quaedam media: primum quidem ut substantia, ultimum ut animal, medium <milestone unit="page" n="p. 30 Magee"/> ut corpus, corpus namque animalis genus est, substantia corporis, sed neque
+    quaedam media: primum quidem ut substantia, ultimum ut animal, medium <milestone unit="page" n="p.30Magee"/> ut corpus, corpus namque animalis genus est, substantia corporis, sed neque
     super substantiam quicquam inueniri potest quod generis loco ualeat collocari neque sub animali,
     homo namque species, non genus est. Quare antiquior uidebitur speciei diuisio si non sit
     indigentia nominum, quod si his non abundamus, prima genera usque ad ultima conuenit in
@@ -373,7 +378,7 @@
     eorum erit quae sunt species'', rursus ''quaelibet species proprium genus est''.</p>
          <p>Fit autem generis eiusdem multipliciter diuisio, ut omnium corporum et quaecumque alicuius
     sunt magnitudinis. Sicut enim circulum in semicirculos et in eos quos Graeci tomeas uocant (nos
-    diuisiones possumus dicere) distribuimus, et tetragonum alias ducta per angulum <milestone unit="page" n="p. 32 Magee"/> diametro in triangula, alias in parallelogrammata, alias in
+    diuisiones possumus dicere) distribuimus, et tetragonum alias ducta per angulum <milestone unit="page" n="p.32Magee"/> diametro in triangula, alias in parallelogrammata, alias in
     tetragona separamus, ita quoque genus, ut cum dicimus ''numerorum alii sunt pares, alii
     impares'' et rursus ''alii primi, alii non primi'', et ''triangulorum alia sunt aequilatera,
     alia duo sola latera aequa habentia, alia totis inaequalia lateribus'' et rursus ''triangulorum
@@ -394,7 +399,7 @@
     aliae inferiores, aliae mediae. Superiores quidem definitio nulla complectitur idcirco quod
     earum superiora genera inueniri non possunt; porro autem inferiores, quae sunt indiuidua,
      <del>ipsa quoque</del> specificis differentiis carent, quocirca ipsae quoque a definitione
-    seclusae sunt; media igitur quae et habent genera et de aliis uel <milestone unit="page" n="p. 34 Magee"/> de generibus uel de speciebus uel indiuiduis praedicantur sub definitionem
+    seclusae sunt; media igitur quae et habent genera et de aliis uel <milestone unit="page" n="p.34Magee"/> de generibus uel de speciebus uel indiuiduis praedicantur sub definitionem
     cadere possunt. Data igitur huiusmodi specie quae et genus habeat et de posteriori praedicetur,
     primo eius sumo genus et illius generis differentias diuido; et adiungo differentiam generi, et
     uideo num illa differentia iuncta cum genere aequalis possit esse cum ea specie quam
@@ -415,7 +420,7 @@
     enim et uox significatiua esse et nomen non esse, sunt enim quaedam uoces quae dolores
     designant, aliae quae animi passiones naturaliter quae nomina non sunt, ut interiectiones.
     Rursus ipsam uocum significantiam in alias differentias diuido: ''uocum significatiuarum aliae
-    sunt secundum positionem, aliae <milestone unit="page" n="p. 36 Magee"/> sunt naturaliter'', et uox
+    sunt secundum positionem, aliae <milestone unit="page" n="p.36Magee"/> sunt naturaliter'', et uox
     quidem significans naturaliter nihil ad nomen, uox uero significans positionem hominum nomini
     congruit. Quocirca duas has differentias, significatiuam et secundum positionem, iungo cum uoce,
     id est cum genere, et dico: ''nomen est uox significatiua secundum placitum''. Sed rursus mihi
@@ -442,7 +447,7 @@
     definitione claudatur et ubicumque haec ratio definitionis aptabitur illud nomen esse non
     dubitem.</p>
          <p>
-            <milestone unit="page" n="p. 38 Magee"/> Illud quoque dicendum est, quod genus in diuisione totum
+            <milestone unit="page" n="p.38Magee"/> Illud quoque dicendum est, quod genus in diuisione totum
     est, in definitione pars, et sic est definitio quasi quaedam partes totum coniungant, et sic est
     diuisio quasi totum soluatur in partes, et est similis diuisio generis totius diuisioni,
     definitio totius compositioni. Namque in diuisione generis animal totum est hominis, intra se
@@ -463,7 +468,7 @@
     quibusdam uirtutibus constat, ut animae alia potentia est sapiendi, alia sentiendi, alia
     uegetandi.</p>
          <p>Tot igitur modis cum totum dicatur, facienda totius diuisio est primo quidem si continuum
-    fuerit, in eas partes ex quibus ipsum<milestone unit="page" n="p. 40 Magee"/> totum constare
+    fuerit, in eas partes ex quibus ipsum<milestone unit="page" n="p.40Magee"/> totum constare
     perspicitur, aliter enim diuisio non fit. Hominis enim corpus in partes suas ita diuideres, in
     caput, manus, thoracem, pedes, et si quo alio modo secundum proprias partes fit recta diuisio.
     Quorum autem multiplex est compositio multiplex etiam diuisio, ut animal separatur quidem in
@@ -488,7 +493,7 @@
     species ipsum mox consequitur genus; quod autem non omnis anima omnibus partibus iungitur sed
     alia aliis, hoc ad totius naturam referri necesse est.</p>
          <p>
-            <milestone unit="page" n="p. 42 Magee"/> Restat igitur ut de uocis in significantias diuisione
+            <milestone unit="page" n="p.42Magee"/> Restat igitur ut de uocis in significantias diuisione
     tractemus. Fit autem uocis diuisio tribus modis. Diuiditur enim in significationes ut aequiuoca
     uel ambigua, plures enim res significat unum nomen, ut ''canis'', plures rursus una oratio, ut
     cum dico Graecos uicisse Troianos. Alio autem modo secundum modum, haec enim non plura
@@ -509,7 +514,7 @@
     ambulat'' aut certe ''quidam homo ambulat'' et hunc nomine, si ita contingit, designet,
     intellectus audientis quod rationabiliter intellegat non habet. Sunt etiam aliae
     determinationes, ut si quis dicat ''da mihi'' quando uel quid dare debeat nullus intelligit nisi
-    intellectus et certa <milestone unit="page" n="p. 44 Magee"/> ratio determinationis addatur, uel si
+    intellectus et certa <milestone unit="page" n="p.44Magee"/> ratio determinationis addatur, uel si
     quis dicat ''ad me uenite'' quo ueniant uel quando nisi determinatione non cognoscitur. Est
     autem omne quidem ambiguum dubitabile, non tamen omne dubitabile ambiguum, haec enim quae dicta
     sunt dubitabilia quidem sunt, non tamen ambigua. In ambiguis enim utraque auditor rationabiliter
@@ -529,7 +534,7 @@
     significat uox, dicitur simplex, quod si plures, multiplex et multa significans. Diuidenda
     igitur haec sunt ne in aliquo syllogismo capiamur. Sin uero amphibola oratio <del>id est
      ambigua</del> est, euenit ut aliquotiens utroque modo possibilia sint quae significantur, ut id
-    quod superius dixi; potuit <milestone unit="page" n="p. 46 Magee"/> enim fieri ut Graeci uincerent
+    quod superius dixi; potuit <milestone unit="page" n="p.46Magee"/> enim fieri ut Graeci uincerent
     Troianos et Graecos Troiani superarent. Sunt uero alia quae impossibilia sunt, ut cum dico
     hominem comedere panem, significat quidem quod homo panem comedat, rursus quod panis hominem,
     sed hoc impossibile est. Ergo quoties ad contentionem uenitur diuidenda et possibilia et
@@ -548,7 +553,7 @@
     sanguine plenus fuit''; uel casu uel numero, in illo enim singularis tantum est, in illo
     pluralis, et de aliis quidem eodem modo. Sunt autem alia secundum accentum, alia secundum
     orthographiam, et secundum accentum quidem ut ''poné'' et ''póne'', secundum orthographiam ut
-    ''quaeror'' et ''queror'' ab inquisitione et <milestone unit="page" n="p. 48 Magee"/> querela. Et
+    ''quaeror'' et ''queror'' ab inquisitione et <milestone unit="page" n="p.48Magee"/> querela. Et
     haec rursus uel secundum ipsam orthographiam diuiduntur uel secundum actionem et passionem, quod
     ''quaeror'' ab inquisitione passiuum est, ''queror'' autem a querela agentis est. Ambiguarum
     uero orationum facienda est diuisio aut per adiectionem aut per diminutionem aut per diuisionem
@@ -569,7 +574,7 @@
     aliquid quod subiecto inesse non possit.</p>
          <p>Posterior quidem Peripateticae secta prudentiae differentias diuisionum diligentissima ratione
     perspexit et per se diuisionem ab ea quae est secundum accidens ipsasque inter se disiunxit ac
-    distribuit, <milestone unit="page" n="p. 50 Magee"/> antiquiores autem indifferenter et accidente
+    distribuit, <milestone unit="page" n="p.50Magee"/> antiquiores autem indifferenter et accidente
     pro genere et accidentibus pro speciebus aut differentiis utebantur, unde nobis peropportuna
     utilitas uisa est et communiones harum diuisionum prodere et eas propriis differentiis
     disgregare. Ac de diuisione quidem omni quantum introductionis breuitas patiebatur diligenter

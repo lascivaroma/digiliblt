@@ -42,7 +42,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -87,13 +94,13 @@
          <head>Commentarium Rufini V.D. Grammatici Antiochensis in metra terentiana</head>
          <div type="section">
             <p>
-               <milestone unit="page" n="p. 554 vol. VI Keil"/>
-               <milestone unit="row" n="riga 4 vol. VI Keil"/> Euanthius in commentario Terentii de fabula hoc
+               <milestone unit="page" n="p.554vol.VIKeil"/>
+               <milestone unit="row" n="riga4vol.VIKeil"/> Euanthius in commentario Terentii de fabula hoc
      est de comoedia sic dicit: «concinna argumento, consuetudini congrua, utilis sententiis, grata
      salibus, apta metro». <lb/> Et postea sic: «ueteres etsi ipsi quoque in metris neglegentius,
      iambici uersus dumtaxat in secundo et quarto loco, tamen a Terentio uincuntur resolutione huius
      metri, quantum potest, comminuti ad imaginem prosae orationis». </p>
-            <milestone unit="page" n="p. 555 vol. VI Keil"/>
+            <milestone unit="page" n="p.555vol.VIKeil"/>
             <p> Asper in commentario Terentii sic: « <supplied>
                   <gap/>
                </supplied> hosce uersus agere
@@ -119,7 +126,7 @@
      pedem supplodes, iamb<del>ic</del>um ferias; ideoque illa loca percussionis non recipiunt alium
      quam iambum et ei parem tribrachyn, aut alterius exhibuerint metri speciem. Quod dico exemplo
      faciam illustrius: est in Eunucho Terentii statim in prima pagina hic uersus trimetrus:
-      <milestone unit="page" n="p. 556 vol. VI Keil"/>
+      <milestone unit="page" n="p.556vol.VIKeil"/>
                <lb/>
                <quote type="poetry">‘exclusit, reuocat,
       redeam? non, si me obsecret’</quote>.</p>
@@ -139,7 +146,7 @@
      artibus suis trimetros uersus iambicos Terentii senarios appellauit. </p>
             <p> De metris Terentii et Plauti et ceterorum comicorum et tragicorum Victorinus sic dicit:
      «quantum autem ad metrum comicum spectat, ut paululum euagemur, scio plurimos adfirmare
-     Terentianas uel maxime <milestone unit="page" n="p. 557 vol. VI Keil"/> fabulas metrum ac
+     Terentianas uel maxime <milestone unit="page" n="p.557vol.VIKeil"/> fabulas metrum ac
      disciplinam Graecarum comoediarum non custodisse, id est quas Menander Philemon, Diphilus et
      ceteri ediderunt. Nostri enim in modulandis rhythmis seu metris ueteris comoediae scriptores
      sequi maluerunt, id est Eupolin Cratinum Aristophanem: prologos itaque et primarum scaenarum
@@ -162,7 +169,7 @@
      nituntur, metra uitiant studio, non imperitia, quod frequentius apud nostros quam Graecos
      inuenies. Genera autem iambici metri sunt duo: nam ex his alia integra, alia clauda, quae
      scazonta seu choliamba uocant, inducuntur, quorum differentiam paenultima uersus syllaba
-     demonstrabit. Nam si breuis contigerit, erit rectum et integrum iambicum ita: <milestone unit="page" n="p. 558 vol. VI Keil"/>
+     demonstrabit. Nam si breuis contigerit, erit rectum et integrum iambicum ita: <milestone unit="page" n="p.558vol.VIKeil"/>
                <lb/> ‘uigoris adde concitum celerem pedem’;</p>
             <p> sin uero longa, delumbe et claudum, ut est: <lb/> ‘nouitate ductus, non ut inscius legis’. </p>
             <p> ‘le’ longa, quae paenultima reperitur, metrum corrumpit. Huius repertor Hipponax: nam pro
@@ -186,7 +193,7 @@
             <p>
                <unclear> De iambo trochaicum archilochium unde fieri dicunt metrum.</unclear>
             </p>
-            <milestone unit="page" n="p. 559 vol. VI Keil"/>
+            <milestone unit="page" n="p.559vol.VIKeil"/>
             <p> creticon Archilochus supra caput addit iambi, <lb/> quales sunt isti: <lb/>
                <quote type="poetry">‘di boni, boni quid porto? sed ubi inueniam Pamphilum?’<lb/> ‘laetus est
       nescio quid, nihil est, nondum haec resciuit mala’</quote>. <lb/>De iambo hipponacteo.
@@ -211,7 +218,7 @@
      Latina. <lb/> Hunc trimetron ueteres Graii cognomine dicunt, <lb/> quod pedibus iunctis hunc
      scandere saepe solebant. </p>
             <p> De choliambo. </p>
-            <p> Ponitur aut scazon, spondeum finis habebit, <lb/> quales sunt isti: <milestone unit="page" n="p. 560 vol. VI Keil"/>
+            <p> Ponitur aut scazon, spondeum finis habebit, <lb/> quales sunt isti: <milestone unit="page" n="p.560vol.VIKeil"/>
                <lb/>
                <quote type="poetry">‘nec fonte labra prolui caballino, <lb/>
       nec in bicipiti somniasse Parnasso’</quote>. </p>
@@ -230,7 +237,7 @@
      <del>e</del>micat sollertia, <lb/> qui saepe metris multiformibus nouus <lb/> Archilochon arte
      est aemulatus musica». </p>
             <p> Sisenna in commentario Poenuli Plautinae fabulae sic: <quote type="prose">«Halonium
-       <milestone unit="page" n="p. 561 vol. VI Keil"/> Poeni dicunt deum, et producenda
+       <milestone unit="page" n="p.561vol.VIKeil"/> Poeni dicunt deum, et producenda
        <supplied>primam</supplied> syllabam metri gratia exigit iambus. <lb/> In Pseudulo sic:
       «‘Malai’: <foreign xml:lang="grc">διαίρεσις</foreign> metri causa»</quote>. <lb/> Scaurus in
      eadem fabula sic: <quote type="poetry">«<quote type="poetry">«‘nunc iam’</quote>: ‘iam’ diuisit
@@ -250,7 +257,7 @@
                <quote type="poetry">
                   <foreign xml:lang="grc">Ξάνθῃ παλαιῇ γρη<supplied>ὶ</supplied> πολλῇσιν
        φίλῃ</foreign>
-               </quote>, <milestone unit="page" n="p. 562 vol. VI Keil"/>
+               </quote>, <milestone unit="page" n="p.562vol.VIKeil"/>
                <lb/>
                <quote type="poetry">
                   <foreign xml:lang="grc">οἶδἡ ὑπὸ γὰρ ἡμῶν παρετάθη καὶ
@@ -278,7 +285,7 @@
      secunda, dactylus fiet. Vnde intellegi datur iambica metra de iambo et spondeo fieri et de
      eorum solutionibus». </p>
             <p> De choliambo sic: «Est autem proceritatis eiusdem uersus qui unius pedis differentia nomen
-     amittit. Nam quod sexto loco, qui locus par est, <milestone unit="page" n="p. 563 vol. VI Keil"/> non iambus, sed spondeus uel trochaeus accipitur et a longa syllaba incipit, claudum carmen
+     amittit. Nam quod sexto loco, qui locus par est, <milestone unit="page" n="p.563vol.VIKeil"/> non iambus, sed spondeus uel trochaeus accipitur et a longa syllaba incipit, claudum carmen
      facit et choliambus nominatur, ut est: <lb/>
                <foreign xml:lang="grc">ὦ Κλαζομένιοι Βούπαλος κατέκτεινεν</foreign>. <lb/>
                <foreign xml:lang="grc"> ἀκούσαθ' Ἱππώνακτος οὐ γὰρ ἀλλ‘ἥκω</foreign>. <lb/>
@@ -303,7 +310,7 @@
       μέλει</foreign>
                </quote>. </p>
             <p> Et hactenus de acatalecto trimetro dictum». </p>
-            <milestone unit="page" n="p. 564 vol. VI Keil"/>
+            <milestone unit="page" n="p.564vol.VIKeil"/>
             <p> De octametro boiscio idem sic dicit: «octametrum catalecticum, quod appellatur boiscion: <lb/>
                <foreign xml:lang="grc"> Βοίσκος ὁ ἀπὸ Κυζικοῠ</foreign>,<foreign xml:lang="grc"> παντὸς
       γραφεὺς ποιήματος</foreign>, <lb/>
@@ -321,7 +328,7 @@
      actus uarie; rursus in exitu fabularum quadratos, quales diximus in secunda scaena. Sed iidem
      quadrati, cum sedecim syllabis constare debeant, tamen plerumque fiunt uiginti aut amplius
      syllabarum: hinc putantur metro carere nec lege ulla contineri <del>feliciter</del>».
-      <milestone unit="page" n="p. 565 vol. VI Keil"/> 
+      <milestone unit="page" n="p.565vol.VIKeil"/> 
                <lb/> Mensuram hoc est <foreign xml:lang="grc">
       μέτρον </foreign> esse in fabulis Terentii et Plauti et ceterorum comicorum et tragicorum
      dicunt hi: Cicero, Scaurus, Firmianus, Varro, Victorinus, Caesius Bassus, Terentianus,

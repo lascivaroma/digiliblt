@@ -40,7 +40,9 @@
                         </sourceDesc>
                 </fileDesc>
                 <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="paragraph" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body//p" use="@n" unit="paragraph" />
+      </refsDecl>
                         <projectDesc>
                                 <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
                                 <p>Progetto diretto da Raffaella Tabacco (responsabile della
@@ -130,7 +132,7 @@
                                 <hi rend="bold">Aversus ab illo</hi>. Cic. in Catil. III <quote type="prose">‘Iam aversus a vero’</quote>. </p>
                         <p n="14">
                                 <hi rend="bold">Accingo me huic rei</hi>. Virg. Aen. I <quote type="poetry">‘Illi se praedae accingunt dapibusque
-                                        futuris’</quote>. <milestone unit="page" n="p. 450 vol. VII Keil"/>
+                                        futuris’</quote>. <milestone unit="page" n="p.450vol.VIIKeil"/>
          </p>
                         <p n="15">
                                 <hi rend="bold">Accingor illam rem</hi>. Idem Aen. IV <quote type="poetry">‘Magicas invitam accingier artes’</quote>. </p>
@@ -183,7 +185,7 @@
                                         possunt, aestimare pecunia non queo’</quote>. </p>
                         <p n="34">
                                 <hi rend="bold">Aestimo hoc ex illa re</hi>. Sal. bel. Catil. <quote type="prose">‘Amicitias inimicitiasque non ex re, sed ex
-                                        commodo aestimare’</quote>. <milestone unit="page" n="p. 451 vol. VII Keil"/>
+                                        commodo aestimare’</quote>. <milestone unit="page" n="p.451vol.VIIKeil"/>
          </p>
                         <p n="35">
                                 <hi rend="bold">Abutor illa re</hi>. Cic. in Catil. I <quote type="prose">‘Abutere, Catilina, patientia nostra’</quote>. </p>
@@ -229,7 +231,7 @@
                         </p>
                         <p n="44">
                                 <hi rend="bold">Ad</hi> quidam pro ‘iuxta’ vel ‘circa’ poni dicunt
-                                Siciliensis exemplo <milestone unit="page" n="p. 452 vol. VII Keil"/>
+                                Siciliensis exemplo <milestone unit="page" n="p.452vol.VIIKeil"/>
                                 <quote type="prose">‘Statim Romae et ad urbem quaerere et agitare
                                         cum suis coepit’</quote>, idest ‘in urbe et profectus iam
                                 iuxta urbem’. Sed gravi<supplied>u</supplied>s his adfertur exemplum
@@ -281,7 +283,7 @@
                                 <hi rend="bold">Adcommodo huic rei</hi>. Virg. Aen. II <quote type="poetry">‘Laterique adcommodat ensem’</quote>. </p>
                         <p n="61">
                                 <hi rend="bold">Adcommodo ad hanc rem</hi>. Cic. de rep. I <quote type="prose">‘Adcommodabo ad ea, si potero, omnem
-                                        orationem’</quote>. <milestone unit="page" n="p. 453 vol. VII Keil"/>
+                                        orationem’</quote>. <milestone unit="page" n="p.453vol.VIIKeil"/>
          </p>
                         <p n="62">
                                 <hi rend="bold">Aeger illius</hi>. Sal. hist. IV <quote type="prose">‘Consilii aeger’</quote>. </p>
@@ -340,7 +342,7 @@
                         <p n="82">
                                 <hi rend="bold">Ad illius quaero</hi>, ut subaudiatur ‘templum’ sive
                                 ‘fanum’. Cic. pro Quinctio <quote type="prose">‘Non satis erat
-                                        quantum deberetur, nisi ad Castoris <milestone unit="page" n="p. 454 vol. VII Keil"/> quaesisses quantum
+                                        quantum deberetur, nisi ad Castoris <milestone unit="page" n="p.454vol.VIIKeil"/> quaesisses quantum
                                         solveretur’</quote>. Idem pro Cluentio <quote type="prose">‘Sicut in statuis inauratis quas posuit ad
                                         Iuturnae’</quote>. Idem Philipp. I <quote type="prose">‘Pecunia utinam ad Opis maneret’</quote>. </p>
                         <p n="83">
@@ -389,7 +391,7 @@
                                 hist. V <quote type="prose">‘Syllam dictatorem uni sibi descendere
                                         equo, adsurgere sella, caput aperire solitum’</quote>. </p>
                         <p n="99">
-                                <hi rend="bold">Ab integro</hi>. Virg. buc. <quote type="poetry">‘Magnus ab integro seclorum’</quote>. Sic <milestone unit="page" n="p. 455 vol. VII Keil"/> Ter. adel. <quote type="poetry">‘Ecce autem de integro’</quote>.
+                                <hi rend="bold">Ab integro</hi>. Virg. buc. <quote type="poetry">‘Magnus ab integro seclorum’</quote>. Sic <milestone unit="page" n="p.455vol.VIIKeil"/> Ter. adel. <quote type="poetry">‘Ecce autem de integro’</quote>.
                                         <supplied>Cic. pro Cluentio <quote type="prose"> ‘de
                                                 integro</quote>
             </supplied> funus iam sepulto filio
@@ -437,7 +439,7 @@
                                                 fuerit</unclear> complurium’</quote>. Idem pro
                                 Cluentio <quote type="prose">‘In eo, quod est ab Larino XVIII mil.
                                         passuum’</quote>
-            <milestone unit="page" n="p. 456 vol. VII Keil"/>. </p>
+            <milestone unit="page" n="p.456vol.VIIKeil"/>. </p>
                         <p n="114">
                                 <hi rend="bold">Animadverti in eum</hi>. Sal. Catil. <quote type="prose">‘Vt prius verberibus in eos
                                         animadverteretur’</quote>. </p>
@@ -478,7 +480,7 @@
                                 <hi rend="bold">Anteverto tibi</hi>. Ter. eu. <quote type="poetry">‘Miror ubi ego huic anteverterim’</quote>. </p>
                         <p n="129">
                                 <hi rend="bold">Attendo animum</hi>. Ter. Andr. <quote type="poetry">‘Animum attendite’</quote>. </p>
-                        <milestone unit="page" n="p. 457 vol. VII Keil"/>
+                        <milestone unit="page" n="p.457vol.VIIKeil"/>
                         <p n="130">
                                 <hi rend="bold">Absculto illi</hi>. Ter. adel. <quote type="poetry">‘Vis tu huic seni abscultare?’</quote>. </p>
                         <p n="131">
@@ -519,7 +521,7 @@
                         <p n="143">
                                 <hi rend="bold">Adolescunt arae</hi>. Idem geor. IV <quote type="poetry">‘Pancheis adolescunt ignibus arae’</quote>. </p>
                         <p n="144">
-                                <hi rend="bold">Alligat ad hoc</hi>. Cic. de suppliciis <quote type="prose"> ‘Et ad palum alligantur’</quote>. <milestone unit="page" n="p. 458 vol. VII Keil"/>
+                                <hi rend="bold">Alligat ad hoc</hi>. Cic. de suppliciis <quote type="prose"> ‘Et ad palum alligantur’</quote>. <milestone unit="page" n="p.458vol.VIIKeil"/>
          </p>
                         <p n="145">
                                 <hi rend="bold">Avius ab illa re</hi>. Cic. pro Sylla <quote type="prose">‘Et avii a sanitate’</quote>. </p>
@@ -571,7 +573,7 @@
                                         agitabantur’</quote>. </p>
                         <p n="160">
                                 <hi rend="bold">Benivolus illi</hi>. Cic. pro Flacco <quote type="prose">‘Quam benivolum hunc p(opulo) R(omano), quam
-                                        fidelem putatis?’</quote>. <milestone unit="page" n="p. 459 vol. VII Keil"/>
+                                        fidelem putatis?’</quote>. <milestone unit="page" n="p.459vol.VIIKeil"/>
                         </p>
                         <p n="161">
             <lb/>
@@ -621,7 +623,7 @@
                                 <hi rend="bold">Consulo illam rem</hi>. Virg. Aen. XI <quote type="poetry">‘Rem nulli obscuram nostrae nec vocis egentem
                                         consulis, o bone rex’</quote>. Et Sal. Catil. <quote type="prose">‘Quae reges atque populi male
                                         consuluerint’</quote>
-                                <milestone unit="page" n="p. 460 vol. VII Keil"/>
+                                <milestone unit="page" n="p.460vol.VIIKeil"/>
          </p>
                         <p n="178">
                                 <hi rend="bold">Consulo illi rei</hi>. Cic. in Pis. <quote type="prose">‘Reip(ublicae) consulendo’</quote>. Sal. Catil.
@@ -669,7 +671,7 @@
                                         Lemno’</quote>. </p>
                         <p n="192">
                                 <hi rend="bold">Cernere erat hoc</hi>, idest ‘hoc videbatur’. Virg.
-                                Aen. VIII <quote type="poetry">‘Actia <milestone unit="page" n="p. 461 vol. VII Keil"/> bella cernere
+                                Aen. VIII <quote type="poetry">‘Actia <milestone unit="page" n="p.461vol.VIIKeil"/> bella cernere
                                         erat’</quote>. </p>
                         <p n="193">
                                 <hi rend="bold">Cernitur nulli</hi> pro ‘a nullo’. Idem Aen. I
@@ -720,7 +722,7 @@
                                         fabricata manu considere in ignes?’</quote>. </p>
                         <p n="212">
                                 <hi rend="bold">Considere his</hi>. Idem Virg. I <quote type="poetry">‘Vultis et his mecum pariter considere
-                                        regnis’</quote>. <milestone unit="page" n="p. 462 vol. VII Keil"/>
+                                        regnis’</quote>. <milestone unit="page" n="p.462vol.VIIKeil"/>
          </p>
                         <p n="213">
                                 <hi rend="bold">Concedo gratiae</hi>. Cic. pro Corn. <quote type="prose">‘Cur nunc redeant, si tunc gratiae
@@ -763,7 +765,7 @@
                                 <hi rend="bold">Conlocat in illo</hi>. Cic. pro Ros. <quote type="prose">‘In curru collocat Automedontem’</quote>. </p>
                         <p n="227">
                                 <hi rend="bold">Conlocat illi</hi>. Idem in Pis. <quote type="prose">‘Homini levi et subito filium
-                                        conlocavit’</quote>.<milestone unit="page" n="p. 463 vol. VII Keil"/>
+                                        conlocavit’</quote>.<milestone unit="page" n="p.463vol.VIIKeil"/>
                         </p>
                         <p n="228">
                                 <hi rend="bold">Convenit <supplied>in</supplied> illum</hi>. Cic.
@@ -823,7 +825,7 @@
                                 <hi rend="bold">Desine hoc facere</hi>. Virg. Aen. IV <quote type="poetry">‘Desine meque tuis incendere teque
                                         querelis’</quote>. </p>
                         <p n="248">
-                                <hi rend="bold">Desine illam rem</hi>. Virg. buc. <milestone unit="page" n="p. 464 vol. VII Keil"/>
+                                <hi rend="bold">Desine illam rem</hi>. Virg. buc. <milestone unit="page" n="p.464vol.VIIKeil"/>
                                 <quote type="poetry">‘Desine Moenalios, iam desine, tibia,
                                         versus’</quote>. Ter. heaut. <quote type="poetry">‘Mulier te
                                         iam desinit’</quote>, et ‘deserit’. </p>
@@ -873,7 +875,7 @@
                                         animadvertit’</quote>. </p>
                         <p n="265">
                                 <hi rend="bold">Digredior illum locum</hi>. Sal. hist. IV <quote type="prose">‘Exercitum dimisit ut primum Alpes digressus
-                                        est’</quote>. <milestone unit="page" n="p. 465 vol. VII Keil"/>
+                                        est’</quote>. <milestone unit="page" n="p.465vol.VIIKeil"/>
          </p>
                         <p n="266">
                                 <hi rend="bold">Decet te</hi>. Cic. Philip. II <quote type="prose">‘Quam id te, dii boni, non decebat’</quote>. </p>
@@ -901,7 +903,7 @@
                                 per vitium. </p>
                         <p n="271">
                                 <hi rend="bold">Dedo ad hoc</hi>. Cic. pro Corn. II <quote type="prose">‘Ad miserrimum crudelissimumque dominatum
-                                                <milestone unit="page" n="p. 466 vol. VII Keil"/>
+                                                <milestone unit="page" n="p.466vol.VIIKeil"/>
                                         dedi patiamini’</quote>. Idem pro Cluentio <quote type="prose">‘Sed plane ad supplicium dedidit’</quote>. </p>
                         <p n="272">
                                 <hi rend="bold">Dat illi</hi>. Virg. Aen. IX <quote type="poetry">‘Da, nate, petenti’</quote>. </p>
@@ -940,7 +942,7 @@
                         <p n="284">
                                 <hi rend="bold">Decedo huic</hi> simpliciter. Virg. buc. <quote type="poetry">‘Nec serae meminit decedere nocti’</quote>. </p>
                         <p n="285">
-                                <hi rend="bold">Delectat me haec res</hi>. Cic. de rep. I <quote type="prose">‘Ipsa cognitio nos <milestone unit="page" n="p. 467 vol. VII Keil"/> delectaverit’</quote>. </p>
+                                <hi rend="bold">Delectat me haec res</hi>. Cic. de rep. I <quote type="prose">‘Ipsa cognitio nos <milestone unit="page" n="p.467vol.VIIKeil"/> delectaverit’</quote>. </p>
                         <p n="286">
                                 <hi rend="bold">Delector illa re</hi>. Idem Horten. <quote type="prose">‘Hic primum Catulus delectatus ipso
                                         loco’</quote>. </p>
@@ -994,7 +996,7 @@
                                 <hi rend="bold">Dilectus huic</hi>. Virg. geor. <quote type="poetry">‘Dilectae Thetidi Alcyones’</quote>. </p>
                         <p n="303">
                                 <hi rend="bold">Dego illam rem</hi>. Virg. Aen. IV <quote type="poetry">‘Sine crimine vitam degerit’</quote>.
-                                        <milestone unit="page" n="p. 468 vol. VII Keil"/> Cic. pro
+                                        <milestone unit="page" n="p.468vol.VIIKeil"/> Cic. pro
                                 Roscio <quote type="prose"> ‘Inter feras satius est aetatem
                                         degere’</quote>. </p>
                         <p n="304">
@@ -1043,7 +1045,7 @@
                         <p n="319">
                                 <hi rend="bold">De die</hi> sicut 'ex tempore'. Ter. adel. <quote type="poetry">‘Apparare de die convivium’</quote>. Cic.
                                 Philip.II <quote type="prose">‘Non solum de die, sed etiam ad diem
-                                        vivere’</quote>. <milestone unit="page" n="p. 469 vol. VII Keil"/>
+                                        vivere’</quote>. <milestone unit="page" n="p.469vol.VIIKeil"/>
          </p>
                         <p n="320">
                                 <hi rend="bold">Detrecto hanc rem</hi>. Cic. cum quaestor Lilybaeo
@@ -1102,7 +1104,7 @@
                                 hist. III <quote type="prose">‘Postquam egressus
                                 angustias’</quote>.</p>
                         <p n="339">
-                                <hi rend="bold">Exit illa re</hi>. Cic. de rep. I <quote type="prose">‘Nuntiatum est venire Laelium <milestone unit="page" n="p. 470 vol. VII Keil"/> domoque iam
+                                <hi rend="bold">Exit illa re</hi>. Cic. de rep. I <quote type="prose">‘Nuntiatum est venire Laelium <milestone unit="page" n="p.470vol.VIIKeil"/> domoque iam
                                         exisse’</quote>. </p>
                         <p n="340">
                                 <hi rend="bold">Exit e loco</hi>. Cic. de suppliciis, ut <quote type="prose"> ‘exeunt ex Sicilia praedones’</quote>. </p>
@@ -1145,7 +1147,7 @@
                                 <hi rend="bold">Evenit in illo</hi>. Sal. hist. V <quote type="prose">‘Nam si in Pompeio quid humani
                                         evenisset’</quote>. </p>
                         <p n="355">
-                                <hi rend="bold">Evenit illi</hi>. Cic. in Pis. <quote type="prose">‘An quod tibi proficiscenti <milestone unit="page" n="p. 471 vol. VII Keil"/> evenit’</quote>. </p>
+                                <hi rend="bold">Evenit illi</hi>. Cic. in Pis. <quote type="prose">‘An quod tibi proficiscenti <milestone unit="page" n="p.471vol.VIIKeil"/> evenit’</quote>. </p>
                         <p n="356">
                                 <hi rend="bold">Evenit his mihi incommode</hi>. Ter. hecy. <quote type="poetry">‘Incommode mihi nuptiis evenit’</quote>. </p>
                         <p n="357">
@@ -1189,7 +1191,7 @@
                                 <hi rend="bold">Est cernere</hi>. Virg. Aen. VI <quote type="poetry">‘Terrae omnipotentis alumnum cernere erat’</quote>. Sic
                                 geor. IV <quote type="poetry">‘Neque est te fallere
                                         quicquam’</quote>. Buc. <quote type="poetry">‘Nec sit mihi
-                                        credere tantum’</quote>. <milestone unit="page" n="p. 472 vol. VII Keil"/>
+                                        credere tantum’</quote>. <milestone unit="page" n="p.472vol.VIIKeil"/>
                         </p>
                         <p n="372">
                                 <hi rend="bold">Excipio illi rei</hi>. Virg. Aen. IX <quote type="poetry">‘Excipiam sorti iam nunc tua praemia,
@@ -1228,7 +1230,7 @@
                         <p n="385">
                                 <hi rend="bold">Elapsus de hac</hi>. Virg. <quote type="poetry">‘Ecce autem elapsus Pyrrhi de caede Polites’</quote>. </p>
                         <p n="386">
-                                <hi rend="bold">Emungo hac re illum</hi>. Ter. Phor. <quote type="poetry">‘Emunxi argento senem’</quote>. <milestone unit="page" n="p. 473 vol. VII Keil"/>
+                                <hi rend="bold">Emungo hac re illum</hi>. Ter. Phor. <quote type="poetry">‘Emunxi argento senem’</quote>. <milestone unit="page" n="p.473vol.VIIKeil"/>
          </p>
                         <p n="387">
                                 <hi rend="bold">Exsequias vadit</hi>. Ter. Phor. <quote type="poetry">‘Exsequias Chremeti, quibus est commodum ire,
@@ -1286,7 +1288,7 @@
                                 <hi rend="bold">Furens illius</hi>. Virg. Aen. V <quote type="poetry">‘Furens animi dum prora ad saxa
                                         suburguet’</quote>. </p>
                         <p n="408">
-                                <hi rend="bold">Furens hoc</hi>. Idem Aen. VIII <quote type="poetry">‘Ecce furens animis aderat Tirynthius’</quote>. <milestone unit="page" n="p. 474 vol. VII Keil"/>
+                                <hi rend="bold">Furens hoc</hi>. Idem Aen. VIII <quote type="poetry">‘Ecce furens animis aderat Tirynthius’</quote>. <milestone unit="page" n="p.474vol.VIIKeil"/>
          </p>
                         <p n="409">
                                 <hi rend="bold">Fruor illa re</hi>. Ter. adel. <quote type="poetry">‘Huic demus qui fruatur’</quote> pro 'quo fruatur'. </p>
@@ -1333,7 +1335,7 @@
                                         fretus’</quote>. </p>
                         <p n="423">
                                 <hi rend="bold">Festino illud</hi>. Virg. Aen. IV <quote type="poetry">‘Festinare fugam’</quote>. Sal. hist. I <quote type="prose">‘Profectionem festinantes’ </quote>
-                                <milestone unit="page" n="p. 475 vol. VII Keil"/>. </p>
+                                <milestone unit="page" n="p.475vol.VIIKeil"/>. </p>
                         <p n="424">
                                 <hi rend="bold">Filii familiarum </hi> et <supplied>
                <hi rend="bold">matres familiarum</hi>. Sal. Catil.</supplied>
@@ -1377,7 +1379,7 @@
                         <p n="437">
                                 <hi rend="bold">Gerentes negotii</hi> Cic. pro Sestio <quote type="prose">‘Negotii gerentes’</quote>. </p>
                         <p n="438">
-                                <hi rend="bold">Gesto in hac re</hi>. Ter. adel. <milestone unit="page" n="p. 476 vol. VII Keil"/>
+                                <hi rend="bold">Gesto in hac re</hi>. Ter. adel. <milestone unit="page" n="p.476vol.VIIKeil"/>
                                 <quote type="poetry">‘Quem ego tam illum puerum in manibus gestavi
                                         meis’</quote>. </p>
                         <p n="439">
@@ -1419,7 +1421,7 @@
                                 <hi rend="bold">Gravis hac re</hi>. Virg. Aen. IX <quote type="poetry">‘Hic annis gravis atque animi maturus
                                         Aletes’</quote>. </p>
                         <p n="452">
-                                <hi rend="bold">Genus Italus</hi> pro 'genere'. Virg. Aen. V <quote type="poetry">‘Cressa genus’</quote>. Idem Aen. VIII <quote type="poetry">‘Qui genus?’</quote>. <milestone unit="page" n="p. 477 vol. VII Keil"/>
+                                <hi rend="bold">Genus Italus</hi> pro 'genere'. Virg. Aen. V <quote type="poetry">‘Cressa genus’</quote>. Idem Aen. VIII <quote type="poetry">‘Qui genus?’</quote>. <milestone unit="page" n="p.477vol.VIIKeil"/>
          </p>
                         <p n="453">
                                 <hi rend="bold">Geminum illis rebus</hi> pro 'simillimum'. Cic. in
@@ -1483,7 +1485,7 @@
                         <p n="473">
                                 <hi rend="bold">Humi nascuntur</hi>. buc. <quote type="poetry">‘Et
                                         humi nascentia fragra’</quote>. Sal. Catil. <quote type="prose">‘Humi depressus’</quote>. Idem Iug. <quote type="prose">‘Humi arido atque harenoso nascuntur’</quote>.
-                                        <milestone unit="page" n="p. 478 vol. VII Keil"/>
+                                        <milestone unit="page" n="p.478vol.VIIKeil"/>
                         </p>
                         <p n="474">
                                 <hi rend="bold">Huc include</hi>. georg. II <quote type="poetry">‘Huc alienum ex arbore germen includunt’</quote>. </p>
@@ -1532,7 +1534,7 @@
                                         sua quisque instans incumberet’</quote>. </p>
                         <p n="489">
                                 <hi rend="bold">Incumbo ad </hi>
-                                <milestone unit="page" n="p. 479 vol. VII Keil"/>
+                                <milestone unit="page" n="p.479vol.VIIKeil"/>
                                 <hi rend="bold">illam rem</hi>. Cic. de imperio Pompei<quote type="prose"> ‘Incumbite ad id bellum Quirites’</quote>.
                                 Idem pro Murena<quote type="prose">‘Praesertim tam incubui ad virum
                                         bonum’</quote>. </p>
@@ -1619,7 +1621,7 @@
                                         sentient’</quote>. </p>
                         <p n="519">
                                 <hi rend="bold">Impendet te illud</hi>. Ter. eun. <quote type="prose">‘Ita nunc imparatum subito tanta impendent
-                                        mala’</quote>. <milestone unit="page" n="p. 481 vol. VII Keil"/>
+                                        mala’</quote>. <milestone unit="page" n="p.481vol.VIIKeil"/>
          </p>
                         <p n="520">
                                 <hi rend="bold">Interdicitur tibi illa re</hi>. Cic. Philip. <quote type="prose">‘Quae iubent ei qui de vi, itemque ei qui
@@ -1670,7 +1672,7 @@
                         </p>
                         <p n="536">
                                 <hi rend="bold">Inter illud</hi> pro ‘ad illud’. Virg. buc. <quote type="poetry">‘Tantum inter densas umbrosa cacumina, fagos
-                                        adsidue veniebat’</quote>. <milestone unit="page" n="p. 482 vol. VII Keil"/>
+                                        adsidue veniebat’</quote>. <milestone unit="page" n="p.482vol.VIIKeil"/>
          </p>
                         <p n="537">
                                 <hi rend="bold">Inter illud</hi> pro ‘cum illud agitur’. Cic.
@@ -1716,7 +1718,7 @@
                                         <quote type="poetry">‘In medium quaerebant’</quote>. Idem
                                 georg. IV <quote type="poetry">‘Et in medium quaesita
                                         reponunt’</quote>. Sal. hist. IV <quote type="prose">‘Dissidere inter se coepere neque in medium
-                                        consultare’</quote>. <milestone unit="page" n="p. 483 vol. VII Keil"/>
+                                        consultare’</quote>. <milestone unit="page" n="p.483vol.VIIKeil"/>
          </p>
                         <p n="549">
                                 <hi rend="bold">Indiget illius rei</hi>. Virg. buc. <quote type="poetry">‘Quorum indiget usus’</quote>. Ter. And.
@@ -1761,7 +1763,7 @@
                                         imposvisse’</quote>. Ter. And. <quote type="poetry">‘In
                                         ignem imposita est’</quote>. </p>
                         <p n="561">
-                                <hi rend="bold">Imposuit in illa re</hi>. Cic. de domo sua<quote type="prose"> ‘Non ita crudelem fuisse, ut <milestone unit="page" n="p. 484 vol. VII Keil"/> in vivi etiam
+                                <hi rend="bold">Imposuit in illa re</hi>. Cic. de domo sua<quote type="prose"> ‘Non ita crudelem fuisse, ut <milestone unit="page" n="p.484vol.VIIKeil"/> in vivi etiam
                                         et spirantis capitibus eum suis manibus imponeret’</quote>. </p>
                         <p n="562">
                                 <hi rend="bold">Immigrat in domum</hi>. Cic. de domo sua <quote type="prose">‘Deos immortales existimatis, cuius labore et
@@ -1796,7 +1798,7 @@
                                 <hi rend="bold">Implexus illa re</hi>. Virg. georg. IV <quote type="poetry">‘Caeruleosque implexae crinibus angues
                                         Eumenides’</quote>. </p>
                         <p n="571">
-                                <hi rend="bold">Ingratus illius rei</hi>. Virg. Aen. X <quote type="poetry">‘Ingratusque salutis’</quote>. <milestone unit="page" n="p. 485 vol. VII Keil"/>
+                                <hi rend="bold">Ingratus illius rei</hi>. Virg. Aen. X <quote type="poetry">‘Ingratusque salutis’</quote>. <milestone unit="page" n="p.485vol.VIIKeil"/>
          </p>
                         <p n="572">
                                 <hi rend="bold">Includuntur huic rei</hi>. Virg. Aen. II <quote type="poetry">‘Includunt caeco lateri’</quote>. </p>
@@ -1835,7 +1837,7 @@
                                         quia provenere ibi scriptorum magna ingenia’</quote>. </p>
                         <p n="580">
                                 <hi rend="bold">Immunis illius rei</hi>. Virg. Aen. XII <quote type="poetry">‘Immune belli atque impune
-                                        quietum’</quote>.<milestone unit="page" n="p. 486 vol. VII Keil"/>
+                                        quietum’</quote>.<milestone unit="page" n="p.486vol.VIIKeil"/>
                         </p>
                         <p n="581">
                                 <hi rend="bold">Irae mihi est illud</hi>, sicut ‘dolori mihi est‘.
@@ -1892,7 +1894,7 @@
                                 hist. III <quote type="poetry">‘Itaque cetera ex licentia aut odio
                                         aut avaritia in tempus arsere’</quote>. </p>
                         <p n="597">
-                                <hi rend="bold">In tempore</hi>, <milestone unit="page" n="p. 487 vol. VII Keil"/> id est ‘opportune‘. Sal. histor.
+                                <hi rend="bold">In tempore</hi>, <milestone unit="page" n="p.487vol.VIIKeil"/> id est ‘opportune‘. Sal. histor.
                                 I <quote type="prose">‘Quis rebus Sylla suspectis maximeque ferocia
                                         regis Mitridatis in tempore bellaturi’</quote>. </p>
                         <p n="598">
@@ -1938,7 +1940,7 @@
                                         reservatis’</quote>. </p>
                         <p n="608">
                                 <hi rend="bold">Incertus illius</hi>. Sal. hist. III <quote type="prose">‘Perculsis et animi incertis
-                                        succurritur’</quote>. Ter. hecyra <quote type="poetry">‘Fecit animi ut incertus foret’</quote>. <milestone unit="page" n="p. 488 vol. VII Keil"/>
+                                        succurritur’</quote>. Ter. hecyra <quote type="poetry">‘Fecit animi ut incertus foret’</quote>. <milestone unit="page" n="p.488vol.VIIKeil"/>
                         </p>
                         <p n="609">
                                 <hi rend="bold">Incessit illis illud</hi>. Sal. hist. II <quote type="prose">‘Terror hostibus et fiducia suis
@@ -1986,7 +1988,7 @@
                                         Celtibero’</quote>. Ter. eun. <quote type="poetry">‘Tunc pol
                                         tibi ab isto Cherea cavendum intellego’</quote>. </p>
                         <p n="624">
-                                <hi rend="bold">Kareo illa re</hi>. Virg. georg. IV <quote type="poetry">‘Simulacraque luce carentum <milestone unit="page" n="p. 489 vol. VII Keil"/>’</quote>. </p>
+                                <hi rend="bold">Kareo illa re</hi>. Virg. georg. IV <quote type="poetry">‘Simulacraque luce carentum <milestone unit="page" n="p.489vol.VIIKeil"/>’</quote>. </p>
                         <p n="625">
                                 <hi rend="bold">Kareo illius rei</hi>. Ter. heaut. <quote type="poetry">‘Omnes mihi labores fuerunt, quos cepi, leves,
                                         praeterquam tui carendum quod erat’</quote>. </p>
@@ -2033,7 +2035,7 @@
                         <p n="639">
                                 <hi rend="bold">Litandum illa re</hi>. Virg. Aen. II <quote type="poetry">‘Animaque litandum Argolica’</quote>. </p>
                         <p n="640">
-                                <hi rend="bold">Litatis illis rebus</hi>. Idem Aen. IV <quote type="poetry">‘Sacrisque litatis’</quote>. <milestone unit="page" n="p. 490 vol. VII Keil"/>
+                                <hi rend="bold">Litatis illis rebus</hi>. Idem Aen. IV <quote type="poetry">‘Sacrisque litatis’</quote>. <milestone unit="page" n="p.490vol.VIIKeil"/>
          </p>
                         <p n="641">
                                 <hi rend="bold">Laetus hac re</hi>. Virg. Aen. VI <quote type="poetry">‘Laeta deum partu centum complexa
@@ -2090,7 +2092,7 @@
                                 <hi rend="bold">Memini illius rei</hi>. Virg. Aen. XI <quote type="poetry">‘Nec veterum memini laetorve malorum’</quote>. </p>
                         <p n="661">
                                 <hi rend="bold">Memini illam rem</hi>. Idem in buc. <quote type="poetry">‘Alternos Musae meminisse volebant’</quote>.
-                                Idem ibi <quote type="poetry">‘Haec memini et vic(tum) <milestone unit="page" n="p. 491 vol. VII Keil"/> f(rustra)
+                                Idem ibi <quote type="poetry">‘Haec memini et vic(tum) <milestone unit="page" n="p.491vol.VIIKeil"/> f(rustra)
                                         c(ontendere) T(hyrsin)’</quote>. Cic. in Catil. III <quote type="prose">‘Sed eas qua vosmet ipsi meministis atque
                                         vidistis’</quote>. </p>
                         <p n="662">
@@ -2128,7 +2130,7 @@
                                 <hi rend="bold">Manet his</hi> pro ‘in his perseverat’. Virg. Aen.
                                 VIII <quote type="poetry">‘At tu dictis Albane, maneres’</quote>. </p>
                         <p n="672">
-                                <hi rend="bold">Melior ille est hac re</hi>. Virg. Aen. V <quote type="poetry">‘Melior remis’</quote> et <milestone unit="page" n="p. 492 vol. VII Keil"/>
+                                <hi rend="bold">Melior ille est hac re</hi>. Virg. Aen. V <quote type="poetry">‘Melior remis’</quote> et <milestone unit="page" n="p.492vol.VIIKeil"/>
             <quote type="poetry">‘Ille pedum motu melior’</quote>. </p>
                         <p n="673">
                                 <hi rend="bold">Melior hic quam ille</hi>. Cic. frument. <quote type="prose">‘Tu innocentior quam Metellus’</quote>. </p>
@@ -2172,7 +2174,7 @@
                                         ministrat’</quote>. </p>
                         <p n="685">
                                 <hi rend="bold">Metuens illius</hi>. Virg. Aen. V <quote type="poetry">‘Et quicquid tecum invalidum metuensque
-                                        pericli est’</quote>. <milestone unit="page" n="p. 493 vol. VII Keil"/>
+                                        pericli est’</quote>. <milestone unit="page" n="p.493vol.VIIKeil"/>
                         </p>
                         <p n="686">
                                 <hi rend="bold">Metuens illud</hi>. Sal. Iug. <quote type="prose">‘Metuens pericula’</quote>. </p>
@@ -2219,7 +2221,7 @@
                                 <hi rend="bold">Macta illi deo</hi>. Virg. Aen. IV <quote type="poetry">‘Mactat lectas de more bidentes legiferae
                                         Cereri Phoeboque’</quote>. Aen. XI <quote type="poetry">‘Mactantur corpora morti’</quote>. </p>
                         <p n="702">
-                                <hi rend="bold">Mater illi</hi>. Virg. Aen. X <quote type="poetry">‘Cui Diva Venilia mater’</quote>. Ter. adel. <milestone unit="page" n="p. 494 vol. VII Keil"/>
+                                <hi rend="bold">Mater illi</hi>. Virg. Aen. X <quote type="poetry">‘Cui Diva Venilia mater’</quote>. Ter. adel. <milestone unit="page" n="p.494vol.VIIKeil"/>
             <quote type="poetry">‘Primum huius uxori est mater’</quote>. </p>
                         <p n="703">
                                 <hi rend="bold">Mater illius</hi>. Cic. pro Cluentio <quote type="prose">‘Nam si Asia huius mater Habiti’</quote>. </p>
@@ -2258,7 +2260,7 @@
                                         colonis’</quote>. Idem Aene. III <quote type="poetry">‘Aeneadasque meo nomen de nomine fingo’</quote>. </p>
                         <p n="714">
                                 <hi rend="bold">Nescius hoc facere</hi>. Virg. georg. II <quote type="poetry">‘At secura quies et nescia fallere
-                                        vita’</quote>. <milestone unit="page" n="p. 495 vol. VII Keil"/>
+                                        vita’</quote>. <milestone unit="page" n="p.495vol.VIIKeil"/>
                         </p>
                         <p n="715">
                                 <hi rend="bold">Nescius hoc fieri</hi>. Idem Aen. XII <quote type="poetry">‘Et nescia vinci pectora’</quote>. </p>
@@ -2313,7 +2315,7 @@
                         <p n="735">
                                 <hi rend="bold">Oblitum mihi</hi> ‘quod ex memoria recessit’. Virg.
                                 buc. <quote type="poetry">‘Nunc oblita mihi tot carmina’</quote>.
-                                        <milestone unit="page" n="p. 496 vol. VII Keil"/>
+                                        <milestone unit="page" n="p.496vol.VIIKeil"/>
          </p>
                         <p n="736">
                                 <hi rend="bold">Opus est illa</hi>. Cic. in Verrem de praetura
@@ -2360,7 +2362,7 @@
                         <p n="751">
                                 <hi rend="bold">Obediens praeceptis meis</hi>. Sal. Iug. <quote type="prose">‘Iussis vestris obediens erit’</quote>. </p>
                         <p n="752">
-                                <hi rend="bold">Obtrectans illi</hi>. Sal. hist. IV <quote type="prose">‘Crassus obtrectans potius collegae <milestone unit="page" n="p. 497 vol. VII Keil"/> quam boni aut
+                                <hi rend="bold">Obtrectans illi</hi>. Sal. hist. IV <quote type="prose">‘Crassus obtrectans potius collegae <milestone unit="page" n="p.497vol.VIIKeil"/> quam boni aut
                                         mali publici gravis exactor’</quote>. Sic et <hi rend="bold">obtrectat illi</hi>. Cic. de imperio Cn. Pompei <quote type="prose">‘Qui huic obtrectant legi atque
                                 causae’</quote>. </p>
                         <p n="753">
@@ -2405,7 +2407,7 @@
                                         iuvenca’</quote>. </p>
                         <p n="766">
                                 <hi rend="bold">Pascitur illum locum</hi>. Idem in eodem <quote type="poetry">‘Pascuntur vero silvas et summa
-                                        Lycaei’</quote>. <milestone unit="page" n="p. 498 vol. VII Keil"/>
+                                        Lycaei’</quote>. <milestone unit="page" n="p.498vol.VIIKeil"/>
                         </p>
                         <p n="767">
                                 <hi rend="bold">Potens illorum</hi>. Virg. Aen. I <quote type="poetry">‘Nimborumque facis tempestatumque
@@ -2461,8 +2463,8 @@
                                 <hi rend="bold">Praestat ille illi</hi> pro ‘melior est ille illo’.
                                 Ter. eun. <quote type="poetry">‘Homo homini quid praestat? Stulto
                                         intelligens’</quote>
-                                <milestone unit="page" n="p. 499 vol. VII Keil"/>
-                                <milestone unit="page" n="p. 499 vol. VII Keil"/>. </p>
+                                <milestone unit="page" n="p.499vol.VIIKeil"/>
+                                <milestone unit="page" n="p.499vol.VIIKeil"/>. </p>
                         <p n="785">
                                 <hi rend="bold">Praefectus illius</hi>. Sal. hist. I <quote type="prose">‘De praefecto urbis quasi possessio
                                         reip(ublicae) magna utrimque vi contendebatur’</quote>. </p>
@@ -2516,7 +2518,7 @@
                         <p n="801">
                                 <hi rend="bold">Plus satis</hi> ‘plusquam satis’ est. Ter. Eun.
                                         <quote type="poetry">‘Accede ad ignem hunc, iam calesces
-                                        plus <supplied>satis</supplied>’</quote>.<milestone unit="page" n="p. 500 vol. VII Keil"/>
+                                        plus <supplied>satis</supplied>’</quote>.<milestone unit="page" n="p.500vol.VIIKeil"/>
                         </p>
                         <p n="802">
                                 <hi rend="bold">Par his</hi>. Cic. pro Cluentio <quote type="prose">‘Ingenio et virtute par his quos ante memoravi’</quote>. </p>
@@ -2566,7 +2568,7 @@
                                         Tartanium’</quote>. </p>
                         <p n="819">
                                 <hi rend="bold">Propinquum illa re </hi>. Sal. hist. <quote type="prose">‘G. <del>G</del> Verris litora Italia propinqua
-                                        firmavit’</quote>. <milestone unit="page" n="p. 501 vol. VII Keil"/>
+                                        firmavit’</quote>. <milestone unit="page" n="p.501vol.VIIKeil"/>
                         </p>
                         <p n="820">
                                 <hi rend="bold">Piget illius</hi> Virg. Aen. V <quote type="poetry">‘Piget incepti lucisque’</quote>. </p>
@@ -2621,7 +2623,7 @@
                                 <hi rend="bold">Perosus illam rem</hi>. Virg. Aen. VI <quote type="poetry">‘Lucemque perosi’</quote>. Idem IX <quote type="poetry">‘Non genus omne perosus femineum?’</quote>. </p>
                         <p n="838">
                                 <hi rend="bold">Poenas illius</hi> ‘quas ille intulit’. Virg. Aen.
-                                VI <quote type="poetry">‘Ipsa deum <milestone unit="page" n="p. 502 vol. VII Keil"/> poenas docuit’</quote>.
+                                VI <quote type="poetry">‘Ipsa deum <milestone unit="page" n="p.502vol.VIIKeil"/> poenas docuit’</quote>.
                                 Cic. in Pisone <quote type="prose">‘Et gravissimae legum poenae
                                         vetarent’</quote>. Sic Salustius. hist. <quote type="prose">‘Nam iniuriae validiorum’</quote>. </p>
                         <p n="839">
@@ -2661,7 +2663,7 @@
                                         uterque’</quote>. </p>
                         <p n="850">
                                 <hi rend="bold">Per mutua</hi> pro ‘invicem’. Virg. Aen. VII <quote type="poetry">‘Et pedibus per mutua nexis’</quote>.
-                                        <milestone unit="page" n="p. 503 vol. VII Keil"/>
+                                        <milestone unit="page" n="p.503vol.VIIKeil"/>
          </p>
                         <p n="851">
                                 <hi rend="bold">Pugno in illum</hi>. Sal. Catil. <quote type="prose">‘Contra imperium in hostem pugnaverat’</quote>. </p>
@@ -2705,7 +2707,7 @@
                                         illa unquam attigit’</quote>. </p>
                         <p n="864">
                                 <hi rend="bold">Proruit se</hi> pro ‘immisit’. Ter. eun. <quote type="poetry">‘Foras simul omnes proruunt
-                                                <supplied>se</supplied>’ <milestone unit="page" n="p. 504 vol. VII Keil"/>
+                                                <supplied>se</supplied>’ <milestone unit="page" n="p.504vol.VIIKeil"/>
             </quote>. </p>
                         <p n="865">
                                 <hi rend="bold">Postremum vides</hi>, idest ‘novissime vides’. Ter.
@@ -2752,7 +2754,7 @@
                                 <hi rend="bold">Quicum</hi> pro ‘cum quo’. Cic. pro Quinctio <quote type="prose">‘Quicum tibi societas, adfinitas erat’</quote>. </p>
                         <p n="877">
                                 <hi rend="bold">Quicum</hi> pro ‘cum qua‘. Virg. Aen. XI <quote type="poetry">‘Accam ex aequalibus unam, quicum partiri
-                                        curas, atque ita fatur’</quote>. <milestone unit="page" n="p. 505 vol. VII Keil"/>
+                                        curas, atque ita fatur’</quote>. <milestone unit="page" n="p.505vol.VIIKeil"/>
          </p>
                         <p n="878">
                                 <hi rend="bold">Quoad </hi> pro ‘donec‘. Virg. Aen. XII <quote type="poetry">‘Quoad visa est fortuna pati’</quote>. Sal.
@@ -2797,7 +2799,7 @@
                                 <hi rend="bold">Recens illo loco</hi>. Cic. Philip. I <quote type="prose">‘Ex his quidam Roma recentes’</quote>. </p>
                         <p n="894">
                                 <hi rend="bold">Requiesco illud tempus</hi>. Virg. buc. <quote type="poetry">‘Hic tamen hanc mecum poteris requiescere
-                                        noctem’</quote>. <milestone unit="page" n="p. 506 vol. VII Keil"/> Sic Cic. pro Cluentio <quote type="prose">‘Qui cum unum iam et alterum diem
+                                        noctem’</quote>. <milestone unit="page" n="p.506vol.VIIKeil"/> Sic Cic. pro Cluentio <quote type="prose">‘Qui cum unum iam et alterum diem
                                         desideraretur’</quote>. </p>
                         <p n="895">
                                 <hi rend="bold">Requiesco cursum meum</hi>. Virg. buc. <quote type="poetry">‘Et mutata suos requierunt flumina
@@ -2846,7 +2848,7 @@
                         <p n="910">
                                 <hi rend="bold">Repetitum praedae</hi> pro ‘ad praedam’. Sal. hist.
                                 I <quote type="prose">‘Quo patefactum est remp(ublicam) praedae non
-                                        libertati repetitam’</quote>. <milestone unit="page" n="p. 507 vol. VII Keil"/>
+                                        libertati repetitam’</quote>. <milestone unit="page" n="p.507vol.VIIKeil"/>
          </p>
                         <p n="911">
                                 <hi rend="bold">Restitui illum in locum</hi>. Ter. hecy. <quote type="poetry">‘Ita poetam restitui in locum’</quote>. </p>
@@ -2886,7 +2888,7 @@
                                 <hi rend="bold">Servans huius rei</hi>. Idem Aen. II <quote type="poetry">‘Qui fuit in Teucris et servantissimus
                                         aequi’</quote>. </p>
                         <p n="923">
-                                <hi rend="bold">Suadet illum facere</hi>. Virg. Aen. XII <milestone unit="page" n="p. 508 vol. VII Keil"/>
+                                <hi rend="bold">Suadet illum facere</hi>. Virg. Aen. XII <milestone unit="page" n="p.508vol.VIIKeil"/>
             <quote type="poetry">‘Iuturnam misero, fateor, succurrere fratri
                                                 <supplied>suasi</supplied>’</quote>. </p>
                         <p n="924">
@@ -2939,7 +2941,7 @@
                                 <hi rend="bold">Sub hanc rem</hi> pro ‘ad hanc rem‘. Virg. Aen. V
                                         <quote type="poetry">‘Oculosque sub astra tenebat’</quote>.
                                 Idem Aen. II <quote type="poetry">‘Postesque sub ipsos nituntur
-                                        gradibus’</quote>. Idem Aen. IV <milestone unit="page" n="p.                                 509 vol. VII Keil"/>
+                                        gradibus’</quote>. Idem Aen. IV <milestone unit="page" n="p.509vol.VIIKeil"/>
                                 <quote type="poetry">‘Tu secreta pyram tecto interiore sub auras
                                         erige’</quote>. </p>
                         <p n="937">
@@ -2984,7 +2986,7 @@
                         <p n="949">
                                 <hi rend="bold">Sciens huius rei</hi>. Sal. <quote type="prose">‘Sciens horum’</quote>. Idem hist. II <quote type="prose">‘Belli sane sciens’</quote>. </p>
                         <p n="950">
-                                <hi rend="bold">Scit illas res</hi>. Virg. Aen. XII <milestone unit="page" n="p. 510 vol. VII Keil"/>
+                                <hi rend="bold">Scit illas res</hi>. Virg. Aen. XII <milestone unit="page" n="p.510vol.VIIKeil"/>
                                 <quote type="poetry">‘Scire potestates herbarum usumque medendi
                                         maluit’</quote>. </p>
                         <p n="951">
@@ -3030,7 +3032,7 @@
                         <p n="967">
                                 <hi rend="bold">Secundat illam rem</hi>, idest ‘secundam et
                                 prosperam facit’. Virg. Aen. III <quote type="poetry">‘Rite
-                                        secundarent visus’</quote>. <milestone unit="page" n="p. 511 vol. VII Keil"/>
+                                        secundarent visus’</quote>. <milestone unit="page" n="p.511vol.VIIKeil"/>
          </p>
                         <p n="968">
                                 <hi rend="bold">Salio per illam rem</hi>. Virg. georg. II <quote type="poetry">‘Vnctos saliere per utres’</quote>. </p>
@@ -3074,7 +3076,7 @@
                                 <hi rend="bold">Subsedit hac re</hi>. Idem Aen. V <quote type="poetry">‘Galeaque ima subsedit Acestes’</quote>. </p>
                         <p n="983">
                                 <hi rend="bold">Subsedit in illo loco</hi>. Cic. pro Milone<quote type="prose">‘Subsidendum aliquo in loco Miloni’</quote>.
-                                        <milestone unit="page" n="p. 512 vol. VII Keil"/>
+                                        <milestone unit="page" n="p.512vol.VIIKeil"/>
                         </p>
                         <p n="984">
                                 <lb/>
@@ -3116,7 +3118,7 @@
                                 <hi rend="bold">Trepidus huius rei</hi>. Idem Aen. XII <quote type="poetry">‘Illae intus trepidae rerum’</quote>. </p>
                         <p n="996">
                                 <hi rend="bold">Tolero illam rem</hi>. Virg. Aen. VIII <quote type="poetry">‘Cui tolerare colo vitam tenuique Minerva
-                                        impositum’</quote>. <milestone unit="page" n="p. 513 vol. VII Keil"/> Sal. Catil. <quote type="prose">‘Quae primum ingentem sumptum stupro corporis
+                                        impositum’</quote>. <milestone unit="page" n="p.513vol.VIIKeil"/> Sal. Catil. <quote type="prose">‘Quae primum ingentem sumptum stupro corporis
                                         toleraverat’</quote>. </p>
                         <p n="997">
                                 <hi rend="bold">Trado te in illam rem</hi>. Ter. Phor. <quote type="poetry">‘Tradere hominem in otium’ </quote>.Cic.
@@ -3162,7 +3164,7 @@
                                 <lb/>
                                 <hi rend="bold">Vtor illo</hi> Virg. Aen. XII <quote type="poetry">‘Vtere sorte tua’</quote>. </p>
                         <p n="1012">
-                                <hi rend="bold">Vtor illud</hi>. Ter. adel. <milestone unit="page" n="p. 514 vol. VII Keil"/>
+                                <hi rend="bold">Vtor illud</hi>. Ter. adel. <milestone unit="page" n="p.514vol.VIIKeil"/>
             <quote type="poetry">‘Mea quae
                                         praeter spem evenere, utantur sine’</quote>. Idem And.
                                         <quote type="poetry">‘Quae convenire, in Andriam fatetur

@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Fragmentum Parisinum de uerbo</title>
+            <respStmt>
+               <resp>transcodifica di base da rtf a xml-tei</resp>
+               <name>Piero Colombo - Step srl</name>
+            </respStmt>
+            <respStmt>
+               <resp>Testo </resp>
+               <name>Marinone, CD-GL, adeguato su edizione De Paolis</name>
+            </respStmt>
+            <respStmt>
+               <resp>Adeguamento testo su nuova edizione</resp>
+               <name>Alice Borgna </name>
+            </respStmt>
+            <respStmt>
+               <resp>Controllo marcatura XML-TEI</resp>
+               <name>Alice Borgna </name>
+            </respStmt>
+            <respStmt xml:id="RES000007">
+               <resp xml:lang="it">ideazione e direzione del progetto (ambito linguistico-letterario); preparazione testi e codifica XML; realizzazione schede autori e opere</resp>
+               <resp xml:lang="en">project conception and management (language and literature); text editing; XML encoding; author of introductions to individual authors and works</resp>
+               <persName>
+                  <name>Raffaella Tabacco</name>
+                  <roleName xml:lang="en">Full Professor</roleName>
+                  <roleName xml:lang="it">Professore ordinario</roleName>
+                  <orgName type="email">raffaella.tabacco@uniupo.it</orgName>
+                  <orgName type="inst">Dip. Studi Umanistici - Univ. Piemonte Orientale A.Avogadro</orgName>
+                  <orgName type="web"> </orgName>
+               </persName>
+            </respStmt>
+            <author xml:id="AUT000125">
+               <persName type="usualname">Macrobius</persName>
+               <persName type="fullname">Macrobius Ambrosius Theodosius</persName>
+               <date from="0499" to="0499"/>
+               <note type="bio" xml:lang="it">
+                  <p>Sotto il nome di Macrobio Ambrogio Teodosio ci sono giunte tre opere: un trattato grammaticale su differenze e analogie tra il verbo greco e quello latino, il <hi rend="italic">De differentiis et societatibus Graeci Latinique verbi</hi>, un commento al sogno di Scipione nel <hi rend="italic">De Republica</hi> di Cicerone, i <hi rend="italic">Commentarii in Somnium Scipionis</hi>, e un'opera enciclopedica, i <hi rend="italic">Saturnaliorum convivia</hi>. La sua figura pone seri problemi prosopografici non ancora risolti. Dai più importanti manoscritti dei <hi rend="italic">Commentarii</hi> e dei <hi rend="italic">Saturnalia </hi>ci viene attestato l'alto lignaggio dell'autore, indicato con i titoli di <hi rend="italic">vir clarissimus et illustris</hi>, il primo dei quali era riservato ai membri dell'ordine senatorio, mentre il secondo a chi rivestiva alte cariche politiche. Appare plausibile, inoltre, l'identificazione con il Teodosio dedicatario delle <hi rend="italic">Fabulae </hi>di Aviano (IV-V secolo); per il resto il suo nome non è citato da altri autori fino agli inizi del VI secolo, quando è ricordato da Boezio per il suo commento al <hi rend="italic">Somnium Scipionis. </hi>Un ulteriore indizio per una possibile datazione può ricavarsi dalla cornice storica del dialogo dei <hi rend="italic">Saturnalia</hi>, che si immagina avvenuto prima del 384 d.C., anno in cui morì uno dei protagonisti, Vettio Agorio Pretestato, personaggio di spicco nella Roma del IV secolo.</p>
+                  <p>Tra i tentativi di ricostruzione biografica si segnala quello di A. Cameron, che, partendo dal presupposto che il nome con cui i contemporanei chiamavano il Nostro fosse Teodosio, lo identifica – come già S. Mazzarino – con un <hi rend="italic">Theodosius</hi>
+                     <hi rend="italic">praefectus praetorio Italiae</hi> a Ravenna nell'anno 430, citato nel <hi rend="italic">Codex Theodosianus</hi>. A questa tesi, accolta dalla maggior parte degli studiosi, tra cui N. Marinone e M. Armisen-Marchetti, non sono mancate, tuttavia, alternative, come quella di J. Flamant, che, sempre sulla scorta del <hi rend="italic">Codex Theodosianus</hi>, dove è ricordato un <hi rend="italic">Macrobius proconsul Africae</hi> nell'anno 410, pensa che in esso sia da riconoscersi l'autore dei <hi rend="italic">Commentarii</hi> e dei <hi rend="italic">Saturnalia</hi>. Non sembra, invece, proponibile l'ipotesi di una sua contemporaneità con i personaggi protagonisti dei <hi rend="italic">Saturnalia</hi>: non si trovano, infatti, riferimenti a nessun Macrobio Teodosio nell'ampio epistolario lasciatoci da Simmaco, uno degli ospiti del banchetto dei Saturnali, né si avverte in tutta l'opera quell'intento polemico nei confronti del cristianesimo che costituisce un elemento caratterizzante del circolo pagano del IV secolo.</p>
+                  <p>Quanto alla sua origine si può dedurre che non fosse italiano da un passo dei <hi rend="italic">Saturnalia </hi>in cui si scusa per la mancanza della «nativa purezza ed eleganza» di uno scrittore romano (<hi rend="italic">Sat</hi>. I 12: <hi rend="italic">in nostro sermone nativa Romani oris elegantia desideretur</hi>), ma non fu probabilmente neppure greco, nonostante il suo nome, altrimenti molto probabilmente avrebbe scritto in tale lingua un'opera enciclopedica come i <hi rend="italic">Saturnalia</hi>; inoltre sono state notate delle imprecisioni nelle sue traduzioni dal greco. L'ipotesi più accreditata è quella di un'origine africana, con una precoce formazione a Roma, ma è stata proposta anche un'origine spagnola (Flamant). Discusso è, inoltre, il rapporto di Macrobio col cristianesimo giacché una sua conversione, probabile nel V secolo, non è facilmente dimostrabile alla luce dei suoi scritti.</p>
+                  <p>Tanta incertezza sugli estremi cronologici dell'autore rende difficile anche una datazione delle opere. La maggior parte degli studiosi (Cameron, Marinone, Flamant) collocano nel 420-425 la stesura del <hi rend="italic">De differentiis</hi> e nel 430-440 la composizione dei <hi rend="italic">Commentarii </hi> e dei <hi rend="italic">Saturnalia</hi>. Non vi è accordo, però, sulla cronologia relativa delle due opere principali: l'anteriorità dei <hi rend="italic">Commentarii</hi> rispetto ai <hi rend="italic">Saturnalia </hi>è stata, infatti, messa in discussione in considerazione della loro maggiore complessità dottrinale, più adatta ad un destinatario, il figlio Eustazio, ormai adulto. (Armisen-Marchetti, Regali, Neri). [R. Piastri]</p>
+               </note>
+               <note type="bio" xml:lang="en">
+                  <p>Three works are attached to the name Macrobius Ambrogius Theodosius: a grammatical treatise called <hi rend="italic">De differentiis et societatibus Graeci Latinique verbi </hi>(‘On the differences and similarities between Greek and Latin verbs’); the <hi rend="italic">Commentarii in Somnium Scipionis</hi>, a commentary on the ‘Dream of Scipio’ from the sixth book of Cicero’s <hi rend="italic">Republic</hi>; and an encyclopedic work entitled <hi rend="italic">Saturnaliorum convivia</hi>.  Identification of this author poses serious prosopographical problems that have not been resolved.  The most important manuscripts of the <hi rend="italic">Commentarii</hi> and <hi rend="italic">Saturnalia</hi> attest the author’s high birth through the identification of him as a <hi rend="italic">vir clarissimus et illustris</hi>: the first of these titles was reserved for members of the Senatorial order, while the second one was given to those who held high political offices.  The identification of Macrobius with the Theodosius to whom Avianus (4<hi rend="sup">th</hi>-5<hi rend="sup">th</hi> cc.) addresses his <hi rend="italic">Fabulae</hi> also seems plausible.  His name is not otherwise cited until the start of the 6<hi rend="sup">th</hi> c., when Boethius cites him as the author of the commentary on the <hi rend="italic">Somnium Scipionis</hi>.  Further evidence for Macrobius' dating can be found in the historical period that frames the dialogue of the <hi rend="italic">Saturnalia</hi>: this must be imagined to have occurred before AD 384, since this was the year in which Vettius Agorius Praetextatus, a prominent figure in 4<hi rend="sup">th</hi> c. Rome and one of Macrobius’ interlocutors, passed away.</p>
+                  <p>The work of A. Cameron deserves special mention among the attempts to reconstruct Macrobius’ biography.  Starting from the assumption that Macrobius’ contemporaries called him ‘Theodosius’, Cameron identifies him - as S. Mazzarino had already done - with a certain <hi rend="italic">Theodosius praefectus praetorio Italiae, </hi>who served at Ravenna in AD 430 and is mentioned in the <hi rend="italic">Codex Theodosianus</hi>.  Although this thesis has been accepted by a majority of scholars (including N. Marinone and M. Armisen-Marchetti), there have nevertheless been alternatives.  The theory of J. Flamant, for example, argues that the author of the <hi rend="italic">Commentarii </hi>and the <hi rend="italic">Saturnalia</hi> is to be identified with a certain <hi rend="italic">Macrobius proconsul Africae</hi> in AD 410, who is likewise mentioned in the <hi rend="italic">Codex Theodosianus</hi>.  It seems unlikely, however, that he was a contemporary of the interlocutors of the <hi rend="italic">Saturnalia</hi>: indeed, one finds no references to any ‘Macrobius Theodosius’ in the vast epistolary corpus of Symmachus, one of the guests at the feast in the <hi rend="italic">Saturnalia</hi>, nor does one observe at any place in the work the polemical attitude towards Christianity that is characteristic of the pagan circle of the fourth century.</p>
+                  <p>We can determine that Macrobius was not from Italy on the basis of a passage in the <hi rend="italic">Saturnalia</hi> in which he begs pardon for lacking the “native purity and elegance” of a Roman writer (<hi rend="italic">Sat. </hi>1.12: <hi rend="italic">in nostro sermone nativa Romani oris elegantia desideretur</hi>).  Yet he was probably not Greek (despite his name), for if this were the case it seems most likely that he would have written an encyclopedic work like the <hi rend="italic">Saturnalia</hi> in that language; moreover, scholars have noted that his translations of Greek sources are sometimes imprecise.  The most accepted hypothesis is that he was of African origin and received an early education at Rome, but it has also been postulated that he was a Spaniard (Flamant).  Macrobius’ relationship with Christianity is also much discussed, since his conversion - probably in the 5<hi rend="sup">th</hi> c. - has no considerable influence on his writings.</p>
+                  <p>Such uncertainty on the author’s dates also makes it difficult to date his works.  The majority of scholars (Cameron, Marinone, Flamant) place the writing of the <hi rend="italic">De differentis</hi> in AD 420-5, and the composition of the <hi rend="italic">Commentarii </hi>and <hi rend="italic">Saturnalia</hi> in the years AD 430-40.  There is no consensus, however, on the relative chronology of the two chief works: indeed, some have argued for the priority of the <hi rend="italic">Commentarii</hi> relative to the <hi rend="italic">Saturnalia </hi>in consideration of that work’s greater doctrinal complexity, which is better suited to an addressee - his son Eustatius - who was already an adult (Armisen-Marchetti, Regali, Neri). [R. Piastri; tr. C. L. Caterine].</p>
+               </note>
+               <ref type="geomap" source="#"/>
+               <ref type="resp" source="#RES000007"/>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2018</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000215</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento: </p>
+               <p>Macrobius Theodosius, <hi rend="italic">De verborum Graeci et Latini differentiis vel societatibus excerpta</hi>, ed. P. De Paolis, Urbino 1990, p. 178.</p>
+               <p>Scheda in allestimento</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition: </p>
+               <p>Macrobius Theodosius, <hi rend="italic">De verborum Graeci et Latini differentiis vel societatibus excerpta</hi>, ed. P. De Paolis, Urbino 1990, p. 178.</p>
+               <p>Short entry TBD</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Macrobii Theodosii, De verborum Graeci et Latini differentiis vel societatibus excerpta, ed. P. De Paolis, Urbino 1990, 178.</bibl>
+            <bibl xml:id="BIB001312" type="ED" subtype="_">
+               <title>Macrobe, Commentaire au songe de Scipion, Livre I</title>
+               <author>Armisen-Marchetti, M.</author>
+               <publisher>Les Belles Lettres</publisher>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001315" type="MO" subtype="_">
+               <title>Macrobe et le néo-platonisme latin, à la fin du IVe siècle</title>
+               <author>Flamant, J.</author>
+               <publisher>Brill</publisher>
+               <pubPlace>Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="738" to="738"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001316" type="ED" subtype="_">
+               <title>I Saturnali di Macrobio Teodosio</title>
+               <author>Marinone, N.</author>
+               <publisher>UTET</publisher>
+               <pubPlace>Torino</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="944" to="944"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001317" type="AR" subtype="ASNP">
+               <title>Studi sulla tradizione dei Saturnali di Macrobio</title>
+               <author>La Penna, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1953</date>
+               <series>22</series>
+               <biblScope unit="page" from="225" to="250"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001318" type="AR" subtype="RIL">
+               <title>La politica religiosa di Stilicone</title>
+               <author>Mazzarino, S.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1938</date>
+               <series>71</series>
+               <biblScope unit="page" from="235" to="262"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001319" type="ED" subtype="_">
+               <title>Macrobio, Commento al Sogno di Scipione</title>
+               <author>Neri, M.</author>
+               <publisher>Bompiani</publisher>
+               <pubPlace>Milano</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="916" to="916"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001320" type="MO" subtype="_">
+               <title>De Macrobio Ciceronis interprete philosopho. Thesim proponebat Facultati litterarum parisiensi</title>
+               <author>Petit, L.</author>
+               <publisher>A. Durand</publisher>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="132" to="132"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001321" type="ED" subtype="_">
+               <title>Macrobio, Commento al Somnium Scipionis</title>
+               <author>Regali, M.</author>
+               <publisher>Giardini</publisher>
+               <pubPlace>Pisa</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001322" type="ED" subtype="_">
+               <title>Commentary on the Dream of Scipio by Macrobius</title>
+               <author>Stahl, W. H.</author>
+               <publisher>Columbia University Press</publisher>
+               <pubPlace>New York</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="278" to="278"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001323" type="ED" subtype="_">
+               <title>Ambrosii Theodosii Macrobii Saturnalia, apparatu critico instruxit</title>
+               <author>Willis, J. A.</author>
+               <publisher>Teubner</publisher>
+               <pubPlace>Lipsia</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001324" type="MO" subtype="_">
+               <title>De Macrobi Saturnaliorum fontibus capita tria, dissertatio inauguralis philologica</title>
+               <author>Wissowa, G.</author>
+               <publisher>G. Koebnerum</publisher>
+               <pubPlace>Vratislaviae</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001405" type="AR" subtype="AAPat">
+               <title>Sistema celeste e armonia delle sfere nel Somnium Scipionis ciceroniano</title>
+               <author>Scarpa, L.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1974</date>
+               <series>87.3</series>
+               <biblScope unit="page" from="17" to="24"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001313" type="AR" subtype="JRS">
+               <title>The date and identity of Macrobius</title>
+               <author>Cameron, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1966</date>
+               <series>56</series>
+               <biblScope unit="page" from="25" to="38"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001400" type="AR" subtype="REL">
+               <title>La postérité chrétienne du Songe de Scipion</title>
+               <author>Courcelle, P.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1958</date>
+               <series>36</series>
+               <biblScope unit="page" from="205" to="234"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001404" type="MO" subtype="_">
+               <title>Il Somnium Scipionis ciceroniano nell'esegesi di Macrobio</title>
+               <author>Marinone, N.</author>
+               <publisher>Giappichelli</publisher>
+               <pubPlace>Torino</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="134" to="134"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001314" type="MO" subtype="_">
+               <title>Les Lettres grecques en Occident. De Macrobe à Cassiodore.</title>
+               <author>Courcelle, P.</author>
+               <publisher>Éditions de Boccard</publisher>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="440" to="440"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002724" type="AR" subtype="Sileno">
+               <title>Alcuni problemi di tradizione manoscritta dei Commentarii in Somnium Scipionis di Macrobio</title>
+               <author>De Paolis, P.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>8</series>
+               <biblScope unit="page" from="83" to="101"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002725" type="AR" subtype="LEC">
+               <title>Les Saturnales de Macrobe et l'idéalisation du saeculum Praetextati</title>
+               <author>De Paolis, P.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1987</date>
+               <series>55</series>
+               <biblScope unit="page" from="291" to="300"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002727" type="ED" subtype="_">
+               <title>Macrobii Theodosii, De verborum Graeci et Latini differentiis vel societatibus excerpta</title>
+               <author>De Paolis, P.</author>
+               <publisher>QuattroVenti</publisher>
+               <pubPlace>Urbino</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002728" type="AM" subtype="_">
+               <title>Per una nouva edizione critica del De differentiis di Macrobio</title>
+               <author>De Paolis, P.</author>
+               <publisher/>
+               <pubPlace>Urbino</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="259" to="293"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002729" type="AR" subtype="Lustrum">
+               <title>Macrobio 1934-1984</title>
+               <author>De Paolis, P.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1986</date>
+               <series>28-29</series>
+               <biblScope unit="page" from="107" to="254"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002730" type="AR" subtype="Lustrum">
+               <title>Macrobio 1934-1984: Addendum ad Lustrum 28-29 (1986-1987)</title>
+               <author>De Paolis, P.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1988</date>
+               <series>30</series>
+               <biblScope unit="page" from="7" to="9"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002726" type="MI" subtype="_">
+               <title>La langue latine, langue de la philosophie. Actes du colloque organisé par l'Ecole française de Rome avec le concours de l'Université de Rome "La Sapienza" (Rome, 17-19 mai 1990)</title>
+               <author>AA. VV.</author>
+               <publisher>École française de Rome-De Boccard</publisher>
+               <pubPlace>Roma-Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002732" type="AM" subtype="_">
+               <title>Il Somnium Scipionis nel linguaggio filosofico di Macrobio</title>
+               <author>De Paolis, P.</author>
+               <publisher>École française de Rome-De Boccard</publisher>
+               <pubPlace>Roma-Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="233" to="244"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003062" type="AM" subtype="_">
+               <title>L'oceano e le maree da Lucano a Macrobio: scholia, esegesi e riscritture</title>
+               <author>Tabacco, R.</author>
+               <publisher/>
+               <pubPlace>Foggia</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="195" to="227"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003416" type="ED" subtype="_">
+               <title>Macrobii Ambrosii Theodosii Saturnalia</title>
+               <author>Kaster, R. A.</author>
+               <publisher/>
+               <pubPlace>Oxford</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003739" type="AM" subtype="_">
+               <title>La presenza di Cicerone nel trattato De verborum Graeci et Latini differentiis vel societatibus</title>
+               <author>Balbo, A.</author>
+               <publisher>Pàtron</publisher>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="439" to="450"> </biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT</hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi> : grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici. <lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt; <lb/>
+               <hi rend="italic">loci desperati</hi> :  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo <lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...] <lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000020">
+                  <catDesc xml:lang="it">Grammatica</catDesc>
+                  <catDesc xml:lang="en">Grammar</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0499" to="0499"/>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:stoa0186.stoa003.digilibLT-lat1">
+         <p>
+            <milestone unit="page" n="p.655vol.VKeil"/>
+            <milestone unit="row" n="riga2vol.VKeil"/> Εxempla barytonorum secundum Macrobium Theodosium: <foreign xml:lang="grc">θλίβω </foreign> tribulo, <foreign xml:lang="grc">θλίβομαι</foreign> tribulor, <foreign xml:lang="grc">θλίψις</foreign> tribulatio; <foreign xml:lang="grc">γράφω</foreign> scribo,<foreign xml:lang="grc"> γραφή </foreign> scriptura, <foreign xml:lang="grc">γραφεύς</foreign> scriptor; <foreign xml:lang="grc">τέρπω</foreign> delecto,<foreign xml:lang="grc"> τέρπομαι</foreign> delector, <foreign xml:lang="grc">τέρψις </foreign> delectatio; <foreign xml:lang="grc"> λήγω</foreign> decresco uel desino uel <foreign xml:lang="grc">λέγω</foreign> dico for memoro aio fero,<foreign xml:lang="grc"> λέξις</foreign> dictio;<foreign xml:lang="grc"> πλέκω</foreign> plico necto nexo;<foreign xml:lang="grc"> ἄκχω</foreign> neco affligo ango, <foreign xml:lang="grc"> ἄγχομαι</foreign> angor,<foreign xml:lang="grc"> ἀγχονιστής</foreign> nector, <foreign xml:lang="grc">ἀγχόνη</foreign> laqueus; <foreign xml:lang="grc"> ᾄδω</foreign> cano;<foreign xml:lang="grc"> πλήθω </foreign> multiplico,<foreign xml:lang="grc"> πλῆθος</foreign> globus multitudo;<foreign xml:lang="grc"> ἀνύτω</foreign>; <foreign xml:lang="grc"> φράζω</foreign> dissero,<foreign xml:lang="grc"> φράσις </foreign> loquela;<foreign xml:lang="grc"> ὁρίζω</foreign> definio,<foreign xml:lang="grc"> ὡρισμένον</foreign> certum finitum; <foreign xml:lang="grc"> πάλλω</foreign> palpito uibro <foreign xml:lang="grc">ἐπὶ τοῦ κραδαίνω; νέμω ἐπὶ τοῦ βόσκω</foreign>, <foreign xml:lang="grc"> νέμω προστασίαν </foreign> patrocinium tribuo;<foreign xml:lang="grc"> κρίνω; σπείρω</foreign> semino,<foreign xml:lang="grc"> σπέρμα</foreign> semen; <foreign xml:lang="grc"> δικαιῶ δίκαιος</foreign>, <foreign xml:lang="grc"> ποιῶ ποίημα ποιητής</foreign>; <foreign xml:lang="grc"> λεπίζω</foreign> squameo, <foreign xml:lang="grc">λεπὶς ὄφεως</foreign>,<foreign xml:lang="grc"> λεπὶς ἀργυροῦ ή χαλκοῦ</foreign>; <foreign xml:lang="grc"> ἕψω ἑψητής</foreign>. <lb/> Εxempla perispomenorum secundum Macrobium Theodosium: <foreign xml:lang="grc">λαλῶ λάλος</foreign> uerbosus, <foreign xml:lang="grc">λαλιά</foreign> loquela; <foreign xml:lang="grc">τιμῶ</foreign> honoro,<foreign xml:lang="grc"> τιμή </foreign> honor; <foreign xml:lang="grc"> στεφανῶ στέφανος</foreign> corona, <foreign xml:lang="grc">στεφάνωμα</foreign> infula stemma.</p>
+      </body>
+   </text>
+</TEI>

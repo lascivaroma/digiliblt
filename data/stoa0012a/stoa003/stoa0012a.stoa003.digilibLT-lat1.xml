@@ -31,12 +31,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="paragraph" matchPattern="(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body//tei:p[@n='$1'])">
-               <p>This pointer pattern extracts paragraph</p>
-            </cRefPattern>
-         </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body//p" use="@n" unit="paragraph" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -95,7 +92,7 @@
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0012a.stoa003.digilibLT-lat1">
          <div type="opus">
             <head>Commentum de controuersiis</head>
-            <p n="1"><milestone unit="page" n="p. 58 Thulin"/>Suscepimus quoque tractandos controuersiarum status cum diuino praesidio.</p>
+            <p n="1"><milestone unit="page" n="p.58Thulin"/>Suscepimus quoque tractandos controuersiarum status cum diuino praesidio.</p>
             <p n="2">
                <q>"<hi rend="italic">Materiae</hi>"</q>, inquit,<q>"<hi rend="italic"
                      >controuersiarum sunt duae, finis et locus. harum condicio alterutra
@@ -112,7 +109,7 @@
                      uicinos; inter duos, an in rigore sit positus terminus citerorum, siue
                      rationis; inter plures, trifinium facit an quadrifinium</hi>
                </q>". cum ergo possessor inuenerit terminum in possessione sua aliter formatum aut
-               aliter positum quam <milestone unit="page" n="p. 59 Thulin"/>ceteri qui in ea
+               aliter positum quam <milestone unit="page" n="p.59Thulin"/>ceteri qui in ea
                possessione sunt, aut <supplied>non</supplied> inscriptum ut adsolet, agit de eo, in
                qua sit positus ratione, seu ipse trifininium faciat siue ab alio lineam procedentem
                excipiat: dumque uicinus possessor huic extiterit ambiguitati contrarius, magna inter
@@ -134,7 +131,7 @@
                intercidendis portiunculis inter filios suos defigebant, integra ab artifice ratio
                proferatur.</p>
             <p n="4">
-               <milestone unit="page" n="p. 60 Thulin"/>De rigore atque de fine licet similem
+               <milestone unit="page" n="p.60Thulin"/>De rigore atque de fine licet similem
                posuerit controuersiam unamque eis condicionem esse firmauerit, tamen credo inter eas
                aliquid posse differri. rigor enim naturalis est. qualiscumque enim rigor interuenit
                constituentibus limites, rarioribus locis terminos posuerunt. et seruari iubetur
@@ -151,7 +148,7 @@
                rigores sequendos obseruarent quae intra corpus agri nascuntur et in suo latere
                decidunt, lex limitum eas praedamnauit. ne id aliquando sequamini, quod maior
                potestas limitum recturarumue eursus non confirmat. sed si conuentionis causa ea
-               partes <milestone unit="page" n="p. 61 Thulin"/>inter se conseruanda censuerunt, non
+               partes <milestone unit="page" n="p.61Thulin"/>inter se conseruanda censuerunt, non
                recturae imputandum, sed concurrenti definitioni fides est adhibenda.</p>
             <p n="6">De fine enim lex Manilia quinque aut sex pedum latitudinem praescribit, quoniam hanc
                latitudinem uel iter ad culturas accidens occupat uel circumactus aratri. quod usu
@@ -177,7 +174,7 @@
                capiuntur loca quae biennio possessa fuerint. respiciendum erit ne, quem admodum
                solemus uidere quibusdam regionibus particulas quasdam in mediis aliorum agris,
                numquid simile huic interueniat. quod in agro diuiso accidere non potest, quoniam
-               continuae possessiones et assignantur et <milestone unit="page" n="p. 62 Thulin"
+               continuae possessiones et assignantur et <milestone unit="page" n="p.62Thulin"
                />redduntur. et his forte incidit ut tale quid committeretur, ut locus pro loco, ut
                continua sit possessio. ita, ut dixi, in assignatis fieri non potest. solent quidam
                complurium fundorum suorum domini duos aut tres agros uni uelle contribuere, terminos
@@ -207,7 +204,7 @@
                <q>"<hi rend="italic">De proprietate controuersia est plerumque ut in Campania
                      cultorum agrorum siluae absunt in montibus ultra quartum aut quintum forte
                      uicinum</hi>
-               </q>". nam ubi mons fuit proximus asper seu <milestone unit="page" n="p. 63 Thulin"
+               </q>". nam ubi mons fuit proximus asper seu <milestone unit="page" n="p.63Thulin"
                />sterelis, super quo fundi constitui nequiuerunt aut forte aquae inopia habitatio
                hominibus prorsus negata est, siluae tamen dum essent glandiferae, ne earum fructus
                perirent, diuiso monte particulatim datae sunt proprietates quaedam fundis in locis
@@ -237,7 +234,7 @@
                      per interdictum, hoc est iure ordinario, litigatur</hi>
                </q>". hoc non est disciplinae nostrae iudicium sed apud praesidem prouinciae agitur,
                et ex lege restituitur possessio cui poterit adtineri. in his secundum locum habet
-               disciplina nostra, sicut lex <milestone unit="page" n="p. 64 Thulin"/>ait: nisi de
+               disciplina nostra, sicut lex <milestone unit="page" n="p.64Thulin"/>ait: nisi de
                possessionis statu quaestio fuerit terminata, non licet mensori praeire ad loca.</p>
             <p n="11">De alluuione obseruatio est, si haec in occupatoriis agitur agris. quidquid uis aquae
                abstulerit, repetitionem nemo habet, quae res necessitatem ripae muniendae iniungit,
@@ -268,7 +265,7 @@
                </q>" inuerecunde uult peruadere aut auare de locis publicis, hoc est <q>"<hi
                      rend="italic">ad ipsam urbem pertinentibus</hi>
                </q>", quidam priuatorum usurpare temptauerit. <milestone unit="page"
-                  n="p. 65 Thulin"/>pomerium autem urbis est quod ante muros spatium sub certa
+                  n="p.65Thulin"/>pomerium autem urbis est quod ante muros spatium sub certa
                mensura demensum est. sed et aliquibus urbibus et intra muros simili modo est
                statutum propter custodiam fundamentorum. <q>"<hi rend="italic">quod a priuatis
                      operibus optineri non oportebit. hic locus est qui a publico nullo iure poterit
@@ -291,7 +288,7 @@
                sed Fanestres hoc postea impetrauerunt, ut eis liceret et fungi honoribus territorii.
                aeque iuris controuersia agitatur, quotiens propter exigenda tributa de possessione
                litigatur; cum dicat una pars in sui eam fine territorii <milestone unit="page"
-                  n="p. 66 Thulin"/>constituta<supplied>m</supplied>, et altera e contrario
+                  n="p.66Thulin"/>constituta<supplied>m</supplied>, et altera e contrario
                similiter quaeret. haec autem controuersia territorialibus est finienda terminibus.
                nam inuenimus saepe in publicis instrumentis significanter inscripta territoria ita
                ut EX COLLICVLO QVI APPELLATVR ILLE, AD FLVMEN ILLVD, ET PER FLVMEN ILLVD AD RIVVM
@@ -310,7 +307,7 @@
                      uendita fuerint</hi>
                </q>", <q>"<hi rend="italic">ab obtenebuntur, ut subseciua concessa</hi>
                </q>". multis enim locis comperimus loca publica <milestone unit="page"
-                  n="p. 67 Thulin"/> repperiri, <q>"<hi rend="italic">ut ex proximo in Sabinis in
+                  n="p.67Thulin"/> repperiri, <q>"<hi rend="italic">ut ex proximo in Sabinis in
                      monte Mutela</hi>
                </q>", qui nunc a priuatis operibus obtinetur. nam et regione Reatina itidem sunt
                loca P. R.</p>
@@ -342,7 +339,7 @@
                </q>". dicuntur et ea relicta loca quae uis aquae obtinuit. haec loca et insoluta
                uocantur et <q>"<hi rend="italic">iuris subseciuorum</hi>
                </q>" esse noscuntur. <q>"<hi rend="italic">Extra clusa loca sunt <milestone
-                        unit="page" n="p. 67 Thulin"/> aeque iuris subsecinorum, quae ultra limites
+                        unit="page" n="p.67Thulin"/> aeque iuris subsecinorum, quae ultra limites
                      et ultra finitima linea erunt. finitima autem linea aut mensuralis est, aut
                      aliqua obseruatione aut terminorum ordine seruatur</hi>
                </q>". ergo fines coloniae inclusi sunt montibus. propterea haec loca, quod assignata
@@ -372,7 +369,7 @@
                </q>". nam lucos frequenter in trifinia et quadrifinia inuenimus, sicut in suburbanis
                et circa publica itinera constitutum esse perspicimus.</p>
             <p n="18">
-               <milestone unit="page" n="p. 69 Thulin"/>
+               <milestone unit="page" n="p.69Thulin"/>
                <q>"<hi rend="italic">De aquae pluuiae transitu controuersia est, in qua si collectus
                      pluuialis <supplied>a</supplied>quae transuersum secans finem alterius fundi
                      influit</hi>
@@ -403,7 +400,7 @@
                controuersiarum exoritur. iniectinus ergo status est generalis: nam siue de
                possessione siue de fine controuersia nascatur, per hoc repetitio iusta iniustaque
                inicitur. expositiuus est status controuersiae, quotiens finitimorum <milestone
-                  unit="page" n="p. 70 Thulin"/>argumentorum caret demonstrationem et partium magis
+                  unit="page" n="p.70Thulin"/>argumentorum caret demonstrationem et partium magis
                exiget narrationem, per quem exponendum sit, quo sint genere terminandae, aut
                persuadendum iudici, etiam si loci natura finitimam exhibeat similitudinem.
                subiectiuus status est controuersiae, cum relinquitur status generalis et alio

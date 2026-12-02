@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Itinerarium Eucherii</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Gianmario Cattaneo (coordinamento generale); Bianca Arici; Sofia Bertin; Clara Bottega; Lorenzo Di Simone; Arezoo Makvandi; Giulia Nardi; Carlo Alberto Pietrobon; Kosar Rousta; Saiyyna Vasileva; Ningyi Xi</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Gianmario Cattaneo (coordinamento generale); Bianca Arici; Sofia Bertin; Clara Bottega; Lorenzo Di Simone; Arezoo Makvandi; Giulia Nardi; Carlo Alberto Pietrobon; Kosar Rousta; Saiyyna Vasileva; Ningyi Xi</name>
+            </respStmt>
+            <author xml:id="AUT000000">
+               <persName type="usualname">Anonymus</persName>
+               <persName type="fullname">Anonymus</persName>
+               <date from="-0001" to="-0002"/>
+               <note type="bio" xml:lang="it">Autore anonimo</note>
+               <note type="bio" xml:lang="en">Anonymous author</note>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2023</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000299</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 237-243 (Corpus Christianorum. Series Latina, 175).</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 237-243 (Corpus Christianorum. Series Latina, 175).</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 237-243</bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Modifiche apportate al testo dell'edizione di riferimento</hi>
+            </p>
+            <p>[inserire eventuali descrizioni di tali modifiche, ricordandosi di togliere le parentesi quadre. Se non ci sono modifiche eliminare questa sezione compreso il suo titolo]</p>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica specifiche del file</hi>
+            </p>
+            <p>[Specificare eventuali peculiarità di trascrizione e codifica: normalizzazioni grafiche specifiche per questo testo, presenza di glifi o immagini (dichiararne la presenza: le consuetudini per la loro marcatura sono nella sezione seguente e nel file al quale rimanda il link nella sezione seguente... Se non ci sono peculiarità eliminare questa sezione compreso il suo titolo]</p>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT</hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi> : grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici. <lb/> espunzioni:  &lt;del&gt;testo&lt;/del&gt;  si visualizza [testo] <lb/> integrazioni:  &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;  <lb/>
+               <hi rend="italic">loci desperati</hi> :  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo  si visualizzano †testo† e †testo <lb/> lacuna materiale:  &lt;gap/&gt;  si visualizza [...] <lb/> lacuna integrata dagli editori:  &lt;supplied&gt;&lt;gap/&gt; &lt;/supplied&gt; si visualizza &lt;...&gt; </p>
+            <p>Sono stati marcati i termini in lingua greca  &lt;foreign xml:lang="grc"&gt;αγβ&lt;/foreign&gt; </p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <charDecl>
+            <char xml:id="char1">
+               <desc>carattere 1</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="char1" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+            <char xml:id="char2">
+               <desc>carattere 2</desc>
+               <localProp name="name" value="_"/>
+               <localProp name="entity" value="_"/>
+               <unicodeProp name="Alpha" value="char2" version="12.1"/>
+               <mapping type="standard"/>
+            </char>
+         </charDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000018">
+                  <catDesc xml:lang="it">Geografia</catDesc>
+                  <catDesc xml:lang="en">Geography</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0499" to="0499">saec. V (post Hieronymum)</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+      <revisionDesc>
+         <change>[evento 2]</change>
+         <change>[evento 1]</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000299.dlt000299.digilibLT-lat1">
+         <p>Fausto presbytero insulano Eucherius episcopus.</p>
+         <div type="section" n="1">
+            <p>Hierusolimitanae urbis situm atque ipsius Iudaeae, ut mihi uel relatione cognitus erat uel lectione conpertus, breuiter amplexus sum breui et ipsum praefatione indicans, quia opusculo non diffuso nequaquam esse diffusam praefationem decet. Vale in Christo, decus et praesidium meum.</p>
+         </div>
+         <div type="section" n="2">
+            <p>Hierusalem ab Aelio Hadriano Aelia uocitatur, nam post subuersionem Titi conditoris Aelii nomen cum opere suscepit. Natura loci edita adeuntibus eam qualibet ex parte haud dubie ascendendum erit, diutino quippe, sed molli tractu adsurgit.</p>
+         </div>
+         <div type="section" n="3">
+            <p>Situs ipse urbis paene in orbem circumactus est non paruo murorum ambitu, quo etiam montem Sion quondam uicinum iam intra se recipit, qui a meridie positus pro arce urbi supereminet. Maior ciuitatis pars infra montem iacet in planitie humilioris collis sita.</p>
+         </div>
+         <div type="section" n="4">
+            <p>Mons Sion latere uno, quod aquilonem respicit, clericorum religiosorumque habitationibus sequestratur, cuius in uertice planitiem monachorum cellulae obtinuerunt ecclesiam circumdantes, quae illic fertur ab apostolis fundata pro loci resurrectionis dominicae reuerentia, eo quod ibi promisso quondam per Dominum paracleto repleti sunt spiritu.</p>
+         </div>
+         <div type="section" n="5">
+            <p>Celebriores tres sunt portarum exitus, unus ab occasu, alter ab oriente, tertius a septentrione.</p>
+         </div>
+         <div type="section" n="6">
+            <p>Ingressis a septentrionali parte urbem, primum de locis sanctis pro conditione platearum deuertendum est ad basilicam, quae Martyrium appellatur, a Constantino magno cultu nuper extructam. Dehinc cohaerentia ab occasu loca uisuntur Golgotha atque Anastasis; sed Anastasis in loco est resurrectionis, Golgotha uero medius inter Anastasim ac Martyrium locus est dominicae passionis, in quo etiam rupis apparet illa, quae quondam ipsam adfixo Domino crucem pertulit. Atque haec tamen extra montem Sion posita cernuntur, quo se ad aquilonem deficiens loci tumor porrexit.</p>
+         </div>
+         <div type="section" n="7">
+            <p>Templum uero in inferiore parte urbis in uicinia muri ab oriente locatum magnificeque extructum quondam miraculum fuit, ex quo parietis unius in ruinis quaedam pinna superest reliquis a fundamentis usque distructis. Paucae illic cisternae in usum aquarum ostenduntur in ea parte ciuitatis, quae ad septentrionem tenditur.</p>
+         </div>
+         <div type="section" n="8">
+            <p>Vicina templo Bethsaida piscina gemino apparet insignis lacu, quorum alter hibernis plerumque impletur imbribus, alter rubris est discolor aquis.</p>
+         </div>
+         <div type="section" n="9">
+            <p>Ab ea fronte montis Sion, quae praerupta rupe orientalem plagam spectat, intra muros atque ad radices collis fons Siloa prorumpit, qui alternante aquarum accessu in meridiem fluit. Iuxta murum Hierusalem uel templi ab oriente Geennon occurrit, quae uallis Iosaphat uocatur, a septentrione in austrum porrecta, per quam Cedron torrens, si quando pluuiarum aquas recipit, decurrit.</p>
+         </div>
+         <div type="section" n="10">
+            <p>Circumiecta Hierusolimitanae urbis aspera ac montuosa cernuntur, quae etiam montem Oliueti mille a se discretum passibus in orientem prospectat. Duae in eo ecclesiae celeberrimae habentur, una in eo fundata loco, in quo Dominus ad discipulos habuisse sermonem, altera in loco, de quo in caelum ascendisse traditur.</p>
+         </div>
+         <div type="section" n="11">
+            <p>Sex milibus Bethlehem ab Hierusolima in meridiano latere secedit, quae humili muro et absque turribus angustissimo spatio circumdatur, ubi praesepe Domini exornatum insuper argento atque auro fulgenti cella ambitur.</p>
+         </div>
+         <div type="section" n="12">
+            <p>Hiericho uero ab Hierusolima in orientem aestiuum decem et octo milibus excurrit. Iordanis quoque ab eadem caeli parte Iudaeae terrae praetenditur, quarto et uicesimo lapide ab Aelia separatus, qui primum mare Tiberiadis intersecans atque ex hoc mergens largis deinde ac placide fluentibus aquis in mare mortuum conditur, quod mare Hierusolimam uiginti circiter milibus respicit.</p>
+         </div>
+         <div type="section" n="13">
+            <p>Chebron ciuitas quondam gigantum lapide ferme uicesimo et secundo ab Hierusalem infra meridianam plagam distat. <lb/> Mare magnum nusquam uicinius quam circa Ioppen oppidum possidet, quod quadraginta ab ea in occasum aestiuum milibus abest.</p>
+         </div>
+         <div type="section" n="14">
+            <p>Longitudo uerum terrae Iudaeae a Dan usque Bersabee praetenditur ab aquilonali plaga in meridiem producta. Dan quippe uicus exiguus est in exterioribus Iudaeae, quae septentrionalem partem contuentur, in quarto a Paneade miliario Tyrum pergentibus, de quo Iordanis erumpens a loco nomen sortitus est. Ior uero Hebraei fluuium appellant. Ceterum Bersabee, ut supra diximus, ad austrum uergens uicus est maximus uicesimo a Chebron miliario.</p>
+         </div>
+         <div type="section" n="15">
+            <p>Igitur longitudo siue etiam latitudo Iudaeae quanta sit, sanctus quoque Hieronymus determinauit in quadam epistola ad Dardanum, de qua nos huic operi, quae necessaria uidebantur, excerpsimus, in qua aduersum Iudaeos de terra repromissionis disserens etiam haec addidit:</p>
+         </div>
+         <div type="section" n="16">
+            <p>
+               <hi rend="italic">Respondeant mihi, qui hanc terram, quae nunc nobis Christi passione et resurrectione terra repromissionis effecta est, possessam putant a populo Iudaeorum, postquam est reuersus ex Aegypto, quantum possederit; utique a Dan usque ad Bersabee, quae uix centum sexaginta milium spatio in longum tenditur.</hi>
+            </p>
+         </div>
+         <div type="section" n="17">
+            <p>
+               <hi rend="italic">Neque enim Dauid et Salomonem potentissimos reges exceptis his, quos post uictoriam in amicitiam receperunt, plus tenuisse scriptura testatur. Et hoc dico, ut taceam quinque Palaestinae ciuitates Gazam, Ascalon, Geth, Accaron, Azotum, Idumaeos quoque a meridiana plaga uix XXV ab Hierusolima milibus separatos, Arabes et Agarenos, quos nunc Sarracenos uocant, in uicinia urbis Hierusalem.</hi>
+            </p>
+         </div>
+         <div type="section" n="18">
+            <p>
+               <hi rend="italic">Pudet dicere latitudinem terrae repromissionis, ne ethnicis occasionem blasphemandi dedisse uideamur. A Ioppe usque ad uiculum nostrum Bethlem XLVI milia sunt; cui succedit uastissima solitudo plena ferocium barbarorum.</hi>
+            </p>
+         </div>
+         <div type="section" n="19">
+            <p>Item paulo post: <hi rend="italic">Quod si obieceris terram repromissionis dici, quae in Numerorum uolumine continetur, a meridie maris salinarum per Sina et Cadesbarne usque ad torrentem Aegypti, qui iuxta Rinocoruram mari magno influit, et ad occidentem ipsum mare, quod Palaestinae, Phoenici, Syriae Coelen Ciliciaeque praetenditur, ab aquilone Taurum montem et Zephyrium usque Emath, quae appellatur Epiphania Syriae, ad orientem uero per Antiochiam et lacum Ceneret, quae nunc Tiberias appellatur, et Iordanem, qui mari influit salinarum, quod nunc mortuum dicitur, trans Iordanem autem duarum semis tribuum possessionem, Ruben en Gad et dimidiae tribus Manasse: et ego fatebor haec tibi repromissa, non tradita.</hi>
+            </p>
+         </div>
+         <div type="section" n="20">
+            <p>Item postea addidit: <hi rend="italic">Et mihi in euangelio promittuntur regna caelorum, quae instrumentum uetus omnino non nominat; sed si non fecero, quae praecepta sunt, nequaquam erit culpa in promittente, sed in me, qui promissum accipere non merui. Lege librum Iosue et Iudicum, et quantis possessionum angustiis sis coartatus intelleges.</hi> Haec Hieronymus, uir in omni scripturarum scientia omnium eruditissimus.</p>
+         </div>
+         <div type="section" n="21">
+            <p>Sed etiam ea Iosephus nobilis historicus Iudaeorum situm totius eius regionis refert, qui utriusque Galilaeae ac Samariae terminos relatione distinguit aut uarias, quae <hi rend="italic">Galilaeae, Syriae et Phoenicae adhaerent disterminantque eam</hi>, gentes: <hi rend="italic">a solis occasu Ptolomais territorii sui finibus et mons Carmelus, qui erat ante Galilaeis, nunc uero Tyriorum finibus adsociatus, cui conectitur Gabaa ciuitas, quae quondam Iudaeis causa grauis exitii fuit; ab oriente Hippene et Gadara suis finibus restant.</hi>
+            </p>
+         </div>
+         <div type="section" n="22">
+            <p>
+               <hi rend="italic">Eadem autem et Gaulanitidi regioni et regno Agrippae confinia praescripta ueteri aeuo fuere. A meridiano latere Scythopolis et Samaria suis utraque excipiunt regionibus nec ultra fluenta Iordanis patiuntur extendi. Septentrionalia eius a dextro latere Tyrus claudit omnisque regio Tyriorum, cuius obiectu Galilaeae spatia definiuntur. Ipsae autem inter se hoc distinguuntur modo, ut quae inferior Galilaea dicitur, ab urbe Tiberiade usque ad urbem, cui nomen Zabulon, supra maritima Ptolomaidis extenta longitudine diffundatur.</hi>
+            </p>
+         </div>
+         <div type="section" n="23">
+            <p>
+               <hi rend="italic">Latitudo autem eius a uico Xaloth, qui est in campo maximo, usque ad Bersabe haud dubie deducitur. Vnde etiam superiori Galilaeae aperitur exordium, quoad uici Bacatae fines attingat; ipso autem uico etiam Tyriae terrae fines determinantur. Longitudinis quoque eius initium uicus est <unclear/>Thalla, finis Roth. Thalla Iordani finitimus. Hinc intellegi datur, quantum se porrigant spatia Galilaeae superioris, cuius initium Iordanis est, uel eius confinia. Hac igitur suae magnitudinis aestimatione utraque Galilaea distinguitur.</hi>
+            </p>
+         </div>
+         <div type="section" n="24">
+            <p>
+               <hi rend="italic">Terra autem pinguis, herbosa, diuerso culturae genere nitens, distincta arboribus, ut quemuis adliciat ad sui gratiam et fugitantem laborum ad studia culturae inuitet atque excitet. Denique nulla hic uel exigua terrae portio uacat, frequentatur plerisque inhabitantibus. Crebrae urbes, uici frequentes, multitudo hominum innumerabilis, ut exiguus uicus in suo tractu habeat XV milia inhabitantium.</hi>
+            </p>
+         </div>
+         <div type="section" n="25">
+            <p>Item paulo post: <hi rend="italic">Samaritana quoque regio,</hi> inquit, <hi rend="italic">inter Iudaeam ac Galilaeam media iacet, incipiens a uico, cui nomen</hi> est <hi rend="italic">Helias, deficiens in terra Acrabatthenorum, natura consimili nec ullo differens a Iudaea. Vtraque enim montuosa atque campestris est pro locorum diuersitate, neque tota campis diffunditur neque in locis omnibus montium rupibus scinditur, sed utriusque qualitatis habet gratiam.</hi>
+            </p>
+         </div>
+         <div type="section" n="26">
+            <p>
+               <hi rend="italic">Ad exercitium culturae solubilis terra et mollior eoque frumentis utilis et prope circa fertilitatem soli nulli secunda, maturitate certe fructuum prior omnibus; nam cum adhuc alibi serantur frumenta, istic metuntur. Species quoque atque ipsa frumenti natura haud usquam praestantior habetur.</hi>
+            </p>
+         </div>
+         <div type="section" n="27">
+            <p>
+               <hi rend="italic">Aqua dulcis, decora ad speciem, suauis</hi> quoque <hi rend="italic">ad potum, ut secundum elementorum gratiam aestimauerint Iudaei eam promissam patribus terram fluentem mel et lac, cum spoponderit illis resurrectionis praerogatiuam, et utrumque quidem diuina pietas contulerat, si seruassent fidem; sed infidelibus animis utrumque ereptum, hic iugo captiuitatis, illic uinculo peccati.</hi>
+            </p>
+         </div>
+         <div type="section" n="28">
+            <p>
+               <hi rend="italic">Nemorosa regio et ideo diues pecoris, abundans lactis, denique nusquam sic lacte distenta pecus ubera gerit. Poma siluestria uel insitiua super omnium regionum copias. Referta autem utraque uel Samaria uel Iudaea hominum multitudine, ut mihi uideantur hinc illud interpretati Iudaei, quod scriptum est: Quia nulla erit in his sterilis et infecunda, cum hoc lex de meritorum fecunditate praescripserit et uirtutum fertilitate.</hi>
+            </p>
+         </div>
+         <div type="section" n="29">
+            <p>
+               <hi rend="italic">Principium Samariae de Arabiae finibus a uico, cui nomen Iordanis, finis ab aquilone porrigitur uico Borceo, latitudo autem Iudaeae a fluuio Iordane usque Ioppen. Incipit enim a fontibus Iordanis et a monte Libano et usque ad Tiberiadis lacum dilatatur. A uico quoque Arfa initium longitudinis eius, quae usque uicum extenditur Iuliadem, in quo Iudaeorum pariter ac Tyriorum communis habitatio.</hi>
+            </p>
+         </div>
+         <div type="section" n="30">
+            <p>
+               <hi rend="italic">In medio autem Iudaeae ciuitas Hierusolima quasi umbilicus regionis totius, ut prudentibus placuit, nuncupatur, abundans regio mediterraneis copiis nec fraudata maritimis, quia praetendit usque Ptolomaidem et totum illud mare praetexit littoribus suis. Multae urbes, sed inter omnes Hierusolima eminet, ita ut quasi caput in suo corpore non obumbret sua membra, sed regat atque eis tuitioni sit et pulchritudini.</hi>
+            </p>
+         </div>
+         <div type="section" n="31">
+            <p>Hactenus Iosephus, quem idcirco relationi huic inserendum putaui, ut ueritatem studiose inquirentibus maiorem Iudaeus relator de Iudaeae situ fidem faceret.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

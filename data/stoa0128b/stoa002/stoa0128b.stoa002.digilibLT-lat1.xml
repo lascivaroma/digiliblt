@@ -34,7 +34,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])"><p>This pointer pattern extracts chapters</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -86,7 +88,7 @@
 
          <div type="pr" n="pr">
             <p>
-               <milestone unit="page" n="p. 111 Helm"/> Ne de tuorum praeceptorum, domine, serie nostra
+               <milestone unit="page" n="p.111Helm"/> Ne de tuorum praeceptorum, domine, serie nostra
      quicquam curtasse inoboedientia putaretur, libellum etiam quem de abstrusis sermonibus
      impertiri iussisti, in quantum memoriae enteca subrogare potuit absolutum retribui, non
      faleratis sermonum studentes spumis quam rerum manifestationibus dantes operam lucidandis.</p>
@@ -103,7 +105,7 @@
          <div type="cap" n="2">
             <p>
                <del>Quid sit uispillo.</del> Vispillones dicti sunt baiules, quamuis Antidamas Eracleopolites
-     uispillones dixerit nudatores cadauerum, sicut in historia Alexandri Macedonis <milestone unit="page" n="p. 112 Helm"/> scripsit dicens: ‘Plus quam trecentos cadauerum uispillones
+     uispillones dixerit nudatores cadauerum, sicut in historia Alexandri Macedonis <milestone unit="page" n="p.112Helm"/> scripsit dicens: ‘Plus quam trecentos cadauerum uispillones
      repperiens crucibus fixit’. Tamen Mnaseas scribit in Europae libro Apollinem, posteaquam a Ioue
      uictus atque interfectus est, a uispillonibus ad sepulturam delatus est.</p>
          </div>
@@ -126,7 +128,7 @@
 
          <div type="cap" n="5">
             <p>
-               <del>Quid sint neferendi sues.</del> Diofontus Lacedemonius, <milestone unit="page" n="p. 113 Helm"/> qui de sacris deorum scripsit, ait aput Athenas Marti solere sacrificare
+               <del>Quid sint neferendi sues.</del> Diofontus Lacedemonius, <milestone unit="page" n="p.113Helm"/> qui de sacris deorum scripsit, ait aput Athenas Marti solere sacrificare
      sacrum quod ecatonpefoneuma appellatur; si quis enim centum hostes interfecisset, Marti de
      homine sacrificabat aput insulam Blennon, quod sacrificatum est a duobus Cretensibus et uno
      Locro, id est Timne Cortiniensi, <supplied>
@@ -149,7 +151,7 @@
          <div type="cap" n="7">
             <p>
                <del>Quid sint suggrundaria.</del> Priori tempore suggrundaria antiqui dicebant sepulchra
-     infantium qui necdum <milestone unit="page" n="p. 114 Helm"/> quadraginta dies implessent, quia
+     infantium qui necdum <milestone unit="page" n="p.114Helm"/> quadraginta dies implessent, quia
      nec busta dici poterant, quia ossa quae conburerentur non erant, nec tanta inmanitas cadaueris
      quae locum tumisceret; unde et Rutilius Geminus in Astianactis tragoedia ait: ‘Melius
      suggrundarium miser quereris quam sepulchrum’.</p>
@@ -174,7 +176,7 @@
 
          <div type="cap" n="10">
             <p>
-               <del>Quid sint iniuges boues.</del> Manilius Crestus in <milestone unit="page" n="p. 115 Helm"/> libro quem de deorum himnis scribit ait Mineruae iniuges boues sacrificare, id est iugum
+               <del>Quid sint iniuges boues.</del> Manilius Crestus in <milestone unit="page" n="p.115Helm"/> libro quem de deorum himnis scribit ait Mineruae iniuges boues sacrificare, id est iugum
      numquam ferentes, illa uidelicet causa, quod et uirginitas iugum nesciat maritale et uirtus
      numquam sit iugo prementi subiecta.</p>
          </div>
@@ -197,7 +199,7 @@
          <div type="cap" n="13">
             <p>
                <del>Quid sit luscicius.</del> Luscicios dici uoluerunt in die parum uidentes, quos Greci
-     miopes uocant; unde et Plautus in mercatoris comedia ait: ‘Mirum lolio uictitare <milestone unit="page" n="p. 116 Helm"/> te, tam uili tritico, quia lusciciosus es’; dicunt enim quod
+     miopes uocant; unde et Plautus in mercatoris comedia ait: ‘Mirum lolio uictitare <milestone unit="page" n="p.116Helm"/> te, tam uili tritico, quia lusciciosus es’; dicunt enim quod
      lolium comedentibus oculi obscurentur.</p>
          </div>
 
@@ -226,7 +228,7 @@
 
          <div type="cap" n="17">
             <p>
-               <del>Quid sit pumilior, quid sit glabrior.</del> Apuleius in <milestone unit="page" n="p. 117 Helm"/> asino aureo inducit sorores Psicae maritis detrahentis; dicit: ‘quouis puero
+               <del>Quid sit pumilior, quid sit glabrior.</del> Apuleius in <milestone unit="page" n="p.117Helm"/> asino aureo inducit sorores Psicae maritis detrahentis; dicit: ‘quouis puero
      pumiliorem et cucurbita glabriorem’; pumilios enim dicunt molles atque enerues, glabrum uero
      lenem et inberbem.</p>
          </div>
@@ -249,7 +251,7 @@
             <p>
                <del>Quid sit tittiuilicium.</del> Tittiuilicium dici uoluerunt fila putrida quae de telis
      cadunt; ut Plautus in Cassina ait: ‘Non ego hoc uerbum empsim tittiuilicio’, id est re admodum
-     uilissima. Nam et Marcus Cornutus in satyra sic ait: ‘Tittiuiles Flacce do tibi’.<milestone unit="page" n="p. 118 Helm"/>
+     uilissima. Nam et Marcus Cornutus in satyra sic ait: ‘Tittiuiles Flacce do tibi’.<milestone unit="page" n="p.118Helm"/>
             </p>
          </div>
 
@@ -278,7 +280,7 @@
          <div type="cap" n="24">
             <p>
                <del>Quid sit promus et condus.</del> Promos et condos dici uoluerunt cellaritas, eo quod
-     deintus promant et intus <milestone unit="page" n="p. 119 Helm"/> condant; unde et Plautus in
+     deintus promant et intus <milestone unit="page" n="p.119Helm"/> condant; unde et Plautus in
      Asinaria ait: ‘Ego sum promus condus procurator peni’; penum enim cellarium dicimus.</p>
          </div>
 
@@ -309,7 +311,7 @@
 
          <div type="cap" n="29">
             <p>
-               <del>Quid sit istega.</del> Stega est nauis proscenium uel <milestone unit="page" n="p. 120 Helm"/> tabulatum, super quod nautae ambulant, sicut Plautus ait in Crisalo: ‘Forte
+               <del>Quid sit istega.</del> Stega est nauis proscenium uel <milestone unit="page" n="p.120Helm"/> tabulatum, super quod nautae ambulant, sicut Plautus ait in Crisalo: ‘Forte
      ego ut in stega consederam’.</p>
          </div>
 
@@ -337,7 +339,7 @@
          <div type="cap" n="33">
             <p>
                <del>Quid sit ueruina.</del> Veruina est genus iaculi longum quod aliquanti uerrutum uocant,
-     sicut Gauius Bassus in satiris ait: ‘Veruina confodiende, non te nauci <milestone unit="page" n="p. 121 Helm"/> facio’; nauci enim quasi pro nihilo dici uoluerunt. Nam et Plautus in
+     sicut Gauius Bassus in satiris ait: ‘Veruina confodiende, non te nauci <milestone unit="page" n="p.121Helm"/> facio’; nauci enim quasi pro nihilo dici uoluerunt. Nam et Plautus in
      Baccide sic ait: ‘Si tibi macera est foris, at mihi ueruina est domi, qua te ego et illos
      conficiamus soricina nenia’.</p>
          </div>
@@ -375,7 +377,7 @@
          <div type="cap" n="39">
             <p>
                <del>Quid sit lentaculum.</del> Lentaculum dicitur gustatio, sicut Calimacus in Thesia:
-     ‘Lentaculum proferre Ioui’.<milestone unit="page" n="p. 122 Helm"/>
+     ‘Lentaculum proferre Ioui’.<milestone unit="page" n="p.122Helm"/>
             </p>
          </div>
 
@@ -408,7 +410,7 @@
          <div type="cap" n="44">
             <p>
                <del>Quid sit celocem.</del> Celocem dicunt genus nauicellae modicissimum, quod bamplum
-     dicimus, unde et <milestone unit="page" n="p. 123 Helm"/> Apuleius in libro de re puplica ait:
+     dicimus, unde et <milestone unit="page" n="p.123Helm"/> Apuleius in libro de re puplica ait:
      ‘Qui celocem regere nequit, onerariam petit’.</p>
          </div>
 
@@ -432,7 +434,7 @@
             <p>
                <del>Quid sint summates, quid sint simpolones, quid sit ganium.</del> Summates dicuntur uiri
      potentes, simpolones dicuntur conuiuae; nam et amicus sponsi qui cum eo per conuiuia ambulat
-     simpolator dicitur; ganeum uero taberna <milestone unit="page" n="p. 124 Helm"/> est, unde et
+     simpolator dicitur; ganeum uero taberna <milestone unit="page" n="p.124Helm"/> est, unde et
      Sutrius in comedia Piscatoria ait: ‘Summates uiri simpolones facti sunt ganei’.</p>
          </div>
 
@@ -465,7 +467,7 @@
          <div type="cap" n="52">
             <p>
                <del>Quid sit alucinare.</del> Alucinare dicitur uana somniari tractum ab alucitas quos nos
-     conopes dicimus, sicut <milestone unit="page" n="p. 125 Helm"/> Petronius Arbiter ait: ‘Nam
+     conopes dicimus, sicut <milestone unit="page" n="p.125Helm"/> Petronius Arbiter ait: ‘Nam
      centum uernali me alucitae molestabant’.</p>
          </div>
 
@@ -502,7 +504,7 @@
 
          <div type="cap" n="58">
             <p>
-               <del>Quid sit abstemius.</del> Abstemius dicitur obseruans, <milestone unit="page" n="p. 126 Helm"/> sicut Rabirius in satira ait: ‘Abstemium merulenta fugit Mettenia
+               <del>Quid sit abstemius.</del> Abstemius dicitur obseruans, <milestone unit="page" n="p.126Helm"/> sicut Rabirius in satira ait: ‘Abstemium merulenta fugit Mettenia
      nomen’.</p>
          </div>
 

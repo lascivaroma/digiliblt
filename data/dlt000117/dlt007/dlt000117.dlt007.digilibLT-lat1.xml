@@ -1,0 +1,1002 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>De natura humana</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Martina Maniscalco</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <respStmt xml:id="RES000007">
+               <resp xml:lang="it">ideazione e direzione del progetto (ambito linguistico-letterario); preparazione testi e codifica XML; realizzazione schede autori e opere</resp>
+               <resp xml:lang="en">project conception and management (language and literature); text editing; XML encoding; author of introductions to individual authors and works</resp>
+               <persName>
+                  <name>Raffaella Tabacco</name>
+                  <roleName xml:lang="en">Full Professor</roleName>
+                  <roleName xml:lang="it">Professore ordinario</roleName>
+                  <orgName type="email">raffaella.tabacco@uniupo.it</orgName>
+                  <orgName type="inst">Dip. Studi Umanistici - Univ. Piemonte Orientale A.Avogadro</orgName>
+                  <orgName type="web"> </orgName>
+               </persName>
+            </respStmt>
+            <author xml:id="AUT000099">
+               <persName type="usualname">Hippocrates Latinus</persName>
+               <persName type="fullname"/>
+               <date from="0499" to="0599"/>
+               <note type="bio" xml:lang="it">
+                  <p>La designazione <hi rend="italic">Hippocrates Latinus</hi> si può intendere come il complesso di tutte le traduzioni latine dal <hi rend="italic">Corpus Hippocraticum</hi> fino al pieno Medioevo (Kibre 1985), ma in un’accezione più ristretta indica una rosa di traduzioni tardolatine di alcune opere greche di quel <hi rend="italic">Corpus. </hi>Si tratta dei seguenti testi (Mazzini 1983; Mazzini-Flammini 1983; Mazzini 1985; Langslow 2000):</p>
+                  <p>
+                     <hi rend="italic">Aphorismi</hi> - traduzione completa di Ἀφωρισμοί, conservata nei codici <hi rend="italic">Mutinensis</hi> O.I.11 (s. VIII-IX); <hi rend="italic">Parisinus </hi>11219 (s. IX); <hi rend="italic">Parisinus</hi> 7021 (s. IX); <hi rend="italic">Vendocinensis</hi> 172 (s. XI); <hi rend="italic">Rotomangensis </hi>O.55 (s. XI). Edizione: Müller Rohlfsen 1980; cfr. Haverling 1995.</p>
+                  <p>
+                     <hi rend="italic">De aere</hi>
+                     <hi rend="italic">aquis locis</hi> - traduzione completa di Περὶ ἀέρων ὑδάτων τόπων conservata nei codici <hi rend="italic">Ambrosianus </hi>G. 108 inf. (s. IX); <hi rend="italic">Parisinus </hi>7027 (s. IX). Un ulteriore frammento (capitoli 1-11) si legge nel codice <hi rend="italic">Hunterianus</hi> 96 della Biblioteca Universitaria di Glasgow (s. IX). Edizioni: Kühlewein 1905; Gundermann 1911; Grensemann 1996.</p>
+                  <p>
+                     <hi rend="italic">De morbis mulierum</hi> o<hi rend="italic"> </hi>
+                     <hi rend="italic">De mulierum affectibus</hi> - traduzione di estratti dai libri I e II del Περὶ γυναικείων. Quanto al libro I, traduzione (talora parziale) di alcuni capitoli nei codici <hi rend="italic">Parisinus</hi> 11219 (s. IX) e <hi rend="italic">Leninopolitanus </hi>F. v. VI. 3 (s. IX); edizione: Mazzini-Flammini 1983, con il titolo <hi rend="italic">De conceptu </hi>(messo tuttavia in discussione da Vázquez Buján 1986 e 1986b, che suggerisce di attenersi a <hi rend="italic">De mulierum affectibus</hi>). Quanto al libro II, traduzione (talora parziale) di alcuni capitoli nel citato <hi rend="italic">Leninopolitanus</hi>, editi, all’interno di un’antologia di precetti ginecologici intitolata <hi rend="italic">De diversis causis mulierum</hi>, da Brütsch 1922 (Mazzini-Flammini 1983, pp. 10-13).</p>
+                  <p>
+                     <hi rend="italic">De natura humana</hi> - traduzione (con lacune) dei capitoli 20-23 del Περὶ φύσιος ἀνθρώπου (corrispondenti ai capitoli 5-8 dell’operetta in passato erroneamente distinta, al suo interno, con il titolo Περὶ διαίτης ὑγιεινῆς / <hi rend="italic">De salubri diaeta</hi>) nel già citato codice <hi rend="italic">Parisinus </hi>7027. Edizioni: Mazzini 1982-1983 (cfr. Mazzini 1983, p. 485, nota 11); Vázquez Buján 1982-1983. All’esigua tradizione diretta si può aggiungere qualche minimo frammento ricavabile da tradizione indiretta (Ferraces Rodríguez 2007).</p>
+                  <p>
+                     <hi rend="italic">De numeris septenariis</hi> o <hi rend="italic">De</hi>
+                     <hi rend="italic">septimanis </hi>- traduzione del Περὶ ἑβδομάδων, nei ricordati codici <hi rend="italic">Ambrosianus</hi> G. 108 inf. e <hi rend="italic">Parisinus </hi>7027. Edizioni: Roscher 1913; un ulteriore frammento in Paxton 1993; Agge 2004. “Più che parlare di traduzione completa, è forse meglio dire che la traduzione latina rappresenta quanto di più esteso possediamo di questo trattato; il greco, frammentariamente conservato, non rappresenta nemmeno la metà di quanto ci rimane attraverso la traduzione” (Mazzini 1983, p. 484, n. 3).</p>
+                  <p>
+                     <hi rend="italic">De uictus ratione</hi> o semplicemente <hi rend="italic">De uictu</hi> - traduzione dai primi due libri del Περὶ διαίτης. Quanto al libro I, traduzione di alcuni capitoli nel citato codice <hi rend="italic">Parisinus </hi>7027; edizione: Deroux-Joly 1978. Quanto al libro II, traduzione completa nel codice <hi rend="italic">Bodmerianus</hi> 84 (Cologny; s. IX); edizione, con il titolo <hi rend="italic">De obseruantia ciborum</hi>: Mazzini 1977, riveduta e corretta in Mazzini 1984 (a proposito della tradizione indiretta del <hi rend="italic">De obseruantia ciborum</hi>: Mazzini 1983, p. 484, n. 7; Mazzini 1984, pp. 34 ss.; cfr. Mazzini 1992).</p>
+                  <p>           </p>
+                  <p>
+                     <hi rend="italic">Prognosticum</hi> o anche <hi rend="italic">Prognosticon </hi>o<hi rend="italic"> Prognostica</hi> (Fichtner 2016 n. 3, pp. 10-11) - traduzione completa di Προγνωστικόν nei codici <hi rend="italic">Ambrosianus </hi>G. 108 inf.; <hi rend="italic">Monacensis </hi>11343 (s. XIII). Edizione: Alexanderson 1963.</p>
+                  <p>In linea di massima, e soprattutto in seguito agli studi di Augusto Beccaria, queste traduzioni sono state considerate unitariamente. Si devono quasi certamente a traduttori diversi, tuttavia si è ritenuto che possano essere ricondotte tutte a un unico ambiente. Beccaria ha proposto di individuarlo in Ravenna fra la fine del V e gli inizi del VI secolo (seguito da Mazzini 1984, p. 12; 1985, 1985b). Questi presupposti sono stati messi in discussione da Vázquez Buján 1984, secondo il quale, mentre allo stato attuale delle indagini non è metodologicamente sicuro procedere a una valutazione unitaria del complesso dei testi conservati, resta aperta la possibilità che uno o più di essi non risalgano all’ambiente di Ravenna, per il quale una vera e propria scuola risulterebbe individuabile soprattutto per la seconda metà del VI secolo (cfr. anche Vázquez Buján 1982-1983; 1986). In particolare, segnalando che la testimonianza di Cassiodoro <hi rend="italic">Institutiones </hi>I 31, 2, databile fra 551 e 562, offre un <hi rend="italic">terminus ante quem</hi> per l’esistenza di traduzioni latine di Ippocrate, Vázquez Buján 1984 pone il problema se l’Ippocrate latino di cui si disponeva a <hi rend="italic">Viuarium</hi> provenisse da Ravenna, o invece sia giunto a Ravenna da <hi rend="italic">Viuarium</hi>. Secondo lo studioso, il fatto che Cassiodoro abbia portato con sé da Ravenna materiali per la sua fondazione monastica di <hi rend="italic">Viuarium</hi> resta solo una possibilità. Per converso, va sottolineato che a <hi rend="italic">Viuarium</hi> si intrattenevano relazioni con l’Africa del Nord, dove erano fiorenti la scienza medica e l’attività di traduzioni, e se ne ricevevano manoscritti. E non si può nemmeno escludere che le traduzioni possano essere state preparate proprio a <hi rend="italic">Viuarium </hi>(Vázquez Buján 1984, pp. 677-78). Si tratta dunque a suo parere di questioni desinate a rimanere aperte, così come altre, quali per esempio il livello di competenza di alcuni di questi traduttori (Vázquez Buján 1984b, 1986b, p. 150, con rinvio a Müller Rohlfsen 1980).</p>
+                  <p>Questi testi sono particolarmente rilevanti come documento di un latino non letterariamente sorvegliato e vicino alla lingua parlata nella quotidianità. Un tentativo di stilare una dettagliata tipologia del comportamento di questi traduttori rispetto al testo greco di partenza è stato operato da Mazzini 1983, che distingue per esempio diversificazioni intenzionali (“omissioni, aggiunte e variazioni dovute alle convinzioni scientifiche, religiose ed etiche del traduttore [cfr. Mazzini 1983b] o ai mutati bisogni sanitari dell’epoca” e “adattamenti ed aggiustamenti dovuti alle esigenze didattiche”) e preterintenzionali (che possono dipendere da “travisamenti del senso derivanti dalla difficoltà intrinseca dell’argomento”, da “inadeguatezza della lingua latina usata, oberata di volgarismi e grecismi” o infine “dalla diversità del modello tradotto, rispetto alla tradizione manoscritta greca in nostro possesso”; cfr. anche Mazzini 1984, 1985b). È ancora Mazzini a soffermarsi in dettaglio sui caratteri di questo latino volgare (1982-1983, pp. 257-262; 1983, pp. 490-491; Mazzini-Flammini 1983, pp. 13-35; 1984, pp. 12-27; cfr. anche Mras 1919 e Deroux-Joly 1978, pp. 145-151). Una simile analisi conduce Vázquez Buján 1986 sulla sola traduzione del <hi rend="italic">De mulierum affectibus</hi>, indicando in un nuovo e approfondito studio comparato della tecnica di traduzione dei singoli trattati uno dei futuri principali compiti degli studiosi del settore, nonché una delle principali vie per poter raggiungere più attendibili risultati quanto al problema di fondo se tutto l’Ippocrate latino tardoantico oggi noto possa essere ricondotto o meno a un unico e medesimo ambiente (1984; 1984b; 1986, p. 56, con accenni per esempio a differenze fra il <hi rend="italic">Prognosticon </hi>e il <hi rend="italic">De uictu</hi>).</p>
+                  <p>Nel complesso, fin dalla scelta delle opere del <hi rend="italic">corpus Hippocraticum </hi>da tradurre, l’Ippocrate latino tardoantico sembra ispirarsi a criteri fondamentalmente pratici e utilitaristici (Mazzini 1985b, p. 384), ovvero alla divulgazione di una serie di conoscenze che, prescindendo da inquadramenti teorici o filosofici, potesse immediatamente consentire di distinguere le singole malattie e applicarvi gli opportuni rimedi, soprattutto tramite dieta e piante medicinali (Mazzini 1983, p. 485). Con l’eccezione degli <hi rend="italic">Aphorismi</hi>, la fortuna di queste traduzioni non fu tanto diretta quanto indiretta, e si può misurare soprattutto nel recupero che queste conoscenze hanno poi conosciuto in varie forme di antologie e trattatelli apocrifi (Mazzini 1983, p. 485). [F. Giannotti]</p>
+               </note>
+               <note type="bio" xml:lang="en"/>
+               <ref type="geomap" source="#"/>
+               <ref type="resp" source="#RES000007"/>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2021</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000562</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>M.E. Vázquez Buján, <hi rend="italic">La antigua traducción latina del tratado "De natura humana" del Corpus Hippocraticum. [MS, Paris, B.N. latin 7027]</hi>, «Revue d'histoire des textes», 12-13 (1982-1983), 387-396. </p>
+               <p>A partire dal Rinascimento, e poi lungo il corso della tradizione erudita, si è per lo più ritenuto che, all’interno del trattato del <hi rend="italic">corpus Hippocraticum </hi>intitolato ΠερÃ¡Â½Â¶ φÃ¡Â½Â»σιος Ã¡Â¼Â€νθρÃ¡Â½Â½που (<hi rend="italic">De natura humana</hi> o anche<hi rend="italic"> De natura hominis</hi>: Fichtner 2016 n. 25, pp. 39-40), i capitoli numerati nelle moderne edizioni da 16 a 24 andassero distinti come trattatello a sé stante, da intitolarsi ΠερÃ¡Â½Â¶ διαÃ¡Â½Â·της Ã¡Â½Â'γιεινÃ¡Â¿Â†ς (<hi rend="italic">De diaeta salubri</hi> oppure <hi rend="italic">De salubri uictu</hi> o <hi rend="italic">De salubri diaeta</hi>: Fichtner 2016 n. 26, p. 40). E in effetti questa sezione (che corrisponderebbe ai capitoli 1-9 della differente opera) segna un certo scarto sul piano dei contenuti. Nei capitoli 1-15 un’illustrazione della natura dell’uomo, e in particolare della dottrina dei quattro umori (sangue, flegma, bile gialla e bile nera) e del loro variare secondo le stagioni, si sviluppa in una serie di considerazioni di patologia, sulle cause delle malattie e il modo di provvedere alle rispettive cure. Dal capitolo 16 la trattazione riguarda il regime alimentare, distinguendo i casi delle persone che conducono una vita normale (17-21, con raccomandazioni circa il vomito e i clisteri: c. 20) da quelli degli atleti (c. 22; i due capitoli finali derivano da altre opere del <hi rend="italic">corpus </hi>ippocratico). Tuttavia, in uno studio ampio e riccamente documentato, Jouanna (1975, 2002<hi rend="sup">2</hi>) ha buon gioco a dimostrare la coerenza interna di tutta l’opera, e in particolare come la sua ultima sezione non sia se non una sorta di sviluppo di quanto precede (pp. 35 ss.). Siamo dunque in realtà di fronte a un’opera unitaria, da ritenere di un unico autore e per la quale conservare l’unico titolo ΠερÃ¡Â½Â¶ φÃ¡Â½Â»σιος Ã¡Â¼Â€νθρÃ¡Â½Â½που (<hi rend="italic">De natura humana</hi>). La si può assegnare con sufficiente sicurezza a Polibo, un allievo di Ippocrate che rappresenta fedelmente il suo pensiero (Jouanna 2002, pp. 55-59).</p>
+               <p>La nostra traduzione tardolatina è frammentaria e presenta unicamente parte dei capitoli 20-23 del ΠερÃ¡Â½Â¶ φÃ¡Â½Â»σιος Ã¡Â¼Â€νθρÃ¡Â½Â½που / <hi rend="italic">De natura humana</hi> (e cioè dei capitoli 5-8 di quel ΠερÃ¡Â½Â¶ διαÃ¡Â½Â·της Ã¡Â½Â'γιεινÃ¡Â¿Â†ς / <hi rend="italic">De salubri diaeta</hi> che si è voluto erroneamente distinguere). La conserviamo in un unico testimone, il codice <hi rend="italic">Parisinus </hi>7027 (ff. 1r-2v: descrizione in Beccaria 1956, pp. 151-152; Vázquez Buján 1982-1983). La difficoltà di fissarne il testo è sottolineata dalle divergenze fra le due quasi contemporanee edizioni di Vázquez Buján 1982-1983 e Mazzini 1982-1983. Lo studio introduttivo di Mazzini mette in evidenza i caratteri che, sul piano della lingua e della tecnica di traduzione, accomunano a suo parere queste poche pagine alle altre versioni dal <hi rend="italic">corpus Hippocraticum</hi> che costituiscono il cosiddetto <hi rend="italic">Hippocrates Latinus</hi> (vd. scheda autore per una sintesi della discussa problematica). Ferraces Rodríguez 2007 ha segnalato che qualche ulteriore frammento di questa traduzione è identificabile all’interno di alcuni altri trattati medici tardoantichi cui essa ha fatto da fonte, cosa che conduce a stabilire, per la sua redazione, come <hi rend="italic">terminus ante quem</hi> la prima metà del VI secolo. [F. Giannotti]</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>M.E. Vázquez Buján, <hi rend="italic">La antigua traducción latina del tratado "De natura humana" del Corpus Hippocraticum. [MS, Paris, B.N. latin 7027]</hi>, «Revue d'histoire des textes», 12-13 (1982-1983), 387-396. </p>
+               <p>Work in progress</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">M.E. Vázquez Buján, La antigua traducción latina del tratado "De natura humana" del Corpus Hippocraticum. [MS, Paris, B.N. latin 7027], «Revue d'histoire des textes», 12-13 (1982-1983), 387-396.</bibl>
+            <bibl xml:id="BIB000130" type="MO" subtype="_">
+               <title>Medical Latin in the Roman Empire</title>
+               <author>Langslow, D.</author>
+               <publisher>Oxford University Press</publisher>
+               <pubPlace>Oxford</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="517"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003199" type="ED" subtype="_">
+               <title>Hippokrates. De aeribus aquis locis. Interlineare Augabe der spätlateinischen Übersetzung und des Fragments einer Hochmittelalterlichen Übersetzung</title>
+               <author>Grensemann, H.</author>
+               <publisher/>
+               <pubPlace>Bonn</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003198" type="ED" subtype="_">
+               <title>De conceptu. Estratti di un'antica traduzione latina del Περὶ γυναικείων pseudoippocratico l. I</title>
+               <author>Mazzini, I.; Flammini, G.</author>
+               <publisher/>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002373" type="MI" subtype="_">
+               <title>Lettres latines du moyen age et de la Renaissance</title>
+               <author>Cambier, C.; Deroux, C.; Préaux J.</author>
+               <publisher/>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003469" type="AM" subtype="_">
+               <title>La version latine du livre I du traité pseudo-hippocratique Du régime (editio princeps)</title>
+               <author>Deroux, C.; Joly, R.</author>
+               <publisher/>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="129" to="151"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003501" type="ED" subtype="_">
+               <title>Die hippokratische Schrift Prognostikon. Überlieferung und Text</title>
+               <author>Alexanderson, B.</author>
+               <publisher/>
+               <pubPlace>Stockholm</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003614" type="ED" subtype="_">
+               <title>Die hippokratische Schrift von der Siebenzahl in ihrer vierfachen Überlieferung zum erstenmal herausgegeben und erläutert</title>
+               <author>Roscher, W. F.</author>
+               <publisher/>
+               <pubPlace>Paderborn</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003613" type="AR" subtype="RHT">
+               <title>La antigua traducción latina del tratado "De natura humana" del Corpus Hippocraticum</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>12-13</series>
+               <biblScope unit="page" from="387" to="396"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003616" type="ED" subtype="_">
+               <title>Die pseudo-hippokratische Schrift von der Siebenzahl, Edition, Übersetzung und Kommentar</title>
+               <author>Agge K.</author>
+               <publisher/>
+               <pubPlace>Marburg</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003662" type="MO" subtype="_">
+               <title>De diversis causis mulierum nach einer Petersburger Handschrift aus dem IX Jahrhundert zum ersten Male gedrückt</title>
+               <author>Brütsch, W.</author>
+               <publisher/>
+               <pubPlace>Diss. Freiburg i. Br.</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003661" type="AR" subtype="QSGNM">
+               <title>Reste antiker Gynäkologye im frühen Mittelalter</title>
+               <author>Diepgen, P.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1933</date>
+               <series>3</series>
+               <biblScope unit="page" from="226" to="242"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003660" type="MO" subtype="_">
+               <title>Philosophy and Dietetics in the Hippocratic On Regimen: A Delicate Balance of Health</title>
+               <author>Bartoš, H.</author>
+               <publisher/>
+               <pubPlace>Leiden - Boston</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001431" type="MI" subtype="_">
+               <title>Maladie et maladies dans les textes latins antiques et médiévaux. Actes du Ve Colloque International «Textes médicaux latins» (Bruxelles, 4-6 septembre 1995)</title>
+               <author>Deroux, C.</author>
+               <publisher>Latomus</publisher>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="458"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003659" type="AR" subtype="Latomus">
+               <title>Une intéressante erreur de traduction (Hippocrates Latinus, De obseruantia ciborum IV, p. 50-51, l. 110-117 Mazzini)</title>
+               <author>Deroux, C.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2013</date>
+               <series>72/1</series>
+               <biblScope unit="page" from="223" to="225"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003657" type="AR" subtype="InvLuc">
+               <title>Appunti sul "De observantia ciborum" (304-330; 369-458)</title>
+               <author>Capponi, F.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1996</date>
+               <series>18-19</series>
+               <biblScope unit="page" from="31" to="130"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003658" type="AR" subtype="Koinonia">
+               <title>De obseruantia ciborum 264-286</title>
+               <author>Capponi, F.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1997</date>
+               <series>21/1-2</series>
+               <biblScope unit="page" from="5" to="24"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003656" type="MI" subtype="_">
+               <title>Ancient Concepts of the Hippocratic, Papers presented at the XIIIth International Hippocratic Colloquium (Austin, Texas, August 2008)</title>
+               <author>Dean-Jones, L.; Rosen, R.</author>
+               <publisher/>
+               <pubPlace>Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB000138" type="MI" subtype="_">
+               <title>Prefazioni, prologhi, proemi di opere tecnico-scientifiche latine, vol. II</title>
+               <author>Santini, C.- Scivoletto, N.</author>
+               <publisher>Herder</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003655" type="AM" subtype="_">
+               <title>Le strutture prefatorie del commento all'antica traduzione latina degli Aforismi</title>
+               <author>Flammini, G.</author>
+               <publisher>Herder</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="579" to="616"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003654" type="AR" subtype="Galenos">
+               <title>Fragmentos de la antigua traducción latina del "De natura hominis" hipocrático en textos médicos tardoantiguos</title>
+               <author>Ferraces Rodríguez, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2007</date>
+               <series>1</series>
+               <biblScope unit="page" from="137" to="147"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003653" type="MI" subtype="_">
+               <title>Comprendre et maîtriser la nature au Moyen Âge, Mélanges d'histoire des sciences offerts à Guy Beaujouan</title>
+               <author>AA. VV.</author>
+               <publisher/>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003652" type="AM" subtype="_">
+               <title>Quelques remarques lexicales sur l'ancienne traduction latine des "Aphorismes hippocratiques"</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher>Latomus</publisher>
+               <pubPlace>Bruxelles</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="354" to="365"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002099" type="AR" subtype="Dynamis">
+               <title>Vindiciano y el tratado De natura generis humani</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>2</series>
+               <biblScope unit="page" from="0" to="56"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003634" type="MO" subtype="_">
+               <title>El de mulierum affectibus del Corpus Hippocraticum. Estúdio y edición critica de la antigua traducción latina</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace>Santiago de Compostela</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003640" type="AR" subtype="Voces">
+               <title>Aspectos léxicos de los médicos tardo-latinos: la traducción de los "Aforismos" Hipocráticos y su comentario altomedieval</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1993</date>
+               <series>4</series>
+               <biblScope unit="page" from="9" to="20"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003641" type="AR" subtype="RHT">
+               <title>Notas para la edición de la antigua traducción latina de los Aforismos hipocráticos</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1993</date>
+               <series>23</series>
+               <biblScope unit="page" from="73" to="94"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003642" type="AR" subtype="Gal">
+               <title>Sur les traces de l'ancienne traduction latine des Aphorismes dans le manuscrit Paris, BNF, latin 7102</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2008</date>
+               <series>2</series>
+               <biblScope unit="page" from="107" to="118"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003643" type="AR" subtype="RHT">
+               <title>La transmisión latina de los Aforismos hipocráticos en el códice Paris, BNF, latin 11218</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2018</date>
+               <series>n.s. 13</series>
+               <biblScope unit="page" from="195" to="244"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003644" type="AM" subtype="_">
+               <title>Éléments complémentaires en vue de l'édition critique de l'ancienne version latine des Aphorismes hippocratiques</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher>Éditions BHMS</publisher>
+               <pubPlace>Lausanne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="119" to="130"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003650" type="AR" subtype="SM">
+               <title>Problemas generales de las antiguas traducciones médicas latinas</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1984</date>
+               <series>25</series>
+               <biblScope unit="page" from="641" to="680"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003651" type="AR" subtype="Euphrosyne">
+               <title>Diez años de estudios sobre las antiguas traducciones latinas de Hipocrates</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1986</date>
+               <series>n.s. 14</series>
+               <biblScope unit="page" from="147" to="151"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003647" type="MI" subtype="_">
+               <title>Tradizione e ecdotica dei testi medici tardoantichi e bizantini, Atti del Convegno internazionale (Anacapri 29-31 ottobre 1990)</title>
+               <author>Garzya, A.</author>
+               <publisher/>
+               <pubPlace>Napoli</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001570" type="MI" subtype="_">
+               <title>I testi di medicina latini antichi. Problemi filologici e storici. Atti del I Convegno Internazionale, Macerata - S. Severino M., 26-28 aprile 1984</title>
+               <author>Fusco, F. - Mazzini, I.</author>
+               <publisher>Bretschneider</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003615" type="ED" subtype="_">
+               <title>De observantia ciborum. Traduzione tardo-antica del Περὶ διαίτης pseudoippocratico</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003630" type="AR" subtype="Rombarb">
+               <title>De natura humana. Estratti di un'antica traduzione latina parzialmente inedita del Περὶ φύσιος ἀνθρώπου di Polibo</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1982</date>
+               <series>7</series>
+               <biblScope unit="page" from="255" to="271"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003645" type="AM" subtype="_">
+               <title>Ippocrate latino dei secoli V-VI: tecnica di traduzione</title>
+               <author>Mazzini, I.</author>
+               <publisher>Bretschneider</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="383" to="387"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003646" type="AM" subtype="_">
+               <title>Caratteri comuni a tutto l'Ippocrate latino tardoantico e conseguenti considerazioni su alcuni emendamenti al testo</title>
+               <author>Mazzini, I.</author>
+               <publisher>Bretschneider</publisher>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="65" to="74"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003638" type="MO" subtype="_">
+               <title>Die Diätlehre in frühmittelalterlischen lateinischen Kommentar zu den hippokratischen Aphorismen (I.1-11): Text und Untersuchungen</title>
+               <author>Kühn, J.-H.</author>
+               <publisher>Selbstverlag</publisher>
+               <pubPlace>Neustadt/Weinstrasse</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003637" type="AR" subtype="Hermes">
+               <title>Mitteilungen aus einer alten lateinischen Übersetzung der Aphorismen des Hippokrates</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1882</date>
+               <series>17</series>
+               <biblScope unit="page" from="484" to="488"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003636" type="AR" subtype="IMU">
+               <title>Un nuovo frammento della traduzione 'ravennate' degli Aforismi di Ippocrate e del vecchio commento cosiddetto 'oribasiano'</title>
+               <author>Haverling, G.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1995</date>
+               <series>38</series>
+               <biblScope unit="page" from="307" to="317"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003635" type="AR" subtype="Latomus">
+               <title>Neues zur Überlieferung der lateinischen "Aphorismen" im Frühmittelalter</title>
+               <author>Fischer, K.-D.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>2003</date>
+               <series>62/1</series>
+               <biblScope unit="page" from="156" to="164"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003633" type="MO" subtype="_">
+               <title>Hippocrates' Woman: Reading the Female Body in Ancient Greece</title>
+               <author>King, H.</author>
+               <publisher/>
+               <pubPlace>London</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003624" type="AR" subtype="Hermes">
+               <title>Das 24. Kapitel von "De aeribus, aquis, locis" und die Einheit der Schrift</title>
+               <author>Grensemann, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1979</date>
+               <series>107</series>
+               <biblScope unit="page" from="423" to="441"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003632" type="MO" subtype="_">
+               <title>Hippokratische Gynäkologie. Die gynäkologischen Texte des Autors C nach den pseudohippokratischen Schriften De mulieribus I, II und De sterilibus</title>
+               <author>Grensemann, H.</author>
+               <publisher/>
+               <pubPlace>Wiesbaden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003628" type="MO" subtype="_">
+               <title>Quaestiones grammaticae ad vetustam translationem libri, qui incribitur Περὶ αέρων ὑδάτων τόπων pertinentes</title>
+               <author>Wenz, J.</author>
+               <publisher/>
+               <pubPlace>Diss. Marburg</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003627" type="AR" subtype="Hermes">
+               <title>Die Schrift Περὶ αέρων ὑδάτων τόπων in der lateinischen Übersetzung des Cod. Parisinus 7027</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1905</date>
+               <series>40</series>
+               <biblScope unit="page" from="248" to="274"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003626" type="MO" subtype="_">
+               <title>Hippocrate, Airs, eaux, lieux</title>
+               <author>Jouanna, J.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003625" type="MO" subtype="_">
+               <title>Hippocratis de aere, aquis, locis, mit der alten lateinischen Übersetzung</title>
+               <author>von G. Gundermann</author>
+               <publisher/>
+               <pubPlace>Bonn</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003623" type="MO" subtype="_">
+               <title>Vetusta Hippocratis libri Περὶ ἀέρων ὑδάτων τόπων inscripti uersio latina ad codicum fidem recensita</title>
+               <author>Brinkmann, L.</author>
+               <publisher/>
+               <pubPlace>Diss. Münster</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003622" type="MO" subtype="_">
+               <title>Note di lessicografia ippocratica. Il trattato sulle arie, le acque, i luoghi</title>
+               <author>Bozzi, A.</author>
+               <publisher/>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003621" type="MO" subtype="_">
+               <title>Il trattato ippocratico Peri aeron, hydaton, topon e la sua traduzione latina tardo-antica. Concordanze contrastive con il calcolatore elettronico e commento linguistico-filologico al testo latino</title>
+               <author>Bozzi, A.</author>
+               <publisher/>
+               <pubPlace>Pisa</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003620" type="MO" subtype="_">
+               <title>Ippocrate, Arie acque luoghi</title>
+               <author>Bottin, L.</author>
+               <publisher/>
+               <pubPlace>Venezia</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003619" type="MO" subtype="_">
+               <title>Ippocrate. L'arte della medicina</title>
+               <author>Carena, C.</author>
+               <publisher/>
+               <pubPlace>Torino</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002095" type="AR" subtype="IMU">
+               <title>Sulle tracce di un antico canone latino di Ippocrate e di Galeno. I. Le prime traduzioni latine di Ippocrate</title>
+               <author>Beccaria A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1959</date>
+               <series>2</series>
+               <biblScope unit="page" from="1" to="56"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003617" type="MO" subtype="_">
+               <title>I codici di medicina nel periodo presalernitano, (secoli IX, X e XI)</title>
+               <author>Beccaria, A.</author>
+               <publisher/>
+               <pubPlace>Roma</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003618" type="AR" subtype="IMU">
+               <title>Sulle tracce di un antico canone latino di Ippocrate e di Galeno. II. Gli Aforismi di Ippocrate nelle versioni e nei commenti del primo medioevo</title>
+               <author>Beccaria, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1961</date>
+               <series>4</series>
+               <biblScope unit="page" from="1" to="75"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003631" type="MI" subtype="_">
+               <title>Studi di lessicologia medica antica</title>
+               <author>Boscherini, S.</author>
+               <publisher/>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003678" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, vol. IV</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003679" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, VIII</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003680" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, IX</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003681" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, vol. VI</title>
+               <author>Littré, E.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003677" type="AM" subtype="_">
+               <title>Notas sobre la naturaleza textual del comentario tardolatino a los "Aforismos" hipocráticos</title>
+               <author>Vázquez Buján, M. E.</author>
+               <publisher/>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="409" to="424"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003676" type="AR" subtype="SAGM">
+               <title>Fragment einer unbekannten lateinischen Übersetzung des hippokratischen Prognostikon</title>
+               <author>Sigerist, H. E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1940</date>
+               <series>23</series>
+               <biblScope unit="page" from="87" to="90"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003675" type="MO" subtype="_">
+               <title>Hippocrate, Pronostic</title>
+               <author>Jouanna, J.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003673" type="AR" subtype="Hermes">
+               <title>Die handschriftlische Grundlage des Prognostikon und eine lateinische Übersetzung desselben</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1890</date>
+               <series>25</series>
+               <biblScope unit="page" from="113" to="140"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003674" type="AR" subtype="Philologus">
+               <title>Beiträge zur Geschichte und Beurtheilung der hippokratischen Schriften</title>
+               <author>Kühlewein, H.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1884</date>
+               <series>42</series>
+               <biblScope unit="page" from="119" to="133"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003672" type="AR" subtype="WS">
+               <title>Sprachliche und textkritische Bemerkungen zur spätlateinischen Übersetzung der hippocratischen Schrift von der Siebenzahl</title>
+               <author>Mras, K.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1919</date>
+               <series>41</series>
+               <biblScope unit="page" from="61" to="74"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003671" type="AR" subtype="BHM">
+               <title>"Signa mortifera": Death and Prognostication in Early Medieval Monastic Medicine</title>
+               <author>Paxton, F. S.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1993</date>
+               <series>67</series>
+               <biblScope unit="page" from="631" to="650"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003670" type="AM" subtype="_">
+               <title>Regimen in the Hippocratic Corpus: Diaita and Its Problems</title>
+               <author>Jouanna, J.</author>
+               <publisher/>
+               <pubPlace>Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="209" to="241"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003669" type="AM" subtype="_">
+               <title>The Hippocratic Aphorisms in Ptolemaic and Roman times</title>
+               <author>Hanson, A. E.</author>
+               <publisher/>
+               <pubPlace> Leiden</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="48" to="60"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003668" type="MI" subtype="_">
+               <title>Homo edens. Regimi, miti e pratiche dell'alimentazione nella civiltà del Mediterraneo, Congresso realizzato dalla Fiera di Verona (13-15 aprile 1987)</title>
+               <author>Longo, O.; Sarpi, P.</author>
+               <publisher/>
+               <pubPlace>Verona</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003663" type="AM" subtype="_">
+               <title>Testi medici latini antichi e altomedievali. Gli ultimi venti anni di ricerca: consuntivo e prospettive</title>
+               <author>Mazzini, I.</author>
+               <publisher>Universidade da Coruña</publisher>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="11" to="37"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003667" type="AR" subtype="Aufidus">
+               <title>Alimentazione, gastronomia, dietetica, nel mondo classico (saggio di sintesi e approfondimento di alcune tematiche)</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1998</date>
+               <series>23</series>
+               <biblScope unit="page" from="35" to="56"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003664" type="AR" subtype="Scriptorium">
+               <title>Les versions latines du Régime pseudohippocratique</title>
+               <author>Joly, R.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1975</date>
+               <series>29</series>
+               <biblScope unit="page" from="3" to="22"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003665" type="MO" subtype="_">
+               <title>Hippocrate, Du régime</title>
+               <author>Joly, R.</author>
+               <publisher/>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003666" type="AR" subtype="AC">
+               <title>La traduction latine du livre II du régime et l'unité de la tradition hippocratique</title>
+               <author>Joly, R.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1964</date>
+               <series>33</series>
+               <biblScope unit="page" from="45" to="57"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003649" type="MI" subtype="_">
+               <title>Formes de la pensée dans la collection Hippocratique, Actes du IV Colloque International Hippocratique, Lausanne 21-26 septembre 1981</title>
+               <author>Lasserre, F.; Mudry, Ph.</author>
+               <publisher>Librairie Droz</publisher>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003648" type="MI" subtype="_">
+               <title>Tradición griega y textos médicos latinos antiguos en el período presalernitano, Actas del VIII Coloquio Internacional "Textos médicos latinos antiguos" (Coruña, 2-4 septiembre 2004)</title>
+               <author>Ferraces-Rodríguez, A.</author>
+               <publisher>Universidade da Coruña</publisher>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003682" type="AM" subtype="_">
+               <title>Le traduzioni latine di Ippocrate eseguite nei secoli V e VI: limiti e caratteristiche della sopravvivenza del corpus ippocratico fra tardo antico ed alto medioevo</title>
+               <author>Mazzini, I.</author>
+               <publisher>Librairie Droz</publisher>
+               <pubPlace>Genève</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="483" to="492"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003683" type="AM" subtype="_">
+               <title>Alimentazione e salute secondo i medici del mondo antico</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Verona</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="257" to="264"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003684" type="AM" subtype="_">
+               <title>Il linguaggio della ginecologia latina antica: lessico e fraseologia</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Bologna</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="45" to="91"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003686" type="AM" subtype="_">
+               <title>Dynamidia Hippocratis: esempio di problematiche ecdotiche tardoantiche</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace>Napoli</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="257" to="269"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003685" type="AR" subtype="BIHM">
+               <title>Περὶ γυναικείων A of the Corpus Hippocraticum in a Medieval Translation (Cod. Lenopolitanus lat. F. v. VI. 3, fol. 9)</title>
+               <author>Walter, G.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1935</date>
+               <series>3</series>
+               <biblScope unit="page" from="603" to="605"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003639" type="ED" subtype="_">
+               <title>Die lateinische ravennatische Übersetzung der hippokratischen Aphorismen aus dem 5./6. Jahrhundert n. Chr. Textkonstitution auf der Basis der Übersetzungscodices</title>
+               <author>Müller Rohlfsen, I.</author>
+               <publisher/>
+               <pubPlace>Hamburg</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003687" type="ED" subtype="_">
+               <title>Hippocrate, Du régime</title>
+               <author>Joly, R.; Byl, S.</author>
+               <publisher/>
+               <pubPlace>Berlin</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003688" type="BI" subtype="_">
+               <title>Corpus Hippocraticum. Bibliographie der hippokratischen und pseudohippokratischen Werke</title>
+               <author>Fichtner, G.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003689" type="AR" subtype="Rombarb">
+               <title>De observantia ciborum. Un'antica traduzione latina del Περὶ διαίτης pseudoippocratico l. II (editio princeps)</title>
+               <author>Mazzini, I.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="287" to="357"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002112" type="MO" subtype="_">
+               <title>Bibliographie des textes médicaux latins. Antiquité et haut moyen âge. Premier supplement 1986-1999</title>
+               <author>Fischer, K.-D.</author>
+               <publisher>Publications de l'Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003690" type="AR" subtype="Latomus">
+               <title>Ein neuer Textzeuge der altlateinischen Übersetzung der hippokratischen Schrift Über die Umwelt</title>
+               <author>Fischer, K.-D.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1995</date>
+               <series>54/1</series>
+               <biblScope unit="page" from="51" to="57"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002113" type="MO" subtype="_">
+               <title>Bibliographie des textes médicaux latins. Antiquité et haut moyen âge</title>
+               <author>Sabbah, G. - Corsetti, P. P. - Fischer, K.-D.</author>
+               <publisher>Publications de l'Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003691" type="MO" subtype="_">
+               <title>The Cambridge Companion to Hippocrates</title>
+               <author>Portmann, P.</author>
+               <publisher/>
+               <pubPlace>Cambridge</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB000190" type="MI" subtype="_">
+               <title>Textes médicaux latins antiques</title>
+               <author>Sabbah, G.</author>
+               <publisher>Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB001123" type="MI" subtype="_">
+               <title>Le latin médical: la constitution d'un langage scientifique: réalités et langage de la médecine dans le monde romain. Actes du IIIe Colloque International "Textes médicaux latins antiques" (Saint-Étienne, 11-13 septembre 1989)</title>
+               <author>Sabbah, G.</author>
+               <publisher>Publications de l'Université de Saint-Étienne</publisher>
+               <pubPlace>Saint-Étienne</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="428" to="428"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB003629" type="MO" subtype="_">
+               <title>Oeuvres complètes d'Hippocrate, vol. II</title>
+               <author>Littré, E.</author>
+               <publisher>Wentworth Press</publisher>
+               <pubPlace>Paris</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000024">
+                  <catDesc xml:lang="it">Medicina</catDesc>
+                  <catDesc xml:lang="en">Medicine</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0499" to="0599"/>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000117.dlt007.digilibLT-lat1">
+         <div type="cap" n="20">
+            <p>- <supplied>
+                  <gap/>
+               </supplied> et marina aqua et cetera similia; <supplied>reiac</supplied>tationis autem oportet actenus fieri quicumque hominum crassi sunt et non tenues, ieiuni reicere currentes aut uelociter <supplied>iter</supplied> agentes circa meridiem; sit autem dimidia quotala ysopo trita, admiscis acetum, addis etiam et salem quo possit<supplied>
+                  <gap/>
+               </supplied>; hoc bibat primo lentius, deinde celerius. Macilentos autem et debilis post cibos faciunt reiactatione hoc modo: lotus calida aqua, ante bibat et contineat post cibum quantum decem stadia transeat, deinde, conmiscens uini tria, dabis ei hibere austerum, dulce et calidum, primum quidem meraclum et paulatim et post multum temporis, deinde aquatum et celerius et multum. Qui autem solet uis in mense reicere, melius est consequentius facere reiactationis duobus diebus magis quam post quindecim; aliqui uero omnia e contrario faciunt. Quibuscumque uentris non facile obsecuntur, his omnibus conuenit aliquotiens in die manducare, conuenit multiplicibus cibis uti et pulmentis uariis et confectis et uina bibere duo et tria genera; quicumque autem reicent cibos || et uentres habent liquidos, his omnibus contra huius modi modum conuenit facere.</p>
+         </div>
+         <div type="cap" n="21">
+            <p>– Pueros autem oportet breues lauare calida aqua, multo tempore uti et bibere eis dare aquatum uinum et non frigidum omnino; hoc dare quoniam quidem minime uentrem egerant et uentositatem prestat. Facere eis quibus<supplied>
+                  <gap/>
+               </supplied> ueniunt; maiores fiunt et fortiores. Mulieres actenus oportet cibari sicciori modo, etenim cibi aptioris sunt ad mollitiem carnium, et pocula meracliora melius ad matrices et ad conceptus.</p>
+         </div>
+         <div type="cap" n="22">
+            <p>– Exercitantes hieme autem currere et luctari, est<supplied>ate</supplied> autem luctari modicum, currere autem non, ambulare autem plurimum in refrigerio. Quicumque laborant de curso, hos luctari oportet; quicumque luctantis laborauerint, currere oportet. Sic enim infatigabiles erunt laborantes corpore; calefiet enim et conmiscitur maxime. Quoscumque exercitantes<supplied>
+                  <gap/>
+               </supplied> diarria corporum qui densiores carnis habent, maxime autem cum cactus fuerit homo carnes uesci, natura constituta tali; bene densate non || sumunt ciuos introeuntes. <supplied>Acuta</supplied> autem est haec natura, et conuertitur in utraque et uegetatur paruo tempore bona ualitudo in eiusmodi corporibus. Quae autem rariores sunt corporis species et capillos<supplied>iores</supplied> et cunctos cibos suscipiunt et labores maxime, et diututurne eis fiunt bone ualitudinis. Et quicumque cibos ructuatur subsequenti die<supplied>
+                  <gap/>
+               </supplied> inflator eis ueluti indigestos cibos constitutos, his quidem dormire multum temporis conuenit, alia et laborare cogenda sunt eorum corpora et uinum meracliore bibentibus plurimum, et cibis paucioribus utatur eo tempore; manifestum est enim quoniam uenter de inbecillitate et frigdore non potest multitudinem ciborum digerere. Quoscumque sitis consecuntur, his quidem cibos et labors subtrahere, et uinum bibant aquatum. Quibuscumque dolores nascuntur praecordiorum aut <supplied>ex</supplied> exercitatione aut ex alio labore, eosdem oportet requiescere ieiunos, potum autem utendum cum modicum et si in corpore ueniens plurimum urinam deducat, quatenus uene quae eundem dolorem fecerunt non distendatur; ex huius modi enim || et pustule nascuntur et febres.</p>
+         </div>
+         <div type="cap" n="23">
+            <p>- Quibuscumque egritudines de cerebro fiunt, grauido habet caput, dolet et urinas facere frequenter; talia patitur quicumque stranguiria; hic per dies nouem hoc patitur, et si quidem erupuerit per nares uel per aures aqua uel petuita, caret morbum et stranguiria desinit; urina autem facit sine dolore multa et alba per uiginti dies et de capite dolor deficit homini et reparatur illius uisus.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

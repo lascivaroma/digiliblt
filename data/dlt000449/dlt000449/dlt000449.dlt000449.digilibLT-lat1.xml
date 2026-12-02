@@ -1,0 +1,1856 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Scholia in Horatium glossarum G appendicis</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Beatrice Strona</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <author xml:id="AUT000000">
+               <persName type="usualname">Anonymus</persName>
+               <persName type="fullname">Anonymus</persName>
+               <date from="-0001" to="-0002"/>
+               <note type="bio" xml:lang="it">Autore anonimo</note>
+               <note type="bio" xml:lang="en">Anonymous author</note>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2020</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000449</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>
+                  <hi rend="italic">Pseudacronis Scholia in Horatium Vetustiora</hi>, recensuit O. Keller,  Lipsiae 1902-1904, II, pp. 380-398 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</p>
+               <p>Scheda in allestimento</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>
+                  <hi rend="italic">Pseudacronis Scholia in Horatium Vetustiora</hi>, recensuit O. Keller,  Lipsiae 1902-1904, II, pp. 380-398 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</p>
+               <p>Work in progress</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Pseudacronis Scholia in Horatium Vetustiora, recensuit O. Keller, Lipsiae 1902-1904, II, pp. 380-398 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000037">
+                  <catDesc xml:lang="it">Scoliastica</catDesc>
+                  <catDesc xml:lang="en">Scholia</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0499" to="0499">inde a saec. V</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000449.dlt000449.digilibLT-lat1">
+         <div n="c.I1,8.">
+            <p>Tergeminis tollere honoribus] Senator, consul, pr(a)etor, tribuni, <supplied>a</supplied>edilis, qu(a)estor, c <gap/>, patricius μ</p>
+         </div>
+         <div n="c.I2,48.">
+            <p>Ocior <unclear/>] Velocior v</p>
+         </div>
+         <div n="c.I4,1.">
+            <p>Vice] Alternatione v</p>
+         </div>
+         <div n="c.I5,1.">
+            <p>In rosa] <hi rend="expanded">Rubedine</hi> α</p>
+         </div>
+         <div n="c.I5,8.">
+            <p>Nigros bene dixit uentos, quia ipsorum motione immutatio fi<del>e</del>t aeris v</p>
+         </div>
+         <div n="c.I8tit.">
+            <p>Erotice uel <hi rend="expanded">laerchetice</hi> idest inuectiue v</p>
+         </div>
+         <div n="c.I9tit.">
+            <p>Symboleutice idest <hi rend="expanded">consiliatiue</hi> v</p>
+         </div>
+         <div n="c.I9,23.">
+            <p>Lacertis <unclear/>] Brachiis v</p>
+         </div>
+         <div n="c.I10tit.">
+            <p>Eucharistice idest <hi rend="expanded">glorificatiue</hi> v</p>
+         </div>
+         <div n="c.I12tit.">
+            <p>Prosphonetice idest <hi rend="expanded">exclamatorie</hi> v</p>
+         </div>
+         <div n="c.113,9.">
+            <p>Vror] Tristor Γ</p>
+         </div>
+         <div n="c.I13,18.">
+            <p>Inrupta] Indissolubilis Γ</p>
+         </div>
+         <div n="c.I17,7.">
+            <p>Olentis uxores mariti] Acyrologia est ut Virgilius: Vir gregis ipse caper deerrauerat et: Quem legere ducem et pecori duxere maritum cpζ</p>
+         </div>
+         <div n="c.I22,5.">
+            <p>Syrtis] Loca <hi rend="expanded">inaquosa</hi> Γ</p>
+         </div>
+         <div n="c.I22,14.">
+            <p>Esculus est arboris species, quae uulgo appellatur <hi rend="expanded">sorbarius</hi> f</p>
+         </div>
+         <div n="c.I23,1.">
+            <p>Inuleo] Pullo cervino r Ceruino pullo α</p>
+            <p>Anniculus ceruus αλφ</p>
+         </div>
+         <div n="c.I23,5.">
+            <p>Ecbasis poetica αλφ; idest excursus uel euagatio λφ</p>
+         </div>
+         <div n="c.I23,12.">
+            <p>Viragines dicimus illas uirgines, quae iam aptae sunt nuptui f</p>
+         </div>
+         <div n="c.I25;9.">
+            <p>Inuicem] Singillatim Γ</p>
+         </div>
+         <div n="c.I27,10.">
+            <p>Opuntia Locrense oppidum, quo erat aditus Auerni eundi ad infernum λφ</p>
+         </div>
+         <div n="c.I27,21.">
+            <p>Sag<supplied>a</supplied>e dicuntur incantatrices a sagacitate γ</p>
+         </div>
+         <div n="c.I27,23.">
+            <p>Pritus rex habuit uxorem Anthiam nomine, quae amauit Bellerofontem; quem cum de stupro interpellasset et ille reniteretur, criminata est illum apud maritum. Ille eum ad Chimeram interficiendam misit, quam Bellerofons equo Pegaso insidens interfecit, qui de sanguine Gorgonis natus est λφ</p>
+         </div>
+         <div n="c.I28,25.">
+            <p>Particulam] Pugillum λφ</p>
+            <p>Sic aduerbium <hi rend="expanded">adiuratiuum</hi> ut: Sic tua Grineos fugiant e. t. γ</p>
+         </div>
+         <div n="c.I28,30.">
+            <p>Inmeritis] Inculpabilibus Γ;</p>
+         </div>
+         <div n="c.I28,31.">
+            <p>Forset <unclear/>] Pro forsan uel pro forsitan λφ</p>
+         </div>
+         <div n="c.I29,15.">
+            <p>Loricis Hiberis] Catexoche figura <hi rend="expanded">discretiua</hi> λφ</p>
+         </div>
+         <div n="c.I34,13.">
+            <p>Insignem] Praediuitem Γ</p>
+         </div>
+         <div n="c.I35,4.">
+            <p>Funeribus] Luctibus Γ</p>
+         </div>
+         <div n="c.I36,12.">
+            <p>Iuxta morem saltantium Γ</p>
+         </div>
+         <div n="c.I36,13.">
+            <p>
+               <hi rend="expanded">Voratrix</hi> meri r</p>
+         </div>
+         <div n="c.I36,18.">
+            <p>Nouo] <hi rend="expanded">Nouiter</hi> reuerso γ</p>
+         </div>
+         <div n="c.II1,17.">
+            <p>Quasi fantasmaticos λφ</p>
+         </div>
+         <div n="c.II1,18.">
+            <p>Litui <unclear/>] Bucinae λφ</p>
+         </div>
+         <div n="c.II3,13.">
+            <p>Huc <unclear/>] Illuc Γ</p>
+         </div>
+         <div n="c.II3,26.">
+            <p>Sero enim <hi rend="expanded">an</hi> mature moriaris, explebis sortem Γ</p>
+         </div>
+         <div n="c.II5,6.">
+            <p>Iuuencae] Pro iuuenculae mulieris posuit Γ</p>
+         </div>
+         <div n="c.II5,23.">
+            <p>Discrimen] Discretio Γ</p>
+         </div>
+         <div n="c.II7,16.">
+            <p>Aestuosis] Ebullientibus Γ</p>
+         </div>
+         <div n="c.II8,4.">
+            <p>Vngui <unclear/>] Vngula Γ</p>
+         </div>
+         <div n="c.II11,7.">
+            <p>Lasciuos amores] Flexuosos Γ</p>
+         </div>
+         <div n="c.II11,10.">
+            <p>Vernis <unclear/>] Pro uernalibus Γ</p>
+         </div>
+         <div n="c.II12,26.">
+            <p>Facili saeuitia] Leui luctamine v</p>
+         </div>
+         <div n="c.II13,2.">
+            <p>Sacrilega manu] Violatrice Γ</p>
+         </div>
+         <div n="c.II13,11.">
+            <p>Caducum] Ruinosum Γ</p>
+         </div>
+         <div n="c.II14,8.">
+            <p>Tristi] Infernali Γ</p>
+         </div>
+         <div n="c.II14,13.">
+            <p>Frustra <unclear/>] Incassum Γ</p>
+         </div>
+         <div n="c.II15,2.">
+            <p>Moles] Magnitudines aedificiorum Γ</p>
+         </div>
+         <div n="c.II16,40.">
+            <p>Vulgus] Vilem <hi rend="expanded">turmulam</hi> v</p>
+         </div>
+         <div n="c.II17,8.">
+            <p>Tu es <hi rend="expanded">medietas</hi> meae animae Γ</p>
+         </div>
+         <div n="c.II17,18.">
+            <p>Scorpius] Qui est, ut dicunt, letale signum eo quod, qui in illo fuerint nati, citius moriantur γ</p>
+         </div>
+         <div n="c.II18,18.">
+            <p>Sub ipsum funus] <hi rend="expanded">Sub</hi> ipso <hi rend="expanded">defectu uitae</hi> Γ Idest iam <hi rend="expanded">capularis</hi> γ <gap/>
+               <hi rend="expanded">in extremis</hi>
+               <gap/> γ</p>
+         </div>
+         <div n="c.II18,26.">
+            <p>Salis] Vadis Γ</p>
+         </div>
+         <div n="c.II18,34.">
+            <p>Satelles Orci] Idest C<supplied>h</supplied>aron α recent. Idest miles, Cerberus scilicet r Cerberus miles γv</p>
+         </div>
+         <div n="c.II19,8.">
+            <p>Metuende <unclear/>] Timende γ</p>
+         </div>
+         <div n="c.II19,8.a">
+            <p>T<supplied>h</supplied>yrsi sunt generaliter omnes stipites arborum uel herbarum; dicitur autem ferre Liber pampineam hastam, pro qua t<supplied>h</supplied>yrsum hic posuit f</p>
+         </div>
+         <div n="c.II19,15.">
+            <p>Non leni] Litotes: scilicet pr(a)ecipiti γ</p>
+         </div>
+         <div n="c.II19,19.">
+            <p>Viperino] <hi rend="expanded">Anguineo</hi>, species pro genere Γ</p>
+         </div>
+         <div n="c.II19,25.">
+            <p>Choreis] Saltationibus Γ</p>
+         </div>
+         <div n="c.II20,6.">
+            <p>Sanguis] Prosapia Γ</p>
+         </div>
+         <div n="c.II20,8.">
+            <p>Idest non tenebor claustris infernalibus Γ</p>
+         </div>
+         <div n="c.II20,9.">
+            <p>
+               <hi rend="expanded">Tactus</hi> scilicet iam se dicit in formam cigni transire Γ</p>
+         </div>
+         <div n="c.II20,9.a">
+            <p>Transfiguror in cignum: cignorum enim natura est, ut scabras pelles habeant in cruribus sine plumis, et ei ab inferioribus ad superiora per crura manus ducitur, asperitas pellis sentitur; dum uero a superioribus ad inferiora, <supplied>a</supplied>equa ei plana dicitur f</p>
+         </div>
+         <div n="c.II20,22.">
+            <p>Idest ne murmuraueris Γ</p>
+         </div>
+         <div n="c.III1,30.">
+            <p>Fundus mendax] Infructuosus Γ</p>
+         </div>
+         <div n="c.III1,35.">
+            <p>Redemptor] Emptor uel mutator v</p>
+         </div>
+         <div n="c.III1,44.">
+            <p>Costum] Pro omnibus pigmentis posuit v</p>
+         </div>
+         <div n="c.III2,17.">
+            <p>Repulsae nescius] Repulsionis ignara Γ</p>
+         </div>
+         <div n="c.III3,27.">
+            <p>Pugnaces] Doctos pugna Γ</p>
+         </div>
+         <div n="c.III3,29.">
+            <p>Ductum] Elongatum Γ</p>
+         </div>
+         <div n="c.III3,30.">
+            <p>Protinus <unclear/>] Deinceps Γ</p>
+            <p>Grauis] Inportabilis Γ</p>
+            <p>Insultet] Libere <hi rend="expanded">superuagetur</hi> Γ</p>
+         </div>
+         <div n="c.III3,45.">
+            <p>Late] Diffuse Γ</p>
+         </div>
+         <div n="c.III4,12.">
+            <p>Palumbes] Agrestes columbae Γ</p>
+         </div>
+         <div n="c.III4,17.">
+            <p>Viperis] Pro quolibet diro serpente Γ</p>
+         </div>
+         <div n="c.III4,47.">
+            <p>Diuos] Superos uel semideos Γ</p>
+         </div>
+         <div n="c.III4,55.">
+            <p>Euulsis] Eradicatis Γ</p>
+         </div>
+         <div n="c.III4,56.">
+            <p>Audax] Pr(a)esumptuosus Γ</p>
+         </div>
+         <div n="c.III4,57.">
+            <p>Aegida] Capud Gorgone v</p>
+         </div>
+         <div n="c.III5,6.">
+            <p>Hostium] <foreign xml:lang="grc">ὙΠÉΡΒΑΤΟΝ</foreign>. Sic ordinandum: Et hostium socerorum in armis consenuit. Nam illa per exclamationem in medio, quae Graece dicitur diameses, inlata sunt: Pro curia inuersique mores! γ</p>
+         </div>
+         <div n="c.III5,19.">
+            <p>Delubris <unclear/>] Templis v</p>
+         </div>
+         <div n="c.III5,35.">
+            <p>Lacertis <unclear/>] Brachiis Γ</p>
+         </div>
+         <div n="c.III5,49.">
+            <p>Atqui] Certe γ</p>
+         </div>
+         <div n="c.III6,1.">
+            <p>Inmeritus] Inculpabilis Γ</p>
+         </div>
+         <div n="c.III6,9.">
+            <p>Bis <unclear/>] Duabus uicibus Γ</p>
+         </div>
+         <div n="c.III6,13.">
+            <p>Occupatam] Inuasam Γ</p>
+         </div>
+         <div n="c.III6,40.">
+            <p>Arbitrium] Iussionem Γ</p>
+         </div>
+         <div n="c.III6,42.">
+            <p>Mutaret] Ampliaret Γ</p>
+         </div>
+         <div n="c.III7,2.">
+            <p>Fauonii] Zephiri Γ</p>
+         </div>
+         <div n="c.III7,8.">
+            <p>Insomnis] Peruigil Γ</p>
+         </div>
+         <div n="c.III7,20.">
+            <p>Fallax] Deceptor Γ</p>
+         </div>
+         <div n="c.III7,21.">
+            <p>Frustra <unclear/>] Nequiquam Γ</p>
+         </div>
+         <div n="c.III8,8.">
+            <p>Ictu <unclear/>] Lapsu Γ</p>
+         </div>
+         <div n="c.III8,10.">
+            <p>Corticem] Coopertorium Γ</p>
+            <p>Adstrictum] Superlitum Γ</p>
+         </div>
+         <div n="c.III8,11.">
+            <p>Amphorae] Vasis uinarii Γ</p>
+         </div>
+         <div n="c.III8,15.">
+            <p>Esto <unclear/>] Pro sit Γ</p>
+         </div>
+         <div n="c.III9,10.">
+            <p>Modos] Cantilenas Γ</p>
+         </div>
+         <div n="c.III9,15.">
+            <p>Bis patiar mori] Idest <hi rend="expanded">biothanata</hi> fieri b</p>
+         </div>
+         <div n="c.III9,18.">
+            <p>Cogit] Coadunat Γ</p>
+         </div>
+         <div n="c.III9,21.">
+            <p>Quamquam <unclear/>] Quamuis Γ</p>
+         </div>
+         <div n="c.III10,6.">
+            <p>Satum <unclear/>] Plantatum Γ</p>
+         </div>
+         <div n="c.III10,7.">
+            <p>Glaciet] In glaciem stringat Γ</p>
+         </div>
+         <div n="c.III10,9.">
+            <p>Ingratam] Abhominabilem Γ</p>
+         </div>
+         <div n="c.III10,13.">
+            <p>O] Aduerbium optandi Γ</p>
+         </div>
+         <div n="c.III10,18.">
+            <p>Anguibus <unclear/>] Serpentibus Γ</p>
+         </div>
+         <div n="c.III11,2.">
+            <p>Mouit] Monere fecit Γ</p>
+         </div>
+         <div n="c.III11,13.">
+            <p>Tigres] Animalia uelocissima Γ</p>
+         </div>
+         <div n="c.III11,19.">
+            <p>Sanies] Corruptio Γ</p>
+         </div>
+         <div n="c.III11,21.">
+            <p>Ixion Tityosque] Gigantes fuerunt Γ</p>
+         </div>
+         <div n="c.III11,24.">
+            <p>Mulces] Refoues Γ</p>
+         </div>
+         <div n="c.III.11,35.">
+            <p>Splendide mendax] Pulchrum enim est pro iustitia mentiri Γ</p>
+         </div>
+         <div n="c.III11,45.">
+            <p>Saeuis] Inportabilibus Γ</p>
+         </div>
+         <div n="c.III11,52.">
+            <p>Scalpe <unclear/>] Caela Γ</p>
+         </div>
+         <div n="c.III13,14.">
+            <p>Cauis <unclear/>] Antralibus Γ</p>
+         </div>
+         <div n="c.III14,24.">
+            <p>Abito <unclear/>] Vade Γ</p>
+         </div>
+         <div n="c.III15,8.">
+            <p>Ostendit <gap/> filia<supplied>m</supplied> eius uirosam esse γ</p>
+         </div>
+         <div n="c.III15,12.">
+            <p>Lasciuae] <hi rend="expanded">Petulcae</hi> Γ</p>
+         </div>
+         <div n="c.III16,19.">
+            <p>Conspicuum] Toruum Γ</p>
+         </div>
+         <div n="c.III16,28.">
+            <p>Sufficit mihi pusillitas mea b</p>
+         </div>
+         <div n="c.III17,2.">
+            <p>Quando] Siquidem Γ</p>
+         </div>
+         <div n="c.III17,12.">
+            <p>Augur] Diuinatrix pluuiae Γ</p>
+         </div>
+         <div n="c.III18,4.">
+            <p>Aequus] Non nociuus Γ</p>
+         </div>
+         <div n="c.III18,10.">
+            <p>Annualia festa Γ</p>
+         </div>
+         <div n="c.III18,14.">
+            <p>Etiam insensibilia laetantur Γ</p>
+         </div>
+         <div n="c.III19,12.">
+            <p>Miscentur] Propinantur Γ</p>
+         </div>
+         <div n="c.III19,16.">
+            <p>Metuens] Nomen est, et ideo genitiuum trahit Γ</p>
+         </div>
+         <div n="c.III19,26.">
+            <p>Vespero] Occidentali Lucifero Γ</p>
+         </div>
+         <div n="c.III19,28.">
+            <p>Lentus] <hi rend="expanded">Adhaesibilis</hi> Γ</p>
+         </div>
+         <div n="c.III20,14.">
+            <p>Odoratis] Vngentatis Γ</p>
+         </div>
+         <div n="c.III22,1.">
+            <p>Venatrix Γ</p>
+         </div>
+         <div n="c.III23,10.">
+            <p>In nemorosis locis Γ</p>
+         </div>
+         <div n="c.III23,16.">
+            <p>Fragili] <hi rend="expanded">Brisili</hi> Γ</p>
+         </div>
+         <div n="c.III23,18.">
+            <p>Sumptuosa] Fluxa Γ</p>
+         </div>
+         <div n="c.III24,17.">
+            <p>Apud nos quidem <hi rend="expanded">odiunt</hi> nouercae filios alienos, apud illos uero eos ita nutriunt et diligunt ut filios, non ut <hi rend="expanded">filiastros</hi> αb</p>
+         </div>
+         <div n="c.III24,31.">
+            <p>Bonos, inquid, homines et omni uirtute plenos, quos incolumes uidemus per inuidiam <hi rend="expanded">odientes</hi>, mortuos qu<supplied>a</supplied>erimus γ</p>
+         </div>
+         <div n="c.III24,32.">
+            <p>Ex oculis] Ex intellectibus r</p>
+         </div>
+         <div n="c.III24,39.">
+            <p>In cristallum coactae Γ</p>
+         </div>
+         <div n="c.III24,62.">
+            <p>Improbae] Inexplebiles Γ</p>
+         </div>
+         <div n="c.III26,5.">
+            <p>Laeuum <unclear/>] Sinistrum Γ</p>
+         </div>
+         <div n="c.III26,6.">
+            <p>Lucida] <hi rend="expanded">Luciflua</hi> Γ</p>
+         </div>
+         <div n="c.III27,1.">
+            <p>Parrae] Parua auis est Γ</p>
+         </div>
+         <div n="c.III27,1.a">
+            <p>Recinentis <unclear/>] Recantantis Γ</p>
+         </div>
+         <div n="c.III27,23.">
+            <p>Nigri] Nociui Γ</p>
+         </div>
+         <div n="c.III27,27.">
+            <p>Beluis] Caetibus marinis Γ</p>
+         </div>
+         <div n="c.III27,30.">
+            <p>Opifex] Operatrix b</p>
+         </div>
+         <div n="c.III27,31.">
+            <p>Sublustris nox dicitur, quando luna parum lucet αb</p>
+         </div>
+         <div n="c.III27,52.">
+            <p>Nuda] Sine adiutorio Γ</p>
+         </div>
+         <div n="c.III27,63.">
+            <p>Erile <unclear/>] Dominicum Γ</p>
+         </div>
+         <div n="c.III28,7.">
+            <p>Horreo] Penu, promtuario Γ</p>
+         </div>
+         <div n="c.III28,8.">
+            <p>Amphoram <unclear/>] Cadum Γ</p>
+         </div>
+         <div n="c.III29,8.">
+            <p>Iuga] Territoria in collibus sita Γ</p>
+         </div>
+         <div n="c.III29,15.">
+            <p>Auleis] Cortinis Γ</p>
+         </div>
+         <div n="c.III29,43.">
+            <p>Vixi] Quiete <hi rend="expanded">degui</hi> Γ</p>
+         </div>
+         <div n="c.III29,57.">
+            <p>Mugiat] Reboet Γ</p>
+         </div>
+         <div n="c.III29,61.">
+            <p>Addant] Augmentent Γ</p>
+         </div>
+         <div n="c.III30,7.">
+            <p>Libitinam] Capulum Γ</p>
+         </div>
+         <div n="c.III30,10.">
+            <p>Violens] Impetuosus Γ</p>
+         </div>
+         <div n="c.IIII3,6.">
+            <p>Deliis] Apollineis Γ</p>
+         </div>
+         <div n="c.IIII3,12.">
+            <p>Aeolio carmine] <gap/> quinque autem sunt caracteres sermonum: Atticus, Asianus, Aeolius, communis, Rhodius. Ex his quidam lirici caractere Aeolio sunt usi γ</p>
+         </div>
+         <div n="c.IIII4,1.">
+            <p>In perihodo principii huius duplicem facit comparationem γ</p>
+         </div>
+         <div n="c.IIII4,17.">
+            <p>Reti] Gens Galliarum r</p>
+            <p>Retii, Vindelici, Norici, Illirici et Baguarii unum sunt α</p>
+         </div>
+         <div n="c.IIII4,29.">
+            <p>Sententialiter dicit Γ</p>
+         </div>
+         <div n="c.IIII4,34.">
+            <p>Rectique cultus] <gap/> informationes intellegendum est Γ</p>
+         </div>
+         <div n="c.IIII4,38.">
+            <p>Metaurum] Fluuius Galliae, alii dicunt Italiae Γ</p>
+         </div>
+         <div n="c.IIII4,51.">
+            <p>Sectamur ultro] Peruerse Γ</p>
+         </div>
+         <div n="c.IIII4,64.">
+            <p>Est autem iuxta Thebas desertum omnibus monstris plenum. Sunt enim ibi onocentauri, leones, lamiae, draconum et omnia monstrorum genera α</p>
+         </div>
+         <div n="c.IIII4,65.">
+            <p>Merso mersas pr(a)eteritum perfectum mersaui facit, et est actiuum; alterum autem uerbum mergo mergis pr(a)eteritum perfectum mersi facit, et est neutrum Γ</p>
+         </div>
+         <div n="c.IIII5,19.">
+            <p>Volitant] Commeant Γ</p>
+         </div>
+         <div n="c.IIII5,24.">
+            <p>Numquam <hi rend="expanded">criminosis</hi> poena differtur Γ</p>
+         </div>
+         <div n="c.IIII6,18.">
+            <p>Nescios fari] Infantes perifrasticos dicit Γ</p>
+         </div>
+         <div n="c.IIII6,21.">
+            <p>Victus] Flexus Γ</p>
+         </div>
+         <div n="c.IIII6,28.">
+            <p>Agyieu] Villanus, quia in uillis eius statuae erant Γ</p>
+         </div>
+         <div n="c.IIII6,39.">
+            <p>Quia omnia crescunt cum luna Γ</p>
+         </div>
+         <div n="c.IIII7,4.">
+            <p>Flumina praetereunt] <gap/> Aliter pr<supplied>a</supplied>etereunt <hi rend="expanded">intracurrunt</hi> ac per hoc non transcendunt Γ</p>
+         </div>
+         <div n="c.IIII7,21.">
+            <p>
+               <gap/> cum de te absque ullo fuco splendide et lucide iudicauerit Γ</p>
+         </div>
+         <div n="c.IIII7,25.">
+            <p>
+               <gap/> Licet ad uitam reuocatus <del>dicatur</del>
+            </p>
+            <p>Hippolytus tamen hac potuit non luce teneri Γ</p>
+         </div>
+         <div n="c.IIII9,2.">
+            <p>Verticosus est iste fluuius Γ</p>
+         </div>
+         <div n="c.IIII12,2.">
+            <p>Vt alibi: Mollitque animos uentorum Γ</p>
+         </div>
+         <div n="c.IIII12,10.">
+            <p>Pan curat oues: Pan deus Arc<del>h</del>adiae Γ</p>
+         </div>
+         <div n="c.IIII12,17.">
+            <p>Onix] Ampulla est marmorea quam dicunt Gr(a)eci <hi rend="expanded">onixen</hi>, aut certe mensura est ipsius pigmenti Γ</p>
+         </div>
+         <div n="c.IIII12,17.a">
+            <p>Cadum] Orcam; ut: Quae deinde bonus cadis honerarat Acestes Γ</p>
+         </div>
+         <div n="c.IIII13,25.">
+            <p>
+               <hi rend="expanded">Annositate</hi> similem fecerunt te fata uetulae cornicis Γ</p>
+         </div>
+         <div n="c.IIII14,33.">
+            <p>Quoniam <hi rend="expanded">coniecturale est</hi>, <hi rend="expanded">utrum</hi> propter religionem Caesaris uicerit Drusus Genaunos Γ</p>
+         </div>
+         <div n="c.IIII15,6.">
+            <p>Signa] Vexilla aquilarum et draconum v</p>
+         </div>
+         <div n="c.IIII15,20.">
+            <p>Inimicat] Statius in secundo libro: Inimicent classica turmas r</p>
+         </div>
+         <div n="c.IIII15,21.">
+            <p>Danubium] Fluuius Germaniae Γ</p>
+         </div>
+         <div n="epo.1,27.">
+            <p>Sidus feruidum] Scilicet Cancri f</p>
+         </div>
+         <div n="epo.1,34.">
+            <p>Nepos] <gap/> uel etiam a nepa serpente qui omnes deuorat natos praeter unum qui latenter in setis dorsi eius inuadit f</p>
+         </div>
+         <div n="epo.2,9.">
+            <p>Adulta] Incrementata b</p>
+         </div>
+         <div n="epo.2,13.">
+            <p>Inutiles] Idest steriles, infructuosos Γ</p>
+         </div>
+         <div n="epo.2,15.">
+            <p>Pressa] Eliquata Γ</p>
+         </div>
+         <div n="epo.2,19.">
+            <p>Admiratiue bf</p>
+         </div>
+         <div n="epo.2,45.">
+            <p>Cratibus textis] Caulis septis Γ</p>
+         </div>
+         <div n="epo.2,47.">
+            <p>Quod autem ‘horna’ dixit, ad idioma rusticae pertinet simplicitatis Γ</p>
+         </div>
+         <div n="epo.2,53.">
+            <p>Afra auis] Idest gallina maior v</p>
+         </div>
+         <div n="epo.2,65.">
+            <p>
+               <gap/> familiosae v</p>
+         </div>
+         <div n="epo.3,2.">
+            <p>Fregerit] Strangulauerit v</p>
+         </div>
+         <div n="epo.5,17.">
+            <p>Caprificus arbusculum est nascens in parietibus, et dicitur quasi caprarum ficus, quod rustice dicitur caprifolium Γ</p>
+         </div>
+         <div n="epo.5,19.">
+            <p>Ranae] Idest bufonis v</p>
+         </div>
+         <div n="epo.5,28.">
+            <p>Echinus] Genus maritimi animalis, quod nauim cui adh<supplied>a</supplied>eserit stare immobiliter facit. Est autem hispidum paruumque r</p>
+         </div>
+         <div n="epo.5,40.">
+            <p>Pupulae <unclear/>] Vel pupillae quas dicimus oculorum esse v</p>
+         </div>
+         <div n="epo.5,58.">
+            <p>Suburanae canes] A ciuitate uel platea v</p>
+         </div>
+         <div n="epo.5,84.">
+            <p>Lenire] Lenibat Γ</p>
+         </div>
+         <div n="epo.5,84.a">
+            <p>Voces impias] <hi rend="expanded">Incantatrices</hi> b</p>
+         </div>
+         <div n="epo.6,6.">
+            <p>Vis] Efficacia Γ; efficaciae Γ</p>
+         </div>
+         <div n="epo.6,9.">
+            <p>Comparat illum nugaci et guloso cani, qui ut horribili uoce semel aut bis implet nemus, si odoratur cadauer, desistit persequi feram, com<del>m</del>edens cadauer. Ac per hoc datur intellegi Cassium <hi rend="expanded">edulio</hi> a detractionibus cessare r</p>
+         </div>
+         <div n="epo.6,16.">
+            <p>Vt puer <hi rend="expanded">inuindicatus</hi> plorabo Γ</p>
+         </div>
+         <div n="epo.7,2.">
+            <p>Enses conditi] Iam in uagina constituti Γ</p>
+         </div>
+         <div n="epo.9,16.">
+            <p>Conopeum est genus retis uel tentorii ad prohibendos culices et muscas abigendas</p>
+            <p>Conopeum] Rete muscarum α</p>
+         </div>
+         <div n="epo.9,36.">
+            <p>Metire nobis Caecubum] Aut quod dicunt plebei <hi rend="expanded">mensuram</hi> Γ</p>
+         </div>
+         <div n="epo.12,12.">
+            <p>Tenta cubilia] Cortinas in cubilibus tentas b</p>
+         </div>
+         <div n="epo.12,12.a">
+            <p>Tectaque] Stragulis cooperta Γ</p>
+         </div>
+         <div n="epo.12,23.">
+            <p>Aequales] Co<supplied>a</supplied>euos b</p>
+         </div>
+         <div n="epo.13,10.">
+            <p>Leuare] <foreign xml:lang="grc">Ἐπικουφίσαι</foreign> γ</p>
+         </div>
+         <div n="epo.13,16.">
+            <p>Caerula] Marina aut cyanei coloris Γ</p>
+         </div>
+         <div n="epo.14,3.">
+            <p>Lethaeos] Obliuiales r</p>
+         </div>
+         <div n="epo.15,21.">
+            <p>Vnde etiam Apuleius dicit similiter animam suam fuisse in corpore asini et meminisse deuexisse plurima sagmata et onera in Egiptum. Vnde etiam facit librum quendam, quem appellat de aureo asino f</p>
+         </div>
+         <div n="epo.16,6.">
+            <p>Alobrox idest <hi rend="expanded">Burchundio</hi> α</p>
+         </div>
+         <div n="epo.16,6.a">
+            <p>Ipsi Galli Rufi qui et Sequa<supplied>ni</supplied>
+               <gap/> aut a Vesontio ciuitate b</p>
+         </div>
+         <div n="epo.16,17.">
+            <p>In Burgundia Massiliam condiderunt z</p>
+         </div>
+         <div n="epo.16,45.">
+            <p>Caulis autem generale nomen est omnium herbarum uel arborum omniumque fruticum. Inde legimus: Cum iam uiderimus ca<supplied>ul</supplied>iculo<supplied>s</supplied> foliorum procedere, scitote, quia <supplied>a</supplied>estas affinis est, idest prima arborum folia. Legimus etiam in historiis Romanorum, quod, si quis eorum uulnus in praeliis excepisset, domestico caule curabatur f</p>
+         </div>
+         <div n="epo.16,49.">
+            <p>Multra feminini generis est in singulari numero. Virgil.: Bis uenit ad multram binos a. u. f. In plurali autem numero neutri, sicut hoc loco. Est autem multra uas, ubi pressum recipitur. Mu<supplied>l</supplied>trale uero locus est, in quo mulgentur pecora f</p>
+         </div>
+         <div n="epo.17,1.">
+            <p>Efficaci] <hi rend="expanded">Perfectrici</hi> arti magicae Γ</p>
+         </div>
+         <div n="epo.17,37.">
+            <p>Cum fide] Sine praetermissione Γ</p>
+         </div>
+         <div n="epo.17,51.">
+            <p>Obstetrix] Quae obstat dolori parturientis Γ</p>
+         </div>
+         <div n="epo.17,71.">
+            <p>Norica ipsa est Venetia b</p>
+         </div>
+         <div n="epo.17,79.">
+            <p>Viuificare b</p>
+         </div>
+         <div n="c.s.54.">
+            <p>Secures] Quia illo tempore magnates eas deferebant f</p>
+         </div>
+         <div n="c.s.64.">
+            <p>Corporis artus] <foreign xml:lang="grc">Περιφραστικῶς</foreign> corpora Γ</p>
+         </div>
+         <div n="s.I1,10.">
+            <p>Sub galli cantum] Gallicinio ipso Γ</p>
+         </div>
+         <div n="s.I1,19.">
+            <p>Mutatis professionibus uestris Γ</p>
+         </div>
+         <div n="s.I1,43.">
+            <p>Comminuas] Minutatim consumas Γ</p>
+         </div>
+         <div n="s.I1,53.">
+            <p>Granaria] <hi rend="expanded">Repostoria</hi> Γ</p>
+         </div>
+         <div n="s.I1,75.">
+            <p>Veste, calciamentis et lauacro Γ</p>
+         </div>
+         <div n="s.I1,99.">
+            <p>Hic libertam pro amica quidam accipiunt, alii uero libertam Γ</p>
+         </div>
+         <div n="s.I1,107.">
+            <p>
+               <hi rend="expanded">Rectitudo</hi> v</p>
+         </div>
+         <div n="s.I2,1.">
+            <p>
+               <hi rend="expanded">Venditrices</hi> Γ</p>
+         </div>
+         <div n="s.I2,19.">
+            <p>Expensam Γ</p>
+         </div>
+         <div n="s.I2,27.">
+            <p>Pastillos] <hi rend="expanded">Timiamatis</hi> vψz. Ex uipera fiunt pastilli, qui tiriaci uocantur a Grecis; posuit autem pro quolibet odore Γ cons. F</p>
+         </div>
+         <div n="s.I2,29.">
+            <p>Instita] Limbus quod et <hi rend="expanded">fresum</hi> potest accipi F <foreign xml:lang="grc">πέζζα</foreign> γ, quod togae subsuebatur, quo matron<supplied>a</supplied>e utebantur γ</p>
+         </div>
+         <div n="s.I2,32.">
+            <p>Macte] Cresce Γ</p>
+         </div>
+         <div n="s.I2,34.">
+            <p>Ad prostibulum ire v</p>
+         </div>
+         <div n="s.I2,35.">
+            <p>Permolere] <hi rend="expanded">Perstruprari</hi> F</p>
+         </div>
+         <div n="s.I2,45.">
+            <p>Testes] Testones Fz</p>
+         </div>
+         <div n="s.I2,63.">
+            <p>Togata] Plebeia, quia matronae stola utebantur, plebeiae toga Γ</p>
+         </div>
+         <div n="s.I2,81.">
+            <p>Apostrofam facit ad puerum f</p>
+         </div>
+         <div n="s.I2,83.">
+            <p>Sine fucis] Sine extrariis ornamentis Γ</p>
+         </div>
+         <div n="s.I2,98.">
+            <p>Lectica genus uehiculi est matronarum, ubi totum corpus continetur, ita ut operari inibi possit, habens hinc inde fenestras Fz</p>
+         </div>
+         <div n="s.I2,98.a">
+            <p>Ciniflones] Ministri calamistrorum vz</p>
+         </div>
+         <div n="s.I2,99.">
+            <p>Cois] <gap/> uocantur alio nomine tricaptae seu multicia et teristria Fz</p>
+         </div>
+         <div n="s.I2,123.">
+            <p>Gibberosa Γ</p>
+         </div>
+         <div n="s.I2,126.">
+            <p>Egeria] Nympha uxor Numae Pompilii Γ</p>
+         </div>
+         <div n="s.I2,130.">
+            <p>Ancilla conscia conciliatrix Γ</p>
+         </div>
+         <div n="s.I2,133.">
+            <p>Pereant] Propter redditionem stupri v quod timent adulteratores z</p>
+         </div>
+         <div n="s.I3,37.">
+            <p>Filix] Herba incommoda Γ</p>
+         </div>
+         <div n="s.I3,40.">
+            <p>Polyp<del>p</del>us genus est piscis marini maximam delectationem suo esu praestans F</p>
+         </div>
+         <div n="s.I3,45.">
+            <p>Male paruus] Dedecorose paruus, quia semipedalis fuit γ</p>
+         </div>
+         <div n="s.I3,54.">
+            <p>Subportatio uitiorum z</p>
+         </div>
+         <div n="s.13,56.">
+            <p>Incrustare] Stagnare γ</p>
+         </div>
+         <div n="s.I3,59.">
+            <p>Vulnerabile Γ</p>
+         </div>
+         <div n="s.I3,80.">
+            <p>Patinam] Scutellam FDzvf</p>
+         </div>
+         <div n="s.I3,100.">
+            <p>Mutum <gap/> pecus] Inrationabiles DFz</p>
+         </div>
+         <div n="s.13,102.">
+            <p>Vsus] Indigentia Γ</p>
+         </div>
+         <div n="s.13,119.">
+            <p>Scutica <gap/> est flagellum puerorum ex corio, quod alio nomine <hi rend="expanded">angulla</hi> uocatur DFz</p>
+         </div>
+         <div n="s.I3,127.">
+            <p>Crepidas] Genus calciamentorum γ, idest utrique aptum pedi</p>
+         </div>
+         <div n="s.I3,131.">
+            <p>Taberna] Idest <hi rend="expanded">tuguriunculo</hi> Ff</p>
+         </div>
+         <div n="s.I3,133.">
+            <p>Inuehitur <gap/> irrisorie z</p>
+         </div>
+         <div n="s.I3,134.">
+            <p>Fuste] Clauali r</p>
+         </div>
+         <div n="s.I4,12.">
+            <p>Garrulus] Superfluus Γ</p>
+         </div>
+         <div n="s.I4,21.">
+            <p>Spontanea uoluntate DFf</p>
+         </div>
+         <div n="s.I4,21.a">
+            <p>Bonorum <gap/> poetarum carmina cum imaginibus ipsorum in bibliotheca Apollinis recondebantur et insuper <hi rend="expanded">aut<supplied>h</supplied>entici</hi> eorum DFf</p>
+         </div>
+         <div n="s.I4,22.">
+            <p>Delatis] In armarium vD</p>
+         </div>
+         <div n="s.I4,32.">
+            <p>Summa] De cumulo capitali F</p>
+         </div>
+         <div n="s.I4,38.">
+            <p>Agedum] Terentianum est istud, idest age adhuc Ff</p>
+            <p>Vsitata locutio apud Terentium vD</p>
+         </div>
+         <div n="s.I4,101.">
+            <p>Afore <unclear/>] Aut abesse aut afuturum esse Γ</p>
+         </div>
+         <div n="s.I5,3.">
+            <p>Forum] Mercatum DF</p>
+         </div>
+         <div n="s.I5,8sq.">
+            <p>Haud animo aequo expectans comites] Quia illi manducabant DF</p>
+         </div>
+         <div n="s.I5,12.">
+            <p>Appelle] Applica Γ</p>
+         </div>
+         <div n="s.I5,25.">
+            <p>Repimus] Ambulauimus Γ</p>
+         </div>
+         <div n="s.I5,32.">
+            <p>Ad unguem factus] Ad lineam probatissimus Γ</p>
+         </div>
+         <div n="s.I5,36.">
+            <p>Vatillum] Diminutiuum a uas<del>a</del>e f</p>
+            <p>Turibulum D</p>
+         </div>
+         <div n="s.I5,49.">
+            <p>Pila] <foreign xml:lang="grc">CΦΗΡa</foreign> γ</p>
+         </div>
+         <div n="s.I5,61.">
+            <p>Quia morbum cancrum habuit, qui solet fieri in Campania D</p>
+         </div>
+         <div n="s.I5,73.">
+            <p>Vaga] Epitheton DFvf</p>
+         </div>
+         <div n="s.I5,87.">
+            <p>Est] S. possibile DFf</p>
+         </div>
+         <div n="s.I6,17.">
+            <p>In titulis] Scilicet maiorum Γ</p>
+         </div>
+         <div n="s.I6,39.">
+            <p>Deicere] Proceleumaticus L</p>
+         </div>
+         <div n="s.I6,42.">
+            <p>Plostra] Plaustra Γ</p>
+         </div>
+         <div n="s.I6,43.">
+            <p>Clamosum in causis agendis DF</p>
+         </div>
+         <div n="s.I6,49.">
+            <p>Forsit <unclear/>] Forsitan Γ</p>
+         </div>
+         <div n="s.I6,57.">
+            <p>Infans] Ineloquens DFv</p>
+         </div>
+         <div n="s.I6,59.">
+            <p>Satyreiano] Idest Alamanno u</p>
+         </div>
+         <div n="s.I6,68.">
+            <p>Lustra] Popinas meretricum Ff</p>
+            <p>Lupanaria, alii dicunt popinas Γ</p>
+         </div>
+         <div n="s.I6,87.">
+            <p>Questus] Causatus DFvf</p>
+         </div>
+         <div n="s.I6,97.">
+            <p>Sellis] Praefectura DFv</p>
+         </div>
+         <div n="s.I6,106.">
+            <p>Eques] Sessor γ</p>
+         </div>
+         <div n="s.I6,117.">
+            <p>Echinus] Ampullam uitream significat Ff</p>
+            <p>Vitrea ampul<supplied>l</supplied>a v</p>
+         </div>
+         <div n="s.I6,124.">
+            <p>Natta] Nomen tenacissimi usque ad immunditiem Γ</p>
+         </div>
+         <div n="s.I6,126.">
+            <p>Sol acrior] Hora sexta DF</p>
+         </div>
+         <div n="s.I6,127.">
+            <p>Dicitur enim in medicinalibus libris, quod cibi tempore Caniculae auide sumpti infirmitatem generant DF</p>
+         </div>
+         <div n="s.I6,128.">
+            <p>Domesticus] Domi constitutus Γ</p>
+         </div>
+         <div n="s.I7,2.">
+            <p>Hibrida] Ac si diceret <hi rend="expanded">semicanis</hi> Γ</p>
+         </div>
+         <div n="s.I7,3.">
+            <p>Per lippos <gap/> significat tabernas medicorum DF</p>
+         </div>
+         <div n="s.I7,10.">
+            <p>Molesti] Calumniosi Γ</p>
+         </div>
+         <div n="s.I7,24.">
+            <p>Salubres] Non nociuas DFv</p>
+         </div>
+         <div n="s.I8,1.">
+            <p>Inutile] Nulli fabric<supplied>a</supplied>e aptum DFf</p>
+            <p>Null<supplied>a</supplied>e rei aptum v</p>
+         </div>
+         <div n="s.I8,2.">
+            <p>Faber] Carpentarius v</p>
+         </div>
+         <div n="s.I8,9.">
+            <p>Conseruus] Pro conpauper Γb</p>
+            <p>
+               <hi rend="expanded">Funerator</hi> DFvf</p>
+         </div>
+         <div n="s.I8,9.a">
+            <p>Arca] Pro loculo Γ</p>
+         </div>
+         <div n="s.I8,19.">
+            <p>Has] Cantatrices f</p>
+         </div>
+         <div n="s.I8,33.">
+            <p>Hecaten] Dea inferni centum potestatum DFv</p>
+         </div>
+         <div n="s.I8,45.">
+            <p>Pepedi] <foreign xml:lang="grc">Ἀπέπαρδον</foreign> γ</p>
+         </div>
+         <div n="s.I8,48.">
+            <p>Caliendrum <unclear/>] Idest galeram DFvf</p>
+         </div>
+         <div n="s.I8,50.">
+            <p>Vincula] Ligamina maleficii DFvf</p>
+         </div>
+         <div n="s.I9,11.">
+            <p>Ira <hi rend="expanded">excerebratus</hi> DFv</p>
+         </div>
+         <div n="s.I9,15.">
+            <p>Vsque] Iugiter Γ</p>
+         </div>
+         <div n="s.I9,19.">
+            <p>Non sum piger] Idest possum multum ambulare Γ</p>
+         </div>
+         <div n="s.I9,37.">
+            <p>Post transgressionem placiti et fideiussores lege coartantur et maiora redduntur DFv</p>
+         </div>
+         <div n="s.I9,39.">
+            <p>Haud <unclear/>] Non F</p>
+         </div>
+         <div n="s.I9,57.">
+            <p>Hodie] Propter unum diem DFv</p>
+         </div>
+         <div n="s.I9,64.">
+            <p>Lentissima] Flexibilia Γ</p>
+         </div>
+         <div n="s.I9,70.">
+            <p>Curtis] Recutitis Γ</p>
+            <p>Qui pellicula imminuti sunt Γ</p>
+         </div>
+         <div n="s.I10,35.">
+            <p>Numerositate DFvf</p>
+         </div>
+         <div n="s.I10,51.">
+            <p>Plura relinquendis] Ab his, quae relinquenda sunt DFvf</p>
+         </div>
+         <div n="s.I10,71.">
+            <p>Scaberet] Scalperet Γ</p>
+         </div>
+         <div n="s.I10,75.">
+            <p>Vilibus in ludis] Apud librarios in scholis Γ</p>
+         </div>
+         <div n="s.I10,82.">
+            <p>Valgius et] Figura <foreign xml:lang="grc">ἀναστροφή</foreign> Γ</p>
+         </div>
+         <div n="s.I10,91.">
+            <p>In conuenticulo puellarum DF</p>
+         </div>
+         <div n="s.II1,3.">
+            <p>Similis] Accusatiuo casu Γ</p>
+         </div>
+         <div n="s.II1,13.">
+            <p>Pila dicuntur arma in summitate rotunda in modum <hi rend="expanded">cuntorum</hi>
+            </p>
+         </div>
+         <div n="s.II1,20.">
+            <p>Palpor] Blandior Γ</p>
+         </div>
+         <div n="s.II1,25.">
+            <p>Pugnis] Cestibus, pugillatu Γ</p>
+         </div>
+         <div n="s.II1,60.">
+            <p>Metuo siquidem ne et</p>
+         </div>
+         <div n="s.II2,14.">
+            <p>Inanis] Famelicus E</p>
+         </div>
+         <div n="s.II2,23.">
+            <p>Posito pauone in mensa et <hi rend="expanded">orniche</hi> DFv</p>
+         </div>
+         <div n="s.II2,24.">
+            <p>Tergere] Fricare DFv</p>
+         </div>
+         <div n="s.II2,40.">
+            <p>Arpiis] Auibus Ff</p>
+         </div>
+         <div n="s.II2,43.">
+            <p>Aegrum] Crapulatum DFvf</p>
+         </div>
+         <div n="s.II2,43.a">
+            <p>Rapulum genus radicis est DF</p>
+         </div>
+         <div n="s.II2,43.b">
+            <p>Plenus] <hi rend="expanded">Saturus</hi> F</p>
+         </div>
+         <div n="s.II2,44.">
+            <p>Oleis] Pro oliuis γ</p>
+         </div>
+         <div n="s.II2,57.">
+            <p>Oleas] Oliuas Γ</p>
+         </div>
+         <div n="s.II2,57.a">
+            <p>Est] Comedit DF</p>
+         </div>
+         <div n="s.II2,58.">
+            <p>Mutatum <gap/> uinum] Defecatum cζ <hi rend="expanded">Reaedificatum</hi> uetustum DF</p>
+         </div>
+         <div n="s.II2,70.">
+            <p>Parcitas vf</p>
+         </div>
+         <div n="s.II2,76.">
+            <p>Pituita] Longa causa metri L</p>
+         </div>
+         <div n="s.II2,88.">
+            <p>Dura ualetudo] Infirmitas DF</p>
+         </div>
+         <div n="s.II3,4.">
+            <p>Sermone] Pr(a)edicatione Γ</p>
+         </div>
+         <div n="s.Il3,5.">
+            <p>Quid facies in sollemnitatibus Ff</p>
+         </div>
+         <div n="s.II3,8.">
+            <p>Est endiadin figura F</p>
+         </div>
+         <div n="s.II3,11.">
+            <p>Stipare] Artare horum libros Γ</p>
+            <p>Menandro] Deba<supplied>ch</supplied>anti Γ</p>
+         </div>
+         <div n="s.II3,14.">
+            <p>Syren siue <hi rend="expanded">Syrena</hi> piscis est marinus, qui suauitate suae cantilenae decipit nautas, quam posuit hic pro delectatione otiositatis Ff</p>
+         </div>
+         <div n="s.II3,19.">
+            <p>Fracta] <hi rend="expanded">Minutata</hi> Fv</p>
+         </div>
+         <div n="s.II3,21.">
+            <p>Causa <hi rend="expanded">pretiositatis</hi> Ff</p>
+            <p>Mercurius <gap/> preest mercatoribus, unde dictus est quasi mercatorum kyrios idest dominus Ff</p>
+         </div>
+         <div n="s.II3,22.">
+            <p>Fusum] Fusile DF</p>
+         </div>
+         <div n="s.II3,26.">
+            <p>Sicut negotiatores et cociones transeunt de uno loco ad alium locum, qui et <hi rend="expanded">arriblatones</hi> dicuntur lingua Romana Ff</p>
+         </div>
+         <div n="s.II3,30.">
+            <p>Let<supplied>h</supplied>argicus] Cardiaca passio v</p>
+         </div>
+         <div n="s.II3,45.">
+            <p>Formula] Chrisippi regula Γ</p>
+         </div>
+         <div n="s.II3,69.">
+            <p>Nodosi] Argumentosi E</p>
+            <p>Nodositates in indiciis adinuenerunt Ff</p>
+         </div>
+         <div n="s.II3,106.">
+            <p>Scalpra, idest G<supplied>raece</supplied>
+               <hi rend="expanded">calopodes</hi> F</p>
+            <p>Scalpra] Kalepodas v</p>
+         </div>
+         <div n="s.II3,107.">
+            <p>Mercataris] Mercimoniis vf</p>
+         </div>
+         <div n="s.II3,117.">
+            <p>Stramentis] Straminibus Fvf</p>
+         </div>
+         <div n="s.II8,118.">
+            <p>Stragula] Pretiosa, plumario opere facta, quae et forum, idest culcita Grecisca Ff</p>
+            <p>Pretiosa, opere <hi rend="expanded">polimitario</hi> facta γ</p>
+         </div>
+         <div n="s.II3,126.">
+            <p>Tinea capitis, quae solet prouenire, dum caput neglegitur pectinando et lauando F</p>
+         </div>
+         <div n="s.II3,144.">
+            <p>Trulla] Aut uimineum aut fictile uas E</p>
+            <p>Vas fictile γ</p>
+         </div>
+         <div n="s.II3,148.">
+            <p>Excitat] Sanat <hi rend="expanded">ab</hi> infirmitate F</p>
+         </div>
+         <div n="s.II3,155.">
+            <p>Oriza genus est subtilissimae pollinis, idest farinae, unde cum oleo et pigmentis tisanae fiunt satis congruae infirmis γF</p>
+         </div>
+         <div n="s.II3,156.">
+            <p>Octussibus] Octo quadrantibus Γ</p>
+            <p>Octo assibus; hic octussis Γ</p>
+         </div>
+         <div n="s.II3,229.">
+            <p>Scurris] Istrionibus Tuscis f</p>
+         </div>
+         <div n="s.II3,229.a">
+            <p>Notandum neutro genere macellum Γ</p>
+         </div>
+         <div n="s.II3,241.">
+            <p>Bacam] Vnionem albam Γ Vnionem f</p>
+         </div>
+         <div n="s.II3,242.">
+            <p>Iaceretue cloacam] <foreign xml:lang="grc">Τὸ</foreign>
+               <del>m</del> ue <foreign xml:lang="grc">πρὸ<supplied>ς</supplied> τὸ</foreign> cloacam iungendum γ</p>
+         </div>
+         <div n="s.II3,245.">
+            <p>Inpenso] Magno pretio, <foreign xml:lang="grc">ἀμέτρητος</foreign> γ</p>
+         </div>
+         <div n="s.II3,251.">
+            <p>Trimus] <foreign xml:lang="grc">Τριετής</foreign> Γ</p>
+         </div>
+         <div n="s.II3,255.">
+            <p>Cubital] Ceruical Γ</p>
+         </div>
+         <div n="s.II3,257.">
+            <p>Inpransi] Antitheton potus Γ</p>
+         </div>
+         <div n="s.II3,272.">
+            <p>Semina ex <hi rend="expanded">malis sorbiculatis</hi> duobus primis comprensa digitis mittere in cameram F</p>
+         </div>
+         <div n="s.II3,321.">
+            <p>Poemata] Quod est fomes insani<supplied>a</supplied>e Γ</p>
+         </div>
+         <div n="s.II4,14.">
+            <p>Rotunditas ouorum strictior callosa dicitur Γ</p>
+            <p>ibid. Vitellum] <foreign xml:lang="grc">Λέκυθον</foreign> γ</p>
+         </div>
+         <div n="s.II4,28.">
+            <p>Mitulus] <foreign xml:lang="grc">Ἡ χήμη</foreign> γ</p>
+         </div>
+         <div n="s.II4,32.">
+            <p>Murice] <foreign xml:lang="grc">Τῷ πορφυρίῳ</foreign> γ</p>
+         </div>
+         <div n="s.II4,32.a">
+            <p>Peloris] Genus est piscis Γ</p>
+         </div>
+         <div n="s.II4,34.">
+            <p>Pectinibus] Genus piscis Γ; uel lecuste γ</p>
+         </div>
+         <div n="s.II4,40.">
+            <p>Iligna] Ilicina Γ</p>
+         </div>
+         <div n="s.II4,42.">
+            <p>Laurens] De Laurentio solo Γ</p>
+         </div>
+         <div n="s.II4,47.">
+            <p>Crustula] Placentam tenuem Γ</p>
+            <p>Promit] Adinuenit Γ</p>
+         </div>
+         <div n="s.II4,58.">
+            <p>Squillis] Genus piscis Γ</p>
+         </div>
+         <div n="s.II4,60.">
+            <p>Hillae sunt <hi rend="expanded">andullae</hi> uel salsicia, quae et Lucanica dicuntur λ</p>
+         </div>
+         <div n="s.II4,66.">
+            <p>Byzantia orca] Orca Constantinopolitana Γ</p>
+         </div>
+         <div n="s.II4,80.">
+            <p>‘Grauis limus’ multae sordis Γ</p>
+            <p>Veteri <unclear/>] Antiquo uasi Γ</p>
+         </div>
+         <div n="s.II4,81.">
+            <p>Scobs est quod de <hi rend="expanded">terebello</hi> exponitur</p>
+         </div>
+         <div n="s.II4,83.">
+            <p>Palma] Pro scopis posuit, scopis lutulentis uel dolabris γ</p>
+         </div>
+         <div n="s.II4,90.">
+            <p>Memori] <hi rend="expanded">Memorioso</hi> Γ</p>
+         </div>
+         <div n="s.II5,5.">
+            <p>O ueridice Γ</p>
+         </div>
+         <div n="s.II5,40.">
+            <p>Omaso <unclear/>] Omento Γ <hi rend="expanded">Panza</hi> f</p>
+         </div>
+         <div n="s.II5,48.">
+            <p>Adrepe] Inuade, <foreign xml:lang="grc">προέρπισον</foreign> Γ</p>
+         </div>
+         <div n="s.II5,72.">
+            <p>Laudes] <foreign xml:lang="grc">Τῆς θεραπ<supplied>ε</supplied>ίας</foreign> Γ</p>
+         </div>
+         <div n="s.II5,75.">
+            <p>Scortator] Mulierarius Γ</p>
+         </div>
+         <div n="s.II5,80.">
+            <p>Culinae] <hi rend="expanded">Coquinae</hi> Γ</p>
+         </div>
+         <div n="s.II5,88.">
+            <p>Institerat] Se ingesserat Γ</p>
+         </div>
+         <div n="s.II5,90.">
+            <p>Morosum] <foreign xml:lang="grc">Δύσκολον</foreign> Γ</p>
+         </div>
+         <div n="s.II5,90.a">
+            <p>Vltra] <foreign xml:lang="grc">Ἐπιπολύ</foreign> γ</p>
+         </div>
+         <div n="s.II5,100.">
+            <p>Cum quodam merore pronuntia propter pathos Γ</p>
+         </div>
+         <div n="s.II6,2.">
+            <p>Iugis] Iuncti<supplied>m</supplied> fluentis Γ</p>
+         </div>
+         <div n="s.II6,18.">
+            <p>Ambitio] Discursus circa amicos Γ</p>
+         </div>
+         <div n="s.II6,47.">
+            <p>Per totum hoc tempus] Per septen<supplied>n</supplied>ium uel <hi rend="expanded">octennium</hi> γ</p>
+         </div>
+         <div n="s.II6,69.">
+            <p>Legibus insanis] Epitheton Γ</p>
+         </div>
+         <div n="s.II6,83.">
+            <p>Attentus] Festinus Γ</p>
+         </div>
+         <div n="s.II6,89.">
+            <p>Lolium] Zizania Γ</p>
+         </div>
+         <div n="s.II6,99.">
+            <p>Verniliter] Pro adulatorie Fεz</p>
+         </div>
+         <div n="s.II6,105.">
+            <p>Hoc canistrum et hi canistri εfz</p>
+         </div>
+         <div n="s.II7,5.">
+            <p>Quando] Siquidem ε</p>
+         </div>
+         <div n="s.II7,8.">
+            <p>Obnoxia] <hi rend="expanded">Debitritia</hi> fz</p>
+         </div>
+         <div n="s.II7,15.">
+            <p>Scurra] <hi rend="expanded">Ioculator</hi> z</p>
+         </div>
+         <div n="s.II7,16.">
+            <p>Contundit] Propter metrum corripuit Γ</p>
+         </div>
+         <div n="s.II7,30.">
+            <p>Ac] Si, <foreign xml:lang="grc">ἀπὸ κοινοῦ</foreign> Γ</p>
+         </div>
+         <div n="s.II7,38.">
+            <p>Ventre leuem] <hi rend="expanded">Glutonem</hi> Γ</p>
+         </div>
+         <div n="s.II7,49.">
+            <p>Verbera caudae] Veretri pulsationes Γ</p>
+         </div>
+         <div n="s.II7,80.">
+            <p>Collectionibus probat etc. Γ</p>
+         </div>
+         <div n="s.II7,87.">
+            <p>Vitiositas Γ</p>
+         </div>
+         <div n="s.II7,108.">
+            <p>
+               <supplied>A</supplied>egrum cruditatibus Γ</p>
+         </div>
+         <div n="s.II7,109.">
+            <p>Vuam] Racemum breuem Γ</p>
+         </div>
+         <div n="s.II8,8.">
+            <p>Radices] <foreign xml:lang="grc">Ῥάφανοι</foreign> Γ</p>
+         </div>
+         <div n="s.II8,8.a">
+            <p>Rapula] <foreign xml:lang="grc">Ῥάπυς</foreign> Γ Rapa Γ</p>
+         </div>
+         <div n="s.II8,12.">
+            <p>Sublegit] <foreign xml:lang="grc">Ἀνελέξατο</foreign> Γ</p>
+         </div>
+         <div n="s.II8,22.">
+            <p>Vmbras] Parasitas, quia gluttones sunt quasi umbrae z</p>
+         </div>
+         <div n="s.II8,39.">
+            <p>Vinaria] Oenophora Γ</p>
+         </div>
+         <div n="s.II8,42.">
+            <p>In iuscello Γ</p>
+         </div>
+         <div n="s.II8,45.">
+            <p>Ius] <foreign xml:lang="grc">Ζωμός</foreign> Γ</p>
+         </div>
+         <div n="s.II8,51.">
+            <p>Inulas] <foreign xml:lang="grc">Ἑλένια</foreign> Γ</p>
+         </div>
+         <div n="s.II8,77.">
+            <p>Soleas] Idest calceos, quod uulgo scapinios z</p>
+         </div>
+         <div n="s.II8,88.">
+            <p>Anseris] <del>li</del>gant<supplied>a</supplied>e z</p>
+         </div>
+         <div n="epi.I1,31.">
+            <p>Per chyragram idest pestem manuum paralisin signat v</p>
+         </div>
+         <div n="epi.I1,54.">
+            <p>Ianus] Tres statu<supplied>a</supplied>e in <hi rend="expanded">mercato</hi> erect<supplied>a</supplied>e erant in memoriam totidem negotiatorum nominatissimorum v</p>
+         </div>
+         <div n="epi.I1,57.">
+            <p>Confirmatiue Γ</p>
+         </div>
+         <div n="epi.I1,71.">
+            <p>Conciuis r</p>
+         </div>
+         <div n="epi.I1,78.">
+            <p>Venentur] <foreign xml:lang="grc">ΘHPOHN</foreign> r</p>
+         </div>
+         <div n="epi.I1,78.a">
+            <p>Feminae malae post mortem uirorum suorum quam maxime seruiunt uoluptati v</p>
+         </div>
+         <div n="epi.I1,80.">
+            <p>Mensuum r</p>
+         </div>
+         <div n="epi.I1,85.">
+            <p>Festinantis] Ire illo Γ</p>
+         </div>
+         <div n="epi.I1,88.">
+            <p>Celibe uita] Hoc est casta uita v</p>
+         </div>
+         <div n="epi.I1,95.">
+            <p>Subucula] Idest <hi rend="expanded">cedula</hi> v</p>
+            <p>Sacerdotalis linea α</p>
+         </div>
+         <div n="epi.I1,101.">
+            <p>Solemnis a soleo, soles secundum Isidorum; sollemnis ab eo, quod est sollum, idest totum, lingua Osc<del>h</del>orum F</p>
+         </div>
+         <div n="epi.I1,101.a">
+            <p>Sollemnia] Communia, inreprehensibilia Γ</p>
+         </div>
+         <div n="epi.I1,108.">
+            <p>Pituita<del>e</del> propri<del>a</del>e flegma capitis r</p>
+         </div>
+         <div n="epi.I2,7.">
+            <p>Collisa] <foreign xml:lang="grc">Συνέρρωγε</foreign> γ Pene desolata v</p>
+         </div>
+         <div n="epi.I2,18.">
+            <p>Exemplar] <foreign xml:lang="grc">Ἔκτυπον</foreign> Γ</p>
+         </div>
+         <div n="epi.I2,22.">
+            <p>Inmersabilis] Infatigabilis Γ</p>
+         </div>
+         <div n="epi.I2,23.">
+            <p>Sirenum] Pro <hi rend="expanded">Sirenarum</hi> Γ</p>
+         </div>
+         <div n="epi.I2,26.">
+            <p>Sus <unclear/>] Porca Γ</p>
+         </div>
+         <div n="epi.I2,28.">
+            <p>Alcinoi] Mendaces uel <hi rend="expanded">mutatores</hi> F</p>
+         </div>
+         <div n="epi.I2,32.">
+            <p>
+               <hi rend="expanded">Insultatores</hi> et raptores v</p>
+         </div>
+         <div n="epi.I2,39.">
+            <p>Est <unclear/>] Comedit ε</p>
+         </div>
+         <div n="epi.I2,51.">
+            <p>Passiones v</p>
+         </div>
+         <div n="epi.I2,54.">
+            <p>Cassa sunt omnia bona, quae possidet is qui his nescit uti v</p>
+         </div>
+         <div n="epi.I2,67.">
+            <p>Desudat uenationibus v</p>
+         </div>
+         <div n="epi.I2,69.">
+            <p>Similiter puer disciplinam, quam imbutus fuerit in pueritia, <supplied>non</supplied> facile amittet, sicut de Alexandro legitur, qui Meleandrum pedagogum pede uiciosum dum in pueritia imitatus esset, postea non amisit r</p>
+         </div>
+         <div n="epi.I3,30.">
+            <p>Scribere] Idest <hi rend="expanded">remandare</hi> v</p>
+         </div>
+         <div n="epi.I5,7.">
+            <p>Supellex] Substantiola ε</p>
+         </div>
+         <div n="epi.I5,22.">
+            <p>Toral <unclear/>] Coopertorium r</p>
+         </div>
+         <div n="epi.I5,23.">
+            <p>Lanx <unclear/>] Discus Γ</p>
+         </div>
+         <div n="epi.I5,31.">
+            <p>Per <hi rend="expanded">posticium</hi> ingredere v</p>
+         </div>
+         <div n="epi.I6,17.">
+            <p>Indicato, inquit, ei et insusurrato futurum ut <gap/> f</p>
+         </div>
+         <div n="epi.I6,22.">
+            <p>Mutus] Ineloquens Γ</p>
+         </div>
+         <div n="epi.I6,25.">
+            <p>Defodiet] Tumulabit v</p>
+         </div>
+         <div n="epi.I6,49.">
+            <p>Gratia] Commendatio Γ</p>
+         </div>
+         <div n="epi.I6,51.">
+            <p>Trans pondera] Vltra mensuram Γ</p>
+         </div>
+         <div n="epi.I6,54.">
+            <p>Eburneis <gap/> sellis antiquitus utebantur soli curiales idest curiae praesides v</p>
+         </div>
+         <div n="epi.I6,61.">
+            <p>Crudi] Iudigesti ε</p>
+         </div>
+         <div n="epi.I7,1.">
+            <p>Aestiuo <gap/> tempore grauis habitatio est Romae, nisi quibusdam nobilibus, qui in remotioribus locis uiridiaria habent αzvλφ</p>
+         </div>
+         <div n="epi.I7,6.">
+            <p>Dissignatorem] Ordinatorem v Procuratorem funerum E</p>
+         </div>
+         <div n="epi.I7,7.">
+            <p>Timens ne infirmentur E</p>
+            <p>Timet ne uarior<del>ior</del>um com<del>m</del>estione pomorum, quod <hi rend="expanded">leuiter</hi> euenit, filii arrepti febribus pereant v</p>
+         </div>
+         <div n="epi.I7,8.">
+            <p>Qui enim autumno radios solis frequentant, inuaduntur a febribus v</p>
+         </div>
+         <div n="epi.I7,13.">
+            <p>Cum Zephyris] <hi rend="expanded">Primo uero</hi> r</p>
+         </div>
+         <div n="epi.I7,22.">
+            <p>Agit] Idest satagit Γ</p>
+         </div>
+         <div n="epi.17,26.">
+            <p>Angusta fronte] Quia iam uetulus erat Γ</p>
+         </div>
+         <div n="epi.I7,45.">
+            <p>Vacuum] Non populosum Γ</p>
+         </div>
+         <div n="epi.17,48.">
+            <p>Foro] A <hi rend="expanded">mercato</hi> r</p>
+         </div>
+         <div n="epi.I7,51.">
+            <p>Cultello] <hi rend="expanded">Rasorio</hi> Γ</p>
+         </div>
+         <div n="epi.I7,52.">
+            <p>Parent<supplied>h</supplied>esis Γ</p>
+         </div>
+         <div n="epi.I7,55.">
+            <p>Nomine] <hi rend="expanded">Binomius</hi> erat r</p>
+         </div>
+         <div n="epi.I7,57.">
+            <p>Cessare] <hi rend="expanded">Repausare</hi> Γ</p>
+         </div>
+         <div n="epi.I7,65.">
+            <p>Scruta] Vasa <hi rend="expanded">uiminosa</hi> v Vasa uiminea γ Viminalia uasa α</p>
+         </div>
+         <div n="epi.17,87.">
+            <p>Necatus qui occiditur ferro, nectus uero alia ui, baculo aut siti r</p>
+         </div>
+         <div n="epi.I7,88.">
+            <p>Aliqui dicunt <hi rend="expanded">cauallum</hi> a cauo pedis r</p>
+         </div>
+         <div n="epi.I8,2.">
+            <p>Scribae] Notario vE</p>
+         </div>
+         <div n="epi.I8,10.">
+            <p>Veternus est morbus quidam <hi rend="expanded">intercutaneus</hi> v</p>
+         </div>
+         <div n="epi.I9,9.">
+            <p>Opis] <hi rend="expanded">Possibilitatis</hi> r</p>
+         </div>
+         <div n="epi.I10,13.">
+            <p>Domo] Pro domui Γ</p>
+         </div>
+         <div n="epi.I10,13.a">
+            <p>Figura cata to siopomenon r</p>
+         </div>
+         <div n="epi.I10,16.">
+            <p>Rabiem Canis] Sirium stellam qu<supplied>a&gt;</supplied>e in ore Canis est r</p>
+         </div>
+         <div n="epi.I10,19.">
+            <p>Lapillis] Gemmis r</p>
+         </div>
+         <div n="epi.I10,20.">
+            <p>Vicis] Plateis ciuitatis r</p>
+         </div>
+         <div n="epi.10,28.">
+            <p>Propius] Vicinius r</p>
+         </div>
+         <div n="epi.I10,43.">
+            <p>Diuitiae si <hi rend="expanded">superexcreuerint</hi> mentem subuertunt r</p>
+         </div>
+         <div n="epi.I10,49.">
+            <p>
+               <foreign xml:lang="grc">Τοπογραφί<supplied>α</supplied>ν</foreign> iam facit E</p>
+         </div>
+         <div n="epi.I11,6.">
+            <p>Odio] Quia inaccessibilis est r</p>
+         </div>
+         <div n="epi.I11,12.">
+            <p>Caupona] Taberna Γ; cf. CgL. II p. 574: coponarius] tabernarius</p>
+         </div>
+         <div n="epi.I11,18.">
+            <p>Penula] Vestis grossa r Antea graues erant Γ'αbf</p>
+            <p>Campestre] Braca est qui utuntur <supplied>a</supplied>estate <hi rend="expanded">balneatores</hi>, quia propter brumam non <hi rend="expanded">balneatur in Tyberim</hi> f</p>
+            <p>Campestre] Idest camisia subtilis r</p>
+         </div>
+         <div n="epi.I12,23.">
+            <p>Defer] <hi rend="expanded">Aboffer</hi> Γ</p>
+         </div>
+         <div n="epi.I13,10.">
+            <p>Lamas] Teutisce pul r</p>
+         </div>
+         <div n="epi.I13,15.">
+            <p>Pilleolo] Tyara r</p>
+         </div>
+         <div n="epi.I14,3.">
+            <p>Popinae] Coquinae r</p>
+         </div>
+         <div n="epi.I14,21.">
+            <p>Fornix <unclear/>] Lupanar Γ</p>
+            <p>Idest coitus labor, <hi rend="expanded">lectilucta</hi>, <hi rend="expanded">clinopale</hi> r</p>
+         </div>
+         <div n="epi.I14,26.">
+            <p>Strepitum] Cantacionem v</p>
+         </div>
+         <div n="epi.I14,43.">
+            <p>E<del>t</del>phippia quae sunt faler<supplied>a</supplied>e et straturae equorum ε</p>
+         </div>
+         <div n="epi.I15,20.">
+            <p>Idest affluentiam dicendi r</p>
+         </div>
+         <div n="epi.I15,25.">
+            <p>Scribere] <hi rend="expanded">Remendare</hi> v</p>
+         </div>
+         <div n="epi.I15,28.">
+            <p>Certum praesepe] Vel certam sedem uel mensa<supplied>m</supplied>, et est figura tapinosis v</p>
+         </div>
+         <div n="epi.I15,29.">
+            <p>Inpransus] <hi rend="expanded">Insaturatus</hi> v</p>
+         </div>
+         <div n="epi.I15,29.a">
+            <p>Ab hoste] Ab extraneo vE</p>
+         </div>
+         <div n="epi.I15,31.">
+            <p>Baratrum] Vorago Γ</p>
+         </div>
+         <div n="epi.I15,34.">
+            <p>Omasi] Idest bubulini etomachi v; Papias: omasum] stomachus</p>
+         </div>
+         <div n="epi.I15,36.">
+            <p>Scilicet in tantum manducabat ille Menius E</p>
+         </div>
+         <div n="epi.I15,37.">
+            <p>Correptus] Idest parcus E</p>
+         </div>
+         <div n="epi.I16,1.">
+            <p>
+               <gap/> conuallia φ</p>
+         </div>
+         <div n="epi.I16,7.">
+            <p>Curru fugiente] Vesperi r</p>
+         </div>
+         <div n="epi.I16,40.">
+            <p>
+               <gap/> Veraciter bonum r</p>
+         </div>
+         <div n="epi.I17,54.">
+            <p>Cistam <unclear/>] Arcam αv</p>
+            <p>Furata αvE</p>
+         </div>
+         <div n="epi.I18,18.">
+            <p>Instaurationem uitae uilem deputat r</p>
+         </div>
+         <div n="epi.I18,36.">
+            <p>Olitoris <unclear/>] <hi rend="expanded">Hortulani</hi> E</p>
+         </div>
+         <div n="epi.I18,36.a">
+            <p>Threx erit] Idest gladiator, gladiator retium; nam myrmillo secutor Γ</p>
+         </div>
+         <div n="epi.I18,38.">
+            <p>Potulentus αE</p>
+         </div>
+         <div n="epi.I18,73.">
+            <p>Limen] Palatium Γ</p>
+         </div>
+         <div n="epi.I18,82.">
+            <p>Ecquid] Aduerbium est antiquum pro ecce Γ</p>
+         </div>
+         <div n="epi.I18,91.">
+            <p>Potores] Potulenti αE</p>
+         </div>
+         <div n="epi.I19,9.">
+            <p>Cantare] <hi rend="expanded">Poetizare</hi> E</p>
+         </div>
+         <div n="epi.I19,15.">
+            <p>Imitatrix Γ</p>
+         </div>
+         <div n="epi.I20,8.">
+            <p>Te cogi] Plicari te b</p>
+         </div>
+         <div n="epi.I20,12.">
+            <p>Taciturnus] Absconsus Γ</p>
+         </div>
+         <div n="epi.I20,27.">
+            <p>Quater undenos] Metalemsis r</p>
+         </div>
+         <div n="epi.II1,13.">
+            <p>Praegrauat] Venustat r</p>
+         </div>
+         <div n="epi.II1,33.">
+            <p>Luctamur] In palestra r</p>
+         </div>
+         <div n="epi.II1,74.">
+            <p>Concinnior.] <hi rend="expanded">Sonorior</hi> f</p>
+         </div>
+         <div n="epi.II1,82.">
+            <p>Ponderosa eloquencia eciam multa inportabilia scripserunt f</p>
+         </div>
+         <div n="epi.II1,98.">
+            <p>Tibicinibus] Fistularum carminibus Γ</p>
+         </div>
+         <div n="epi.II1,103.">
+            <p>Sollemne] Consuetudinarium Γ</p>
+         </div>
+         <div n="epi.II1,130.">
+            <p>Notis] Diffamatis f</p>
+         </div>
+         <div n="epi.II1,140.">
+            <p>Post messionem Γ</p>
+         </div>
+         <div n="epi.II1,167.">
+            <p>Lituram] Idest <hi rend="expanded">deletionem</hi> Γ</p>
+         </div>
+         <div n="epi.II1,173.">
+            <p>Edacibus] Gulosis f</p>
+         </div>
+         <div n="epi.II1,237.">
+            <p>Linunt] Deturpant Γ</p>
+         </div>
+         <div n="epi.II2,16.">
+            <p>Des] Daturus eris Γ</p>
+         </div>
+         <div n="epi.II2,22.">
+            <p>Iurgares] Causareris r</p>
+         </div>
+         <div n="epi.II2,72.">
+            <p>Mulis] Saginariis fE</p>
+         </div>
+         <div n="epi.II2,75.">
+            <p>Bilem] Fel amaritudinis paratione v</p>
+         </div>
+         <div n="epi.II2,104.">
+            <p>Finitis studiis] <hi rend="expanded">Poetizandi</hi> fE</p>
+         </div>
+         <div n="epi.II2,128.">
+            <p>Quod <hi rend="expanded">empsit</hi> ipse cum agro v</p>
+         </div>
+         <div n="epi.II2,179.">
+            <p>Non exorabilis] <hi rend="expanded">Ineuincibilis</hi> v</p>
+         </div>
+         <div n="epi.II2,206.">
+            <p>
+               <foreign xml:lang="grc">YPONIKOC</foreign> r</p>
+         </div>
+         <div n="a.p.9.">
+            <p>Coaptetur b</p>
+         </div>
+         <div n="a.p.32.">
+            <p>Imus] Pro <hi rend="expanded">uassu<supplied>s</supplied>
+               </hi> γ</p>
+         </div>
+         <div n="a.p.63.">
+            <p>Siue] Pro siquidem Γ</p>
+            <p>Sterilis] Sine sata Γ</p>
+         </div>
+         <div n="a.p.172.">
+            <p>Dilator] <hi rend="expanded">Procrastinator</hi> b</p>
+         </div>
+         <div n="a.p.203.">
+            <p>Aemula] Idest imitatrix r</p>
+         </div>
+         <div n="a.p.214.">
+            <p>Luxuriem] Superfluitatem b</p>
+         </div>
+         <div n="a.p.241.">
+            <p>
+               <hi rend="expanded">Stranea</hi> α</p>
+         </div>
+         <div n="a.p.249.">
+            <p>Fracti ciceris] Idest collisi; conglutinatur enim uel coagulatur cicer v</p>
+         </div>
+         <div n="a.p.277.">
+            <p>Fecibus] Oleaginis v</p>
+         </div>
+         <div n="a.p.293.">
+            <p>Multa litura] Idest frequens obliteratio v</p>
+         </div>
+         <div n="a.p.297.">
+            <p>Barbam in singulari numero mentum, in plurali hircinas dicimus cζ</p>
+         </div>
+         <div n="a.p.342.">
+            <p>
+               <hi rend="expanded">Agonitheta</hi> b</p>
+         </div>
+         <div n="a.p.438.">
+            <p>Sodes, quando nomen est, socium sonat, quando uerbum: si audes; et est indeclinabile r</p>
+         </div>
+         <div n="a.p.447.">
+            <p>Transuerso calamo] Obliquata penna v</p>
+         </div>
+         <div n="a.p.451.">
+            <p>Sui compositorem v</p>
+         </div>
+         <div n="a.p.454.">
+            <p>Fanatici dicuntur dementes, qui offensam deorum incurrentes eo quod fana eorum uiolauerint frenesim paciuntur μ</p>
+         </div>
+         <div n="a.p.469.">
+            <p>Non erit cautus sui v</p>
+         </div>
+         <div n="a.p.473.">
+            <p>Clatros] Ligna tornatilia α</p>
+         </div>
+         <div n="a.p.476.">
+            <p>Alii dicunt sanguisugiam r</p>
+         </div>
+      </body>
+   </text>
+</TEI>

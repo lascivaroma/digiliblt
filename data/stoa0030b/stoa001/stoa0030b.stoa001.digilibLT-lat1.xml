@@ -32,7 +32,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="paragraph" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body//p" use="@n" unit="paragraph" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -79,7 +81,7 @@
          <div type="opus">
             <head>De Figuris</head>
             <p n="1">
-               <milestone unit="page" n="p. 22 HALM"/> Rhetoricos petis longioris morae ac diligentiae
+               <milestone unit="page" n="p.22HALM"/> Rhetoricos petis longioris morae ac diligentiae
           quam pro angustiis temporis, quod me profecto urget, ideoque postea plenum hoc tibi munus
           reddemus. In praesenti autem nomina ipsarum figurarum cum exemplis percurrisse sufficiat,
           tantum praelocutus, quo maxime orator ab oratore differat unum, aut hoc certe esse
@@ -89,7 +91,7 @@
             grammatica</del> non minus diligenter sunt cogniti quam ab oratore, sed quatenus cuique
           generi materiae adhibere eos debeat, orator melius intelligit. Figurandarum sententiarum
           et elocutionum proprium oratoris munus est. Hoc enim genere et parva extollit et angusta
-          dilatat, et cum celeritatem tum ornatum plerisque et vim <milestone unit="page" n="p. 23 HALM"/> et pondus verbis ac sententiis <supplied>addit</supplied>: ad
+          dilatat, et cum celeritatem tum ornatum plerisque et vim <milestone unit="page" n="p.23HALM"/> et pondus verbis ac sententiis <supplied>addit</supplied>: ad
           permovendos quidem animos auditoris aut iudicis nihil aequale est. Quod sic facillime
           intelligitur si, quae sunt figurate enuntiata apud magnos oratores, detractis figuris
           eloqui velis; invenientur enim nequaquam dignitatem aut vim fandi retinentia. Sed
@@ -138,7 +140,7 @@
           supposita dignitate personae liberius dici et convenientius poterunt. </p>
             <p n="6">
                <foreign xml:lang="grc">Ἠθοποιία</foreign>, moralis confictio. Haec figura differt a
-          superiore eo, quod ibi et personas fingimus, quae nusquam sunt, hic certis <milestone unit="page" n="p. 24 HALM"/> quibusdam <del>vel</del> personis verba accommodate
+          superiore eo, quod ibi et personas fingimus, quae nusquam sunt, hic certis <milestone unit="page" n="p.24HALM"/> quibusdam <del>vel</del> personis verba accommodate
           adfingimus, vel ad improbitatem earum demonstrandam vel ad dignitatem. Tale est illud pro
           Quinctio: 'Quid Sextus Naevius? Ridet nostram amentiam scilicet, cum ab eo officia boni
           viri desideremus. Et quem ad modum natus, inquit, et quem ad modum educatus sim, memini.
@@ -168,7 +170,7 @@
           'Quod si non possem, inquit, diluere crimen, ut dilui, tamen gloriose haec praedicare
           Miloni liceret'. Item de domo sua contra Clodium: 'Videsne <supplied>me</supplied> non
           radicitus evellere totum tribunatum tuum?' et cetera <del>inquit</del>. Quae
-          praetermittere se ait, nihilo minus dicit. <milestone unit="page" n="p. 25 HALM"/> Vtemur
+          praetermittere se ait, nihilo minus dicit. <milestone unit="page" n="p.25HALM"/> Vtemur
           autem hoc adiumento in his, quae infirma vel invidiosa nobis futura sunt, si directo
           dicantur. </p>
             <p n="11">
@@ -199,7 +201,7 @@
                <foreign xml:lang="grc">Πύσμα</foreign>, quaesitum. Hoc genus a superiore eo differt,
           quod ad interrogatum una voce tantum responderi potest, vel a negante vel a confitente.
           Quaesito autem occurri nisi pluribus non potest, hoc modo si dicas: 'Qua igitur ratione
-          bellum geremus? Quae auxilia <milestone unit="page" n="p. 26 HALM"/> nobis parata erunt?
+          bellum geremus? Quae auxilia <milestone unit="page" n="p.26HALM"/> nobis parata erunt?
           Quis erit qui subvenire velit, cum tam acerbe socios tractaverimus?'. </p>
             <p n="15">
                <foreign xml:lang="grc">Διατύπωσις</foreign>, descriptio vel deformatio, ubi rebus
@@ -229,7 +231,7 @@
           figuramus, quale est apud Demosthenem initio defensionis pro Ctesiphonte: 'Cum bellum,
           inquit, Phocense conflatum esset, non per me; nondum enim ego ad rem publicam accesseram'.
           Tale et illud pro Cornelio videri potest de aerario: 'Refertum, inquit, tribuniciis
-          legibus, exhaustum a quibus sit, ipsi sciunt'. <milestone unit="page" n="p. 27 HALM"/>
+          legibus, exhaustum a quibus sit, ipsi sciunt'. <milestone unit="page" n="p.27HALM"/>
             </p>
             <p n="19">Hae fere sunt ab elegantissimis electae figurae sententiarum, quibus si, ut adulescens
           acerrimo ingenio, utebaris actus proprio motu animi aut etiam ex imitatione lectionis
@@ -257,7 +259,7 @@
           Aulus Caecina cederet Sex. Aebutii impudentiae quam tum in vi faciunda cessit audaciae'.
           Sed hic ambitus constat ex membris, quae <foreign xml:lang="grc">κῶλα</foreign> Graeci
           vocant, et caesis, quae <foreign xml:lang="grc">κόμματα</foreign> appellant. Membrum
-          quidem est pars orationis ex pluribus <milestone unit="page" n="p. 28 HALM"/> verbis
+          quidem est pars orationis ex pluribus <milestone unit="page" n="p.28HALM"/> verbis
           absolute aliquid significans hoc modo: 'Etsi vereor, iudices, ne turpe sit pro fortissimo
           viro dicere incipientem timere'. Caesum autem est pars orationis nondum ex duobus aut ex
           pluribus verbis quicquam absolute significans, hoc modo: 'Etsi vereor, iudices, ne turpe
@@ -284,7 +286,7 @@
           differre videtur. Quare permiscenda sunt haec et rebus pro condicione earum
           accommodanda.</p>
             <p n="22"> Differt autem figura elocutionis a figura sententiae hoc, quod sententiae figura
-          immutato verborum ordine vel translato manet nihilo minus. <milestone unit="page" n="p. 29 HALM"/> Elocutionis autem, si detraxeris vel immutaveris verba vel ordinem
+          immutato verborum ordine vel translato manet nihilo minus. <milestone unit="page" n="p.29HALM"/> Elocutionis autem, si detraxeris vel immutaveris verba vel ordinem
           eorum non servaveris, manere non poterit. Εἰρωνεία sententiae figura, quam hoc modo
           enuntiabo: 'Hic enim egregius auctor communium commodorum, custos et defensor rei
           publicae, salus et columen civitatis': de quo contraria scilicet intelligi velim. Mutabo
@@ -309,7 +311,7 @@
             <p n="24">
                <foreign xml:lang="grc">Ἀντίθετον</foreign>, oppositum ex contrariis. Haec figura constat
           ex eo quod verba pugnantia inter se par<supplied>ibus vocibus colliduntur vel
-            par</supplied>ia paribus opponuntur. <milestone unit="page" n="p. 30 HALM"/> Cuius modi
+            par</supplied>ia paribus opponuntur. <milestone unit="page" n="p.30HALM"/> Cuius modi
           brevissimum est illud Ciceronis: 'Domus <supplied>tibi</supplied> deerat? At habebas.
           Pecunia superabat? At egebas'. Vt si dicas: 'In pace ad vexandos cives acerrimus, in bello
           ad oppugnandos hostes inertissimus'. </p>
@@ -344,7 +346,7 @@
           dilectus iuventutis denuntiatur'. </p>
             <p n="29">
                <foreign xml:lang="grc">Παρονομασία</foreign>, levis immutatio. Haec figura ita ornat
-            <milestone unit="page" n="p. 31 HALM"/> orationem, ut in nomine aut in verbo interdum
+            <milestone unit="page" n="p.31HALM"/> orationem, ut in nomine aut in verbo interdum
           syllaba, nonnumquam littera immutata diversa significet, ut si velis sic enunciare:
           'Praetor iste vel potius praedo sociorum'. Et frequens illud apud veteres eius modi est:
           'Cui quod libet, hoc licet'. Non indecore interim et prioris verbi postremitas
@@ -377,7 +379,7 @@
             <p n="33">
                <foreign xml:lang="grc">Ἐπανάληψις</foreign>, repetitio. Haec figura tantum a priore
           distat, quod in illa quidem una pars orationis bis repetitur, tum coniunctim, tum
-            <milestone unit="page" n="p. 32 HALM"/> interposito uno aut altero verbo, quo
+            <milestone unit="page" n="p.32HALM"/> interposito uno aut altero verbo, quo
           vehementior elocutio videtur fieri: at in hac ex plurium verborum continuatione repetita
           idem quaeritur, ut si dicas: '<supplied>Patriae suae</supplied>, patriae suae, inquam, o
           dii immortales, exitium est machinatus?' <supplied>et</supplied> hoc: 'Non potest, iam non
@@ -405,7 +407,7 @@
           eadem pars orationis saepius per singulos ambitus aut per singula membra, interdum etiam
           brevius per caesa, quae <foreign xml:lang="grc">κόμματα</foreign> appellant, ponitur hoc
           modo: 'Verres calumniatorem apponebat, Verres de causa cognoscebat, Verres pronuntiabat'.
-            <milestone unit="page" n="p. 33 HALM"/> Aut si dicas: 'Ille venire hostes nuntiavit,
+            <milestone unit="page" n="p.33HALM"/> Aut si dicas: 'Ille venire hostes nuntiavit,
           ille vos in metum belli compulit, ille in tumultu ut civitas esset effecit'. Per ambitum
           autem repeti potest eadem pars orationis sic: 'Tam diu Tiberius Gracchus populo gratus
           fuit, quam diu leges ad voluntatem eius, non ad utilitatem rei publicae compositas
@@ -434,7 +436,7 @@
           Pulchrum erit exteras nationes existimare, infestiores nos esse bonis quam malis. Pulchre
           communibus utilitatibus consulemus, si, quos oppressos et hostes cupiere, nos
           circumvenerimus'. Numeris autem sic: 'Grata semper singulis ordinibus fuerunt, quae
-          commodi eorum causa constituta sunt. Gratum ille superior <milestone unit="page" n="p. 34 HALM"/> Africanus senatoribus fecit, qui primus eius ordinis subsellia a populo
+          commodi eorum causa constituta sunt. Gratum ille superior <milestone unit="page" n="p.34HALM"/> Africanus senatoribus fecit, qui primus eius ordinis subsellia a populo
           liberavit'. </p>
             <p n="40">
                <foreign xml:lang="grc">Συνωνυμία</foreign>, communio nominis. Vtimur autem eo genere
@@ -463,7 +465,7 @@
           sum, <supplied>et</supplied> persuasi Thebanis'. Sic M. Tullius pro Milone: 'Neque vero se
           populo solum, sed etiam senatui commisit, nec senatui modo, sed etiam publicis praesidiis
           et armis, neque his tantum, sed etiam eius potestati, cui senatus totam rem publicam
-            <milestone unit="page" n="p. 35 HALM"/> commiserat. Parce autem usus est figura: nam in
+            <milestone unit="page" n="p.35HALM"/> commiserat. Parce autem usus est figura: nam in
           tertio gradu contentus fuit dicere, 'neque his tantum', ne rursum totum illud repeteret,
           'neque <del>solum</del> publicis praesidiis et armis tantum', videlicet quia et longum et
           insuave futurum erat. Egregie autem et, ut mihi videtur, feliciter Licinius Calvus in
@@ -487,7 +489,7 @@
           paribus redduntur aut simili casu aut sono determinantur; in his etiam
             <supplied>quae</supplied> iteratione verbi aut repetitione aut aliquocumque huius modi
           motu accidunt. In elocutione tam diu commorandum erit, quam diu non in fastidium et
-          satietatem audientis incurrit. Melius itaque est pluribus <milestone unit="page" n="p. 36 HALM"/> huius modi figuris uti et exemplis variari elocutionem quam diutius in
+          satietatem audientis incurrit. Melius itaque est pluribus <milestone unit="page" n="p.36HALM"/> huius modi figuris uti et exemplis variari elocutionem quam diutius in
           iisdem manere. </p>
             <p n="44">
                <supplied>
@@ -520,7 +522,7 @@
                <foreign xml:lang="grc">Πλεονασμός</foreign>, plus necessarium. Eius figurae usus in eo
           est, ut verba quaedam adiciamus, non tam enuntiandae rei necessaria, quam ut ex his
           magnitudo vel dignitas vel moralis aliqua commentatio aut denique species motura iudicem
-          circumponatur. Alioquin, si nihil eorum <milestone unit="page" n="p. 37 HALM"/> additio
+          circumponatur. Alioquin, si nihil eorum <milestone unit="page" n="p.37HALM"/> additio
           verbi efficit, vitiosa erit. Itaque si dicas 'M. Cato ille', quamvis sufficiat nomen
           tantummodo posuisse, videaris <supplied>plus</supplied> significasse addito 'ille'. Item
           hoc: 'Quae, malum, est ista voluntaria servitus?' cum possit satis significatum esse:

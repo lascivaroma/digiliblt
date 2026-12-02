@@ -32,11 +32,8 @@
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
-      <refsDecl n="CTS">
-        <cRefPattern n="section" matchPattern="(\w+)"
-          replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
-          <p>This pointer pattern extracts sections</p>
-        </cRefPattern>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
       </refsDecl>
       <projectDesc>
         <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>

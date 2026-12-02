@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Notitia Galliarum</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Federico Massano</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <author xml:id="AUT000000">
+               <persName type="usualname">Anonymus</persName>
+               <persName type="fullname">Anonymus</persName>
+               <date from="-0001" to="-0002"/>
+               <note type="bio" xml:lang="it">Autore anonimo</note>
+               <note type="bio" xml:lang="en">Anonymous author</note>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2021</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000372</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>
+                  <hi rend="italic">Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica</hi>, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 385-406 (Corpus Christianorum. Series Latina, 175).</p>
+               <p>Scheda in preparazione</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>
+                  <hi rend="italic">Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica</hi>, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 385-406 (Corpus Christianorum. Series Latina, 175).</p>
+               <p>Work in progress</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 385-406 (Corpus Christianorum. Series Latina, 175).</bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000018">
+                  <catDesc xml:lang="it">Geografia</catDesc>
+                  <catDesc xml:lang="en">Geography</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0499" to="0499">fere 400</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000372.dlt000372.digilibLT-lat1">
+         <div type="pr" n="pr">
+            <head>NOTITIA PROVINCIARVM ET CIVITATVM GALLIAE</head>
+            <p>Notitia in prouinciis Galliarum uel Gallicanis decem titulis nominatae qualiter statutum aut quantae prouinciae uel ad metropolim ciuitatem urbes per capitulum superius nuncupatae redire aut constitutionis designatae debeant respondere aut rei publicae, ut ordo exposcit pontificum, conseruentur aut requirantur arbitrio, ut antiquitas nulla possit conuelli condicione.<lb/> IN PROVINCIIS GALLICANIS *DECEM QVAE CIVITATES SINT</p>
+         </div>
+         <div type="cap" n="I">
+            <p>Prouincia Lugdunensis prima,<lb/> ciuitates n. iii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Lugdunensium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Aeduorum<lb/>
+               <milestone unit="par" n="3"/> ciuitas Lingonum<lb/> castrum Cabillonense<lb/> castrum Matisconense.</p>
+         </div>
+         <div type="cap" n="II">
+            <p>Prouincia Lugdunensis secunda,<lb/> ciuitates n. uii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Rotomagensium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Baiocassium<lb/>
+               <milestone unit="par" n="3"/> ciuitas Abrincatum<lb/>
+               <milestone unit="par" n="4"/> ciuitas Ebroicorum<lb/>
+               <milestone unit="par" n="5"/> ciuitas Saiorum<lb/>
+               <milestone unit="par" n="6"/> ciuitas Lexouiorum<lb/>
+               <milestone unit="par" n="7"/> ciuitas Constantia.</p>
+         </div>
+         <div type="cap" n="III">
+            <p>Prouincia Lugdunensis tertia,<lb/> ciuitates n. uiiii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Turinorum<lb/>
+               <milestone unit="par" n="2"/> ciuitas Cenomannorum<lb/>
+               <milestone unit="par" n="3"/> ciuitas Redonum<lb/>
+               <milestone unit="par" n="4"/> ciuitas Andecauorum<lb/>
+               <milestone unit="par" n="5"/> ciuitas Namnetum<lb/>
+               <milestone unit="par" n="6"/> ciuitas Coriosolitum<lb/>
+               <milestone unit="par" n="7"/> ciuitas Venetum<lb/>
+               <milestone unit="par" n="8"/> ciuitas Osismorum<lb/>
+               <milestone unit="par" n="9"/> ciuitas Diablintum</p>
+         </div>
+         <div type="cap" n="IV">
+            <p>Prouincia Lugdunensis Senonia,<lb/> ciuitates n. uii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Senonum<lb/>
+               <milestone unit="par" n="2"/> ciuitas Carnotum<lb/>
+               <milestone unit="par" n="3"/> ciuitas Autisiodorum<lb/>
+               <milestone unit="par" n="4"/> ciuitas Tricassium<lb/>
+               <milestone unit="par" n="5"/> ciuitas Aurelianorum<lb/>
+               <milestone unit="par" n="6"/> ciuitas Parisiorum<lb/>
+               <milestone unit="par" n="7"/> ciuitas Melduorum.</p>
+         </div>
+         <div type="cap" n="V">
+            <p>Prouincia Belgica prima,<lb/> ciuitates n. iiii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Treuerorum<lb/>
+               <milestone unit="par" n="2"/> ciuitas Mediomatricum<lb/>
+               <milestone unit="par" n="3"/> ciuitas Leucorum<lb/>
+               <milestone unit="par" n="4"/> ciuitas Verodunensium.</p>
+         </div>
+         <div type="cap" n="VI">
+            <p>Prouincia Belgica secunda,<lb/> ciuitates n. xii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Remorum<lb/>
+               <milestone unit="par" n="2"/> ciuitas Suessionum<lb/>
+               <milestone unit="par" n="3"/> ciuitas Catalaunorum<lb/>
+               <milestone unit="par" n="4"/> ciuitas Veromandorum<lb/>
+               <milestone unit="par" n="5"/> ciuitas Atrabatum<lb/>
+               <milestone unit="par" n="6"/> ciuitas Camaracensium<lb/>
+               <milestone unit="par" n="7"/> ciuitas Turnacensium<lb/>
+               <milestone unit="par" n="8"/> ciuitas Siluanectum<lb/>
+               <milestone unit="par" n="9"/> ciuitas Bellouacorum<lb/>
+               <milestone unit="par" n="10"/> ciuitas Ambianensium<lb/>
+               <milestone unit="par" n="11"/> ciuitas Morinorum<lb/>
+               <milestone unit="par" n="12"/> ciuitas Bononiensium.</p>
+         </div>
+         <div type="cap" n="VII">
+            <p>Prouincia Germania prima,<lb/> ciuitates n. iiii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Mogontiacensium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Argentoratensium<lb/>
+               <milestone unit="par" n="3"/> ciuitas Nemetum<lb/>
+               <milestone unit="par" n="4"/> ciuitas Vangionum.</p>
+         </div>
+         <div type="cap" n="VIII">
+            <p>Prouincia Germania secunda,<lb/> ciuitates n. ii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Agrippinensium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Tungrorum.</p>
+         </div>
+         <div type="cap" n="IX">
+            <p>Prouincia maxima Sequanorum,<lb/> ciuitates n. iiii:<lb/>
+               <milestone unit="par" n="1"/> ciuitas Vesontientium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Equestrium<lb/>
+               <milestone unit="par" n="3"/> ciuitas Heluetiorum<lb/>
+               <milestone unit="par" n="4"/> ciuitas Basiliensium<lb/> castrum Vindonissense<lb/> castrum Ebrodunense<lb/> castrum Argentariense<lb/> castrum Rauracense<lb/> portus Bucini.</p>
+         </div>
+         <div type="cap" n="X">
+            <p>Prouincia alpium Graiarum et Poeninarum,<lb/> ciuitates n. ii:<lb/>
+               <milestone unit="par" n="1"/> ciuitas Ceutronum<lb/>
+               <milestone unit="par" n="2"/> ciuitas Vallensium.<lb/>
+               <lb/> PROVINCIAE ET CIVITATES GALLIAE<lb/> ITEM *IN PROVINCIIS N. SEPTEM</p>
+         </div>
+         <div type="cap" n="XI">
+            <p>Prouincia Viennensis,<lb/> ciuitates n. *xiiii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Viennensium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Genauensium<lb/>
+               <milestone unit="par" n="3"/> ciuitas Gratianopolitana<lb/>
+               <milestone unit="par" n="4"/> ciuitas Albensium<lb/>
+               <milestone unit="par" n="5"/> ciuitas Deensium<lb/>
+               <milestone unit="par" n="6"/> ciuitas Valentinorum<lb/>
+               <milestone unit="par" n="7"/> ciuitas Tricastinorum<lb/>
+               <milestone unit="par" n="8"/> ciuitas Vasensium<lb/>
+               <milestone unit="par" n="9"/> ciuitas Arausicorum<lb/>
+               <milestone unit="par" n="10"/>
+               <supplied> *ciuitas Carpentoratensium</supplied>
+               <lb/>
+               <milestone unit="par" n="11"/> ciuitas Cabellicorum<lb/>
+               <milestone unit="par" n="12"/> ciuitas Auennicorum<lb/>
+               <milestone unit="par" n="13"/> ciuitas Arelatensium<lb/>
+               <milestone unit="par" n="14"/> ciuitas Massiliensium.</p>
+         </div>
+         <div type="cap" n="XII">
+            <p>Prouincia Aquitanica prima,<lb/> ciuitates n. uiii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Biturigum<lb/>
+               <milestone unit="par" n="2"/> ciuitas Aruernorum<lb/>
+               <milestone unit="par" n="3"/> ciuitas Rutenorum<lb/>
+               <milestone unit="par" n="4"/> ciuitas Albigensium<lb/>
+               <milestone unit="par" n="5"/> ciuitas Cadurcorum<lb/>
+               <milestone unit="par" n="6"/> ciuitas Lemouicum<lb/>
+               <milestone unit="par" n="7"/> ciuitas Gabalum<lb/>
+               <milestone unit="par" n="8"/> ciuitas Vellauorum.</p>
+         </div>
+         <div type="cap" n="XIII">
+            <p>Prouincia Aquitanica secunda,<lb/> ciuitates ui:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Burdigalensium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Aginnensium<lb/>
+               <milestone unit="par" n="3"/> ciuitas Ecolismensium<lb/> ciuitas Santonum<lb/>
+               <milestone unit="par" n="5"/> ciuitas Pictauorum<lb/>
+               <milestone unit="par" n="6"/> ciuitas Petrocoriorum.</p>
+         </div>
+         <div type="cap" n="XIV">
+            <p>Prouincia Nouempopulana,<lb/> ciuitates n. xii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Elusatium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Ausciorum<lb/>
+               <milestone unit="par" n="3"/> ciuitas Aquensium<lb/>
+               <milestone unit="par" n="4"/> ciuitas Lactoratium<lb/>
+               <milestone unit="par" n="5"/> ciuitas Conuenarum<lb/>
+               <milestone unit="par" n="6"/> ciuitas Consorannorum<lb/>
+               <milestone unit="par" n="7"/> ciuitas Boatium<lb/>
+               <milestone unit="par" n="8"/> ciuitas Benarnensium<lb/>
+               <milestone unit="par" n="9"/> ciuitas Aturensium<lb/>
+               <milestone unit="par" n="10"/> ciuitas Vasatica<lb/>
+               <milestone unit="par" n="11"/> ciuitas Turba ubi castrum Bogorra<lb/>
+               <milestone unit="par" n="12"/> ciuitas Elloronensium.</p>
+         </div>
+         <div type="cap" n="XV">
+            <p>Prouincia Narbonensis prima,<lb/> ciuitates n. *ui:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Narbonensium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Tolosatium<lb/>
+               <milestone unit="par" n="3"/> ciuitas Beterrensium<lb/>
+               <milestone unit="par" n="4"/> ciuitas Nemausensium<lb/>
+               <milestone unit="par" n="5"/> ciuitas Luteuensium<lb/>
+               <milestone unit="par" n="6"/>
+               <supplied>*ciuitas Carcassonensium</supplied>
+               <lb/> castrum Vcetiense.</p>
+         </div>
+         <div type="cap" n="XVI">
+            <p>Prouincia Narbonensis secunda,<lb/> ciuitates n. uii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Aquensium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Aptensium<lb/>
+               <milestone unit="par" n="3"/> ciuitas Regensium<lb/>
+               <milestone unit="par" n="4"/> ciuitas Foroiuliensium<lb/>
+               <milestone unit="par" n="5"/> ciuitas Vappincensium<lb/>
+               <milestone unit="par" n="6"/> ciuitas Segesteriorum<lb/>
+               <milestone unit="par" n="7"/> ciuitas Antipolitana.</p>
+         </div>
+         <div type="cap" n="XVII">
+            <p>Prouincia alpium Maritimarum,<lb/> ciuitates n. uiii:<lb/>
+               <milestone unit="par" n="1"/> metropolis ciuitas Ebrodunensium<lb/>
+               <milestone unit="par" n="2"/> ciuitas Diniensium<lb/>
+               <milestone unit="par" n="3"/> ciuitas Rigomagensium<lb/>
+               <milestone unit="par" n="4"/> ciuitas Saliniensium<lb/>
+               <milestone unit="par" n="5"/> ciuitas Sanitiensium<lb/>
+               <milestone unit="par" n="6"/> ciuitas Glanatina<lb/>
+               <milestone unit="par" n="7"/> ciuitas Cemenelensium<lb/>
+               <milestone unit="par" n="8"/> ciuitas Vintiensium.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

@@ -31,7 +31,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -95,7 +99,7 @@
             <head>Ex libro I</head>
             <lb/>
             <p>
-               <milestone unit="lib" n="I a"/> Aduentus Aeneae in Italiam et res gestae. Ascani regnum Albae <del>Italiae</del> et deinceps Siluiorum. Numitoris filia a Marte compressa nati Romulus et Remus. Amullius obtruncatus. Vrbs a Romulo condita. Senatus lectus. Cum Sabinis bellatum. Spolia opima Feretrio Ioui lata. In curias populus diuisus. Fidenates Veientes uicti. Romulus consecratus.</p>
+               <milestone unit="lib" n="Ia"/> Aduentus Aeneae in Italiam et res gestae. Ascani regnum Albae <del>Italiae</del> et deinceps Siluiorum. Numitoris filia a Marte compressa nati Romulus et Remus. Amullius obtruncatus. Vrbs a Romulo condita. Senatus lectus. Cum Sabinis bellatum. Spolia opima Feretrio Ioui lata. In curias populus diuisus. Fidenates Veientes uicti. Romulus consecratus.</p>
             <p>Numa Pompilius ritus sacrorum tradidit. Porta Iani clausa.</p>
             <p>Tullus Hostilius Albanos diripuit. Trigeminorum pugna. Metti Fufeti supplicium. Tullus fulmine consumptus. </p>
             <p>Ancus Marcius Latinos deuicit, Ostiam condidit. </p>
@@ -104,7 +108,7 @@
             <p>Tarquinius Superbus occiso Tullio regnum inuasit. Tulliae scelus in patrem. Turnus Herdonius per Tarquinium occisus. Bellum cum Vulscis. Fraude Sex. Tarquini Gabi direpti. Capitolium inchoatum. Termonis et Iuuentae arae moueri non potuerunt. Lucretia se occidit. Superbi expulsio. Regnatum est annis CCLV. </p>
 
             <p>
-               <milestone unit="lib" n="I b"/> Latinis uictis montem Auentinum adsignauit, fines protulit, Hostiam coloniam deduxit. Caerimonias a Numa institutas renouauit. </p>
+               <milestone unit="lib" n="Ib"/> Latinis uictis montem Auentinum adsignauit, fines protulit, Hostiam coloniam deduxit. Caerimonias a Numa institutas renouauit. </p>
             <p> Hic temptandae scientiae Atti Naui auguris causa fertur consuluisse eum, an id, de quo cogitaret, effici posset; quod cum ille fieri posse dixisset, iussisse eum nouacula cotem praecidere, idque ab Atto protinus factum. </p>
             <p>Regnauit annis XXIIII. Eo regnante Lucumo, Demarati Corinthi filius, a Tarquinis, Etrusca ciuitate, Romam uenit et in amicitiam Anci receptus Tarquini Prisci nomen ferre coepit et post mortem Anci regnum excepit. Centum in patres allegit, Latinos subegit, ludos in circo edidit, equitum centurias ampliauit, urbem muro circumdedit, cloacas fecit. Occisus est ab Anci filiis, cum regnasset annis XXXVIII. </p>
             <p>Successit ei Seruius Tullius, natus ex captiua nobili Corniculana, cui puero adhuc in cunis posito caput arsisse traditum erat. Is censum primum egit, lustrum condidit, quo censa LXXX milia esse dicuntur, pomerium protulit, colles urbi adiecit Quirinalem, Viminalem, Aesquilinum, templum Dianae cum Latinis in Auentino fecit. Interfectus est a Lucio Tarquinio, Prisci filio, consilio filiae suae Tulliae, cum regnasset annis XLIIII. </p>

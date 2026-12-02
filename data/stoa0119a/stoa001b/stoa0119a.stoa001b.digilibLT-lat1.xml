@@ -68,12 +68,9 @@
                         [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
                 </p>
             </editorialDecl>
-            <refsDecl n="CTS">
-                <cRefPattern n="comment" matchPattern="(\w+)"
-                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body//tei:seg[@n='$1'])">
-                    <p>This pointer pattern extracts books </p>
-                </cRefPattern>
-            </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body//seg" use="@n" unit="comment" />
+      </refsDecl>
         </encodingDesc>
         <profileDesc>
             <langUsage>

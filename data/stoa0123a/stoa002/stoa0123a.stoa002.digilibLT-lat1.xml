@@ -30,13 +30,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/tei:div[@n='$2'])">
-            <p>This pointer pattern extracts chapter</p>
-         </cRefPattern>
-            <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
-               <p>This pointer pattern extracts books</p>
-            </cRefPattern>
-         </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="book">
+        <citeStructure match="./div" use="@n" unit="chapter" delim="." />
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -632,7 +630,7 @@ Explicare debemus signa XII quas partes humani corporis teneant; hoc enim et ad 
             <div type="cap" n="27">
                <head>XXVII. DE DISTRIBVTIONE TEMPORVM</head>
                <p>
-                  <milestone unit="par" n=""/> Quanta autem sit temporum distributio, breuiter ostendemus: Sol accipit menses XIX, Luna menses XXV, Saturnus menses XXX, Iuppiter menses XII, Mars menses XV, Venus menses VIII, Mercurius menses XX.</p>
+                  <milestone unit="par"/> Quanta autem sit temporum distributio, breuiter ostendemus: Sol accipit menses XIX, Luna menses XXV, Saturnus menses XXX, Iuppiter menses XII, Mars menses XV, Venus menses VIII, Mercurius menses XX.</p>
                <p>
                   <milestone unit="par" n="2"/> Quid autem ista temporum distributione fiat in libris apotelesmatum dicemus, ostendemusque quid quae stella suscipiens tempus ab alia stella decernat; omnia enim quae nobis proueniunt, bona uel mala, ista temporum ratione colligimus. Fines etiam uitae sic inuenientur et omnis geniturae substantia et totum quod stellarum orde decreuerit.</p>
                <p>
@@ -2428,7 +2426,7 @@ Sed et numquam quod uolunt hi qui sic Martem et Saturnum habuerint, prospere con
                      <gap/>
                   </supplied> praesidia denegari.</p>
                <p>
-                  <milestone unit="par" n=""/> Sed sic Ioue et Marte sicut diximus constitutis, Ioue scilicet in horoscopo et Marte in occasu posito, si Saturnus uel Mercurius Martem qualibet radiatione respexerint, aut lunaticos faciunt, aut caducos furore mentis oppressos. <milestone unit="par" n="9"/> Si uero Ioue in parte horoscopi constituto in occasu, id est in diametro, Saturnus constitutus Iouem horamque respiciat, in diurna genitura, et Luna plena feratur ad Iouem, diuitias, felicitates et summae beatitudinis incrementa decernunt. Si uero, Ioue in horoscopo constituto, Venus in occasu, id est in diametro, fuerit inuenta, et fratres denegant pariter et filios. Sed nihilominus diuitiarum et felicitatis incrementa decernunt.</p>
+                  <milestone unit="par"/> Sed sic Ioue et Marte sicut diximus constitutis, Ioue scilicet in horoscopo et Marte in occasu posito, si Saturnus uel Mercurius Martem qualibet radiatione respexerint, aut lunaticos faciunt, aut caducos furore mentis oppressos. <milestone unit="par" n="9"/> Si uero Ioue in parte horoscopi constituto in occasu, id est in diametro, Saturnus constitutus Iouem horamque respiciat, in diurna genitura, et Luna plena feratur ad Iouem, diuitias, felicitates et summae beatitudinis incrementa decernunt. Si uero, Ioue in horoscopo constituto, Venus in occasu, id est in diametro, fuerit inuenta, et fratres denegant pariter et filios. Sed nihilominus diuitiarum et felicitatis incrementa decernunt.</p>
                <p>
                   <milestone unit="par" n="10"/> Si Saturnus in horoscopo par<supplied>til</supplied>iter fuerit constitutus, et Martem habeat in occasu, id est in diametro, partiliter constitutum aut in IMC. partili sibi et horae societate coniunctum, et Luna aut plena ad Martem aut minuta ad Saturnum feratur, ista coniunctio graue ac miserum mortis decernit exitium. Aut enim ferarum morsu consumpti artus miseris lacerationibus dissipantur, aut facient per praecipitia iactari, aut corpus cadentium culminum ruinis opprimitur; aut certe qui sic Saturnum habueri<del>n</del>t et Martem, acerbae destinatus neci, cruentis latronum traditur manibus, aut acerbis tempestatibus quasi submersus inaudito genere mortis opprimitur. <milestone unit="par" n="11"/> Sed pro signorum genere mortis inuenietur euentus. In ferinis enim et in agrestibus constituti signis, ad necem praeparatos ferarum adferunt morsus. In solidis uero signis constituti, nutantium tecto<supplied>rum</supplied> culmina impingunt; in aquosis signis, aut in pugna faciunt interire, aut iugulum eorum saeuus latronum mucro persequitur, aut certe potestate aliqua animaduertente plectuntur. <milestone unit="par" n="12"/> Omnifariam enim Saturno in horoscopo constituto si in occasu Mars fuerit inuentus, miserae mortis decernit exitium. Sed tunc iudicantis animaduersione plectuntur, cum his omnibus de quadrato Mercurius accesserit.</p>
                <p>

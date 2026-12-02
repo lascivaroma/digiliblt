@@ -35,7 +35,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -96,7 +103,7 @@
      bacchare copulaui ablatisque limitibus campo plano dispersi, ut inoffensibili cursu fructus
      sibi lector colligat maturatos usu. me tuis praeceptis adgressum circumspice, luxuriosos tonde
      sermones, doctiloqua serie corrigentis extende curta, caudifica, ut ad tuum arbitrium cuncta
-     uideantur tractata relecta digesta. uale. <milestone unit="page" n="p. 10 vol. V Keil"/>
+     uideantur tractata relecta digesta. uale. <milestone unit="page" n="p.10vol.VKeil"/>
             </p>
          </div>
          <div type="section">
@@ -131,7 +138,7 @@
      sunt, animi et corporis, et unum extrinsecus, diuitiae, dignitas rei; in quantitate unum, quam
      magnus aut quam breuis. nam ideo dixit dumtaxat, id est sola, quia multa alia sunt nomina
      appellatiua, quae qualitatem aut quantitatem non recipiunt. comparatiuus: comparatiuus
-      <milestone unit="page" n="p. 11 vol. V Keil"/> gradus semper generis communis est. ablatiuo:
+      <milestone unit="page" n="p.11vol.VKeil"/> gradus semper generis communis est. ablatiuo:
      tribus casibus seruit, id est ablatiuo, septimo casui, et nominatiuo adiecta quam particula. </p>
             <p> superlatiuus genetiuo tantum plurali: dicimus enim doctissimus amicorum: et tunc hoc
      dicimus, quando aliquem de nostro genere aut de aliqua professione significamus. singularem
@@ -158,7 +165,7 @@
      si autem dissimilis fuerit genetiuus a nominatiuo, uocatiuum in e mittit, genetiuum pluralem in
      rum, datiuum et ablatiuum in is, docti horum doctorum his et ab his doctis. sed et uarius
      interdum uocatiuum in i mittit, quia secundae declinationis, ut Salusti; antiqui in us, ut
-     Virgilius <milestone unit="page" n="p. 12 vol. V Keil"/>
+     Virgilius <milestone unit="page" n="p.12vol.VKeil"/>
                <quote type="poetry">«corniger
       Hesperidum fluuius regnator aquarum»</quote> pro fluuie. nominatiuum et uocatiuum pluralem
      generis masculini et feminini <supplied>in</supplied> i facit, hi et o magistri, hae et o
@@ -189,7 +196,7 @@
             <p> proconsul a disertis bene dicitur, non ut quidam putant hic proconsule dici, quia nomen est
      dignitatis, non sub duabus partibus orationis, sed sub una. nam si dixeris proconsule, erit
      monoptoton secundum Donatum et alios, qui dicunt ea parte declinari nomen, qua fuerit in
-     compositione casus nominatiuus. absurdum igitur erit dicere a praetorio <milestone unit="page" n="p. 13 vol. V Keil"/> proconsule uenio uel carruca est proconsule: sectantes chartulariorum
+     compositione casus nominatiuus. absurdum igitur erit dicere a praetorio <milestone unit="page" n="p.13vol.VKeil"/> proconsule uenio uel carruca est proconsule: sectantes chartulariorum
      aliquantorum inperitiam deserunt doctissimorum ueterum in arte tractatus; quippe cum inter
      chartularios eloquentissimos reperias quosdam uel paucos indoctos. melius ergo est sequi eos
      inter quos nullus reperiatur inperitus, quam hos inter quos uideantur esse uel pauci. ergo si
@@ -217,7 +224,7 @@
      absentiam praefectorum, non uicarius, sed uices agens, non praefecturae, sed praefectorum
      dicitur tantum. </p>
             <p> praefectus uigilibus bene dicitur, quia hic participium est praefectus, non nomen.
-     praeponitur enim disciplinae nocturnae. et is qui eidem <milestone unit="page" n="p. 14 vol. V Keil"/> officio deputatur, non officio potestatis ducit et nomen. qua enim
+     praeponitur enim disciplinae nocturnae. et is qui eidem <milestone unit="page" n="p.14vol.VKeil"/> officio deputatur, non officio potestatis ducit et nomen. qua enim
      ratione nomen poterit habere potestas, quae diem non habet? et quia praetermittendum mihi non
      uisum est quod euentus admonuit, quodam tempore, dum ars in Capitolio die competenti
      tractaretur, unus e florentibus discipulis Iohannes a grammatico uenia postulata intendens in
@@ -263,7 +270,7 @@
      plurali numero tres casus similes sunt, nominatiuus accusatiuus et uocatiuus. minus quam finita
      duo sunt, ipse et iste. ipsíus naturaliter sic accipit accentum: longa est enim i, sicut et
      illíus. minus quam finita: quae nec finita sunt nec infinita. finita pronomina praesentes
-     personas faciunt, minus quam <milestone unit="page" n="p. 15 vol. V Keil"/> finita absentes.
+     personas faciunt, minus quam <milestone unit="page" n="p.15vol.VKeil"/> finita absentes.
      hoc pronomen in ipsum mittit, non in ipsud, quo modo illud et istud. nam sic Vergilius dixit,
       <quote type="poetry">«adque ipsum»</quote>, non per d. item articulare: articulare ideo
      dicitur, quia articuli huius pronominis nominibus coniunguntur. nam inter articulos et
@@ -288,7 +295,7 @@
      plurale et extrinsecus singulare, ut uester; aut intrinsecus singulare et extrinsecus plurale,
      ut mei <del>aut ex utraque parte possessiua, ad aliquid se habentia, plurale, ut nostri,
        <supplied>singulare</supplied>, ut meus codex</del>. inter nostrum et nostrorum hoc interest:
-     nostrum de nobis ipsis, nostrorum de hominibus nostris. sic et uestrum et uestrorum. <milestone unit="page" n="p. 16 vol. V Keil"/>
+     nostrum de nobis ipsis, nostrorum de hominibus nostris. sic et uestrum et uestrorum. <milestone unit="page" n="p.16vol.VKeil"/>
             </p>
          </div>
          <div type="section">
@@ -325,7 +332,7 @@
      audiris. et duplicem futurum habet; nam et in am mittit et in bo, ut audiam et audibo; et
      infinitum semper producit, ut audire munire. </p>
             <p> cum tempore et persona: quare? quia ista sibi inuicem sunt iuncta, et persona tempori et
-     tempus personae. nam si persona sola <milestone unit="page" n="p. 17 vol. V Keil"/> fuerit,
+     tempus personae. nam si persona sola <milestone unit="page" n="p.17vol.VKeil"/> fuerit,
      pronomen erit; si tempus solum, participium erit. ergo tempus et persona uerbum faciunt.
      inchoatiua: inchoatiuae formae haec debent congruere, ut oriatur a neutrali uerbo, ut in sco
      syllabam exeat, ut tertiae sit coniugationis semper, ut careat tempore perfecto et
@@ -354,7 +361,7 @@
             <p> formae ita debent ordinari, ut prima sit meditatiua, secunda inchoatiua, tertia perfecta,
      quarta frequentatiua, ideo quia necesse est prius ut meditemur, deinde, cum meditati fuerimus,
      ut inchoemus, deinde, cum inchoauerimus, ut perficiamus, deinde, cum effecerimus, ut
-     frequentemus. iste confuse illas posuit. meditatiua forma non aliquid nos agere <milestone unit="page" n="p. 18 vol. V Keil"/> ostendit, sed uelle agere, ut lecturio: significat enim
+     frequentemus. iste confuse illas posuit. meditatiua forma non aliquid nos agere <milestone unit="page" n="p.18vol.VKeil"/> ostendit, sed uelle agere, ut lecturio: significat enim
      non lego, sed legere uolo. inchoatiua calesco, calere incipio. inchoatiua autem forma haec
      habere debet, ut oriatur a neutrali uerbo et exeat in sco syllabam, careat tempore praeterito
      perfecto et plusquamperfecto, careat etiam participiis futuri temporis et tertiae semper sit
@@ -387,7 +394,7 @@
      unde apparet utramque esse regulam. genera uerborum quae et significationes: actiua sunt quae
      se aliquid agere demonstrant, passiua quae pati, neutra quae nihil horum: deponentia per
      catantifrasin, hoc est per contrarietatem, sicut parcae, quod nulli parcant; aut certe ideo
-     dictum est deponens, quod deponat significationem actiuam: <milestone unit="page" n="p. 19 vol. V Keil"/> communia quae et agentis et patientis sibi uindicant significationem;
+     dictum est deponens, quod deponat significationem actiuam: <milestone unit="page" n="p.19vol.VKeil"/> communia quae et agentis et patientis sibi uindicant significationem;
      et de actiuo passiuum fit, et de passiuo actiuum. osculor tunc actiuum significat, quando
      accusatiuum casum regit, ut osculor illum; tunc passiuum, quando ablatiuum, ut osculor ab illo:
      dicimus enim osculor te et osculor a te. figurae uerborum: figurae sic accidunt uerbis, quo
@@ -415,7 +422,7 @@
      aliquid gerere significat, ut puta legendi causa ueni, legendo mihi contigit ualetudo, legendum
      mihi erit, lectum uenio, nimio lectu fatigatus sum, ut Vergilius <quote type="poetry">«nec uisu
       facilis nec dictu affabilis ulli»</quote>. </p>
-            <p> sed magis <del>melius est</del> participia sunt, quam gerundi uerba: bonus est <milestone unit="page" n="p. 20 vol. V Keil"/> uisu, ille suauis est auditu. participialia uerba sunt:
+            <p> sed magis <del>melius est</del> participia sunt, quam gerundi uerba: bonus est <milestone unit="page" n="p.20vol.VKeil"/> uisu, ille suauis est auditu. participialia uerba sunt:
      quia similia sunt gerundi uerba participiis futuri temporis a passiuo. participia trahuntur a
      uerbo actiuo: participia regulam significationis suae seruant et ipsa actum demonstrant. et
      ulteriore: quia dua tempora habent ulterius tempus, lectus fui ante horam, etiam ante duas
@@ -448,7 +455,7 @@
             <p> aduerbium dictum est ideo, quod coniunctum uerbo uim eius explanet et impleat. nam cum dico
      lego, nec dicitur quem ad modum legam, sed adiecto aduerbio exprimitur, ut puta uerbi gratia
      bene lego an male lego. significatio: significatio est quae probat a se aduerbia descendere, et
-     significari cuius sint. conparatio: sic conparantur <milestone unit="page" n="p. 21 vol. V Keil"/> aduerbia, sicut et nomina. sic etiam conponuntur. similiter et in
+     significari cuius sint. conparatio: sic conparantur <milestone unit="page" n="p.21vol.VKeil"/> aduerbia, sicut et nomina. sic etiam conponuntur. similiter et in
      figuris et in conparatione deficiunt. aduerbia ipsa quae extra exempla lectionis istius
      reperiuntur sensu colligenda sunt, ut deprehendantur, cuius significationis
       <supplied>sint</supplied>. ut multum parum: aduerbia ista, multum et parum, non iunguntur nisi
@@ -473,7 +480,7 @@
             <p> aduerbia quae conparari possunt in positiuo gradu aut in e aut in ter exire possunt, ut
      docte admirabiliter; comparatiuus uero gradus in aduerbiis semper in ius exit, ut doctius
      admirabilius; superlatiuus uero in e semper exit, ut doctissime admirabilissime. aduerbia tunc
-     in ter exeunt, <milestone unit="page" n="p. 22 vol. V Keil"/> quando datiuus casus singularis i
+     in ter exeunt, <milestone unit="page" n="p.22vol.VKeil"/> quando datiuus casus singularis i
      littera terminatur, ut <supplied>agili</supplied> agiliter; tunc in e exeunt, quando datiuus
      casus singularis o littera terminatur, ut docto docte. nomina ciuitatum aliquotiens pro
      significatione aduerbiorum ponuntur, et cum ad locum significant, accusatiui speciem tenent, ut
@@ -506,7 +513,7 @@
             <p> participium dictum, quod partem sibi uerbi, partem sibi nominis tollat. nam a nomine tollit
      casus et genera, a uerbo significationes et tempora, ab utrisque partibus numerum et figuram.
      similiter nomen et participium haec res discernit: quod si genetiuo seruit, nomen est; si
-     accusatiuo, participium. prudens est illius rei, prudens est ad illam rem, <milestone unit="page" n="p. 23 vol. V Keil"/> hic tempus designat. tribus generibus, ut hic et haec et
+     accusatiuo, participium. prudens est illius rei, prudens est ad illam rem, <milestone unit="page" n="p.23vol.VKeil"/> hic tempus designat. tribus generibus, ut hic et haec et
      hoc legens: participia omnia temporis praesentis, quae ueniunt ab actiuis et neutralibus uerbis
      uel a deponentibus uel a communibus, semper generis sunt omnis. participia semper totius
      generis ablatiuum singularem in e litteram mittunt. participia in se inuicem ita recurrunt: si
@@ -535,7 +542,7 @@
             <p> participia uenientia a uerbo passiuo similes declinationes habent. </p>
             <p> haec praeteriti temporis secundae declinationis sunt in masculino et neutro, in feminino
      primae. </p>
-            <milestone unit="page" n="p. 24 vol. V Keil"/>
+            <milestone unit="page" n="p.24vol.VKeil"/>
          </div>
          <div type="section">
             <head>de praepositione</head>
@@ -572,7 +579,7 @@
             <p> praepositio dicta est ab eo, quod praeponatur omnibus partibus orationis: dicimus enim ante
      homines, non homines ante. nam haec uis est praepositionis: praeposita praepositionis obtinet
      locum, postposita in significationem transit aduerbii. inde est <quote type="poetry">«et longo
-      post tempore uenit»</quote>; <quote type="poetry">«gemina super arbore sidunt»</quote>; <quote type="poetry">«saeua sedens super arma»</quote>, id <milestone unit="page" n="p. 25 vol. V Keil"/> est supra arma. ecce postposita uim quam tenuit modo <supplied>
+      post tempore uenit»</quote>; <quote type="poetry">«gemina super arbore sidunt»</quote>; <quote type="poetry">«saeua sedens super arma»</quote>, id <milestone unit="page" n="p.25vol.VKeil"/> est supra arma. ecce postposita uim quam tenuit modo <supplied>
                   <gap/>
                </supplied> 
                <quote type="poetry">«cum Iuno aeternum seruans sub pectore uulnus»</quote>. </p>
@@ -601,7 +608,7 @@
      comprehendant, in loco esse, fuisse, futuros esse: sed regulariter scire debemus quod
      interrogatio praepositiones facit esse perspicuas. nam si conuenit quo dicere, respondendum est
      per itineralem praepositionem, ut: amicus quo processit? in publicum; si interrogo ubi,
-     respondendum in loco: ubi equitat amicus? in campo. <del>super</del> super uero a <milestone unit="page" n="p. 26 vol. V Keil"/> contrario quando itineralis fuerit accusatiuo seruit,
+     respondendum in loco: ubi equitat amicus? in campo. <del>super</del> super uero a <milestone unit="page" n="p.26vol.VKeil"/> contrario quando itineralis fuerit accusatiuo seruit,
      quando localis ablatiuo, ut est codex super armarium, non super armario, quia, ut dixi,
      itineralis accusatiuo iungitur; si uero de significat ablatiuo seruit, quia localis est, ut
       <quote type="poetry">«multa super Priamo rogitans»</quote>, hoc est de Priamo. </p>
@@ -640,7 +647,7 @@
      confusa pecorum, quae scribi non potest, articulata hominum, quae legi et scribi potest.
      litterae ipsae, si ad elementa referamus, neutri generis sunt, sicut Tullius dixit, ut hoc m,
      hoc l; si ad ipsas litteras, feminini. Romanas litteras primo Carmentis nympha, mater
-      <milestone unit="page" n="p. 27 vol. V Keil"/> Euandri, inuenit, ut alii dicunt, Mercurius.
+      <milestone unit="page" n="p.27vol.VKeil"/> Euandri, inuenit, ut alii dicunt, Mercurius.
      consonantium duae species sunt, quia ex ipsis semiuocales fiunt et mutae: semiuocales, quia
      semis sonum uocis inplent; mutae uero non sonant, nisi a uocali spiritum acceperint. harum
      duae, i et u, transeunt in consonantium potestatem: quando pro consonantibus ponuntur et iuuant
@@ -671,7 +678,7 @@
       <del>quotiens et pereunt</del> quotiens cum muta iunctae fuerint, post <supplied>
                   <gap/>
                </supplied> uocalem longam
-     faciunt et urbem, ut Atrida, a <milestone unit="page" n="p. 28 vol. V Keil"/> communem syllabam
+     faciunt et urbem, ut Atrida, a <milestone unit="page" n="p.28vol.VKeil"/> communem syllabam
      facit. s littera cuiusdam suae potestatis: quia superflua inuenitur interdum et ipsa liquescit
      in metro, quia sibilus magis est quam consonans. ex illis f littera: hanc habet potestatem,
      quotienscumque anteposita fuerit liquidae, sic et eam communem syllabam facit, ut Africa: a
@@ -710,7 +717,7 @@
                <supplied>
                   <gap/>
                </supplied> uocalis desinit in unam
-      <milestone unit="page" n="p. 29 vol. V Keil"/> consonantem et excipitur ab alia consonanti, ut
+      <milestone unit="page" n="p.29vol.VKeil"/> consonantem et excipitur ab alia consonanti, ut
      arma; si uocalis in x duplicem desinit <supplied>
                   <gap/>
                </supplied> ut axis; si correpta uocalis desinat in unam
@@ -747,7 +754,7 @@
       magno»</quote>. septimus sic, cum uocalem productam uocalis alia sequitur: <supplied>est longa
       sic</supplied>
                <quote type="poetry">«Eoasque acies»</quote>; breuis, <quote type="poetry">«primo surgebat
-      Eoo»</quote>. octauus sic, cum pronomen c littera <milestone unit="page" n="p. 30 vol. V Keil"/> terminatur: <supplied>est longa</supplied> sic, <quote type="poetry">«hoc erat alma
+      Eoo»</quote>. octauus sic, cum pronomen c littera <milestone unit="page" n="p.30vol.VKeil"/> terminatur: <supplied>est longa</supplied> sic, <quote type="poetry">«hoc erat alma
       parens»</quote>; breuis sic, <quote type="poetry">«solus hic inflexit sensus»</quote>. item
       <supplied>cum</supplied> correptam uocalem sequitur z consonans Graeca duplex: <supplied>est
       longa sic</supplied>, <quote type="poetry">«Mezenti ducis exuuias»</quote>; breuis, <quote type="poetry">«nemorosa Zacyntus»</quote>. </p>
@@ -778,7 +785,7 @@
       <supplied>ditrochaeus</supplied> ex longa breui longa et breui. <supplied>ionicus
       minor</supplied>: hic etiam ionicus <foreign xml:lang="grc">ἀπὸ ἐλάσσονος </foreign> dicitur.
      ionicus <supplied>maior</supplied>: hic quoque ionicus <foreign xml:lang="grc">ἀπὸ
-      μείζονος</foreign> uocatur. <milestone unit="page" n="p. 31 vol. V Keil"/>
+      μείζονος</foreign> uocatur. <milestone unit="page" n="p.31vol.VKeil"/>
                <supplied>epitriti</supplied>: hi etiam hippii dicuntur. <foreign xml:lang="grc">συζυγίαι</foreign> dicuntur Latine coniunctiones. deinceps alii: quorum nomina in usu non
      sunt. proprii pedes sunt XXVIII. pedes quattuor <del>ratio uarietatum haec est: quot uarietates
       fuerint, tot et pedes sunt, quia una syllaba duas uarietates habet, aut breuis est
@@ -813,7 +820,7 @@
                <hi rend="bold"> de accentibus</hi>
             </p>
             <p> accentus dicitur partium orationis. quid igitur accentus dicuntur? et toni dicuntur et
-     tenores. acutus qui cursim profertur, ut árma, excusso <milestone unit="page" n="p. 32 vol. V Keil"/> enim sono dicendum est; circumflexus qui tractim, ut Rôma; grauis qui
+     tenores. acutus qui cursim profertur, ut árma, excusso <milestone unit="page" n="p.32vol.VKeil"/> enim sono dicendum est; circumflexus qui tractim, ut Rôma; grauis qui
      pressa uoce habet accentum. circumflexus acutus: hanc habent obseruationem, in Graecis
      nominibus <del>syllabis</del> accentus est in ultima penultima et antepenultima; in Latinis
      ultima syllaba accentum non habet. </p>
@@ -842,7 +849,7 @@
       <supplied>siue natura fiat</supplied> siue positione, in penultima acutum habet. anapaestus,
      ut Erato, quouis modo in antepenultima acutum habet. palimbacchius, qui et antibacchius,
       <supplied>ut</supplied> natura, quouis modo in penultima acutum habet. amphibrachys, ut
-     carina, in penultima <milestone unit="page" n="p. 33 vol. V Keil"/> circumflexum habet, si
+     carina, in penultima <milestone unit="page" n="p.33vol.VKeil"/> circumflexum habet, si
      natura longa; si positione, acutum, ut carecta. </p>
             <p> amphimacrus, ut insulae, quouis modo in antepenultima acutum habet. </p>
             <p> quinque sunt hi pedes ergo, qui quouis modo in antepenultima acutum habent, tribrachys
@@ -870,7 +877,7 @@
      producatur, in ultima circumflexum recipit. acutus, grauis, circumflexus, breuis, <foreign xml:lang="grc">ὑφέν</foreign>,<foreign xml:lang="grc"> διαστολή</foreign>. ne dicatur <foreign xml:lang="grc">ὑφέν</foreign>
                <quote type="poetry">«conspicit ursus»</quote>. <foreign xml:lang="grc">δασεῖα ψιλή</foreign>:<foreign xml:lang="grc"> δασεῖα</foreign> adspiratio,
       <foreign xml:lang="grc">ψιλή</foreign> siccitas. haec signa apud Graecos. </p>
-            <milestone unit="page" n="p. 34 vol. V Keil"/>
+            <milestone unit="page" n="p.34vol.VKeil"/>
          </div>
          <div type="section">
             <head>de idiomatibus, elocutionibus, differentiis et synonymis</head>
@@ -912,7 +919,7 @@
             <p> nomen aut corporalem rem significat aut incorporalem. corporalia sunt quae et tanguntur et
      uidentur, ut homo terra mare; incorporalia sunt quae non tanguntur et uidentur, ut caelum sol
      aër; alia quae nec tanguntur nec uidentur, ut pietas iustitia dignitas. unius hominis propria
-     nomina appellantur <del>multorum uocabulum faciunt ex se si <milestone unit="page" n="p. 35 vol. V Keil"/> quidem, ut dico Roma Tiberis</del>. apud ueteres haec erat discretio
+     nomina appellantur <del>multorum uocabulum faciunt ex se si <milestone unit="page" n="p.35vol.VKeil"/> quidem, ut dico Roma Tiberis</del>. apud ueteres haec erat discretio
      inter nomina et uocabula; nominibus res animales appellabantur, uocabulis res inanimales. sed
      hoc usus confudit et usurpauit. <supplied>ternis</supplied>: quia quattuor litteris notari
      praenomen noluit, ne nomina faciamus. primae positionis nomina sunt quae dedit natura.
@@ -939,7 +946,7 @@
      Vlixes. quae notha appellantur: corrupta, media inter Graeca et Latina, ut Apollo, ut Achilles
       <supplied>pro</supplied> Achilleus, Agamemno pro Agamemnon <del>unum multa significant
       non</del>. sunt alia homonyma: homonymum est quod una significatione multos intellectus habet,
-     quia <milestone unit="page" n="p. 36 vol. V Keil"/> nepotes et consumptores dicimus et adfines,
+     quia <milestone unit="page" n="p.36vol.VKeil"/> nepotes et consumptores dicimus et adfines,
      ut aciem oculorum dicimus et exercitus <del>haec utraque declinatione flectuntur</del>.
       <supplied>sunt alia synonyma</supplied>: haec contraria sunt homonymis, cum una res multa
      nomina habet. patronymica: ista non solum a patribus appellantur, sed <supplied>et</supplied> a
@@ -967,7 +974,7 @@
       <supplied>ad</supplied> aliquid et <supplied>ad</supplied> aliquid qualiter se habentia hoc
      interest, quod <supplied>ad</supplied> aliquid <supplied>ad</supplied> personam respicit; ad
      aliquid qualiter se habentia ad locum respicit, non ad personam <del>dexter dexterior
-       <milestone unit="page" n="p. 37 vol. V Keil"/> sinistrior comparatiuus est</del>. ut pater
+       <milestone unit="page" n="p.37vol.VKeil"/> sinistrior comparatiuus est</del>. ut pater
      frater: ad aliquid non sine causa, quia et pater a filio intellegitur et filius a patre, frater
      a fratre. </p>
             <p> ut dexter sinister: quia ex dextro sinistrum intellegimus, ex sinistro dextrum. haec
@@ -999,7 +1006,7 @@
                   <gap/>
                </supplied>
      quando significationes suas seruant, participia sunt; quando comparationem recipiunt, nomina.
-     si est casus accusatiui, praesentis temporis est participium; si <milestone unit="page" n="p. 38 vol. V Keil"/> genetiui, nomen. metuens quaerendum est utrum participium an nomen
+     si est casus accusatiui, praesentis temporis est participium; si <milestone unit="page" n="p.38vol.VKeil"/> genetiui, nomen. metuens quaerendum est utrum participium an nomen
      sit: si genetiuo seruit, nomen est, ut metuens tui; si accusatiuo, participium, ut metuens te.
      participia praeteriti temporis a nominibus ita discernuntur, ut, si participia fuerint,
      secundae sint declinationis, ut puta hic uisus huius uisi; si nomina fuerint, quartae sint
@@ -1025,7 +1032,7 @@
      aduerbia iungimus positiuo, ut puta tam doctus hic quam ille, sic doctus hic ut ille. ergo
      quattuor sunt gradus. a positiuo: comparatiuus aliquotiens minus a positiuo significat, ut
       <quote type="prose">«mare Ponticum dulcius quam cetera»</quote>
-               <del>quo dulcius <milestone unit="page" n="p. 39 vol. V Keil"/> mare est communia amara sint.
+               <del>quo dulcius <milestone unit="page" n="p.39vol.VKeil"/> mare est communia amara sint.
       dulcius quam pro dulci</del>, quasi sit aliud mare dulce. ut iam senior: seniorem hic dixit
       <del>magis</del> iuuenem, non magis senem, cui est uiridis senectus. ergo hic comparatiuus
      minus a positiuo significat. ista nomina diminutiua sunt et ab inprudentibus conparatiua
@@ -1051,7 +1058,7 @@
             <p> hoc caepe et hae caepae. porrum porri in singulari neutrum, in plurali masculinum. locus:
      hic locus et haec loca, in singulari masculinum, in plurali neutrum <del>hic locus et haec
       loca</del>. fori: foros generis masculini dicimus, locum tabulatum nauis, ut <quote type="poetry">«implessemque foros flammis»</quote>. fora autem, ubi deambulamus, neutro
-     appellamus. sunt <milestone unit="page" n="p. 40 vol. V Keil"/> item nomina: ideo quia pro
+     appellamus. sunt <milestone unit="page" n="p.40vol.VKeil"/> item nomina: ideo quia pro
      uoluntate dicentis est. et femininum, ut cortex: quia quouis genere declinantur, siue masculino
      siue feminino. </p>
             <p> radix finis: finis, <quote type="poetry">«hic finis fandi»</quote> et <quote type="poetry">«quam fessis finem rebus ferunt»</quote>. stirps adfinitas feminini generis est, ut <quote type="poetry">«heu stirpem inuisam»</quote> domus; masculini, ut <quote type="poetry">«sed
@@ -1066,7 +1073,7 @@
       uulgum ambiguas»</quote>. </p>
             <p> specus: specus et generis est masculini et neutri, <supplied>neutri</supplied>
                <quote type="poetry">«hic specus horrendum»</quote>; masculini Horatius, <quote type="poetry">«quos agor in specus»</quote>. ut buxus: buxus feminini, <quote type="poetry">«tympana uos
-      buxusque uocat Berecynthia matris»</quote>, <milestone unit="page" n="p. 41 vol. V Keil"/>
+      buxusque uocat Berecynthia matris»</quote>, <milestone unit="page" n="p.41vol.VKeil"/>
      neutri, <quote type="poetry">«et torno rasile buxum»</quote>. et buxus buxi, quo modo pampinus
      pampini. sunt etiam genera nominum fixa, sunt mobilia: quae moueri non possunt. genus flecti
      non possunt: nam nec masculinum de se faciunt nec neutrum, frater pater. mobilia autem: mobilia
@@ -1092,7 +1099,7 @@
                   <gap/>
                </supplied> sed Latinum, ut sedile. nomen in i uocalem desinens casu nominatiuo
      numeri singularis aut neutrum Graecum est, ut sinapi gummi: tantum monoptoton excipit uel
-     aptoton. trium generum est aptoton, ut frugi: <milestone unit="page" n="p. 42 vol. V Keil"/>
+     aptoton. trium generum est aptoton, ut frugi: <milestone unit="page" n="p.42vol.VKeil"/>
      aptoton quod unum casum tantum habet et in alios casus non mutatur. nam dico hic et haec et hoc
      frugi, huius frugi, huic frugi, hunc et hanc et hoc frugi, o frugi, ab hoc et ab hac
       <supplied>et ab hoc</supplied> frugi, sicut nihili. inter aptoton et monoptoton hoc interest <supplied>
@@ -1125,7 +1132,7 @@
      generis neutri, ut pus uirus: superfluum est in hac re numerum quaerere, quia indeclinabile
      est; sed tamen legimus apud Lucretium <quote type="poetry">«tetri primordia uiri»</quote>.
      consuetudine usurpata sunt, ut uina: uina apud Tullium in <hi rend="italic">Verrinis</hi>,
-      <quote type="prose">«uina Graeca ceteraque <milestone unit="page" n="p. 43 vol. V Keil"/> quae
+      <quote type="prose">«uina Graeca ceteraque <milestone unit="page" n="p.43vol.VKeil"/> quae
       ex Asia facillime conportantur»</quote>. ut uina mella ordea: Cornificius Gallus inde
      reprehendit Vergilium, <quote type="poetry">«ordea qui dixit, superest ut tritica
       dicat»</quote>. </p>
@@ -1155,7 +1162,7 @@
      composita sunt: ne uideatur esse contrarium quod dicit nomina conposita non debere componi,
      quippe cum superius dixerit ex pluribus posse conponi, inde intellegendum est, quod iam
      compositum est in contrarium sensum non posse conponi. ut puta felix sensum suum habet;
-     contrarium <milestone unit="page" n="p. 44 vol. V Keil"/> huic est infelix, quae est prima
+     contrarium <milestone unit="page" n="p.44vol.VKeil"/> huic est infelix, quae est prima
      conpositio <del>infelix</del>; secunda esse non potest, id est non facit ininfelix, ne uideatur
      ad primum sensum nominis simplicis remeare. uel senatusconsultum: nominatiuus hoc consultum,
      senatus genetiuus est numeri singularis. ergo senatusconsultum sic, ac si diceret
@@ -1186,7 +1193,7 @@
      binaria dicitur, quotiens tres casus longi sunt, tres breues, in nominibus scilicet
      indeclinabilibus, ut hoc cornu o cornu, id est nominatiuus accusatiuus et uocatiuus correpti
      sunt, genetiuus datiuus et ablatiuus producti. ternaria est forma, quotiens nominatiuus
-     accusatiuus <milestone unit="page" n="p. 45 vol. V Keil"/> et uocatiuus similes sunt, item
+     accusatiuus <milestone unit="page" n="p.45vol.VKeil"/> et uocatiuus similes sunt, item
      datiuus et ablatiuus similes sunt, genetiuus dissimilis, ut hoc templum. quaternaria dicitur
      forma, quando nominatiuus et uocatiuus pares sunt, item genetiuus et datiuus similes sunt,
      accusatiuus dissimilis, ablatiuus dissimilis, ut haec species. quinaria forma est, quotiens
@@ -1212,7 +1219,7 @@
       quaeris»</quote>. </p>
             <p> inter monoptoton et aptoton hoc interest: monoptoton est quod per omnes casus idem
      significat, ut frugi; aptoton est quod tantum unum casum, quem inuenerit, seruat et non
-     flectitur, ut ab hac dicione. neque enim <milestone unit="page" n="p. 46 vol. V Keil"/> tabes
+     flectitur, ut ab hac dicione. neque enim <milestone unit="page" n="p.46vol.VKeil"/> tabes
      potest dici neque dicio. quia aptota nomina et monoptota a declinatione discrepant. necesse est
      autem contra hanc regulam declinentur ea nomina: haec regula, quae propter discretionem generis
      ablatiuum et datiuum in bus mittit, ut his et ab his deabus, his et ab his filiabus, in his
@@ -1237,7 +1244,7 @@
      participia semper in um debent exire, nomina in ium, ut gementium nomen sit, gementum
      participium <del>fons fons frons</del>. consuetudine commutata: ut per e exeant quae per i
      exibant apud antiquos. </p>
-            <milestone unit="page" n="p. 47 vol. V Keil"/>
+            <milestone unit="page" n="p.47vol.VKeil"/>
             <p> consuetudine commutata: ait enim Lucanus <quote type="poetry">«puppe propinqua»</quote> et
       <quote type="poetry">«gemitus morientum»</quote> pro morientium, <quote type="poetry">«gemitumque carentum»</quote> pro carentium. et ab hoc iugere iugerum iugeris: modo nos
      iugerorum debemus dicere; antiqui iugerum dicebant, sicut tuberum. iugerum ideo facit
@@ -1267,7 +1274,7 @@
             <p> Conpitalia. non ueniunt: nec haec quidem in nomina quinque uocalibus terminata cadunt, quia
      Graeca sunt. et magis Graecam regulam sequuntur quae a Graecis sumpsimus. ideo Cicero dixit
      peripetasmatis, non peripetasmatibus, quia hoc ad femininum nomen secundae declinationis
-      <milestone unit="page" n="p. 48 vol. V Keil"/> retorsit. neque haec poterant in regulam cadere
+      <milestone unit="page" n="p.48vol.VKeil"/> retorsit. neque haec poterant in regulam cadere
      nominum quinque uocalibus terminatorum, quae semper pluralia sunt. nomina ueteres: antiqui haec
      uerba Graeca, quae apud nos <supplied>neutri</supplied> generis sunt, feminino genere
      declinabant. isocatalectica, id est simili modo finita. in pus lupus genetiuo lupi,
@@ -1292,7 +1299,7 @@
      numquam enim nomen ex duabus mutis terminatur. aut currit hoc lacte, quod dicit Plautus, <quote type="poetry">«sicut lacte lactis»</quote>, non sicut <supplied>lac</supplied> lactis.
      auctoritas Vergilii tamen lac dixit. ita ergo allec debemus dicere, non allece, sicut lac
      lactis. </p>
-            <milestone unit="page" n="p. 49 vol. V Keil"/>
+            <milestone unit="page" n="p.49vol.VKeil"/>
          </div>
          <div type="section">
             <head>de constructione uel syntaxi</head>
@@ -1324,7 +1331,7 @@
      pronominibus finitis accidere personas reprehendit. tunc enim bene diceretur, si aliud esset
      pronomen finitum, aliud persona. non enim una res potest esse quae accidit et cui accidit. ergo
      melius ita dicendum est, ait, eadem esse finita pronomina, quae sunt etiam personae. ut ego tu
-     ille: ipsa sunt finita et quae ex his deriuantur, <milestone unit="page" n="p. 50 vol. V Keil"/> meus tuus suus. ille: ille cum dicimus, non usquequaque finitum est, sed tunc finitum, cum
+     ille: ipsa sunt finita et quae ex his deriuantur, <milestone unit="page" n="p.50vol.VKeil"/> meus tuus suus. ille: ille cum dicimus, non usquequaque finitum est, sed tunc finitum, cum
      ad praesentem dirigitur elocutio; cum uero de absente relatio est, infiniti speciem habere
      cognoscitur uel minus quam finiti. subiunctiua ut qui: subiunctiua qui is, ipse est ille qui
      scripsit, qui illud fecit, is etiam hoc. is ad certas personas dirigitur, quis ad incertas.
@@ -1351,7 +1358,7 @@
       uidit»</quote>. <del>acutus</del> numeri est, quando per <supplied>t</supplied> scribitur;
      quando per <supplied>d</supplied>, generis est neutri, quot homines occidit? quod est hoc? quot
      tot: quot et tot facit quotus et totus. quotus uero in penultima acutum habet, totus
-     circumflexum, <milestone unit="page" n="p. 51 vol. V Keil"/> quia producitur, sicut legimus,
+     circumflexum, <milestone unit="page" n="p.51vol.VKeil"/> quia producitur, sicut legimus,
       <quote type="poetry">«totus et ille dies»</quote> et <quote type="poetry">«hos tota armenta
       secuntur»</quote>. ergo in simplici utrumque corripitur, et quot et tot; in deriuatione totus
      producitur. infinita ut cuius: indefinitum est ad aliquid, qua ostendo me aliquid possidere
@@ -1377,7 +1384,7 @@
      exeunt, ut quale tale, sicut in nominibus suaue dulce, quae et conparantur, ut suauius dulcius.
      ista pronomina non conparantur, quia nullum pronomen recipit conparationem. neque enim potest
      dici qualior talior, quo modo suauior dulcior. unde Lucanus aduerbium fecit, <quote type="poetry">«qualiter expressum uentis per nubila fulmen»</quote>: nam non possumus his
-     pronominibus comparationem adponere, quamuis <milestone unit="page" n="p. 52 vol. V Keil"/> ab
+     pronominibus comparationem adponere, quamuis <milestone unit="page" n="p.52vol.VKeil"/> ab
      analogia non discrepent nominum horum, suauis et dulcis, et similiter aduerbium faciant. omnia
      pronomina, ut supra diximus, primigenia uiginti et unum sunt ita, finita tria, ego tu ille,
      infinita septem, quis qualis talis quantus tantus quotus <supplied>totus</supplied>, minus quam
@@ -1403,7 +1410,7 @@
       tamen numerum communem, quidam cuiusdam cuiuscumque</del>. hic quando producitur, aduerbium
      loci est; quando corripitur, pronomen. pronuntiatio illud discernit; si tractim pronuntias,
      aduerbium loci est; si cursim, pronomen generis masculini, ut <quote type="poetry">«solus
-       <milestone unit="page" n="p. 53 vol. V Keil"/> hic inflexit sensus»</quote>. ideo in
+       <milestone unit="page" n="p.53vol.VKeil"/> hic inflexit sensus»</quote>. ideo in
      singulari numero prima persona uocatiuum non habet, quia ipse se nemo uocat. ut eccum eccam,
      ellum ellam, cuius cuia cuium cuiatis: ista omnia anomala sunt, non declinantur. nam <quote type="poetry">«cuium pecus»</quote> auctoritas praesumpsit. et uocatiuo, ut sui: notandum ne
      ista pronomina quasi possessiua intellegantur. </p>
@@ -1433,7 +1440,7 @@
             </p>
             <p> uerbum dictum a uerberato aëre, quod motu fit linguae, sed et aliae partes sic fiunt. sed
      ideo haec pars sic dicitur proprie, quia principalis est et facit elocutionem. qualitas in
-     modis et in formis: coniugatio in <milestone unit="page" n="p. 54 vol. V Keil"/> secunda
+     modis et in formis: coniugatio in <milestone unit="page" n="p.54vol.VKeil"/> secunda
      persona agnoscitur: genus, utrum actiuum sit an passiuum: numerus, sicut in nominibus: figura,
      sicut in nominibus: tempora, quibus facta discernuntur: personae, quae distributionem
      praesignant. quoniam uerba temporibus et modis declinantur, nomina casibus. uerbum est
@@ -1460,7 +1467,7 @@
             <p> nam patrissat est patri similis est, graecissat Graece adfectat. et ista quae a nomine
      ueniunt uelut similitudinem tenent. nam patrissat non pater est, sed similis patri est. sunt
      quasi diminutiua, quae a perfecta forma ueniunt, sorbillo sugillo: ista sorbillo et sugillo
-     uelut diminutiua sunt. sed diminutiua non sunt, sed magis deriuatiua. nam <milestone unit="page" n="p. 55 vol. V Keil"/> a primis significationibus his descendunt, ab eo quod est
+     uelut diminutiua sunt. sed diminutiua non sunt, sed magis deriuatiua. nam <milestone unit="page" n="p.55vol.VKeil"/> a primis significationibus his descendunt, ab eo quod est
      sorbeo et sugo. </p>
             <p> ut pytisso uacillo: uacillo quasi uago. alii reprehendunt Donatum, ut ab eo quod est poto
      mutata littera pytisso pro potisso dixerit, et ab eo quod est uagor uacillo pro uagillo. et
@@ -1482,7 +1489,7 @@
             <p> uerba neutralia: furio insanio pendeo fugio cedo madeo proficio deficio uenio succedo uiuo
      gusto consuesco maneo <del>uenio</del> caleo haereo propero ualeo curro sto sedeo cubo succumbo
      accumbo pareo dormio prodeo glisco reuerto esurio lucubro supplico inmineo tremo fallo horreo
-     uapulo scato nubo <milestone unit="page" n="p. 56 vol. V Keil"/> ardeo excreo <del>minor opinor
+     uapulo scato nubo <milestone unit="page" n="p.56vol.VKeil"/> ardeo excreo <del>minor opinor
       pluor proficiscor perpetior tueor intueor patior</del> caleo algeo pateo serpo repo olfacio
      erro uigilo resto <del>testor testificor dominor nascor aspernor conor misereor paciscor</del>
      cogito surgo milito sudo hiemo trepido eo pereo recedo procedo oleo sapio spiro saeuio taceo
@@ -1510,7 +1517,7 @@
      praesentis ex prima persona r littera terminantur et ex sua specie non possunt facere uerba
      actiua, haec indiscreta qualitate accipiantur, hoc est quod seu communis seu deponentis uerbi
      potestate fungantur. </p>
-            <p> tertia coniugatio uarios habet modos, aliquando tantum in am, <milestone unit="page" n="p. 57 vol. V Keil"/> aliquando in bo, aliquando in am et in bo. et in am, ut lego legam; in
+            <p> tertia coniugatio uarios habet modos, aliquando tantum in am, <milestone unit="page" n="p.57vol.VKeil"/> aliquando in bo, aliquando in am et in bo. et in am, ut lego legam; in
      bo tunc est, si prima persona i suum teneat, ut munio munibo, eo ibo. </p>
             <p> sed dicis, eo i non habet. iuxta orthographiam habet: nam et scribitur ut sit diphthongus,
      sicut eitur, et ut diphthongum semper teneat. in am et in bo, ut audio audiam audibo. quartam
@@ -1542,7 +1549,7 @@
      deponens facere non potest, ut obsonor. </p>
             <p> deponens dicitur, quod deponat participium futuri temporis in dus, ut nascens natus naturus
       <del>non nasciturus</del>, et nascendus non facit <del>quia ab eo quod est natus. addes
-      participio perfecti temporis a passiuo rus, et fecisti <milestone unit="page" n="p. 58 vol. V Keil"/> futurum ab actiuo</del>. moribundus: ab eo quod est moriens tolle s,
+      participio perfecti temporis a passiuo rus, et fecisti <milestone unit="page" n="p.58vol.VKeil"/> futurum ab actiuo</del>. moribundus: ab eo quod est moriens tolle s,
      adde dus, non facit tempus futurum a passiuo, sicut amans amandus, sicut alia similia; sed est
      participale. actiua sunt quae o littera terminantur et accepta r littera faciunt ex se passiua,
      ut lego legor: actiuum uerbum est, quod o habet et addito r passiuum facit. nam non potest esse
@@ -1571,7 +1578,7 @@
      solitus sum, gaudeo gauisus sum, fio factus sum, fido fisus sum, et siqua sunt similia. nam
      soleo solui debuit facere, gaudeo gaudui. fero non facit infertor sed inlator. uescor dubium
      utrum uescitus dicatur, aut forte ideo uescor, quia <supplied>non</supplied> facit uescui
-      <del>audeo ausus sum</del>. sunt quae <milestone unit="page" n="p. 59 vol. V Keil"/> declinari
+      <del>audeo ausus sum</del>. sunt quae <milestone unit="page" n="p.59vol.VKeil"/> declinari
      rite non possunt, ut cedo aue faxo sis amabo infit inquam quaeso aio: inquam inquio non facit,
      quaeso quaesis non facit, aio aiis non facit. ergo ista omnia inaequalia et neutrodefectiua
      sunt. sunt etiam monosyllaba, quae ideo etiam <del>quia omnis prima persona uerbi correpta est,
@@ -1595,7 +1602,7 @@
      uelut blandientis est significatio. infit <supplied>non</supplied> declinatur in prima persona,
      quia infit coepit loqui, ut <quote type="poetry">«infit eo dicente d(eum) d(omus)
       a(lta)»</quote>. </p>
-            <milestone unit="page" n="p. 60 vol. V Keil"/>
+            <milestone unit="page" n="p.60vol.VKeil"/>
             <p> sunt item uerba quae componere possumus, ut pono traho, repono; sunt quae non possumus, ut
      aio quaeso. numeri uerbis accidunt duo, singularis et pluralis, singularis, ut lego, pluralis,
      ut legimus; item secundum quosdam dualis, ut legere: propter metrum legere prudentius dicimus,
@@ -1620,7 +1627,7 @@
      decem annos ambulaui, item ante quindecim ambulaueram, non ambulaui. quidquid enim in
      praeterito auditum fuerit, tempori plusquamperfecto debetur. <supplied>inter plusquamperfectum
       et inperfectum</supplied> hoc interest: plusquamperfectum est quod ante iam factum est,
-      <milestone unit="page" n="p. 61 vol. V Keil"/> inperfectum est quod totum conpletum non est.
+      <milestone unit="page" n="p.61vol.VKeil"/> inperfectum est quod totum conpletum non est.
      inter perfectum et plusquamperfectum hoc interest: quod est factum nunc, perfectum est; quod
      ante factum, plusquamperfectum. </p>
             <p> prima persona <supplied>in</supplied> neutralibus et in actiuis respuit casum, quia per se
@@ -1647,7 +1654,7 @@
      quando significat dic, inperatiuum tantum modum habet. ideo per modos defectiuum est, facit
      autem pluralem cette. alia per formas, ut facesso: facesso quasi frequentatiuum, cum non habeat
      principale, unde oriatur, et non descendit ab eo quod est facio. </p>
-            <p> nam facessere est abscedere, et est prima coniugatio, ut Terentius <quote type="poetry">«haec <milestone unit="page" n="p. 62 vol. V Keil"/> hinc facessat»</quote>. ex eorum omnium
+            <p> nam facessere est abscedere, et est prima coniugatio, ut Terentius <quote type="poetry">«haec <milestone unit="page" n="p.62vol.VKeil"/> hinc facessat»</quote>. ex eorum omnium
      similitudine aliorum defectiuorum regulam requires. notandum, cum imperatiuus modus o littera
      finitus sit, facit tamen pluralem cette. ut adsum: adsum in conposito caret coniugatione; in
      simplici secunda intellegitur, quia sum es est facit. liquet mihi, id est manifestum est mihi,
@@ -1682,7 +1689,7 @@
                   <gap/>
                </supplied> in correpta ut rite: hic errauit Donatus. nam nulla
      participia aduerbia ex se faciunt. nam in tantum indulgens nomen est, ut recipiat
-     comparationem, indulgens indulgentior indulgentissimus, unde fit ut non <milestone unit="page" n="p. 63 vol. V Keil"/> credatur a participio esse, sed a nomine hic indulgens. accepta igitur
+     comparationem, indulgens indulgentior indulgentissimus, unde fit ut non <milestone unit="page" n="p.63vol.VKeil"/> credatur a participio esse, sed a nomine hic indulgens. accepta igitur
      conparatione participia fiunt nomina. omnia aduerbia a terminata longa sunt, ut una contra, ut
       <quote type="poetry">«illum aspice <supplied>contra</supplied>»</quote>. aut in i, ut uesperi;
      aut in o productam, ut falso; aut in o correptam, ut modo; aut in u, ut noctu; aut in m, ut
@@ -1708,7 +1715,7 @@
      Vergiliane. quae uero appellatiua fuerint et ex se masculinum et neutrum faciunt, et ipsa in e
      exeunt productam, ut doctus docta doctum, facit docte. sed ista conparantur quae appellatiua
      sunt aduerbia, propria conparari non possunt, sicut et nomina ipsa. </p>
-            <p> illa uero quae a communi genere ueniunt uel ab omni semper in er <milestone unit="page" n="p. 64 vol. V Keil"/> correptum exeunt, ut nobilis nobiliter, felix feliciter, et
+            <p> illa uero quae a communi genere ueniunt uel ab omni semper in er <milestone unit="page" n="p.64vol.VKeil"/> correptum exeunt, ut nobilis nobiliter, felix feliciter, et
      conparantur, quia appellatiua sunt. o quae producuntur a masculinis ueniunt et melius iuxta
      regulam in e caderent, ut false, sicut docte. sed auctoritas in o mutauit, ut <quote type="prose">«falso queritur de natura sua genus humanum»</quote>. et ipsa ista producenda
      sunt. <supplied>modo</supplied>: ideo hoc aduerbium correptum est, quoniam non descendit ab eo
@@ -1734,7 +1741,7 @@
      reperiuntur. falso et magno et nomina et aduerbia sunt. sed quando significationem nominum
      perdunt, in aduerbia transeunt. Roma si non sit nomen, sed uice loci sit, aduerbium est, ut
      Roma uenio: aduerbium, quia locum significat, unde ueneris. nomina ciuitatium quando
-     significant, locum non demonstrant. nam si locum demonstrant, aduerbia faciunt, ut <milestone unit="page" n="p. 65 vol. V Keil"/>
+     significant, locum non demonstrant. nam si locum demonstrant, aduerbia faciunt, ut <milestone unit="page" n="p.65vol.VKeil"/>
                <quote type="poetry">«Cretae iussit considere
       Apollo»</quote>. ut Cicero <quote type="prose">«ad Messanam»</quote> pro Messanam, Vergilius
       <quote type="poetry">«Tyria Carthagine qui nunc / expectat»</quote> pro Carthagini. antiqui
@@ -1761,7 +1768,7 @@
      hodie (uel mane, ut <quote type="poetry">«mane ruunt»</quote>) nuper; numeri, ut semel bis;
      negandi: falso aduerbium est et perdit casum, dum facit aduerbium. hoc autem breuiter
      intellegendum est: omnes partes orationis, cum desierint esse quod sunt, aduerbium faciunt, ut
-     qui, si habeat casum, pronomen est, si non, aduerbium, ut <milestone unit="page" n="p. 66 vol. V Keil"/> qui pro unde. ante, si iungo nomini, ante templum, praepositio est; si
+     qui, si habeat casum, pronomen est, si non, aduerbium, ut <milestone unit="page" n="p.66vol.VKeil"/> qui pro unde. ante, si iungo nomini, ante templum, praepositio est; si
      tempus inuenit, ut ante feci, aduerbium est. sunt alia quae contra hanc regulam ueniunt, sed
      rara et auctoritate usurpata, ut durus duriter, inhumanus inhumaniter, sicut in <hi rend="italic">praetura</hi> Tullius dixit <del>inhumaniter ait Cicero in <hi rend="italic">praetura</hi>
                </del>. post crastinum quotienscumque dicere uoluerimus, non debemus dicere
@@ -1784,7 +1791,7 @@
      parum (uel satis, ut <quote type="poetry">«sit satis armentis»</quote>); dubitandi, (ut <quote type="poetry">«forsitan et Priami fuerint»</quote>) ut forsitan fortasse (<supplied>forsitan
       fortasse forte</supplied> et forsan totum unum est, sed forte forsan et forsitan poeticum est,
      fortasse prosae); personalia, ut mecum (<quote type="poetry">«mecum erit iste labor»</quote>)
-      <milestone unit="page" n="p. 67 vol. V Keil"/> nobiscum uobiscum. heus, si raptim proferimus,
+      <milestone unit="page" n="p.67vol.VKeil"/> nobiscum uobiscum. heus, si raptim proferimus,
      aduerbium est; si cum dolore, interiectio: sic et heu. sunt aduerbia quae, cum unum
      significent, duplici uel amplius modo efferuntur, ut puta num et nunc, tum et tunc, ut et
      sicut, uti et sicuti, quo et aliquo, ubi et alicubi, ibi et ibidem, hic et istic, hinc et
@@ -1810,7 +1817,7 @@
       digressum uestris deus appulit oris»</quote>. </p>
             <p> foras et intro, intus et foris: tunc has significationes custodimus, sicut in
      praepositionibus utriusque casus, ut, quando nos aliquo ire uel isse uel ituros significamus,
-     foras uel intro dicamus, ut: quo is? foras uel intro, <milestone unit="page" n="p. 68 vol. V Keil"/> quo ieras? <supplied>foras</supplied> uel intro, quo iturus es? foras
+     foras uel intro dicamus, ut: quo is? foras uel intro, <milestone unit="page" n="p.68vol.VKeil"/> quo ieras? <supplied>foras</supplied> uel intro, quo iturus es? foras
      uel intro; at uero cum nos alicubi esse uel fuisse uel futuros esse significamus, foris uel
      intus, ubi futurus es? foris uel intus, ubi fuisti? foris uel intus; item quando illo
      significas, foras uel intro respondeantur, quando illic, foris uel intus, ut illic est, foris
@@ -1839,7 +1846,7 @@
      significat unde. pone accentu discernitur, ut propter discretionem contra regulam ultima
      accentum accipiat. ut pone; inter aduerbium et participium, ut profecto: profecto, hic
      profectus, apud Terentium profecto sine dubio est. ut est falso; inter aduerbium: quia
-      <milestone unit="page" n="p. 69 vol. V Keil"/> et hic falsus facit et huic falso. sed
+      <milestone unit="page" n="p.69vol.VKeil"/> et hic falsus facit et huic falso. sed
      articulus nomen facit, sine articulo aduerbium. inter aduerbium et coniunctionem. <del>profecto
       sic intellegendum, quo modo falso. obseruandum sane, ut nominibus locorum quae aduerbia
       faciunt praepositio numquam iungatur, ut Romae fui, Cirtae audiui, Vticae moratus sum. domus
@@ -1867,7 +1874,7 @@
      pone, si retro significat, circumflexum; si uerbum, acutum. ne circumflexum aduerbium est; ne
      acuto quando dicimus, coniunctio est. sensu uero discernimus ante et cetera. praepositio
      separatim aduerbiis: aduerbiis praepositiones putant aliqui omnino addi non oportere, cum
-     interdum propter sonos iungi necesse sit, ut apud Terentium <milestone unit="page" n="p. 70 vol. V Keil"/>
+     interdum propter sonos iungi necesse sit, ut apud Terentium <milestone unit="page" n="p.70vol.VKeil"/>
                <quote type="poetry">«interea mulier quaedam ab hinc
      triennium»</quote>, et Vergilius <quote type="poetry">«Siculo prospexit ab usque
       Pachyno»</quote>. sed hoc obseruandum secundum certos sonos, quos poetae usurparunt
@@ -1900,7 +1907,7 @@
      participiorum, quot et nominum: nam per omnes casus etiam participia declinantur. </p>
             <p> tempora participiis accidunt tria, praesens praeteritum futurum, ut luctans luctatus
      luctaturus: ita tot sunt casus participiorum, quot et nominum, ut et septimum casum habeant
-     participia et octauum. significationes a generibus sumuntur: hoc est a <milestone unit="page" n="p. 71 vol. V Keil"/> qualitate uerborum, quia intelleguntur participia ex quibus uerbis
+     participia et octauum. significationes a generibus sumuntur: hoc est a <milestone unit="page" n="p.71vol.VKeil"/> qualitate uerborum, quia intelleguntur participia ex quibus uerbis
      oriuntur. </p>
             <p> oriuntur autem ex omnibus octo qualitatibus uerborum, quia octo sunt qualitates uel genera
      uerborum, neutrale actiuum passiuum deponens commune inchoatiuum frequentatiuum defectiuum.
@@ -1927,7 +1934,7 @@
      quaeritur, utrum faciat ab inpersonali uerbo. notandum ab inpersonalibus uerbis participia
      futura non uenire nisi usurpata. numerus participiis accidit uterque, singularis ut hic legens:
      sciendum communem numerum participia habere non posse. </p>
-            <p> ut tunicatus galeatus: non facit tunico galeo; illud est <milestone unit="page" n="p. 72 vol. V Keil"/> participium, quod a uerbo uenit. tunicatus comatus et galeatus, quia
+            <p> ut tunicatus galeatus: non facit tunico galeo; illud est <milestone unit="page" n="p.72vol.VKeil"/> participium, quod a uerbo uenit. tunicatus comatus et galeatus, quia
      significationibus carent, ambigua participia sunt. ex quibus sunt etiam illa: ista dubia sunt
      et alia quae secuntur sub sequentibus exemplis. </p>
             <p> nam et pransus et cenatus quod dicitur, prandeor et cenor non dicitur. </p>
@@ -1953,7 +1960,7 @@
      urgeant currendo, et urgeo ursi. ars quidem haec habet, sed euphonia sonos istos sustulit de
      consuetudine et defectiuum participium fecit. fieri posse non nulli negant: non est credendum
      quod falsum est. amanter uenit ab eo quod est amans. modo non participium est, sed nomen, in
-     tantum ut etiam conparationem recipiat: facit enim <milestone unit="page" n="p. 73 vol. V Keil"/> amantior amantissimus. quod si participium tantum esset, conparationem utique non reciperet.
+     tantum ut etiam conparationem recipiat: facit enim <milestone unit="page" n="p.73vol.VKeil"/> amantior amantissimus. quod si participium tantum esset, conparationem utique non reciperet.
      sed hos plurimae lectionis reuincit auctoritas: uerissimum est ut nulla participia in aduerbia
      transeant, nisi illa quae et conparationes possunt accipere, ut iam potestates nominum teneant,
      ut neglegens neglegenter, quia facit neglegentior. </p>
@@ -1986,7 +1993,7 @@
      ubi utimur causalibus, non utimur rationalibus; ubi rationalibus utimur, possumus uti et
      causalibus. namque, nisi, nisi si, enim, etenim: si et ni in oratione numquam pro coniunctione
      ponuntur, quia interdum uices earum praepositio occupat. enim etenim
-      <supplied>enimuero</supplied>: istae tres <milestone unit="page" n="p. 74 vol. V Keil"/>
+      <supplied>enimuero</supplied>: istae tres <milestone unit="page" n="p.74vol.VKeil"/>
      coniunctiones, quae similes sunt, semper causales sunt <del>et enimuero quia qua quidem.
       aliquanta hinc possumus intellegere, quia omnes coniunctiones a terminatae longae sunt absque
       duabus, quia et ita</del>. figurae coniunctionum: figura coniunctionibus accidit, sicut
@@ -2015,7 +2022,7 @@
      est et grauem accentum in coniunctione habet, in aduerbio acutum. quoque, si ablatiuo casui non
      respondeat, coniunctio est; si ablatiuum habuerit, pronomen, ut a quoque. porro, si uero
      significat, coniunctio est; si longe, aduerbium temporis. quando, si quatenus significat
-     coniunctio est, si dicam <milestone unit="page" n="p. 75 vol. V Keil"/> quando hoc tibi placet;
+     coniunctio est, si dicam <milestone unit="page" n="p.75vol.VKeil"/> quando hoc tibi placet;
      si uero tempus, aduerbium est, ut quando uenit. quamquam, si accusatiuo non respondeat,
      coniunctio est, ut quamquam patres conscripti; si accusatiuo responderit, conpositum pronomen
      est, ut quamquam iustitiam. ce etiam ornatiua coniunctio est, ut illece, et ideo coniunctio
@@ -2048,7 +2055,7 @@
             <p> ut circumcirca: sibi ipsa praeponitur, circumcirca, ut sit una pars orationis. aut casibus
      aut loquellis: casuales dicuntur praepositiones quae separatae fuerint, casibus copulantur.
      quae uero uerbis participiis et nominibus iunctae fuerint, loquellares dicuntur. reliquae
-     communes dicuntur esse, ut de: et de loco uenio et defero tibi. quando <milestone unit="page" n="p. 76 vol. V Keil"/> separatae fuerint, casuales dicuntur; quando conpositae, loquellares. </p>
+     communes dicuntur esse, ut de: et de loco uenio et defero tibi. quando <milestone unit="page" n="p.76vol.VKeil"/> separatae fuerint, casuales dicuntur; quando conpositae, loquellares. </p>
             <p>
                <del>aut et casibus et loquellis</del> ut di dis re se am con; dicimus enim diduco distraho: de
      istis quae semper iunguntur excipitur et alia particula o, ut dicamus omitte me, quod maxime
@@ -2072,7 +2079,7 @@
       maiorum»</quote>. cis: Sallustius <quote type="prose">«quae cis paucos dies iuncta in armis
       foret»</quote>. citra forum: Sallustius <quote type="prose">«citra Padum omnibus lex Lucania
       fratra fuit»</quote>. circum uicinos: Vergilius <quote type="poetry">«et circum tempora
-      pasci»</quote>. circa templum non habet exemplum. ultra fines: Vergilius <quote type="poetry">«uires ultra sortemque senectae»</quote>. Oceanum, penes arbitros: <milestone unit="page" n="p. 77 vol. V Keil"/>
+      pasci»</quote>. circa templum non habet exemplum. ultra fines: Vergilius <quote type="poetry">«uires ultra sortemque senectae»</quote>. Oceanum, penes arbitros: <milestone unit="page" n="p.77vol.VKeil"/>
                <quote type="poetry">«te penes, in te omnis domus inclinata
       recumbit»</quote>. </p>
             <p> ex his ad et apud cum unius casus sunt: apud tantum in loco significat, ut apud amicum sum,
@@ -2102,7 +2109,7 @@
       Dardanidae infensi»</quote> pro insuper. igitur quia longum est ceteras praepositiones
      persequi, breuiter hoc custodiendum est, ut, quando praepositiones ad casum minime respondere
      uiderimus, aduerbia appellentur. </p>
-            <p> notandum sane, quando incertae fuerint praepositiones, hoc est nec <milestone unit="page" n="p. 78 vol. V Keil"/> itinerales nec locales, ex sensu colliguntur, ex spatio aut ex ipso
+            <p> notandum sane, quando incertae fuerint praepositiones, hoc est nec <milestone unit="page" n="p.78vol.VKeil"/> itinerales nec locales, ex sensu colliguntur, ex spatio aut ex ipso
      loco. </p>
             <p> praepositiones: ad praepositio acutum habet; mutat accentum iuncta et loquellaris, ut
      adegit, et penultima habet accentum. prae, praeuertit: prae habet circumflexum. ita et o
@@ -2132,7 +2139,7 @@
             </p>
             <p> interiectio est pars orationis interiecta aliis partibus orationis ad exprimendos animi
      affectus; aut metuentis, ut ei, aut optantis, ut o; aut dolentis, ut eu: o multas particulas
-      <milestone unit="page" n="p. 79 vol. V Keil"/> habet. interiectionem dolentis pro sensu
+      <milestone unit="page" n="p.79vol.VKeil"/> habet. interiectionem dolentis pro sensu
      intellegimus, quotiens significat miserationem, ut <quote type="poetry">«o mihi praeteritos
       referat si I(uppiter) a(nnos)»</quote>. </p>
             <p> articulus est, quotiens uocatiuo casui applicatur: aduerbium exclamantis est, quotiens
@@ -2159,7 +2166,7 @@
      cacosyntheton <supplied>
                   <gap/>
                </supplied> 
-               <milestone unit="page" n="p. 95 vol. V Keil"/>
+               <milestone unit="page" n="p.95vol.VKeil"/>
             </p>
          </div>
       </body>

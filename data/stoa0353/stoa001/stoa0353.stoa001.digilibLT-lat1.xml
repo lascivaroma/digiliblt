@@ -30,7 +30,9 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      </refsDecl>
             <projectDesc>
                 <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
                 <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -77,7 +79,7 @@
 
     <text>
         <body xml:lang="lat" n="urn:cts:latinLit:stoa0353.stoa001.digilibLT-lat1">
-         <div type="lib" n="VII (VI)">
+         <div type="lib" n="VII(VI)">
             <head>VII (VI). <supplied>INCERTI PANEGYRICVS DICTVS MAXIMIANO ET CONSTANTINO</supplied>
             </head>
             <div type="cap" n="1">

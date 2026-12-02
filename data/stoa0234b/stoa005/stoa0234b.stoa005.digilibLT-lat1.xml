@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>De uesicae uitiis capitulum</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Beatrice Strona</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <author xml:id="AUT000193">
+               <persName type="usualname">Theodorus Priscianus (Ps.)</persName>
+               <persName type="fullname"/>
+               <date from="-1" to="-1"/>
+               <note type="bio" xml:lang="it"/>
+               <note type="bio" xml:lang="en"/>
+               <ref type="geomap" source="#"/>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2020</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000492</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>
+                  <hi rend="italic">Theodori Prisciani Euporiston libri III, cum physicorum fragmento et additamentis pseudo-Theodoreis, </hi>editi a Valentino Rose; accedunt Vindiciani Afri <hi rend="italic">quae feruntur reliquiae </hi>Lipsiae 1894, pp. 261-267 (Bibliotheca Scriptorum Graecorum etRomanorum Teubneriana).</p>
+               <p>Scheda in allestimento</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>
+                  <hi rend="italic">Theodori Prisciani Euporiston libri III, cum physicorum fragmento et additamentis pseudo-Theodoreis, </hi>editi a Valentino Rose; accedunt Vindiciani Afri <hi rend="italic">quae feruntur reliquiae </hi>Lipsiae 1894, pp. 261-267 (Bibliotheca Scriptorum Graecorum etRomanorum Teubneriana).</p>
+               <p>Work in progress</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Theodori Prisciani Euporiston libri III, cum physicorum fragmento et additamentis pseudo-Theodoreis, editi a Valentino Rose; accedunt Vindiciani Afri quae feruntur reliquiae Lipsiae 1894, pp. 261-267 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</bibl>
+            <bibl xml:id="BIB002111" type="ED" subtype="_">
+               <title>Theodori Prisciani Euporiston libri III, cum physicorum fragmento et additamentis pseudo-Theodoreis. Accedunt Vindiciani Afri quae feruntur reliquiae</title>
+               <author>Rose, V.</author>
+               <publisher>In aedibus B. G. Teubneri</publisher>
+               <pubPlace>Lipsiae</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Modifiche apportate al testo dell'edizione di riferimento </hi>
+            </p>
+            <p>[inserire eventuali descrizioni di tali modifiche, ricordandosi di togliere le parentesi quadre. Se non ci sono modifiche eliminare questa sezione compreso il suo titolo]</p>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica specifiche del file </hi>
+            </p>
+            <p>[Specificare eventuali peculiarità di trascrizione e codifica: normalizzazioni grafiche specifiche per questo testo, presenza di glifi o immagini (dichiararne la presenza: le consuetudini per la loro marcatura sono nella sezione seguente e nel file al quale rimanda il link nella sezione seguente... Se non ci sono peculiarità eliminare questa sezione compreso il suo titolo]</p>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000024">
+                  <catDesc xml:lang="it">Medicina</catDesc>
+                  <catDesc xml:lang="en">Medicine</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="-1" to="-1"/>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:stoa0234b.stoa005.digilibLT-lat1">
+         <div type="cap" n="1">
+            <p>Adveteratum vitium vesicae, quod diuturno tempore perfrictionibus et gelidissimo assiduo potu increvit, cum saevire coeperit, non tantum in se sed in vicinis partibus nimios facit dolores.</p>
+            <p>Cum vesicae multae passiones eveniant, id est fervura collectiones vulnera durities cantabricia urina capillatura atonia paralysis calculus haemorragia dysuria stranguria hydatides, inhumana haec vitia his signis ostendi consuerunt. Assidua libido meiandi cogit homines frequentius stillatim urinam facere. Interdum cum difficilis est, et abstinetur. Cuius cum facilis exitus non sit, pondere inconsueto renes sive lumbi laborare cum coeperint, dolorem statim generant, vehiculo etiam si commotum corpus colliserint. Quae eadem vesica difficile et cum dolore sanguinolentam urinam facit. Et cum gemitu quidam excludere volentes pro lotio quasdam mucillagines exprimunt. Pori etiam naturae ipsius interdum potionibus assiduis dolorem accumulant. Hoc vitium et ventrem stringere consuevit et scapulae generare dolorem. Conclusis igitur praefocatis aditibus ut etiam ventus reddi non possit, nimios dolores patiuntur non tantum vesicae quantum vicinae partis, renes lumbique magno pondere gravantur, sed et ilio sinistro tensura aliquando et dextro intolerabilis dolor, reiactationes etiam subsequuntur, quibus stomachus vexatus etiam febricula movetur. Confusis itaque crebro dolore corpore et anima aliquibus etiam mens alienatur. Assiduus incursus doloris et iter intercidit et vultum macrum faciet. Is et agrypnias hoc est vigilias praestat, et ardoribus hoc est siti urget. Vnde frequenter inquietatum corpus invalidum efficitur.</p>
+         </div>
+         <div type="cap" n="2">
+            <p>Itaque in dolore interiorum hoc genere boethematum adiuvandi sunt. <del>interdum cum dolore</del> calido tactu vel sabani vel manuum, cantabro etiam tepido pectinem calefacere oportet, vel certe calido oleo vesicam porcinam aut bubulam inguinibus aut pectini pro lenticula adhiberi non nimium repletam, quo possit omnibus locis diffusa prodesse, incipiente dolore. Si nimius dolor fuerit, flebotomandus erit, et post tertium diem flebotomi oleo calido absinthiato fomentabis, ex ipso et toto corpore perungueri eodem oleo facies et detergi statim sabano calido. Praeterea hydrelaeon calidum fiet, quo in vase adiecto patiens supersedere debeat et vaporari. Cibis autem utimur sucis alicae aliquando et ptisanae, et ovis thermapalis. Et calidam aquam bibat, ad modum tamen, ne inflatione eius rursus vesica tendatur. Et augmentet quousque dolor desinat. Si fieri potest, inter diem accipiat. Si autem perseveraverit dolor, cataplasmate uteris id est malactico ex melle et seminibus lini faeni graeci et polline tritici. Impones etiam et cucurbitas hoc est cufas ventosas. Atque si in tantum perseveraverit, etiam scarifabis, et post scarifationem spongia calida cicatrices vaporabis. Certe si timuerit scarifari, sedenti super hydrelaeo calido in vase sanguisugas pectini impones. At si nimius dolor perseveraverit, adhibebis vehemens et experimentatum in dolore praesidium.</p>
+         </div>
+         <div type="cap" n="3">
+            <p>Cum coeperit dolore molestari, si ante dolorem venter minime fecerit, ita clysterizari debebit. Olei liƀ IS, aquae calidae liƀ I. Et cum venter fecerit, statim post hoc aliud adiutorium adhibebis, id est anodyni coclearia duo. Quod solvi debebit in oleo rutato, cui cyminum admiscebis et simul decoques in linteolo ligatum cum modica aqua, cum qua decoquatur. Ita tamen si clysterem diligenter noveris eventare, ne vento dolor peior adcrescat, mittes butyri ÷ I et commiscebis omnia, et inicies. Quod si ante dolorem venter fecerit, ex anodyno oleum tantum, id est secundo clystere inici oleum modo debet. In ipso autem dolore si ninium ventum reddere non potest, lanae floccellum opobalsamo modico infusum inicies. Vel si clyterizari noluerit, sunt enim quidam qui hanc curam pro vitio vitent, ipse qui patitur summo digito modicum anodyni semel atque iterum per anum sibi iniciat, et cerotario quod dia tessaron dicitur dolentes partes aut pectinis aut iliorum vel etiam renum panno inducto contegat, et lanis superimpositis fascietur. Miraberis hoc genus curae. Hanc partem ego de experimento posui.</p>
+            <p>Cum autem declinaverit dolor, tunc potiones diureticas dabis, tempore oportuuo hoc est quo dolor desierit. Si autem dolor cessaverit et urina secuta non fuerit, postremo iniciendus est per veretrum cathetere. Oleum inicies calidum.</p>
+         </div>
+         <div type="cap" n="4">
+            <p>Vt autem tam saevissima passio averti et solidari possit, cura ordinabiliter adhibenda est ita. Is patiens cubiculo calido et aere temperato iacere debebit, observare abstinentiam cibi et ut quietus sit et ab omnibus sollicitudinibus securus, a venere abstinens. Primo renes fomentari debent, qui ex propinquitate iniuriae maius nutriunt tormentum, oleo dulci anetino calido coactili imposito contexto secundum modum spaerae, triduo certe vel diebus quinque, ita ut in olla maiore calefiat. Ne virtutem amittat in calida fieri convenit. Post deinde uno die intermisso saccellari debent triduo. Quarto die ventosae cum scarifatione adhibendae sunt, suspensis et levibus admodum plagellis, quia si vastae fuerint piagae, contrarium erit. Eodem die cerotarium impono, atque uno die intermisso utimur cataplasmate ex melle et lini seminis polline faeni graeci tritici, admixtis si volueris ammoniaci cocleariis duobus, quod spleni proderit. Cui addes terebinthinae unc̄ I diurnam et cerae Ʒ II. Quod cottidie recoctum fervens ita ut non aduratur imponi debebit et superfasciari diebus plurimis quoadusque dolor desinat. Post deinde malagmate dia tessaron utimur triduo, atque ita dia chylon alio triduo, et posteaquam videris omnem dolorem pausasse atque ad consueta easdem partes consensisse, dropace medicinali. His oleo calido utimur semel atque iterum diurno, quod triduo observari debebit. Postea sinapismo ex pane infuso in aceto vel polline admixta, eodemque secunda vice sine polline quia opus sit et altius penetrare. Certe si volueris tertia vice uti, fico in aceto decocta permiscebis et ita teres, et uteris ita ut ab omnibus diebus balneo utaris. Post haec omnia sympasmate omnibus diebus lavatum eundem locum renum fricabis, quotiens tamen non dolet, sed et omne corpus.</p>
+         </div>
+         <div type="cap" n="5">
+            <p>Et post haec potiones dabis quae nefriticis faciunt. Quae conficiuntur sic. Cassiae ÷ II, salis ammoniaci ÷ I, murrae euforbii mastices <supplied>singularum specierum</supplied> Ʒ IIII, cinnamomi semunciam, thymi semunciam, piperis ÷ I S. Haec omnia tundes et cribrabis et mittes pulverem cum melle despumato. Dabis autem singulis quos causa compellit scripulos IIII cum melicrato, admixto salis modico. Purgat caput epilempticis et cephalargicis, et ad dolorem stomachi et ad eos qui longa infirmitate vexantur ut confirment stomachum, facit digestionem, deducit flegmata et choleram maxime nigram. Facit et malis coloribus et ad omnes causas. Dabis autem digesto mane et hydropicis et flegmaticis et spleniticis. Dabis omnibus, ut supra scripsi.</p>
+         </div>
+         <div type="cap" n="6">
+            <p>Compositio dropacis metasyncritici ad causam pertinentis. Cerae lib̄ I, resinae lib̄ I, picis durae lib̄ I, bituminis lib̄ I, adarcis ÷ II, cachryos ÷ II, ellebori albi ÷ II, sulphuris vivi ÷ II, piperis ÷ II, stafidis agriae ÷ II, nitri rubri ÷ VII. Resina cera pix cum fuerint soluta, mittes tritum bitumen et repones in foco ut misceatur. Nam si ferverit erumpet. Deposito ab igne addes reliqua pigmenta quae extrinsecus triveris. Postea mittes in coctura totius operis olei cyprini ÷ I.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

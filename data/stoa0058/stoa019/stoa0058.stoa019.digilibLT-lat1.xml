@@ -33,7 +33,14 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:p[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
             <projectDesc>
                 <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
                 <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -88,7 +95,7 @@
                     <hi rend="bold"> DE SOPHISTICIS ELENCHIS</hi>
                 </p>
                 <p>
-               <milestone unit="page" n="p. 5 AL"/> De sophisticis autem elenchis et de
+               <milestone unit="page" n="p.5AL"/> De sophisticis autem elenchis et de
                     his qui videntur quidem elenchi, sunt autem paralogismi sed non elenchi dicemus,
                     incipientes secundum naturam a primis.</p>
                 <p>Quoniam ergo alii quidem sunt syllogismi, alii autem cum non sint videntur,
@@ -102,7 +109,7 @@
                     hic quidem est, ille vero non est quidem, videtur autem propter imperitiam; nam
                     imperiti velut distantes longe speculantur. Nam syllogismus quidem ex quibusdam
                     positis est ut dicatur diversum quid ex necessitate ab his quae posita sunt,
-                    elenchus <milestone unit="page" n="p. 6 AL"/> autem syllogismus cum
+                    elenchus <milestone unit="page" n="p.6AL"/> autem syllogismus cum
                     contradictione conclusionis. Illi vero hoc quidem non faciunt, videntur autem ob
                     multas causas, quorum unus locus aptissimus est et publicissimus per nomina. Nam
                     quoniam non est ipsas res ferentes disputare, sed nominibus pro rebus utimur
@@ -125,7 +132,7 @@
                     enim est; nam huiusmodi potestas faciet videri sapientem, cuius sunt desiderium
                     habentes.</p>
                 <p>
-               <milestone unit="page" n="p. 7 AL"/> Quoniam ergo est quid huiusmodi
+               <milestone unit="page" n="p.7AL"/> Quoniam ergo est quid huiusmodi
                     genus disputationum, et quoniam huiusmodi appetunt potestatem quos vocamus
                     sophistas, manifestum est; quot sunt autem species disputationum sophisticarum,
                     et ex quot numero potestas ea constat, et quot partes contingit esse negotii, et
@@ -144,7 +151,7 @@
                     corrixantur. Sunt autem quinque haec numero, redargutio falsum inopinabile
                     soloecismus et quintum facere nugari eum qui contraagit (hoc autem est
                     frequenter cogere idem dicere); aut quod non sit, sed quod videatur esse
-                    singulum horum. Nam maxime volunt videri redarguentes, secundum <milestone unit="page" n="p. 8 AL"/> autem falsum aliquid monstrare, tertium ad
+                    singulum horum. Nam maxime volunt videri redarguentes, secundum <milestone unit="page" n="p.8AL"/> autem falsum aliquid monstrare, tertium ad
                     hoc quod praeter opinionem est ducere, quartum vero soloecismo uti facere (hoc
                     autem est facere secundum locutionem barbarizare ex oratione respondentem);
                     ultimum autem frequenter idem dicere.</p>
@@ -164,7 +171,7 @@
                     sedens et sanabatur laborans. Nam laborantem quidlibet facere aut pati non unum
                     significat, sed quandoque quidem quoniam qui nunc laborat aut sedet, quandoque
                     autem qui laborabat prius. Verum sanabatur quidem et laborans et non laborans;
-                    sanus est autem non laborans, <milestone unit="page" n="p. 9 AL"/> sed
+                    sanus est autem non laborans, <milestone unit="page" n="p.9AL"/> sed
                     laborans non nunc, sed prius. Secundum amphiboliam autem tales: velle accipere
                     me pugnantes, et 'putas quod quis scit hoc scit?' Nam et scientem et scitum
                     contingit ut scientem significari hac oratione. Et 'putas quod videt quis, hoc
@@ -187,7 +194,7 @@
                     scribat. Et 'discere nunc litteras, si quidem didicit quas scit'. Amplius quod
                     unum solum potest ferre plura posse ferre.</p>
                 <p>
-               <milestone unit="page" n="p. 10 AL"/> Secundum divisionem vero, quoniam
+               <milestone unit="page" n="p.10AL"/> Secundum divisionem vero, quoniam
                     quinque sunt et duo et tria, et paria et imparia, et maius aequale; tantundem
                     enim maius et adhuc amplius. Nam eadem oratio divisa et composita non idem
                     semper significare videbitur, ut 'ego te posui servum entem liberum, et
@@ -205,7 +212,7 @@
                     aedificare; quamvis hoc quidem quale quid et affectum quodammodo indicat, illud
                     vero facere quid. Eodem autem modo et in aliis.</p>
                 <p>Ergo secundum dictionem redargutiones ex his locis sunt, eorum vero qui extra
-                    dictionem sunt paralogismorum species <milestone unit="page" n="p. 11 AL"/> sunt septem: una quidem secundum accidens, secunda
+                    dictionem sunt paralogismorum species <milestone unit="page" n="p.11AL"/> sunt septem: una quidem secundum accidens, secunda
                     autem in eo quod simpliciter vel non simpliciter sed quo aut ubi aut quando aut
                     ad aliquid dicitur, tertia autem secundum elenchi ignorantiam, quarta vero
                     secundum consequens, quinta autem secundum quod in principio est sumere, sexta
@@ -227,7 +234,7 @@
                     esse, et non esse quid et non esse. Similiter autem et quod secundum quid et
                     simpliciter. Vt si Indus, cum sit niger, albus est dentibus; albus ergo et non
                     albus est. Aut si ambo quo, quoniam simul contraria inerunt. Huiusmodi autem
-                        <milestone unit="page" n="p. 12 AL"/> in quibusdam quidem omni
+                        <milestone unit="page" n="p.12AL"/> in quibusdam quidem omni
                     considerare facile, ut si sumens Aethiopem esse nigrum, dentibus dicat quoniam
                     albus; si ergo ibi albus, quoniam niger et non niger putabitur disputasse
                     syllogistice cum perfecerit interrogationem. In quibusdam vero latet frequenter,
@@ -248,7 +255,7 @@
                     eiusdem et secundum idem et similiter, sed non simul; quare est apparens
                     elenchus. Trahet autem aliquis hunc et in eos qui secundum dictionem sunt.</p>
                 <p>Qui autem in eo quod id quod in principio erat sumitur fiunt quidem sic et
-                    totidem modis quotiens contingit quod ex principio <milestone unit="page" n="p. 13 AL"/> est petere, videntur autem arguere eo quod non
+                    totidem modis quotiens contingit quod ex principio <milestone unit="page" n="p.13AL"/> est petere, videntur autem arguere eo quod non
                     possint inspicere idem et diversum.</p>
                 <p>Qui vero secundum consequens est elenchus eo quod putent converti consequentiam.
                     Nam si cum hoc est ex necessitate illud sit, et cum illud est putant et alterum
@@ -270,7 +277,7 @@
                     syllogismis; nam in his necessarium interimere aliquid ex his quae posita sunt.
                     Si ergo enumeretur in necessariis interrogationibus ad quod accidit impossibile,
                     videbitur propter hoc fieri saepe redargutio, ut quoniam non est anima et vita
-                    idem; nam si corruptioni generatio <milestone unit="page" n="p. 14 AL"/> contrarium, et alicui corruptioni erit quaedam generatio contrarium; mors
+                    idem; nam si corruptioni generatio <milestone unit="page" n="p.14AL"/> contrarium, et alicui corruptioni erit quaedam generatio contrarium; mors
                     autem corruptio quaedam et contrarium vitae, quare vita generatio et vivere
                     generari; hoc autem impossibile; non ergo idem anima et vita. Non autem
                     syllogizatum est; accidit enim, et si non aliquis idem dicat vitam et animam,
@@ -290,7 +297,7 @@
                     dicere eorum quae non bona sunt aliquid esse bonum aut eorum quae bona sunt non
                     bonum falsum. Quandoque autem assumptis quibusdam etiam elenchus fiet verus, ut
                     si quis concedat similiter unum et plura dici alba et nuda et caeca. Nam si
-                    caecum <milestone unit="page" n="p. 15 AL"/> est quod non habet visum,
+                    caecum <milestone unit="page" n="p.15AL"/> est quod non habet visum,
                     natum autem habere, et caeca erunt quae non habent visum, nata autem habere.
                     Quando ergo hoc quidem habet visum, illud autem non habet, ambo erunt vel
                     videntia vel caeca; quod est impossibile.</p>
@@ -312,7 +319,7 @@
                     non fit elenchus. Non enim si cum haec sint necesse est hoc esse, hoc autem est
                     album, necesse est album esse per syllogismum. Neque si triangulus duobus rectis
                     aequales habet, accidit autem ei figuram esse vel primum vel principium, quoniam
-                    figura vel principium vel <milestone unit="page" n="p. 16 AL"/> primum
+                    figura vel principium vel <milestone unit="page" n="p.16AL"/> primum
                     hoc. Non enim in eo quod figura vel primum, sed in eo quod triangulus
                     demonstratio. Similiter autem et in aliis. Quare si elenchus syllogismus quis,
                     non erit qui secundum accidens fit elenchus. Sed secundum hoc et artifices et
@@ -335,7 +342,7 @@
                 <p>Qui vero secundum consequens partes sunt accidentis; nam consequens accidit,
                     differt autem ab accidente, quoniam accidens quidem est in uno solo sumere, ut
                     idem esse rubeum et mel et album et cignum; quod autem secundum consequens
-                    semper in pluribus; nam quae uni et eidem eadem, et sibi invicem <milestone unit="page" n="p. 17 AL"/> probamus esse eadem; propter quod fit
+                    semper in pluribus; nam quae uni et eidem eadem, et sibi invicem <milestone unit="page" n="p.17AL"/> probamus esse eadem; propter quod fit
                     secundum consequens elenchus. Est autem non omnino verum, ut si sit secundum
                     accidens; nam nix et cignus albo idem. Aut rursum ut in Melissi ratione, idem
                     esse accipit factum esse et principium habere, aut aequalia fieri et eandem
@@ -357,7 +364,7 @@
                     ergo dedit responsionem ut ad unam interrogationem, erit elenchus, si autem non
                     dedit sed videtur, apparens elenchus. Quare omnes loci cadunt in elenchi
                     ignorantiam; ergo qui sunt secundum dictionem, quoniam apparens contradictio,
-                        <milestone unit="page" n="p. 18 AL"/> quod erat proprium elenchi,
+                        <milestone unit="page" n="p.18AL"/> quod erat proprium elenchi,
                     alii autem secundum syllogismi diffinitionem.</p>
                 <p>Fallacia autem fit in his quidem quae sunt secundum aequivocationem et orationem
                     cum non potest dividi quod multipliciter dicitur (quaedam enim non est idoneum
@@ -378,7 +385,7 @@
                     sunt secundum accidens eo quod non potest diiudicare idem et diversum et unum et
                     multa, neque qualibus praedicationibus omnia haec et rei acciderunt. Similiter
                     autem et in his quae sunt secundum consequens; pars enim quaedam accidentis est
-                    consequens. Amplius autem et in <milestone unit="page" n="p. 19 AL"/> pluribus videtur et probatur sic, si hoc ab illo non separatur, neque ab
+                    consequens. Amplius autem et in <milestone unit="page" n="p.19AL"/> pluribus videtur et probatur sic, si hoc ab illo non separatur, neque ab
                     altero separari alterum. In his vero quae sunt secundum diminutionem rationis et
                     in his quae secundum quid et simpliciter in eo quod paene fallacia est; nam
                     quasi nichil consignificat quid aut quo aut quomodo aut nunc universaliter
@@ -399,7 +406,7 @@
                     audientibus velut interrogata syllogizare, secundum haec et respondenti
                     videbitur, quare erunt syllogismi falsi per haec aut omnia aut quaedam; quod
                     enim non interrogatus arbitratur dandum, et interrogatus ponet. Verum in
-                    quibusdam simul accidit et interrogare quod deest et falsum <milestone unit="page" n="p. 20 AL"/> apparere, ut in his qui sunt secundum
+                    quibusdam simul accidit et interrogare quod deest et falsum <milestone unit="page" n="p.20AL"/> apparere, ut in his qui sunt secundum
                     dictionem et soloecismum. Si ergo paralogismi contradictionis secundum
                     apparentem elenchum sunt, manifestum quoniam propter tot erunt et falsorum
                     syllogismi secundum quot et apparens elenchus. Apparens autem secundum
@@ -420,7 +427,7 @@
                     erunt; non enim unum significatum sumpserunt sed apparens, et secundum
                     reliqua.</p>
                 <p>Secundum quae autem arguunt qui elenchis utuntur, non oportet temptare sumere
-                    sine omnium quae sunt scientia. Hoc <milestone unit="page" n="p. 21 AL"/> autem non unius est artis; infinitae enim sunt fortasse scientiae, quare
+                    sine omnium quae sunt scientia. Hoc <milestone unit="page" n="p.21AL"/> autem non unius est artis; infinitae enim sunt fortasse scientiae, quare
                     manifestum quoniam et demonstrationes. Elenchi autem sunt et veri, nam
                     quaecumque est demonstrare, erit et redarguere eum qui ponet contradictionem
                     veri, ut si commensurabilem diametrum posuit, arguet quis demonstratione quoniam
@@ -440,7 +447,7 @@
                     elenchus est. Habemus ergo secundum quae omnes huiusmodi sunt. Si autem hoc
                     habemus, et solutiones habemus; nam horum instantiae solutiones sunt. Habemus
                     autem secundum quae fiunt, et apparentes, apparentes autem non cuilibet sed
-                    talibus; infinita enim sunt si quis consideret <milestone unit="page" n="p. 22 AL"/> secundum quae appareant quibuslibet. Quare manifestum
+                    talibus; infinita enim sunt si quis consideret <milestone unit="page" n="p.22AL"/> secundum quae appareant quibuslibet. Quare manifestum
                     quoniam dialectici est posse sumere secundum quae fit per communia vel qui est
                     elenchus vel apparens elenchus, et vel dialecticus vel apparens dialecticus vel
                     temptativus.</p>
@@ -462,7 +469,7 @@
                     quaedam aliae neque ad nomen neque ad intellectum, hi vero dicunt omnes, et
                     dividunt vel ad nomen vel ad intellectum esse omnes, alias autem non. At tamen
                     quicumque syllogismi sunt in eo quod multipliciter, horum sunt aliqui qui
-                    secundum nomen. Nam inconvenienter dictum est secundum nomen dicere <milestone unit="page" n="p. 23 AL"/> esse omnes qui sunt secundum dictionem;
+                    secundum nomen. Nam inconvenienter dictum est secundum nomen dicere <milestone unit="page" n="p.23AL"/> esse omnes qui sunt secundum dictionem;
                     sed sunt quidam paralogismi non in eo quod respondens ad eos se habeat aliquo
                     modo, sed quod huiusmodi interrogationem oratio ipsa habeat, quae plura
                     significet.</p>
@@ -484,7 +491,7 @@
                     dantem divisionem, sive interroget aliquis si est tacentem dicere vel non, aut
                     est quidem ut non, est autem ut sic? Si autem aliquis det nullo modo, ille autem
                     disputet, ergo non ad intellectum disputat, quamvis oratio videatur earum quae
-                    secundum nomen sunt <milestone unit="page" n="p. 24 AL"/> esse? Non est
+                    secundum nomen sunt <milestone unit="page" n="p.24AL"/> esse? Non est
                     ergo genus aliquod orationum ad intellectum. Sed hae quidem ad nomen sunt et
                     huiusmodi non omnes, non quoniam elenchi, sed neque apparentes elenchi. Sunt
                     enim et non secundum dictionem apparentes elenchi, ut qui secundum accidens et
@@ -504,7 +511,7 @@
                     sumentis. Nam temptativa est dialectica quaedam, quapropter de omnibus inspicit
                     et considerat non scientem sed ignorantem et assimulantem. Qui ergo secundum rem
                     considerat communia dialecticus, qui autem hoc apparenter facit sophista. Et
-                    syllogismus litigiosus et sophisticus <milestone unit="page" n="p. 25 AL"/> est unus quidem apparens syllogisticus, de quibus
+                    syllogismus litigiosus et sophisticus <milestone unit="page" n="p.25AL"/> est unus quidem apparens syllogisticus, de quibus
                     dialectica temptativa est, et si vera sit conclusio; nam eius qui propter quid
                     deceptorius est; et quicumque, cum non sint, secundum singulorum viam
                     paralogismi videntur esse secundum artem. Nam falsae descriptiones non
@@ -524,7 +531,7 @@
                     et sophistae, sed non propter eadem. Et oratio eadem quidem erit sophistica et
                     litigiosa, sed non secundum idem, sed in eo quidem quod propter victoriam
                     apparentem, litigiosa, in eo vero quod propter sapientiam, sophistica; nam
-                    sophistica est <milestone unit="page" n="p. 26 AL"/> apparens quaedam
+                    sophistica est <milestone unit="page" n="p.26AL"/> apparens quaedam
                     sapientia, non autem existens. Litigiosus autem est qui quodammodo sic se habet
                     ad dialecticum ut falsigraphus ad geometricum; nam ex eisdem dialecticae
                     paralogizat velut et falsigraphus geometriae; sed hic quidem non litigiosus,
@@ -545,7 +552,7 @@
                     non fit ex utrisque. Dialectica autem interrogativa est. Si autem ostendit, et
                     si non omnia, sed prima et propria, principia non interrogavit. Nam si non daret
                     non iam haberet ex quibus amplius disputaret ad instantiam. Talis autem et
-                    temptativa. Neque enim temptativa talis est qualis geometria, <milestone unit="page" n="p. 27 AL"/> sed quam habeat et non sciens aliquis.
+                    temptativa. Neque enim temptativa talis est qualis geometria, <milestone unit="page" n="p.27AL"/> sed quam habeat et non sciens aliquis.
                     Est enim experimentum sumere et non scientis eum qui nescit rem, si quidem dat
                     non ex quibus novit neque ex propriis, sed ex consequentibus, quaecumque talia
                     sunt quae scientem quidem nichil prohibet non scire artem, non scientem autem
@@ -566,7 +573,7 @@
                     considerare de his et posse ea facere, non difficile videre; nam quae circa
                     propositiones est methodus omnem habet hanc speculationem.</p>
                 <p>
-               <milestone unit="page" n="p. 28 AL"/> Et de elenchis quidem apparentibus
+               <milestone unit="page" n="p.28AL"/> Et de elenchis quidem apparentibus
                     dictum est; falsum autem in aliquo ostendere et rationem ad inopinabile ducere
                     (hoc enim fuit secundum sophisticae voluntatis) primum quidem ex eo quod
                     interrogat quodammodo et per interrogationem accidit maxime. Nam ad nullum
@@ -588,7 +595,7 @@
                     propositionibus. Solutio vero horum competens fertur ostendere quoniam non
                     propter orationem accidit improbabile; semper autem hoc vult qui contendit.</p>
                 <p>
-               <milestone unit="page" n="p. 29 AL"/> Amplius autem ex voluntatibus et
+               <milestone unit="page" n="p.29AL"/> Amplius autem ex voluntatibus et
                     manifestis opinionibus. Non enim eadem et volunt et dicunt, sed dicunt quidem
                     decoratissimas orationes, volunt autem ea quae videntur prodesse, ut bene mori
                     magis quam vivere voluptuose dicunt oportere, et egere iuste magis quam divitiis
@@ -609,7 +616,7 @@
                 <p>Quaedam autem interrogationes habent utrimque improbabilem esse responsionem, ut
                     utrum sapientibus aut patri oporteat oboedire, et expedientia facere aut iusta,
                     et iniuriam pati melius quam nocere. Oportet autem ducere ad ea quae pluribus et
-                        <milestone unit="page" n="p. 30 AL"/> sapientibus sunt contraria;
+                        <milestone unit="page" n="p.30AL"/> sapientibus sunt contraria;
                     nam si dicat aliquis ut qui circa rationes, ad ea quae pluribus, si autem ut
                     plures, in ea quae his qui in ratione. Dicunt enim hi quidem ex necessitate
                     beatum iustum esse, pluribus autem improbabile est regem non felicem esse. Erit
@@ -630,7 +637,7 @@
                     duplum alicuius duplum et duplum dimidii. Et quorumcumque substantia, cum non
                     sint ad aliquid omnino, quorum sunt habitus aut passiones aut aliquid huiusmodi,
                     in ratione eorum condesignatur praedicatorum de his. Vt habundans est numerus
-                    medium habens; <milestone unit="page" n="p. 31 AL"/> est autem numerus
+                    medium habens; <milestone unit="page" n="p.31AL"/> est autem numerus
                     habundans; est ergo numerus numerus medium habens. Et si simum cavitas naris
                     est, est autem naris sima, est igitur naris naris cava.</p>
                 <p>Videntur autem facere non facientes quandoque eo quod non adinterrogant si
@@ -652,7 +659,7 @@
                     masculini et feminini differunt casus omnes, neutri autem alii quidem, alii
                     autem non. Dato ergo saepe 'hoc', syllogizant quasi dictum sit 'hunc'; similiter
                     autem et alium casum pro alio. Paralogismus autem fit eo quod commune sit 'hoc'
-                    plurium casuum; nam 'hoc' significat <milestone unit="page" n="p. 32 AL"/> quandoque quidem 'hic' quandoque autem 'hunc'.
+                    plurium casuum; nam 'hoc' significat <milestone unit="page" n="p.32AL"/> quandoque quidem 'hic' quandoque autem 'hunc'.
                     Oportet autem permutatim significare, cum 'est' quidem hic, cum 'esse' autem
                     hunc, ut 'est Coriscus', 'esse Coriscum'. Et in femininis nominibus similiter;
                     nam in omnibus similiter 'est' et 'esse' faciet differentiam. Et quodam modo
@@ -672,7 +679,7 @@
                     Amplius permutatim interrogationes ponere, sive ad idem plures aliquis habeat
                     orationes, sive et quoniam sic et quoniam non sic; simul enim accidit aut ad
                     plura aut ad contraria facere observationem. Omnino autem omnia quae ad
-                    occultationem <milestone unit="page" n="p. 33 AL"/> dicta sunt prius
+                    occultationem <milestone unit="page" n="p.33AL"/> dicta sunt prius
                     utilia et ad agonisticas disputationes; nam occultatio est latendi causa, latere
                     autem fallaciae.</p>
                 <p>Ad abnuentes autem quaecumque opinantur esse ad orationem, ex negatione
@@ -699,7 +706,7 @@
                     neque videri fatetur inopinabile, cum autem non dat, videri autem fatetur
                     elenchi simile.</p>
                 <p>
-               <milestone unit="page" n="p. 34 AL"/> Amplius quemadmodum in rethoricis,
+               <milestone unit="page" n="p.34AL"/> Amplius quemadmodum in rethoricis,
                     et in elenchicis similiter contrarietates considerandum aut ad ea quae ab eo
                     sunt dicta, aut ad quos confitetur bene dicere vel facere; amplius ad eos qui
                     videntur huiusmodi aut ad similes vel ad plures vel ad omnes. Et sicut
@@ -719,7 +726,7 @@
                 <p>Ex quibus ergo interrogationes, et quomodo interrogandum in agonisticis
                     exercitationibus, dictum est.</p>
                 <p>
-               <milestone unit="page" n="p. 35 AL"/> De responsione autem, et quomodo
+               <milestone unit="page" n="p.35AL"/> De responsione autem, et quomodo
                     oportet solvere et quid, et ad quam utilitatem huiusmodi orationes prosunt, post
                     haec dicendum.</p>
                 <p>Vtiles ergo sunt ad philosophiam quidem propter duo. Primum quidem quoniam saepe
@@ -743,7 +750,7 @@
                     scientes secundum quid orationem accidit connectere solvere orationem
                     dubitamus.</p>
                 <p>
-               <milestone unit="page" n="p. 36 AL"/> Primum ergo sicuti syllogizare
+               <milestone unit="page" n="p.36AL"/> Primum ergo sicuti syllogizare
                     dicimus probabiliter quandoque magis quam vere eligere oportere; sic et
                     solvendum quandoque magis probabiliter quam secundum verum. Omnino enim contra
                     litigiosos obstandum non ut arguentes sed ut apparentes; non enim dicimus eos
@@ -765,7 +772,7 @@
                 <p>Si autem aliquis putet eum qui secundum aequivocationem est elenchum esse, quodam
                     modo non erit respondentem effugere redargutionem; nam in visibilibus
                     necessarium quod dixit negare nomen, et quod negavit affirmare. Nam ut corrigunt
-                    quidam, nichil prodest. Non enim Coriscum aiunt esse musicum et non <milestone unit="page" n="p. 37 AL"/> musicum, sed hunc Coriscum musicum et
+                    quidam, nichil prodest. Non enim Coriscum aiunt esse musicum et non <milestone unit="page" n="p.37AL"/> musicum, sed hunc Coriscum musicum et
                     hunc Coriscum non musicum. Nam eadem erit oratio Coriscum vel hunc Coriscum non
                     musicum esse vel musicum; quod simul affirmant et negant. Sed fortasse non idem
                     significat; nam nec illic nomen. Quare aliquo differt. Si autem huic quidem
@@ -785,7 +792,7 @@
                     esset existentibus diversis? Nam si plura significat uno, plura interrogavit. Si
                     ergo non rectum ad duas interrogationes unam responsionem probare sumere
                     simpliciter, manifestum quoniam nulli eorum quae aequivoca sunt convenit
-                    respondere simpliciter; <milestone unit="page" n="p. 38 AL"/> nec si de
+                    respondere simpliciter; <milestone unit="page" n="p.38AL"/> nec si de
                     omnibus verum sit, ut volunt quidam. Nichil enim hoc differt quam si
                     interrogasset, Coriscus et Callias utrum domi sint vel non domi, sive
                     praesentibus utrisque sive non praesentibus; utrimque enim plures propositiones;
@@ -806,7 +813,7 @@
                     putant autem omnino, si sit propinquum, interimendum et non concedendum esse
                     quaedam velut quod in principio est petente, et quando aliquid tale probaverit
                     quis quod necessarium quidem accidere ex positione, est autem falsum vel
-                    inopinatum, idem dicendum; nam quae ex necessitate accidunt <milestone unit="page" n="p. 39 AL"/> eiusdem videntur esse positionis. Amplius
+                    inopinatum, idem dicendum; nam quae ex necessitate accidunt <milestone unit="page" n="p.39AL"/> eiusdem videntur esse positionis. Amplius
                     quando universale non nomine sumitur sed parabola, dicendum quoniam non ut datum
                     est neque ut proposuit sumit; nam propter hoc fit saepe elenchus.</p>
                 <p>Si autem prohibeatur his ad hoc quoniam non bene ostensum est eundum, obviando
@@ -828,7 +835,7 @@
                     mentiri inquient, quaedam autem non, ut quaecumque utrimque opinantur (utrum
                     enim corruptibilis vel immortalis sit anima animalium, non determinatum est
                     multis), in quibus ergo dubium est utro modo soleat dici propositum utrum ut
-                    conceptiones (vocant enim conceptiones et veras <milestone unit="page" n="p. 40 AL"/> opiniones et totas negationes), ut diameter
+                    conceptiones (vocant enim conceptiones et veras <milestone unit="page" n="p.40AL"/> opiniones et totas negationes), ut diameter
                     incommensurabilis. Amplius cuius verum utrimque opinantur, maxime transferens
                     aliquis nomina in his latebit. Nam quia dubium est utro modo se habet verum, non
                     opinabitur sophisma agere, quia vero utrimque opinantur, non putabitur mentiri;
@@ -849,7 +856,7 @@
                     vera. Quare volentibus solvere orationem primum quidem perspiciendum si
                     syllogizata est aut non syllogizata, deinde utrum vera sit conclusio vel falsa,
                     quatinus vel dividentes vel interimentes solvamus, et interimentes vel hoc modo
-                    vel illo, sicut dictum est prius. Differt autem plurimum interrogatam <milestone unit="page" n="p. 41 AL"/> vel non solvere orationem; nam providere
+                    vel illo, sicut dictum est prius. Differt autem plurimum interrogatam <milestone unit="page" n="p.41AL"/> vel non solvere orationem; nam providere
                     quidem difficile, per vacationem autem videre facile.</p>
                 <p>Eorum ergo qui sunt secundum aequivocationem et amphiboliam elenchorum alii
                     quidem habent interrogationum aliquam plura significantem, alii autem
@@ -872,7 +879,7 @@
                     syllogizet, quoniam non rem quam dixit negavit, sed nomen; quare non
                     elenchus.</p>
                 <p>
-               <milestone unit="page" n="p. 42 AL"/> Manifestum autem et eos qui sunt
+               <milestone unit="page" n="p.42AL"/> Manifestum autem et eos qui sunt
                     secundum divisionem et compositionem quomodo solvendum; nam si divisa et
                     composita oratio aliud significat, conclusa contrarium dicendum. Sunt autem
                     omnes huiusmodi orationes secundum compositionem vel divisionem. Putas ne quo
@@ -892,7 +899,7 @@
                     malum. At vero et malum et disciplina est malum, quare mala disciplina malum.
                     Sed est malorum disciplina bona. Putas ne verum dicere nunc quoniam tu factus
                     es? Factus es ergo nunc. Aut aliud significat divisum; verum enim dicere nunc
-                    quoniam tu factus es, sed non nunc factus es. Putas<milestone unit="page" n="p. 43 AL"/>ne ut potes et quae potes, sic et ipsa facies? Non
+                    quoniam tu factus es, sed non nunc factus es. Putas<milestone unit="page" n="p.43AL"/>ne ut potes et quae potes, sic et ipsa facies? Non
                     citharizans autem habes potestatem citharizandi; citharizabis ergo non
                     citharizans. Aut non huius habet potestatem ut non citharizans citharizet, sed,
                     cum non facit, ut faciat.</p>
@@ -916,7 +923,7 @@
                     secundum idem contingit. Putas ne est quid eorum quae sunt pati facere quid?
                     Ergo secatur uritur operatur similiter dicuntur, et omnia pati quid significant;
                     rursum autem dicere currere scribere similiter sibi invicem dicuntur; sed
-                    scribere quidem operari quid est, quare <milestone unit="page" n="p. 44 AL"/> et pati quid simul autem et facere. Si autem aliquis
+                    scribere quidem operari quid est, quare <milestone unit="page" n="p.44AL"/> et pati quid simul autem et facere. Si autem aliquis
                     illic dans non contingere simul idem facere et fieri, videre et videri dicat
                     contingere, nondum elenchus factus est, si non dicat videre facere quid sed
                     pati; indiget enim hac interrogatione; sed ab audiente opinatur datum esse, cum
@@ -941,7 +948,7 @@
                     syllogizavit; nam cito non hoc dare, sed hoc modo dare est; ut autem non habet,
                     dabit aliquis, ut quod delectabiliter habet cum tristitia dabit.</p>
                 <p>
-               <milestone unit="page" n="p. 45 AL"/> Similes autem et huiusmodi omnes.
+               <milestone unit="page" n="p.45AL"/> Similes autem et huiusmodi omnes.
                     Putas ne quam non habet manu percutiet? Aut quern non habet oculo videbit? Non
                     enim habet unum solum. Solvunt autem quidam dicentes et ut habet unum solum et
                     oculum et aliud quidlibet qui plura habet. Quidam vero et ut quod habet accepit;
@@ -965,7 +972,7 @@
                     Et putas quod quis novit vel inveniens vel discens novit? Ex quibus autem hoc
                     quidem invenit, illud autem didicit, ambo neutrum. Aut quod quidem omne, illa
                     autem non omnia. Et quoniam est quis tertius homo a se et ab unoquoque. Nam homo
-                    et omne commune non hoc aliquid, sed <milestone unit="page" n="p. 46 AL"/> quale quid vel ad aliquid aliquo modo vel huiusmodi
+                    et omne commune non hoc aliquid, sed <milestone unit="page" n="p.46AL"/> quale quid vel ad aliquid aliquo modo vel huiusmodi
                     quid significat. Similiter autem et in Coriscus et Coriscus musicus, utrum ipsum
                     vel alterum? Nam hoc quidem hoc aliquid, illud autem quale significat, quare non
                     est ipsum exponere; verum exponere non facit tertium hominem, sed idem quod hoc
@@ -988,7 +995,7 @@
                     inveniens scit? Sed non quae scit. Et si quod ambulat calcat, sed non cum.
                     Similiter autem et in aliis.</p>
                 <p>Ad illos vero qui sunt secundum accidens una quidem eadem solutio ad omnes. Nam
-                    quia indefinitum est quando dicendum <milestone unit="page" n="p. 47 AL"/> de re, cum in accidente inest, et in quibusdam quidem
+                    quia indefinitum est quando dicendum <milestone unit="page" n="p.47AL"/> de re, cum in accidente inest, et in quibusdam quidem
                     videtur et dicunt, in quibusdam autem non dicunt necessarium esse, dicere
                     concordes similiter ad omnes quoniam non necessarium. Habere autem oportet
                     proferre ut. Sunt autem omnes huiusmodi orationes secundum accidens. Ergo nosti
@@ -1011,7 +1018,7 @@
                     et contingit idem nosse et ignorare, tamen hic nichil communicat quod dictum
                     est. Nichil autem prohibet eandem orationem plures fallendi occasiones habere.
                     Sed non omnis fallaciae manifestatio solutio est; contingit enim quoniam
-                        <milestone unit="page" n="p. 48 AL"/> falsum quidem syllogizavit
+                        <milestone unit="page" n="p.48AL"/> falsum quidem syllogizavit
                     ostendere aliquem, secundum quid autem non ostendere, ut Zenonis orationem
                     quoniam non est movere. Quare et si quis conetur colligere velut impossibile,
                     deducens ad impossibile, peccat et si milies syllogizet; non enim est haec
@@ -1034,7 +1041,7 @@
                     tuum ergo hoc natum; quoniam accidit esse et tuum et natum, sed non tuum
                     natum.</p>
                 <p>
-               <milestone unit="page" n="p. 49 AL"/> Et esse malorum quoddam bonum; nam
+               <milestone unit="page" n="p.49AL"/> Et esse malorum quoddam bonum; nam
                     prudentia est disciplina malorum. Hoc autem horum esse non dicitur
                     multipliciter, sed possessio. Quod si forte multipliciter (nam et hominem
                     animalium dicimus esse, sed non possessionem, et si quid ad mala dicitur ut
@@ -1058,7 +1065,7 @@
                     enim erit quid eorum quae sunt. Ergo contingit eundem simul bene iurare et
                     periurare? Ergo possibile est eundem simul eidem suadere et dissuadere, aut non
                     et esse quid et esse idem? Quod autem non est, non si est quid, et est
-                    simpliciter; neque si bene iurat, hoc aut secundum <milestone unit="page" n="p. 50 AL"/> hoc, necesse est et bene iurare; nam qui iurat
+                    simpliciter; neque si bene iurat, hoc aut secundum <milestone unit="page" n="p.50AL"/> hoc, necesse est et bene iurare; nam qui iurat
                     periuraturum bene iurat periurans hoc solum, bene autem iurat non; neque qui
                     dissuadet suadet, sed quid suadet; similis autem ratio et de eo quod est mentiri
                     eundem simul et verum esse, sed quia non est facile inspicere, utro modo quis
@@ -1080,7 +1087,7 @@
                     sit falsus, sua sunt singula ex lege; idem ergo iustum et non iustum. Et utrum
                     oportet iudicare eum qui iusta dicit vel qui iniusta? At vero eum qui iniuriam
                     passus est iustum est sufficienter dicere quae passus est; ea autem erant
-                    iniusta. Non <milestone unit="page" n="p. 51 AL"/> enim si pati aliquid
+                    iniusta. Non <milestone unit="page" n="p.51AL"/> enim si pati aliquid
                     iniuste eligendum, hoc quod iniuste eligendum magis quam quod iuste; sed
                     simpliciter quidem quod iuste, hic autem nichil prohibet iniuste quam iuste. Et
                     habere sua iustum, aliena autem non iustum; iudicium vero hoc iustum esse nichil
@@ -1102,7 +1109,7 @@
                     minore maius; ipsum ergo ipso secundum idem maius et minus.</p>
                 <p>Illos vero qui sunt in eo quod petunt et accipiunt quod in principio est
                     quaesitum, si sit manifestum, non dandum nec si probabile sit, dicenti verum. Si
-                    autem lateat, ignorantiam <milestone unit="page" n="p. 52 AL"/> propter
+                    autem lateat, ignorantiam <milestone unit="page" n="p.52AL"/> propter
                     molestiam talium orationum ad interrogantem transvertendum velut non arguentem;
                     nam elenchus sine eo quod ex principio. Deinde quia datum est non ut hoc
                     uteretur, sed ut ad hoc disputaret, contrarium vel in extra elenchis.</p>
@@ -1125,7 +1132,7 @@
                     similiter et in his. Quando ergo plura uni vel unum pluribus inest vel non
                     inest, simpliciter danti et delinquenti hoc peccatum nichil contrarium accidit;
                     quando autem huic quidem illi autem non, aut plura de pluribus, et est quoniam
-                    insunt ambo ambobus, est autem quoniam non <milestone unit="page" n="p. 53 AL"/> insunt rursum, quare hoc formidandum. Vt in his
+                    insunt ambo ambobus, est autem quoniam non <milestone unit="page" n="p.53AL"/> insunt rursum, quare hoc formidandum. Vt in his
                     orationibus, si hoc quidem est bonum illud autem malum, quoniam hoc verum est
                     dicere bonum et malum, et rursum neque bonum neque malum; non enim est utrumque
                     utrumque, quare idem bonum et malum et neque bonum neque malum. Et si singulum
@@ -1146,7 +1153,7 @@
                     dimidio est; quod si forte significat, at non idem et copulatum. Neque scientia
                     in specie, ut si est medicina scientia, ipsum quod commune; illud autem erat
                     scientia scibilis. In his autem per quae ostenduntur praedicatis hoc dicendum,
-                    quoniam non idem est extra et in <milestone unit="page" n="p. 54 AL"/> oratione quod ostenditur. Nam cavum communiter quidem idem significat in simo
+                    quoniam non idem est extra et in <milestone unit="page" n="p.54AL"/> oratione quod ostenditur. Nam cavum communiter quidem idem significat in simo
                     et rico, additum autem nichil prohibet, hoc quidem naso illud autem cruri
                     significare; nam hinc quidem simum, illinc autem ricum significat; et nichil
                     differt dicere nasus simus et nasus cavus. Amplius non danda est dictio secundum
@@ -1167,7 +1174,7 @@
                     dicat, 'est ergo hic illa', non syllogizavit soloecismum, nec si Coriscus
                     significet idem quod illa, non det autem qui respondet, sed oportet hoc
                     adinterrogare. Si autem neque est neque dat, non syllogizavit neque in eo quod
-                    est quid neque ad eum qui interrogatus est. <milestone unit="page" n="p. 55 AL"/> Similiter ergo oportet et illic lapidem significare
+                    est quid neque ad eum qui interrogatus est. <milestone unit="page" n="p.55AL"/> Similiter ergo oportet et illic lapidem significare
                     hic. Si autem neque est neque datur, non dicenda est conclusio; apparet autem in
                     eo quod dissimilis casus nominis similis videtur. Putas verum est dicere quoniam
                     est ista, id quod esse ais eam? Esse autem ais aspidem, est ergo ista aspidem.
@@ -1188,7 +1195,7 @@
                     conspici aliae autem difficiliores, secundum quid et in quo paralogizant
                     audientem, frequenter eaedem illis. Nam eandem orationem oportet vocare quae
                     secundum idem fit; eadem autem oratio aliis quidem secundum dictionem, aliis
-                        <milestone unit="page" n="p. 56 AL"/> vero secundum accidens, aliis
+                        <milestone unit="page" n="p.56AL"/> vero secundum accidens, aliis
                     autem secundum aliud videbitur esse, eo quod translatum unumquodque non
                     similiter est manifestum. Quemadmodum ergo in his quae sunt secundum
                     aequivocationem, qui modus videtur esse levissimus paralogismorum, haec quidem
@@ -1212,7 +1219,7 @@
                     enim ex probabilibus similiter probabile interimet vel construet, quapropter
                     dubitare necessarium. Maxime ergo huiusmodi acris, quae ex aequo conclusionem
                     facit interrogationibus, secunda autem quae ex omnibus similibus; haec
-                        <milestone unit="page" n="p. 57 AL"/> enim similiter faciet dubitare
+                        <milestone unit="page" n="p.57AL"/> enim similiter faciet dubitare
                     quae interrogationum interimenda est. Hoc autem difficile; nam interimendum
                     quidem, quid autem interimendum dubium. Litigiosarum autem acerrima quidem quae
                     primum statim dubia est utrum syllogizata est vel non, et utrum secundum falsum
@@ -1233,7 +1240,7 @@
                     solutionem.</p>
                 <p>Ex quantis igitur et qualibus fiunt disputantibus paralogismi, et quomodo
                     ostendemus falsum et quae extra opinionem sunt dicere faciemus, amplius autem ex
-                    quibus accidit syllogismus, <milestone unit="page" n="p. 58 AL"/> et
+                    quibus accidit syllogismus, <milestone unit="page" n="p.58AL"/> et
                     quomodo interrogandum et quis ordo interrogationum, amplius autem ad quid sunt
                     utiles omnes huiusmodi orationes, et de responsione simpliciter omni, et quomodo
                     solvendum disputationes et syllogismos, dicta sunt de omnibus nobis haec.
@@ -1255,7 +1262,7 @@
                     manifestum.</p>
                 <p>Oportet autem nos non latere quod accidit circa hoc negotium. Nam eorum quae
                     inveniuntur omnium quae quidem ab aliis sumpta sunt prius elaborata
-                    particulariter augentur ab eis qui <milestone unit="page" n="p. 59 AL"/> accipiunt postea; quae autem ex principio inveniuntur parvum in primis
+                    particulariter augentur ab eis qui <milestone unit="page" n="p.59AL"/> accipiunt postea; quae autem ex principio inveniuntur parvum in primis
                     augmentum sumere solent, utilius autem plurimum illo quod postea ex his fit
                     augmentum. Maximum enim fortasse principium omnium, ut dicitur; quare et
                     difficillimum; quanto enim optimum potestate tanto parvissimum magnitudine
@@ -1275,7 +1282,7 @@
                     arbitrati sunt, velut si quis disciplinam dicat tradere ut non doleant pedes,
                     deinde sutoriam quidem non doceat, neque unde possint inveniri talia, det autem
                     plura genera omnimodorum calceorum; hic enim profuit quidem ad utilitatem, artem
-                    autem non tradidit. Et de rethoricis quidem erant multa et antiqua <milestone unit="page" n="p. 60 AL"/> dicta, de syllogismis autem omnino nichil
+                    autem non tradidit. Et de rethoricis quidem erant multa et antiqua <milestone unit="page" n="p.60AL"/> dicta, de syllogismis autem omnino nichil
                     habuimus prius aliud dicere, quam attritione quaerentes multum tempus
                     laboraremus. Si autem videtur considerantibus nobis velut ex his quae a
                     principio essent habere ars sufficienter supra alia negotia quae ex traditione

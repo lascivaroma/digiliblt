@@ -39,7 +39,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])"><p>This pointer pattern extracts section</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -90,8 +92,8 @@
             <head>
                <hi rend="bold">Praefatio </hi>
             </head>
-            <milestone unit="page" n="p. 585 vol. VI Keil"/>
-            <milestone unit="row" n="riga 3 vol. VI Keil"/>
+            <milestone unit="page" n="p.585vol.VIKeil"/>
+            <milestone unit="row" n="riga3vol.VIKeil"/>
             <p>
                <milestone unit="par" n="1"/> Dubitare neminem arbitror, Theodore fili, quin ratio metrica
      suauitatis causa reperta sit, uidelicet ut ea quae excellentibus sententiis ac uerbis
@@ -108,7 +110,7 @@
      uiderent, aurium uoluptatem ab his metris, quae ipsi conderent, diuellendam non existimarunt,
      quorum apud omnes huiusce artis studiosos excellit auctoritas. </p>
             <p>
-               <milestone unit="par" n="3"/>Siqua autem apud poetas lyricos <milestone unit="page" n="p. 586 vol. VI Keil"/> aut tragicos quispiam reppererit, in quibus certa pedum
+               <milestone unit="par" n="3"/>Siqua autem apud poetas lyricos <milestone unit="page" n="p.586vol.VIKeil"/> aut tragicos quispiam reppererit, in quibus certa pedum
       conl<supplied>oc</supplied>atione neglecta sola temporum ratio considerata sit, meminerit ea,
      sicut apud doctissimos quosque scriptum inuenimus, non metra, sed rhythmos appellari oportere.
      Scribimus igitur ita de metris, ut ab his rhythmos procul remoueamus, atque in his omnino
@@ -143,7 +145,7 @@
      secundum legem atque usum pronuntiationis informant.</p>
             <p>
                <milestone unit="par" n="5"/> Iunguntur uero inter se binae uocales, quas Graeci diphthongos
-     uocant, ‛ae’ ‛oe’ ‛au’ ‛eu’ ‛ei’ ‛yi’, quae syllabae semper longae sunt. Adsociantur <milestone unit="page" n="p. 587 vol. VI Keil"/> etiam sic inter se uocales litterae, id est ‛i’ et ‛u’,
+     uocant, ‛ae’ ‛oe’ ‛au’ ‛eu’ ‛ei’ ‛yi’, quae syllabae semper longae sunt. Adsociantur <milestone unit="page" n="p.587vol.VIKeil"/> etiam sic inter se uocales litterae, id est ‛i’ et ‛u’,
      ut prior littera uim teneat consonantis, ut ‛Iuno’ ‛uideo’, quarum syllabarum ea condicio est,
      ut interdum longae sint, interdum breues. Id enim ratio sermonis latini et pronuntiandi forma
      expetit. </p>
@@ -183,7 +185,7 @@
             <p>
                <milestone unit="par" n="8"/>Atque haec quidem de syllabis dixisse satis sit. Nunc pedum
      distinctionem et uarietatem persequamur. </p>
-            <milestone unit="page" n="p. 588 vol. VI Keil"/>
+            <milestone unit="page" n="p.588vol.VIKeil"/>
          </div>
          <div type="section" n="3">
             <head>
@@ -219,7 +221,7 @@
      trochaicum, anapaesticum, choriambicum, antispasticum, ionicum a maiore, ionicum a minore.
      Siquid ergo praeter haec, quod non ad certam pedum legem, sed ad temporum rationem modumque
      referatur, uel scribet quispiam uel ab alio scriptum leget, id non metrum, sed rhythmon esse
-     sciat, hisque <milestone unit="page" n="p. 589 vol. VI Keil"/> exceptis metris octo, quae sunt
+     sciat, hisque <milestone unit="page" n="p.589vol.VIKeil"/> exceptis metris octo, quae sunt
      a nobis enumerata, nullum aliud, etiamsi a quoquam certi ac definiti pedes attribuantur, aut
      eam quae sit digna carmine suauitatem habiturum <supplied>aut</supplied> omnino metrum esse
      dicendum. </p>
@@ -253,7 +255,7 @@
      hexametrum heroicum ex dactylo et spondio uel trochaeo, ita ut recipiat spondium locis omnibus,
      dactylum locis omnibus praeter ultimum, trochaeum uero loco tantum ultimo. Huius exemplum
       <lb/>
-               <milestone unit="page" n="p. 590 vol. VI Keil"/>
+               <milestone unit="page" n="p.590vol.VIKeil"/>
                <quote type="poetry">‛arma uirumque cano,
       Troiae qui primus ab oris’. </quote>
                <lb/>
@@ -287,7 +289,7 @@
             </p>
             <p>
                <milestone unit="par" n="6"/>Metrum dactylicum phalaecium hendecasyllabum constat ex spondio
-     et dactylo et tribus trochaeis. Huius exemplum: <milestone unit="page" n="p. 591 vol. VI Keil"/> ‛<quote type="poetry">fulgens diuitiis et ore clarus’.</quote>
+     et dactylo et tribus trochaeis. Huius exemplum: <milestone unit="page" n="p.591vol.VIKeil"/> ‛<quote type="poetry">fulgens diuitiis et ore clarus’.</quote>
             </p>
             <p>
                <milestone unit="par" n="7"/>Metrum dactylicum alcaicum hendecasyllabum constat ex iambo et
@@ -328,7 +330,7 @@
      siue trochaeo. Huius exemplum: <lb/>
                <quote type="poetry">‛quod sua seminat arbor’.</quote>
             </p>
-            <milestone unit="page" n="p. 592 vol. VI Keil"/>
+            <milestone unit="page" n="p.592vol.VIKeil"/>
             <p>
                <milestone unit="par" n="13"/>Metrum <supplied>aliud</supplied> dactylicum trimetrum constat ex
      dactylo et duobus trochaeis siue ex dactylo et trochaeo et spondio. Huius exemplum: <lb/>
@@ -371,7 +373,7 @@
      ea in re in qua <supplied>
                   <gap/>
                </supplied> reperiendae nouitatis possit aut <unclear/>dulcius alicuius. </p>
-            <milestone unit="page" n="p. 593 vol. VI Keil"/>
+            <milestone unit="page" n="p.593vol.VIKeil"/>
          </div>
          <div type="section" n="6">
             <head>
@@ -408,7 +410,7 @@
                <quote type="poetry"> ‛Triuiae rotetur ignis, <lb/> uolucrique Phoebus axi <lb/> rutilum
       pererret orbem’. </quote>
             </p>
-            <milestone unit="page" n="p. 594 vol. VI Keil"/>
+            <milestone unit="page" n="p.594vol.VIKeil"/>
             <p>
                <milestone unit="par" n="7"/>Metrum iambicum trimetrum recipit supra dictos pedes omnes. Huius
      exemplum <lb/> ‛quod os uetustius’. </p>
@@ -446,7 +448,7 @@
             <p>
                <milestone unit="par" n="1"/> Iambico autem metro trochaicum metrum, quamuis et spondium et
      anapaestum et dactylum recipiat, ut iambicum, eo tamen est contrarium, quod in iambico supra
-     dicti pedes locis tantum inparibus, in trochaico <milestone unit="page" n="p. 595 vol. VI Keil"/> autem non nisi paribus conlocari licet. Trochaeus uero in hoc metro, quod ex eo nomen
+     dicti pedes locis tantum inparibus, in trochaico <milestone unit="page" n="p.595vol.VIKeil"/> autem non nisi paribus conlocari licet. Trochaeus uero in hoc metro, quod ex eo nomen
      accepit, locis omnibus, tribrachys locis omnibus praeter septimum ponitur. </p>
             <p>
                <milestone unit="par" n="2"/>Trochaicum autem metrum a poetis Graecis et Latinis frequentatur
@@ -472,7 +474,7 @@
      tametsi omnibus inparibus eius metri locis tribrachyn aut anapaestum aut dactylum conlocandi
      facultas est, rara tamen eorum fit admixtio. Neque ulla uel in iambico uel in trochaico metro
      iambo aut trochaeo quam cum spondio aut aptior aut frequentior potest esse coniunctio. </p>
-            <milestone unit="page" n="p. 596 vol. VI Keil"/>
+            <milestone unit="page" n="p.596vol.VIKeil"/>
          </div>
          <div type="section" n="8">
             <head>
@@ -514,7 +516,7 @@
                <milestone unit="par" n="7"/> Item trimeter anapaesticus colobos fit ita: <lb/>
                <quote type="poetry">‛procul aere canoro’.</quote>
             </p>
-            <milestone unit="page" n="p. 597 vol. VI Keil"/>
+            <milestone unit="page" n="p.597vol.VIKeil"/>
          </div>
          <div type="section" n="9">
             <head>
@@ -556,7 +558,7 @@
                <milestone unit="par" n="1"/>Metrum antispasticum, ita ut choriambicum, suauitatis in se nihil
      haberet, nisi aut dactylico aut iambico fine terminaretur. </p>
             <p>
-               <milestone unit="par" n="2"/>Post tres igitur <milestone unit="page" n="p. 598 vol. VI Keil"/>
+               <milestone unit="par" n="2"/>Post tres igitur <milestone unit="page" n="p.598vol.VIKeil"/>
      antispastos dactylus ac deinde spondius siue trochaeus adhibetur. Huius exemplum: <lb/> ‛rapit
      tela, uolans ecce, gerens arma Troius heros’. </p>
             <p>
@@ -589,7 +591,7 @@
             <p>
                <milestone unit="par" n="1"/>Metrum ionicum a maiore constat ex ionicis maioribus duobus et
      spondio vel trochaeo, ut est illud apud Iubam: <lb/>
-               <milestone unit="page" n="p. 599 vol. VI Keil"/>
+               <milestone unit="page" n="p.599vol.VIKeil"/>
                <quote type="poetry">‛ipsa est Chios, ipsa est Samothrace’.</quote>
             </p>
             <p>
@@ -626,7 +628,7 @@
      accipiant, inelegans atque horridum sit, solum ex his metris, quae quadrisyllabos recipiunt
      pedes, ionicum a minore suo se pede ita explet, ut additamentum non requirat aliorum. Fit enim
      ex quattuor ionicis minoribus ita: <lb/>
-               <milestone unit="page" n="p. 600 vol. VI Keil"/> ‛uocat omnes, bona iustis sua semper deus
+               <milestone unit="page" n="p.600vol.VIKeil"/> ‛uocat omnes, bona iustis sua semper deus
      adfert’. </p>
             <p> Huic metro neque spondius neque dactylus neque trochaeus extrinsecus adiungitur: paenultimi
      enim pedis postrema syllaba et ultimi priores duae dactylum resonant, posteriores uero duae
@@ -661,13 +663,13 @@
      praetermitteremus. </p>
             <p>
                <milestone unit="par" n="7"/> Siqui tamen inueniuntur, qui in isdem metrorum generibus ita rude
-     atque inusitatum <milestone unit="page" n="p. 601 vol. VI Keil"/> aliquid excogitent, ut id et
+     atque inusitatum <milestone unit="page" n="p.601vol.VIKeil"/> aliquid excogitent, ut id et
      cum eadem pedum lege et cum aurium delectatione consentiat, id abs te respui non oportebit: ea
      enim in re, quae ipsa per se infinita sit, nouum aliquid reperiendi constitui finis non potest.
       <supplied>Ad</supplied> te tamen ceterosque, qui se esse metricae disciplinae non ignaros
      uolent, ea sententia conueniet, ut ex his quae a nobis declarata sunt metrorum rationem atque
      doctrinam abunde consecutos, etiam si nihil a quoquam adiciatur, existiment. </p>
-            <milestone unit="page" n="p. 607 vol. VI Keil"/>
+            <milestone unit="page" n="p.607vol.VIKeil"/>
          </div>
       </body>
    </text>

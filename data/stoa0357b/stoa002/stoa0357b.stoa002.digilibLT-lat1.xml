@@ -30,14 +30,16 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="oration">
+        <citeStructure match="./div" use="@n" unit="scholion" delim="."/>
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
          </projectDesc>
          <editorialDecl>
-
-
             <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
@@ -72,12 +74,9 @@
          </langUsage>
       </profileDesc>
    </teiHeader>
-
    <text>
-
-
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0357b.stoa002.digilibLT-lat1">
-         <div type="section">
+         <div type="section" n="1">
             <head>
                <supplied> IN CATILINAM LIB. I.</supplied>
             </head>
@@ -89,8 +88,7 @@
                </p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="2">
             <head>
                <supplied>INCIPIT</supplied> II. </head>
             <div type="schol" n="2">
@@ -241,8 +239,7 @@
                <p>LIB. II FINIT.</p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="3">
             <head>INCIPIT III.</head>
             <div type="ptext" n="ptext">
                <head>ARGUMENTUM.</head>
@@ -383,8 +380,7 @@
                <p>FINIT LIB. III</p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="4">
             <head>INCIPIT IIII</head>
             <div type="ptext" n="ptext">
                <head>
@@ -623,8 +619,7 @@
                <p>FINIT LIBER IIII.</p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="5">
             <head>INCIPIT PRO LIGARIO.</head>
             <div type="ptext" n="ptext">
                <head>
@@ -850,8 +845,7 @@
                <p>FINIT PRO LIGARIO.</p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="6">
             <head>INCIPIT PRO M. MARCELLO.</head>
             <p>
                <hi rend="expanded">Diuturni silentii</hi>, P. C. Bellis civilibus Cicero tacuit, nec enim
@@ -1017,8 +1011,7 @@
                <p>FINIT PRO M. MARCELLO. </p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="7">
             <head>INCIPIT PRO DEIOTARO.</head>
             <div type="ptext" n="ptext">
                <head>
@@ -1184,8 +1177,7 @@
                <p>FINIT PRO DEIOTARUM.</p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="8">
             <div type="ptext" n="ptext">
                <head>ARGUMENTUM ROSCIANAE ORATIONIS.</head>
                <p>Sex. Roscius Amerinus locuples fuit. Is cum haberet Rosecum filium rigidioris naturae in
@@ -1943,8 +1935,7 @@
                <p>FINIT ROSCIANA.</p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="9">
             <head>INCIPIT POMPEIANA. </head>
             <div type="schol" n="3">
                <p> ... Lucullus. Et dum persequitur, adiit multas civitates et <supplied>rediit</supplied>
@@ -2320,8 +2311,7 @@
                <p>FINIT POMPEIANA.</p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="10">
             <head>INCIPIT MILONIANA.</head>
             <div type="ptext" n="ptext">
                <head>
@@ -2380,8 +2370,7 @@
                   <supplied>FINIT MILONIANA</supplied>.</p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="11">
             <head>
                <supplied>INCIPIT CAELIANA.</supplied>
             </head>
@@ -2390,7 +2379,7 @@
                   <hi rend="expanded">Versura</hi> omne debitum potest dici, sed proprie dicitur versura cum
       abaltero sumam pecuniam et altero solvo, quasi versum debitum. </p>
             </div>
-            <div type="schol" n="26 (16?)">
+            <div type="schol" n="26(16?)">
                <p>
                   <hi rend="expanded">Sodalitas</hi> est ambitus coniuratus, <hi rend="expanded">sodalicium
        crimen</hi> quando in utriusque commodum comitia corrumpuntur.</p>
@@ -2398,8 +2387,7 @@
                   <supplied>FINIT CAELIANA</supplied>.</p>
             </div>
          </div>
-
-         <div type="section">
+         <div type="section" n="12">
             <head>INCIPIVNT VERRINAE.</head>
             <div type="ptext" n="ptext">
                <head>ARGVMENTVM DIVINATIONIS.</head>
@@ -2683,7 +2671,6 @@
                   <p>EXPLICIT DIVINATIO.</p>
                </div>
             </div>
-
             <div type="section">
                <head>INCIPIT ACTIO PRIMA.</head>
                <div type="schol" n="1">
@@ -2873,7 +2860,7 @@
                      <hi rend="expanded">Tempus</hi> i. e. Ne posset ante Kal. Ian. accusari submisso
        accusatore. </p>
                </div>
-               <div type="schol" n="8">
+               <div type="schol" n="8b">
                   <p>
                      <hi rend="expanded">Iudicii sui</hi>. Certe enim per illum Achaicum inquisitorem tempus emit
        iudicii sui.</p>
@@ -3388,7 +3375,6 @@
        extra urbem consules contio...</p>
                </div>
             </div>
-
             <div type="section">
                <head>IN VERREM DE PRAETVRA VRBANA.</head>
                <div type="ptext" n="ptext">
@@ -3704,7 +3690,6 @@
                      <hi rend="expanded">Oppidum est in Hellesponto Lampsacum</hi>. Alta <foreign xml:lang="grc">ἐπιδιήγησις</foreign> Vtcumque praesentis causae ratio postulavit, videmus ele ...</p>
                </div>
             </div>
-
             <div type="section">
                <head>
                   <supplied>IN ACTIONEM PRIMAM.</supplied>
@@ -3849,10 +3834,7 @@
                      <supplied>Non habebimus.</supplied> Quod hi trib. pl.</p>
                </div>
             </div>
-
-
          </div>
       </body>
    </text>
-
 </TEI>

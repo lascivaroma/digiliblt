@@ -30,18 +30,20 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
+         <citeStructure match="dap:self-closing(milestone[@unit='par']" use="@n" unit="line"/>
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
          </projectDesc>
          <editorialDecl>
-    
             <p>
                <hi rend="bold">Note di trascrizione e codifica specifiche del file </hi>
             </p>
             <p>I numerali corredati da tratto orizzontale sono marcati come moltiplicatori.</p>
-    
             <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
@@ -69,21 +71,15 @@
      [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
             </p>
          </editorialDecl>
-   
       </encodingDesc>
       <profileDesc>
          <langUsage>
             <language ident="la">Latino</language>
          </langUsage>
       </profileDesc>
-  
    </teiHeader>
- 
    <text>
-
-
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0329b.stoa001.digilibLT-lat1">
-   
          <div>
             <p>IMPERATORIS ANTONINI AVGVSTI ITINERARIA PROVINCIARVM ET MARITIMVM</p>
             <div type="cap" n="1">
@@ -1850,7 +1846,7 @@
                   <milestone unit="par" n="4"/> Caleate m. p. XXVI
 </p>
                <p>
-                  <milestone unit="par" n="5"/> 
+                  <milestone unit="par" n="5"/>
                   <del>A Caliate Solusapre m. p. VIIII</del>
                </p>
                <p>
@@ -10725,7 +10721,7 @@ extrema Africa perdocet feliciter. Incipit: Quae loca tangere debeas cum navigar
                   <milestone unit="par" n="2"/> INTER HISPANIAS ET TINGI MAVRETANIAM:
 </p>
                <p>
-                  <milestone unit="par" n="3"/> 
+                  <milestone unit="par" n="3"/>
                </p>
                <p>
                   <milestone unit="par" n="4"/> insula Diana Lesbos Ebusos,</p>
@@ -11068,10 +11064,6 @@ extrema Africa perdocet feliciter. Incipit: Quae loca tangere debeas cum navigar
                   <milestone unit="par" n="6"/> Explicit.</p>
             </div>
          </div>
-
-
-
       </body>
    </text>
-
 </TEI>

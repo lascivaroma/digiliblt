@@ -40,7 +40,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
+          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        </citeStructure>
+      </refsDecl>
+      <refsDecl n="page">
+        <citeStructure match="/TEI/text/body//dap:self-closing(milestone[@unit='page'])" use="@n" unit="page"/>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -88,7 +95,7 @@
          <div type="cap" n="1">
             <p>
                <milestone unit="par" n="1"/>
-               <milestone unit="row" n="riga 2 vol. III Keil"/> Littera est nota elementi quae cum scribitur
+               <milestone unit="row" n="riga2vol.IIIKeil"/> Littera est nota elementi quae cum scribitur
      et in uoce minima resonat nihil aliud quam nota ad informandum elementum esse reperitur. Sed
      cum ex sono in uocem prorumpitur, elementi uocabulum concipit, quod, dum ratio ita sese habeat,
      quasi imago huius rei esse uidetur, quippe cum ex aere percusso ictu linguae constat, unde uox
@@ -112,7 +119,7 @@
             <p>
                <milestone unit="par" n="1"/> Accentus namque est certa lex et regula ad eleuandam et
      deprimendam syllabam uniuscuiusque particulae orationis, qui fit ad similitudinem elementorum
-     litterarum syllabarumque, qui etiam tripertito diuiditur, acuto graui <milestone unit="page" n="p. 520 vol. III Keil"/> circumflexo. Acutus namque accentus ideo inuentus est, eo quod
+     litterarum syllabarumque, qui etiam tripertito diuiditur, acuto graui <milestone unit="page" n="p.520vol.IIIKeil"/> circumflexo. Acutus namque accentus ideo inuentus est, eo quod
      acuat siue eleuet syllabam; grauis uero eo quod deprimat aut deponat; circumflexus quidem eo
      quod deprimat et acuat. </p>
             <p>
@@ -148,7 +155,7 @@
      alteram partem dicat ‛interea’ et alteram ‛loci’, cum non separatim sed sub uno accentu
      pronuntiandum est, ne ambiguitatem in sermone faciat. Necessitas pronuntiationis regulam
      corrumpit, ut puta si quis dicat in primis ‛doctus’, addat coniunctionem dicatque ‛doctusque’;
-     ecce, in pronuntiatione accentum mutauit, cum non in secunda syllaba sed in <milestone unit="page" n="p. 521 vol. III Keil"/> prima accentum habere debuit. Sunt quidem syllabae tres
+     ecce, in pronuntiatione accentum mutauit, cum non in secunda syllaba sed in <milestone unit="page" n="p.521vol.IIIKeil"/> prima accentum habere debuit. Sunt quidem syllabae tres
      in quibus accentus producitur, ‛ue’ ‛que’ ‛ne’ , ut ‛itáque’, quando aduerbium est (quando uero
      coniunctio ‛ítaque’ dicimus), ‛ueneruntne uiri ad nos?’, ‛carbonibusue lumbos assarunt’. </p>
          </div>
@@ -188,7 +195,7 @@
      in paenultima syllaba accentum seruant, quamquam nonnulla uocalem ante uocalem habere
      uideantur, quae alia differentiae causa, alia solo usu producenda sunt, ut
      ‘Catili<del>n</del>a’ ‘Verania’ ‘Stephania’. Appellatiua uero eundem accentum obseruant a
-     terminata, ut ‘poeta’ ‘regina’ ‘habena’ ‘fortuna’ ‘harena’ ‘carina’. <milestone unit="page" n="p. 522 vol. III Keil"/>
+     terminata, ut ‘poeta’ ‘regina’ ‘habena’ ‘fortuna’ ‘harena’ ‘carina’. <milestone unit="page" n="p.522vol.IIIKeil"/>
             </p>
             <p> Composita uero eandem sibi pronuntiationem defendunt quam habent in simplicitate, ut
      ‘concaua’ ‘transfuga’: «fu» enim in simplicitate breuis est, et ideo «tránsfuga», non
@@ -220,7 +227,7 @@
      ‘mulio mulionis’, ‘quaternio quaternionis’. <lb/> Praeposita autem qualibet consonante
      paenultimam productam seruant, ut haec ‘imago imaginis’, ‘uligo uliginis’, ‘fuligo’ ‘caligo’
      ‘dissimilitudo’ ‘magnitudo’, quorum alia o in obliquis seruant et producenda sunt, alia in i
-      <milestone unit="page" n="p. 523 vol. III Keil"/> conuertunt et corripienda sunt, ut ‘Carbo
+      <milestone unit="page" n="p.523vol.IIIKeil"/> conuertunt et corripienda sunt, ut ‘Carbo
      Carbonis’, ‘Libo Libonis’, ‘caligo caliginis’, ‘altitudo altitudinis’. <lb/>
                <milestone unit="par" n="4"/> I terminatum unum inuenitur trisyllabum indeclinabile, quod in
      paenultimo breuiatur, ut hic et haec et hoc ‘nihili’. <lb/>
@@ -258,7 +265,7 @@
      ‘doctior’ ‘sanctior’ ‘breuior’ et haec omnia in obliquis productionem sibi defendunt. <lb/>
      Propria uero nomina productionem sibi minime defendunt, ut ‘Nestor Nestoris’, ‘Hector
      Hectoris’. Producuntur autem appellatiua pleraque tam masculini quam feminini generis,
-      <del>quamuis non habeant i ante or</del>, <milestone unit="page" n="p. 524 vol. III Keil"/> ut
+      <del>quamuis non habeant i ante or</del>, <milestone unit="page" n="p.524vol.IIIKeil"/> ut
      ‘uxor uxoris’, ‘odor odoris’, ‘amor amoris’, ‘soror sororis’; neutralia uero breuiantur, ut
      ‘robor roboris’, ‘femor femoris’. Notantur ‘memor’, quod est omnis generis et tamen corripitur,
      ut hic et haec et hoc ‘memor’ huius ‘memoris’ et compositum ‘immemor immemoris’ et unum
@@ -289,7 +296,7 @@
      excipitur ‘impubis’, quod producitur tam in nominatiuo quam in obliquis casibus, ut huius
      ‘impubis’. <lb/>
                <milestone unit="par" n="20"/> OS syllaba terminata in paenultimis producenda sunt, ut
-     ‘sacerdos’ <milestone unit="page" n="p. 525 vol. III Keil"/>
+     ‘sacerdos’ <milestone unit="page" n="p.525vol.IIIKeil"/>
                <del>‘sacerdotis’ quod positione longum est</del> ‘armagatos’ ‘seruigatos’ <del>in obliquis
       producuntur</del>, ‘lepos leporis’, quod elegantiam significat, ‘nepos nepotis’. <lb/>
                <milestone unit="par" n="21"/> VS syllaba finita in paenultima productionem sibi defendunt, ut
@@ -326,7 +333,7 @@
      casibus e productam seruat, ut hic ‘ueruex’ huius ‘ueruecis’, quod animal est. </p>
             <p>
                <milestone unit="par" n="24"/> IX syllaba finita producuntur, ut ‘bellatrix’ ‘uenatrix’;
-     excipiuntur ‘meretrix’ <milestone unit="page" n="p. 526 vol. III Keil"/> ‘genitrix’. Sed omnia
+     excipiuntur ‘meretrix’ <milestone unit="page" n="p.526vol.IIIKeil"/> ‘genitrix’. Sed omnia
      in obliquis casibus producuntur exceptis his, haec ‘salix salicis’, hic ‘calix calicis’. </p>
             <p>
                <milestone unit="par" n="25"/> OX syllaba finita breuiantur, ut ‘infelox’ ‘ueliuox’ ‘esox’
@@ -367,7 +374,7 @@
      ‘resono’ ‘replico’. Notatur namque ‘plico’ quod praeteritum ‘plicui’ uel ‘plicaui’ facit. <lb/>
      Quattuor ab hac exeunt regula, ‘sto’ ‘do’ ‘lauo’ ‘iuuo’, quae cum componuntur, sicut in
      simplicitate, neque in aui neque in ui exeunt <del>formam superiorem sequentes</del>, ut ‘resto
-     restiti restiteram restabimus restabitis restabunt’, ‘reddo reddidi <milestone unit="page" n="p. 527 vol. III Keil"/> reddideram’. <del>Excipiuntur ‘relauo’ ‘reuiuo’, quae in praeterito
+     restiti restiteram restabimus restabitis restabunt’, ‘reddo reddidi <milestone unit="page" n="p.527vol.IIIKeil"/> reddideram’. <del>Excipiuntur ‘relauo’ ‘reuiuo’, quae in praeterito
       sic exeunt, ut ‘relaui’ ‘reuixi’; secuntur etiam regulam superiorem, ut ‘relauo relaui
       relaueram relauabitis’ ‘reuiuo reuixi’</del>.<lb/> Excipitur ‘relauo’, quod in praeterito
      perfecto et plusquamperfecto et in uno futuro modi coniunctiui la syllabam longam habet, in
@@ -403,7 +410,7 @@
      breuis. Similiter uero alia duo uerba excipiuntur quae sunt primae coniugationis, quae etiam ut
      superiora producta in praesenti et in praeterito correpta, ‘do’ et ‘sto’. Dicimus enim ‘reddo
      reddidi’, ‘resto restiti’. <lb/> Notandum namque est quod omnis dictio, quae in trisyllabis et
-     in ceteris polysyllabis exit, antepaenultimam seu productam seu <milestone unit="page" n="p. 528 vol. III Keil"/> correptam licenter in metro profert poetica licentia <del>qua nos
+     in ceteris polysyllabis exit, antepaenultimam seu productam seu <milestone unit="page" n="p.528vol.IIIKeil"/> correptam licenter in metro profert poetica licentia <del>qua nos
       protegat omnipotens rex</del>. </p>
             <p>
                <milestone unit="par" n="4"/>Quartae coniugationis uerba, quae in i litteram productam desinunt
@@ -445,7 +452,7 @@
                <milestone unit="par" n="5"/>Praepositio uero in fine semper accentum seruat, ut ‘apúd’ ‘anté’. </p>
             <p>
                <milestone unit="par" n="6"/>Interiectio uero nullam certam regulam seruat; tamen uel in fine
-     uel in medio acuitur, ut ‘papae’ ‘euax’. <milestone unit="page" n="p. 3 vol. III Keil"/>
+     uel in medio acuitur, ut ‘papae’ ‘euax’. <milestone unit="page" n="p.3vol.IIIKeil"/>
             </p>
          </div>
       </body>

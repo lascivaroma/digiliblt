@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Codex Euricianus <hi rend="italic">sive</hi> Edictum Eurici regis </title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Alice Borgna</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Alice Borgna</name>
+            </respStmt>
+            <respStmt xml:id="RES000009">
+               <resp xml:lang="it">direzione del progetto; preparazione testi, codifica XML, redazione schede autori e opere. </resp>
+               <resp xml:lang="en">Text editing; XML encoding, short entries to individual authors and works.</resp>
+               <persName>
+                  <name>Alice Borgna</name>
+                  <roleName xml:lang="en">Associate professor</roleName>
+                  <roleName xml:lang="it">Professore Associato</roleName>
+                  <orgName type="email">alice.borgna@uniupo.it</orgName>
+                  <orgName type="inst">Dipartimento StudiUm - DSU UniPMN</orgName>
+                  <orgName type="web"> </orgName>
+               </persName>
+            </respStmt>
+            <author xml:id="AUT000233">
+               <persName type="usualname">Euricus</persName>
+               <persName type="fullname"/>
+               <date from="0499" to="0499"/>
+               <note type="bio" xml:lang="it">
+                  <p>Eurico nacque verso il 440 d. C., quarto figlio del re visigoto Teodorico I; nel 466 diventò re, dopo aver ucciso il fratello Teodorico II; in seguito egli ruppe il <hi rend="italic">foedus</hi> che dal 418 d. C. aveva autorizzato l’insediamento dei Goti nell’<hi rend="italic">Aquitania secunda</hi> e affermò in maniera decisa l’autonomia del proprio regno, ancor più dopo il 475, anno in cui Roma sostanzialmente rinunciò a esercitare il proprio potere in Gallia. Tra il 471 e il 476 Eurico estese il territorio del proprio regno nella Gallia sud-occidentale, spingendosi a est fino al Rodano e alla Provenza e a nord fino alla Loira, e a sud dei Pirenei in gran parte della penisola Iberica (salvo una enclave sueba a nord-ovest). In questo periodo egli divenne il re più importante dell’Occidente, ricevendo alla corte di Tolosa, la capitale del suo regno, ambasciatori provenienti da tutto il mondo conosciuto. Ebbe come ministro Leone di Narbona, personaggio di grande cultura giuridica, che dovette giocare un ruolo di primo piano nella compilazione del <hi rend="italic">Codex Euricianus</hi>. Eurico morì ad Arles il 28 dicembre 484. [Maria Antonietta Ligios] </p>
+               </note>
+               <note type="bio" xml:lang="en">
+                  <p>Euric (in Latin, Euricus), born around 440 CE, was the fourth son of the Visigothic king Theodoric I; he became king in 466, after having killed his brother Theodoric II; later he broke the <hi rend="italic">foedus</hi> which had, since 418, authorised Gothic settlement in <hi rend="italic">Aquitainia secunda</hi>, and affirmed the autonomy of their own kingdom, even more after 475, when Rome basically gave up exerting its power in Gaul. Between 471 and 476, Euric extended the territory of his kingdom in south-western Gaul, pushing east to the Rhone and Provence and north to the Loire, and south of the Pyrenees in most of the Iberian peninsula (except for a Suevian enclave in the north-west). During this time, he became the most important king of the West. At the court of Toulouse, the capital of his kingdom, he received ambassadors from all over the known world. One of his ministers was Leo of Narbonne, the great legal expert, who played a leading role in the compilation of the <hi rend="italic">Codex Euricianus</hi>. Euric died in Arles on December 28, 484. [M. A. Ligios; tr. C. Belanger]</p>
+               </note>
+               <ref type="geomap" source="#"/>
+               <ref type="resp" source="#RES000009"/>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2020</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000612</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento.</p>
+               <p>Alvaro D’Ors, <hi rend="italic">El Código de Eurico. Edición, Palingenesia, Indices</hi>, in <hi rend="italic">Estudios Visigoticos II</hi>, segunda edición, a cura di Xavier D’Ors, Agencia Estatal Boletín Oficial de Estado, Madrid 2014.</p>
+               <p>Il <hi rend="italic">Codex Euricianus</hi> rientra nel novero delle cosiddette leggi romano-barbariche, emanate alla caduta dell’impero romano di Occidente (476 d. C.) o poco dopo dai sovrani di alcuni regni barbarici sorti all’interno di quello che era stato il territorio imperiale. Esso ci è noto, in forma incompleta, grazie a un unico codice palinsesto, il Paris. Lat. 12161, scoperto verso la metà del XVIII secolo, che comprende frammenti miscellanei vari. I frammenti del <hi rend="italic">Codex Euricianus</hi> sono contenuti in nove fogli doppi, e quindi in diciotto pagine, redatti forse nel sud della Francia in scrittura unciale del VI secolo, sopra i quali era stato poi scritto il <hi rend="italic">De viris illustribus</hi> di San Gerolamo, in corsivo minuscolo del VII-VIII secolo. Ci sono così giunti, sia pure lacunosi in più punti, i capitoli 276-336 della compilazione, suddivisi in titoli ricostruiti in via congetturale da A. D’Ors, curatore dell’edizione di riferimento, secondo l’ordine seguente: <hi rend="italic">de iudiciis; de falsariis; de accusationibus; de his qui ad ecclesiam confugiunt; de fugitivis; de plagiatoribus; de furtis; de caedibus; de vulneribus; de veneficis; de medicis; de violatoribus sepulcrorum; de transmarinis negotiatoribus; de nuptiis inlicitis; de raptu virginarum et viduarum; de adulteriis; de expositis; de incendiis; de damnis arborum; de vitiatis animalibus; de vitiosis animalibus; de iter agentibus; de terminis; de commendatis vel commodatis; de venditionibus; de donationibus; de successionibus; de libertatibus</hi>. Nei precedenti 275 capitoli, purtroppo mancanti, erano probabilmente enunciati i poteri del re. Tra le fonti utilizzate, paiono riconoscibili i codici Gregoriano ed Ermogeniano, il codice Teodosiano, le Istituzioni di Gaio e le <hi rend="italic">Pauli Sententiae</hi>. Il <hi rend="italic">Codex Euricianus</hi> è un corpo di norme elaborato dal re e dai maggiorenti del regno; esso è espressione della cultura giuridica della Gallia meridionale del V secolo, sia pure con delle influenze di consuetudini germaniche. Sembra che il <hi rend="italic">Codex </hi>presupponesse, per le materie in ordine alle quali nulla prevedeva, l’applicazione generale del diritto romano in vigore prima della caduta dell’impero d’Occidente. L’opera è stata edita da K. Zeumer, <hi rend="italic">Leges Visigothorum </hi>(MGH, <hi rend="italic">Leges Nationum Germanicarum</hi>, I), Hannover-Leipzig 1902, pp. 3-27, e poi da A. D’Ors, <hi rend="italic">El Código de Eurico. Edición, palingenesia, indices</hi>, in <hi rend="italic">Estudios Visigothos</hi>, II, Roma-Madrid 1960, con seconda edizione a cura di X. D’Ors, 2014, che rispetta il testo della prima, salvo che per la correzione dei refusi, ma apporta nuove indicazioni bibliografiche e cita ulteriori fonti che confermano o integrano la ricostruzione proposta. I profili dibattuti in dottrina sono molteplici: la datazione (benché il 476 d. C. sia la più seguita), i rapporti con le successive codificazioni dei re visigoti e i problemi connessi, anche di carattere palingenetico, ma soprattutto la valenza personale o territoriale della compilazione. Per alcuni Studiosi (in particolare Levy e Kunkel) le fonti giuridiche visigote, ivi compreso il <hi rend="italic">Codex Euricianus</hi>, avrebbero avuto carattere personale, per altri (tra i quali García Gallo e A. D’Ors) tali fonti avrebbero avuto applicazione territoriale, per altri ancora, allo stato delle fonti, il problema resterebbe irrisolto. Secondo A. D’Ors, il <hi rend="italic">Codex Euricianus</hi> non sarebbe stato la prima compilazione di diritto visigoto, ma una compilazione di diritto romano volgare vigente per tutti i sudditi del regno, sia romani sia visigoti. Egli inoltre ritiene che non si tratterebbe tecnicamente di un <hi rend="italic">Codex</hi>, ma di un <hi rend="italic">Edictum</hi> (l’<hi rend="italic">Edictum Eurici regis</hi>), poiché Eurico, alla caduta dell’impero romano d’Occidente, sarebbe subentrato al prefetto della Gallia e non all’imperatore. Il re avrebbe sottoposto la compilazione all’assemblea popolare nel 475 d. C., anno nel quale l’imperatore Giulio Nepote aveva formalmente riconosciuto la piena autonomia del regno visigoto (mentre i precedenti re visigoti avevano regnato in qualità di legati dell’imperatore), e lo avrebbe poi pubblicato nell’anno successivo, alla deposizione di Romolo Augustolo. Il valore epocale della compilazione è rimarcato da Isidoro di Siviglia, <hi rend="italic">Hist. </hi>
+                  <hi rend="italic">Goth</hi>. 35: <hi rend="italic">Sub hoc rege Gothi legum instituta scriptis habere coeperunt, nam antea tantum moribus et consuetudine tenebantur</hi>. Malgrado questa affermazione abbia indotto taluni studiosi ad affermare che il <hi rend="italic">Codex Euricianus</hi> si applicasse solo ai Visigoti, si può piuttosto ritenere che Isidoro abbia voluto segnalare il passaggio da un diritto esclusivamente consuetudinario a un sistema giuridico più articolato, comprensivo anche di norme scritte, profilo che non esclude i sudditi romani dall’applicazione del <hi rend="italic">Codex</hi>. Il <hi rend="italic">Codex Euricianus</hi> fu utilizzato per le successive codificazioni dei re visigoti, ma ebbe influenza anche sul diritto di altre popolazioni barbariche, contribuendo alla penetrazione del diritto romano volgare nel mondo germanico medioevale. [Maria Antonietta Ligios]</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference Edition:</p>
+               <p>A. D’Ors, <hi rend="italic">El Codigo de Eurico. Edicion, palingenesia, indices</hi>, in <hi rend="italic">Estud. Visig.</hi>,II, Roma-Madrid 1960.</p>
+               <p>The <hi rend="italic">Codex Euricianus</hi> is part of the so-called Romano-barbaric laws, issued around the fall of the Roman Empire of the West (476 CE), or shortly thereafter, by some of the kingdoms that rose in what formerly had been imperial territory. It survives in an incomplete form of various miscellaneous fragments, thanks to a single palimpsest, Paris. Lat. 12161, which was discovered during the mid-18th century. The fragments of the <hi rend="italic">Codex Euricianus</hi> appear in nine double folia, that is, in eighteen pages, written in uncial script, perhaps from the south of France in the sixth century. The <hi rend="italic">Codex </hi>was overwritten by Hieronymus’ <hi rend="italic">De viris illustribus</hi>, in the minuscule cursive of the 7th/8th century. Chapters 276-336 of the compilation remain, although there are several <hi rend="italic">lacunae</hi>, and they are subdivided by headings reconstructed conjecturally by A. D’Ors, the editor of the reference edition, in the following order: <hi rend="italic">de iudiciis; de falsariis; de accusationibus; de his qui ad ecclesiam confugiunt; de fugitivis; de plagiatoribus; de furtis; de caedibus; de vulneribus; de veneficis; de medicis; de violatoribus sepulcrorum; de transmarinis negotiatoribus; de nuptiis inlicitis; de raptu virginarum et viduarum; de adulteriis; de expositis; de incendiis; de damnis arborum; de vitiatis animalibus; de vitiosis animalibus; de iter agentibus; de terminis; de commendatis vel commodatis; de venditionibus; de donationibus; de successionibus; de libertatibus</hi>. The preceding 275 chapters, which are unfortunately missing, probably set out the king’s powers. Some of its sources can be recognised, including the Gregorian and Hermogenian Codes, the Theodosian Code, the Institutes of Gaius and the <hi rend="italic">Pauli Sententiae</hi>. The <hi rend="italic">Codex Euricianus</hi> is a corpus of laws drawn up by the king and the most important men in the kingdom; it is an expression of the juridical culture of southern Gaul during the fifth century, albeit with influences from Germanic customs. It seems that the <hi rend="italic">Codex</hi> presupposed, for topics that were not addressed, the general application of the Roman law that had been in effect before the fall of the western empire. The work was edited by K. Zeumer, as <hi rend="italic">Leges Visigothorum</hi> (MGH, <hi rend="italic">Leges Nationum Germanicarum</hi>, I), Hannover-Leipzig 1902, pp. 3-27, and then by A. D’Ors, <hi rend="italic">El Código de Eurico. Edición, palingenesia, indices</hi>, in <hi rend="italic">Estudios Visigothos</hi>, II, Rome-Madrid 1960, with a second edition edited by X. D'Ors, 2014, which adheres to the text of the first, except for the correction of typos, but which provides an updated bibliography and cites further sources that confirm or supplement the proposed reconstruction. Many aspects of the theory are debated: the dating (although 476 CE is the most followed), its relationship with subsequent Visigothic kings’ codifications, and related questions of a palingenetic nature, but above all, the personal or territorial value of the compilation. For some scholars (in particular Levy and Kunkel), the Visigothic legal sources, including the <hi rend="italic">Codex Euricianus</hi>, dealt with certain groups of people; for others (among them, García Gallo and A. D’Ors), these sources would have had territorial application; for still others, considering the state of the sources, the problem must remain unsolved. According to A. D’Ors, the <hi rend="italic">Codex Euricianus </hi>was not the first compilation of Visigothic law, but a compilation of vulgar Roman law in effect for all kingdom’s subjects, both Roman and Visigoths. He believes, moreover, that it is not technically a <hi rend="italic">Codex</hi>, but an <hi rend="italic">Edictum</hi> (the <hi rend="italic">Edictum Eurici regis</hi>), since when the western Roman empire fell, Euric took over from the prefect of Gaul, not from the emperor. The king submitted the compilation to the popular assembly in 475 CE, in which year the emperor Julius Nepos formally recognized the full autonomy of the Visigothic kingdom (whereas the previous Visigothic kings had reigned as imperial legates), and published it the following year, after the deposition of Romulus Augustulus. The epochal significance of the compilation is noted by Isidore of Seville, <hi rend="italic">Hist. Goth</hi>. 35: <hi rend="italic">Sub hoc rege Gothi legum instituta scriptis habere coeperunt, nam antea tantum moribus et consuetudine tenebantur</hi>. Although this sentence has led some scholars to assert that the <hi rend="italic">Codex Euricianus</hi> only applied to Visigoths, Isidore’s words can rather be taken to signal the passage from an exclusively customary right to a more comprehensive legal system that includes written rules, a perspective that does not exclude Roman subjects from the application of the Codex. The <hi rend="italic">Codex Euricianus</hi> was used for subsequent codifications of the Visigothic kings, but it also influenced the law of other barbarian populations, and contributed to the diffusion of vulgar Roman law in the medieval Germanic world. [M. A. Ligios; tr. C. Belanger]</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">A. D’Ors, El Codigo de Eurico. Edicion, palingenesia, indices, in Estud. Visig. II, Roma-Madrid 1960</bibl>
+            <bibl xml:id="BIB002965" type="MO" subtype="_">
+               <title>Leges Visigothorum (MGH, Leges Nationum Germanicarum, I)</title>
+               <author>Zeumer, K.</author>
+               <publisher/>
+               <pubPlace>Hannover-Leipzig</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002964" type="MI" subtype="_">
+               <title>Ravenna Capitale. Territorialità e personalità. Compresenza di diversi piani normativi</title>
+               <author>AA. VV.</author>
+               <publisher>Maggioli Editore</publisher>
+               <pubPlace>Sant'Arcangelo di Romagna (RN)</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002963" type="MI" subtype="_">
+               <title>Estudios Visigoticos II, segunda edición</title>
+               <author>D'Ors, A.</author>
+               <publisher/>
+               <pubPlace>Madrid</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002962" type="MI" subtype="_">
+               <title>Visigoti e Longobardi</title>
+               <author>Arce, J.; Delogu, P.</author>
+               <publisher/>
+               <pubPlace>Firenze</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002961" type="MO" subtype="_">
+               <title>La creación del derecho. Una historia de la formación de un derecho estatal espaňol. I, Manual</title>
+               <author>Iglesia Ferreirós, A.</author>
+               <publisher/>
+               <pubPlace>Barcelona</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002960" type="MI" subtype="_">
+               <title>Tradizione romanistica e civiltà giuridica europea (I)</title>
+               <author>Astuti, G.</author>
+               <publisher/>
+               <pubPlace>Napoli</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002959" type="AR" subtype="AHR">
+               <title>Reflections on the First "Reception" or Roman Law in Germanic States</title>
+               <author>Levy, E.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1942</date>
+               <series>48/1</series>
+               <biblScope unit="page" from="20" to="29"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002958" type="AR" subtype="AHDE">
+               <title>Territorialidad del derecho visigótico</title>
+               <author>García Gallo, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1942</date>
+               <series>14</series>
+               <biblScope unit="page" from="599" to="609"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002956" type="MO" subtype="_">
+               <title>Eurich, König der Westgothen</title>
+               <author>Stroheker, K. F.</author>
+               <publisher/>
+               <pubPlace>Stuttgart</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002983" type="AM" subtype="_">
+               <title>Nazionalismo e Romanismo nel diritto dei Visigoti. I princìpi della personalità e della territorialità del diritto nel Regno Visigoto</title>
+               <author>García Garrido, M. J.</author>
+               <publisher>Maggioli Editore</publisher>
+               <pubPlace>Sant'Arcangelo di Romagna (RN)</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="1" to="10"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002982" type="AM" subtype="_">
+               <title>El Código de Eurico. Edición, Palingenesia, Indices</title>
+               <author>D'Ors, A.</author>
+               <publisher/>
+               <pubPlace>Madrid</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="0" to="0"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002981" type="AM" subtype="_">
+               <title>El Codigo de Eurico y el derecho romano vulgar</title>
+               <author>Díaz, P. C.; Salinero, R. G.</author>
+               <publisher/>
+               <pubPlace>Firenze</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="93" to="115"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002980" type="AM" subtype="_">
+               <title>Note critiche sul sistema delle fonti giuridiche nei regni romano-barbarici dell'Occidente</title>
+               <author>Astuti, G.</author>
+               <publisher/>
+               <pubPlace>Napoli</pubPlace>
+               <date>0</date>
+               <series/>
+               <biblScope unit="page" from="3" to="39"> </biblScope>
+            </bibl>
+            <bibl xml:id="BIB002957" type="AR" subtype="AHDE">
+               <title>Nacionalidad y territorialidad del derecho en la época visigoda</title>
+               <author>García Gallo, A.</author>
+               <publisher/>
+               <pubPlace/>
+               <date>1936</date>
+               <series>13</series>
+               <biblScope unit="page" from="168" to="264"> </biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Modifiche apportate al testo dell'edizione di riferimento </hi>
+            </p>
+            <p>cap. 296 (p. 29 dell'edizione di riferimento) abbiamo corretto il refuso <hi rend="italic">emtor</hi> in <hi rend="italic">emp<supplied>t</supplied>or</hi>
+            </p>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt;  si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αγβ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000012">
+                  <catDesc xml:lang="it">Diritto</catDesc>
+                  <catDesc xml:lang="en">Law</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0499" to="0499">475 d.C.</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000612.dlt001.digilibLT-lat1">
+         <div type="section">
+            <div type="cap" n="276">
+               <p>CCLXXVI. <supplied>
+                     <gap/>
+                  </supplied>
+                  <milestone unit="par" n="3"/>
+                  <supplied>
+                     <gap/> Si vero fundorum termini in tertiis quas</supplied> habent Romani fuerint, tunc Gothi ingrediantur in loco hospitum et ducant terminum <supplied> ubi </supplied> fuerat ostensus. <milestone unit="par" n="4"/> Tunc iudex, quos certiores agnoverit, faciat eos sacramenta praebere quod terminum sine ulla fraude monstraverint. <milestone unit="par" n="5"/> Nullus novum terminum sine consorte partis alterius aut sine <supplied>in</supplied> spectore constituat. <milestone unit="par" n="6"/> Quod si forsitan liber hoc fecerit, damnum pervasoris excipiat quod legibus continetur. <milestone unit="par" n="7"/> Si vero hoc servus admiserit domino nesciente, CC flagella publice extensus accipiat, et nullum ex hoc praeiudicium domino conparetur.</p>
+            </div>
+            <div type="cap" n="277">
+               <p>CCLXXVII. <milestone unit="par" n="1"/> Sortes Gothicas et tertiam Romanorum quae intra L annis non fuerint revocate nullo modo repetantur. <milestone unit="par" n="2"/> Similiter de fugitivis qui intra L annis inventi non fuerint, non liceat eos ad servilium revocare. <milestone unit="par" n="3"/> Antiquos vero terminos sic stare iubemus sicut et bonae memoriae pater noster in alia lege praecepit. <milestone unit="par" n="4"/> Et alias omnes causas seu bona<supplied>s</supplied> seu <supplied>malas aut etiam</supplied> criminales quae intra XXX annis definitae non fuerint, vel mancipia quae in contemptione posita fuerant, sibe debita quae exacta non fuerint, nullo modo repetantur. <milestone unit="par" n="5"/> Et si quis post hunc XXX annorum numerum causam movere temptaverit, iste numerus ei resistat, et libram auri cui rex iusserit coactus exsolvat. <milestone unit="par" n="6"/> Omnes autem causas quae in regno bonae memoriae patris nostri, seu bonae se malae, actae sunt non permittimus penitus conmoveri; sed hi qui iudicaverunt cum Deo habeant rationes. <milestone unit="par" n="7"/> De illis vero causis unde duo iudicia proferuntur, nobis iubemus offerri, ut quae cum lege videremus emissa nobis praecipientibus dibeat probari.</p>
+            </div>
+         </div>
+         <div type="section">
+            <head>TIT. DE COMMENDATIS VEL COMMODATIS</head>
+            <div type="cap" n="278">
+               <p>CCLXXVIII. <milestone unit="par" n="1"/> Qui cavallum aut quodlibet animalium genus ad custodiendum mercede placita commendaverit, si perierit id, aliud eiusdem meriti ille qui commendata suscepit exsolvat; si tamen mercedem fuerit pro custodia consecutus. <milestone unit="par" n="2"/> Quod si etiam qui nulla placita mercede susceperat ea mortua esse probaverit, nec ille mercedem requirat, nec ab illo aliquid requiratur; ea tamen ratione ut praebeat sacramentum qui commendata susceperat quod non per suam culpam nec per negligentiam morte consumpta sint. <milestone unit="par" n="3"/> Eadem et de conmmodatis forma servetur.</p>
+            </div>
+            <div type="cap" n="279">
+               <p>CCLXXVIIII. <milestone unit="par" n="1"/> Si quis alicui iumentum praestiterit, et illud per aliquam infirmitatem apud eum moritur, sacramentum primitus praebere debet quod non per suam culpam morte consumptum sit, et nihil cogatur exsolvere. <milestone unit="par" n="2"/> Sin autem nimium sedendo vel fasces carricando mortuum fuerit, eiusdem meriti caballum reddat. <milestone unit="par" n="3"/> Si vero idem praestitus alicui aliquid debilitatis int<supplied>
+                     <gap/> ulerit vel damni, ille conponat qui eum aput se susceptum habuisse dinoscitur. </supplied>
+               </p>
+            </div>
+            <div type="cap" n="280">
+               <p>CCLXXX. <supplied>
+                     <gap/> Si cui aurum, argentum vel ornamenta vel species fuerint commendatae, sive custodiendae traditae sive vendendae, et in domo ipsius cum rebus eius fuerint incendio concrematae una cu</supplied>m testibus qui commendata susceperat praebeat sacramentum nihil exinde <supplied>suis</supplied> profuisse conpendi<supplied>i</supplied>s, et nihil cogat<supplied>ur</supplied> exsolvere, excepto auro et argento quod ardere non potuit. <milestone unit="par" n="2"/> Si quis, dum domum flamma consumit, se quasi auxilium praebiturus ingresserit et aliquid forte rapuerit, dominus domus diligenter inquirat, et si eum potuerit invenire, ille qui rapuerit in quadruplum rapta restituat. <milestone unit="par" n="3"/> Et si de commendatis rebus aput susceptorem aliquid forte repperierit, domino restituere non moretur. <milestone unit="par" n="4"/> Si vero quae commendata fuerant furto probantur ablata, ei qui commendata susceperat spatium tribuatur donec furem sua investigatione perquirat. Et si eum invenerit, commen<supplied>
+                     <gap/> datori res proprias tantummodo reformare procuret; conpositio vero furti ad eum qui habuit commendata pertineat. Et si fur non fuerit infra statutum tempus inventus, medietas rerum commendatarum domino a suscipiente reddatur</supplied> : damnum vero ex medio uterque susteneant. <milestone unit="par" n="6"/> Et si postmodum dominus rerum apud eum cui commendaverat quae fuerint suppressa repperierit, cum haec ille se prius dixerit perdedisse vel furto fuisse sublata, sicut fur ea quae celavit, ut legum statuta praecipiunt, conpositione inplere cogatur.</p>
+            </div>
+            <div type="cap" n="281">
+               <p>CCLXXXI. <milestone unit="par" n="1"/> Si quis pecuniam sub cautione suscepit, daturus usuras, si per casum pecunia periit, non culpa aut negligentia debitoris, ille qui commodavit solam pecuniae summam recipiat et non requirat usuras. <milestone unit="par" n="2"/> Sin vero per ipsius fraudem vel culpam factum est, et pecuniam et usuras solvat. <milestone unit="par" n="3"/> Et si aliqua lucra est ex ea pecunia consecutus, et postmodum contigit ut pecunia pereat, extra summam quod acceperat mediam <supplied>
+                     <gap/>usurarum partem restituat.</supplied>
+               </p>
+            </div>
+            <div type="cap" n="282">
+               <p>
+                  <supplied>
+                     <gap/> CCLXXXII. <milestone unit="par" n="1"/> Qui commendata vel commodata susceperit et de ruina aut incendio vel hostilitate vel naufragio, seu quolibet simili casu sua omnia liberaverit et aliena perdiderit, quod accepit sine aliqua excusatione exsolvere</supplied> cogatur. <milestone unit="par" n="2"/> Si vero partem aliquam de rebus propriis liberasse cognoscitur, illi cuius res secum habuerat, iuxta modum perditae rei vel liberatae, restituat quam iudex ratione deducta estimaverit portionem. <milestone unit="par" n="3"/> Sin autem sua omnia perdedit, cum liberaret alienam, similis de liberatis et de perditis rebus ratio deducatur, ut partem arbitrio iudicantis qui liberavit accipiat. Iustum est enim ut simili casu non damnum solus excipiat qui se gravibus periculis, dum sua maiora perdedit et aliena minora liberare conatur, obiecerit.</p>
+            </div>
+            <div type="cap" n="283">
+               <p>CCLXXXIII. <milestone unit="par" n="1"/> Quod nesciente domino servis fuerit commendatum, si id perierit, dominus servi nullum damnum incurrat. Suae enim inpotet culpae qui servo ali<supplied>eno res suas commendaverit domino nesciente. <milestone unit="par" n="2"/> Similis et de commodatis forma servetur. </supplied>
+               </p>
+            </div>
+            <div type="cap" n="284">
+               <p>
+                  <supplied>
+                     <gap/>CCLXXXIIII. <milestone unit="par" n="1"/> Si dominus per servum suum quodcumque sibi petierit commodandum, et servus cum rebus commodatis in fuga fuerit elapsus</supplied> tunc dominus obligetur ut commodata restituat. <milestone unit="par" n="2"/> Si vero servus petisse dominum mentiatur et sic deportanda ad dominum susceperit, sed ea quae susceperit everterit aut forte perdederit, et fugitivus non potuerit inveniri, dominus servi praebeat sacramentum se eum ut susciperet non misisse, et cum id peteret ignorasse, et nihil calumniae pertimescat. <milestone unit="par" n="3"/> Haec eadem de commendatis praecipimus.</p>
+            </div>
+            <div type="cap" n="285">
+               <p>CCLXXXV. <milestone unit="par" n="1"/> Nullus qui pecuniam commodavit ad usuram, per annum plus quam tres siliquas de unius solidi poscat usuras, ita ut de solidis octo nonum solidum creditori qui pecuniam ad usuram suscepit exsolvat. <milestone unit="par" n="2"/> Quod si cautionem ultra modum superius conprehensum per necessitatem suscipientis creditor extorserit, condicio contra leges inserta non valeat. Qui contra hoc fecerit, rem quam commodaverat recipiat et nullam usuram. <milestone unit="par" n="3"/> Quae vero cautae non fuerant non solvantur usure.</p>
+            </div>
+         </div>
+         <div type="section">
+            <head> TIT. DE VENDITIONIBVS </head>
+            <div type="cap" n="286">
+               <p>CCLXXXVI. <milestone unit="par" n="1"/> Venditio per scripturam facta plenam habeat firmitatem. <milestone unit="par" n="2"/> Si etiam scriptura facta non fuerit, datum praetium testibus conprobatur, et emptio habeat firmitatem. <milestone unit="par" n="3"/> Venditio si fuerit violenter extorta, id est per metum mortis aut per custodiam, nulla valeat ratione.</p>
+            </div>
+            <div type="cap" n="287">
+               <p>CCLXXXVII. <milestone unit="par" n="1"/> Si quid a servo fuerit conparatum domino nesciente, si dominus firma(m) esse noluerit emptionem, praetium reddat emptori, et emptio nihil habeat firmitatis.</p>
+            </div>
+            <div type="cap" n="288">
+               <p>CCLXXXVIII. <milestone unit="par" n="1"/> Si quis servum suum vendederit, et servus priori domino aliquod crimen obiecerit, ille qui vendedit recipiat quem vindedit, praetium redditurus emptori, ut ille in servo suo requirat crimen quod obiecerat. <milestone unit="par" n="2"/> Idem de ancillis praecipimus custodiri.</p>
+            </div>
+            <div type="cap" n="289">
+               <p>CCLXXXVIIII. <milestone unit="par" n="1"/> Quoties de vindita re contentio commovetur, si alienam fuisse constiterit, nullum domino praeiudicium conparetur. <milestone unit="par" n="2"/> Et domino qui vendere aliena praesumserit duplum cogatur exsolvere, nihilominus emptori quod accepit praetium redditurus; <milestone unit="par" n="3"/> et quidquid ad <supplied>con</supplied>parate rei profectum studio suae utilitatis emptor adiecerit, a locorum iudicibus estimetur, et ei qui laborasse cognoscitur a venditore iuris alieni satisfactio iusta reddatur.</p>
+            </div>
+            <div type="cap" n="290">
+               <p>CCLXL. <milestone unit="par" n="1"/> Si quis ingenuum vendiderit, cum ille suam probaverit libertatem, servum aut praetium servi ab illo qui vendedit accipiat ille sibi quem vinditum fuisse constiterit, excepto quod emptori in duplum praetium quod accepit cogatur exsolvere. <milestone unit="par" n="2"/> Haec et de mulieribus forma servetur.</p>
+            </div>
+            <div type="cap" n="291">
+               <p>CCLXLI. <milestone unit="par" n="1"/> Si quis servum suum vendederit forsitan eius nesciens facultates, habeat inquiren<supplied>di</supplied> liberam potestatem, et sibi vindicet ille qui vendidit, cum potuerit invenire.</p>
+            </div>
+            <div type="cap" n="292">
+               <p>CCLXLII. <milestone unit="par" n="1"/> Si servus de peculio suo fuerit emptus, et hoc dominus eius forte nescierit, de domini potestate non exeat; quia non praetium sed res servi sui, dum ignorat, accepit.</p>
+            </div>
+            <div type="cap" n="293">
+               <p>CCLXLIII. <milestone unit="par" n="1"/> Conmutatio talem qualem emptio habeat firmitatem.</p>
+            </div>
+            <div type="cap" n="294">
+               <p>CCLXLIIII. <milestone unit="par" n="1"/> Venditionis haec forma servetur ut <supplied>seu res</supplied> seu mancipia seu quodlibet animalium genus venditur, nemo propterea firmitatem venditionis inrumpat quod dicat rem vili praetio vendidisse.</p>
+            </div>
+            <div type="cap" n="295">
+               <p>CCLXLV. <milestone unit="par" n="1"/> Si venditor non fuerit idoneus, fideiussorem dare debet emptori.</p>
+            </div>
+            <div type="cap" n="296">
+               <p>CCLXLVI. <milestone unit="par" n="1"/> Si pars praetii data est, pars promissa, non propter hoc venditio facta rumpatur; <milestone unit="par" n="2"/> sed si emptor ad placitum tempus non solverit praetii reliquam portionem, pro parte quam debet solvat usuras; nisi hoc forte convenerit ut res vendita reformetur.</p>
+            </div>
+            <div type="cap" n="297">
+               <p>CCLXLVII. <milestone unit="par" n="1"/> Qui arras pro quacumque dederit re, praetium cogatur implere quod placuit. <milestone unit="par" n="2"/> Emptor vero, si non ocurr<supplied>er</supplied>it ad diem constitutum, arras tantummodo recipiat quas dedit et res definita non valeat.</p>
+            </div>
+            <div type="cap" n="298">
+               <p>CCLXLVIII. <milestone unit="par" n="1"/> Rem in contemptione positam non liceat donare nec vindere.</p>
+            </div>
+            <div type="cap" n="299">
+               <p>CCLXLVIIII. <milestone unit="par" n="1"/> Parentibus filios suos vendere aut donare <supplied>non liceat </supplied> nec obpignerare; nec aliquid suo iure vendicabit qui acceperit sed magis praetium quod dedit perdat qui a parentibus filium comparavit.</p>
+            </div>
+            <div type="cap" n="300">
+               <p>CCC. <milestone unit="par" n="1"/> Quicumque ingenuus post annum vicisimum se vindi permiserit et praetium cum venditore partitus est ut circumveniret emptorem, proclamans postea nullatenus audiatur, sed ea qua voluit servitute permaneat; quoniam non est dignus ut liber sit qui se volens subdidit servituti.</p>
+            </div>
+            <div type="cap" n="301">
+               <p>CCCI. <milestone unit="par" n="1"/> Nullo <supplied>
+                     <gap/>
+                  </supplied>ro cuius <supplied>
+                     <gap/>
+                  </supplied> ut in Roman<supplied>
+                     <gap/>
+                  </supplied> et facultat<supplied>
+                     <gap/>
+                  </supplied> qui proclama<supplied>
+                     <gap/>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="302">
+               <p>CCCII. <milestone unit="par" n="1"/> Nullus <supplied>
+                     <gap/>
+                  </supplied> regis aut iudicis <supplied>
+                     <gap/>
+                  </supplied>us audeat <supplied>
+                     <gap/>
+                  </supplied> verborum placit <supplied>
+                     <gap/>
+                     <hi rend="italic">Desunt 6 versus </hi>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="303">
+               <p>CCCIII. <milestone unit="par" n="1"/>
+                  <supplied>
+                     <gap/>
+                  </supplied>onis null<supplied>
+                     <gap/>
+                  </supplied> aut pro <supplied>
+                     <gap/>
+                  </supplied> mum quod <supplied>
+                     <gap/>
+                  </supplied>nt in qua<supplied>
+                     <gap/>
+                  </supplied> mora exi<supplied>
+                     <gap/>
+                  </supplied> quamdiu <supplied>
+                     <gap/>
+                     <hi rend="italic">Vacat </hi>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="304">
+               <p>CCCIIII. <milestone unit="par" n="1"/>
+                  <supplied>
+                     <gap/>
+                  </supplied>s terras <supplied>
+                     <gap/>
+                  </supplied> transferre <supplied>
+                     <gap/>
+                  </supplied> terras suarum ut forte <supplied>
+                     <gap/>
+                  </supplied> Romanus <supplied>
+                     <gap/>
+                  </supplied> Gothus qui <supplied>
+                     <gap/>
+                  </supplied>re cogatur <supplied>
+                     <gap/>
+                  </supplied> territorio civitatis <supplied>
+                     <gap/>
+                  </supplied> addatur augmentum <supplied>
+                     <gap/>
+                  </supplied> merito sibi <supplied>
+                     <gap/>
+                     <hi rend="italic"> desunt 6 versus</hi>
+                  </supplied>
+               </p>
+            </div>
+         </div>
+         <div type="section">
+            <head> TIT. DE DONATIONIBVS </head>
+            <div type="cap" n="305">
+               <p>CCCV. <milestone unit="par" n="1"/> De his donationibus quae a regibus ad ingenuos conferuntur sive antea conlate sunt, hoc observandum esse iubemus quod gloriosae memoriae patris nostri vel decessorum nostrorum constituit mansuetudo; quia iniquum esset res donatas <supplied>
+                     <gap/>
+                  </supplied> convelli.</p>
+            </div>
+            <div type="cap" n="306">
+               <p>CCCVI. <milestone unit="par" n="1"/> Si quis ep(iscopu)s vel presbyter aliquid praeter consensu omnium clericorum de rebus aeclesiae facere crediderit, hoc firmum non esse precipimus; nisi praebeat omnis clericus consensum suum, seu de fundo seu de hereditate. <milestone unit="par" n="2"/> Item filii clericorum qui terras vel aliquid ex munificentia aeclisiae possident, si in laicos conversi fuerint vel de servitio aeclesiae discesserint vel amittant <supplied>
+                     <gap/>
+                  </supplied>iuste rebus lat<supplied>
+                     <gap/>
+                  </supplied> vel <supplied>
+                     <gap/>
+                     <hi rend="italic">desunt 6 versus</hi>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="307">
+               <p>CCCVII. <milestone unit="par" n="1"/> Maritus si uxori suae aliquid donaverit, de hoc quod voluerit scriptura sua manu signo sive subscriptione confirmet ita ut duo aut tres testes ingenui subscriptores accedant; et sic voluntas ipsius habeat firmitatem. <milestone unit="par" n="2"/> Testes vero si ad scripturam non fuerint praesentes <supplied>
+                     <gap/>
+                  </supplied> us testium, voluntas non valeat. <milestone unit="par" n="3"/> Voluntas autem si necessitas est, coram duobus aut tribus testibus ore tantum ordinari potest. <milestone unit="par" n="4"/> Similis de uxoris voluntate que in maritum conferre voluerit donationis forma servetur.</p>
+            </div>
+            <div type="cap" n="308">
+               <p>CCCVIII. <milestone unit="par" n="1"/> Res donata, si in praesenti traditur, nullo modo a donatore repetatur, nisi causis certis et probatis. <milestone unit="par" n="2"/> Qui vero sub hac occasione largitur ut post eius mortem <supplied> ad illum cui donaverit res donata pertineat, quia similitudo est testamenti, habebit licentiam inmutandi voluntatem suam quando voluerit, etiam si in nullo laesum fuisse se dixerit. <milestone unit="par" n="3"/> Ille vero qui falsa donatione circumventus aliquid in utilitate donatoris expendit </supplied> aut ab ipso donatore recipiat vel ab eius heredib(us), ne iniuste damna sustineat qui honestum lucrum de inani promissione speraverat.</p>
+            </div>
+            <div type="cap" n="309">
+               <p>CCCVIIII. <milestone unit="par" n="1"/> Donatio que per vim et metum probatur extorta, nullam habeat firmitatem.</p>
+            </div>
+            <div type="cap" n="310">
+               <p>CCCX. <milestone unit="par" n="1"/> Si quis buccellario arma dederit vel aliquid donaverit, si in patroni sui manserit obsequio, aput ipsum quae sunt donata permaneant. <milestone unit="par" n="2"/> Si vero alium sibi patronum elegerit, habeat licentiam cui se voluerit commendare, quoniam ingenuus homo non potest prohiberi, quia in sua potestate consistit; sed reddat omnia patrono quem deseruit. <milestone unit="par" n="3"/> Similis et de circa filios patroni <supplied>vel</supplied> buccellarii forma servetur: ut si ipsi quidem eis obsequi volueri<supplied>n</supplied>t, donata possideant; si vero patroni filios vel nepotes crediderint relinquendos, reddant universa quae parentibus eorum a patrono donata sunt. <milestone unit="par" n="4"/> Et si aliquid buccellarius sub patrono adquesierit, medietas ex omnibus in patroni vel filiorum eius potestate consistat, aliam mediaetatem buccellarius qui adquaesivit obtineat; <milestone unit="par" n="5"/> et si filiam reliquirit, ipsam in patroni potestate manere iubemus; sic tamen ut ipse patronus aequalem ei provideat qui eam sibi possit in matrimonium sociare. <milestone unit="par" n="6"/> Quod si ipsa sibi contra voluntatem patroni alium forte elegerit, quidquid patri eius a patrono fuerit donatum vel a parentibus patroni, omnia patrono vel heredibus eius <supplied>restituat</supplied>.</p>
+            </div>
+            <div type="cap" n="311">
+               <p>CCCXI. <milestone unit="par" n="1"/> Arma quae saionibus pro obsequio da<supplied>n</supplied>tur, nulla ratione repetantur; <milestone unit="par" n="2"/> sed illa que, dum saius est, adquisivit, in patroni potestate consistant.</p>
+            </div>
+            <div type="cap" n="312">
+               <p>CCCXII. <milestone unit="par" n="1"/> Romanus qui Gotho donaverit rem que est iudicio repetenda, aut tradederit occupandam priusquam adversarium iudicio superarit, si etiam eam Gothus invaserit, tum possessor rem suam per executionem iudicis quae occupata fuerit statim recipiat, nec de eius postmodum repetitione pulsetur, etiam si bona sit causa repetentis; <milestone unit="par" n="2"/> sed Romanus Gotho eiusdem meriti rem aut pretium repensare cogatur <supplied>
+                     <gap/>
+                     <hi rend="italic"> Desunt 2 paginae (cap. 313-318) </hi>
+                  </supplied>
+                  <lb/>
+                  <supplied>CCCXVIII </supplied>
+                  <supplied>
+                     <gap/>
+                  </supplied> so <supplied>
+                     <gap/>
+                  </supplied> t <supplied>
+                     <gap/>
+                  </supplied> nihil potestate <supplied>
+                     <gap/>
+                  </supplied> a <supplied>
+                     <gap/>
+                  </supplied> u <supplied>
+                     <gap/>
+                  </supplied> mi <supplied>
+                     <gap/>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="319">
+               <p>CCCXVIIII. <milestone unit="par" n="1"/> Maritus si uxori suae aliquid donaverit, et ipsa post obitum mariti sui in nullo scelere adulterii fuerit conversata sed in pudicitia permanserit, aut si certe ad alium maritum honesta coniunctione pervenerit, de re(bus) sibi a marito donatis possidendi et post obitum suum relinquendi cui voluerit habeat potestatem. <milestone unit="par" n="2"/> Sin autem per adulteriu(m) seu inhonestam coniunctionem se miscuisse convincitur, quidquid de facultate mariti sui fuerat consecuta, totum incunctanter amittat, et ad heredes donatoris legitimos revertatur.</p>
+            </div>
+         </div>
+         <div type="section">
+            <head> TIT. DE SVCCESSIONIBVS </head>
+            <div type="cap" n="320">
+               <p>CCCXX. <milestone unit="par" n="1"/> Si parentes testati decesserint <supplied>
+                     <gap/>
+                     <hi rend="italic">sequuntur 4 versus in quibus singulae tantum litterae legi possunt </hi>
+                  </supplied> de ea <supplied>
+                     <gap/>
+                  </supplied> eas ad facu<supplied>l</supplied>tates <supplied>
+                     <gap/>
+                  </supplied> sorores <supplied>
+                     <gap/>
+                  </supplied>ccipient <supplied>
+                     <gap/>
+                  </supplied> cum fratribus suis in terris vel in aliis rebus aequalem habeant portionem. <milestone unit="par" n="2"/> Quod si aliqua sine viro fuerit relicta, et ad coniugium expetens sponte transierit, totam portionem quam acceperat suis fratribus vd eorum heredibus relinquat. <milestone unit="par" n="3"/> Quod si ipsa virgo permanserit, quamdiu advixerit in rebus vel in culturis cum fratribus habeat portionem; post obitum vero eius terras ad heredes superius conprehensos sine mora revertantur, reliquas facultates cui voluerit donatura. <milestone unit="par" n="4"/> Circa sanctimonialem autem quae in castitate permanserit voluntate parentum, praecipimus permanere. <milestone unit="par" n="5"/> Quod si parentes sic transierint ut nullum fuerit testamentum, ea puella inter fratres aequalem in omnibus habeat portionem, quam usque ad tempus vitae suae usufructuario iure possideat, post obitum vero suum terras suis heredibus relinquat; de reliqua facultate faciendi quod voluerit in ei<supplied>u</supplied>s potestate consistat.</p>
+            </div>
+            <div type="cap" n="321">
+               <p>CCCXXI. <milestone unit="par" n="1"/> Si marito superstite uxor forsitan moriatur, filii qui sunt eodem coniugio procreati in patris potestate consistant, et res eorum, si novercam non superduxerit, ea conditione possideat ut nihil exinde aut vendere aut evertere aut quocumque pacto alienare praesumat, sed omnia filiis suis integra et intemerata conservet. <milestone unit="par" n="2"/> Fructos tamen omnes pro suo iure percipiat <supplied>et</supplied> una cum filiis communibus consumat expensis. <milestone unit="par" n="3"/> Cum vero filius duxerit uxorem aut filia maritum acceperit, statim a patre de rebus maternis suam recipiat portionem, ita ut usufructuaria patri tertia derelinquatur. <milestone unit="par" n="4"/> Pater autem tam filio quam filiae, cum XX annos aetatis impleverit, mediam ex eadem quam unumquemque contigit <supplied>
+                     <gap/> de rebus maternis restituat portionem, etiam si nullis fuerint nuptiis copulati; medietatem vero dum advixerit pater sibi vindicet filiis post obitum relinquendam. <milestone unit="par" n="5"/> Qui autem novercam superduxerit, omnes facultates maternas filiis mox reformet, </supplied> ne, dum filii cum rebus ad domum transeunt alienam, novercae suae vexentur iniuriis. <milestone unit="par" n="6"/> Eadem quoque de nepotibus forma servetur.</p>
+            </div>
+            <div type="cap" n="322">
+               <p>CCCXXII. <milestone unit="par" n="1"/> Mater, si in viduitate permansit, aequalem inter filios, id est qualem unus ex filiis, usufructuariam habeat portionem; qua(m) usque ad tempus vitae suae usufructuario iure possideat, ceterum nec donare nec vindere nec uni ex filiis <supplied>
+                     <gap/>
+                  </supplied> e conferre praesumat. <milestone unit="par" n="2"/> Quod si eam filii hanc portionem matris <supplied>evertere</supplied> sive per neglegentiam sive per odiu(m) eorum forte prospexerint, ad millenarium vel ad comitem civitatis aut iudicem referre non differant, ut matrem suam contestatione commoneant ne res quas ad usu(m)fructum accepit evertat. <milestone unit="par" n="3"/> Nam usumfructu(m) quem ipsa fuerat perceptura dare cui volu<supplied>erit, filio vel filiae, non vetetur. <milestone unit="par" n="4"/> Verum si ex usufructuaria portione aliquid probatur eversum, filiis post mortem matris de eius facultatibus sarciatur. <milestone unit="par" n="5"/> Post obitum vero matris, portio quam acceperat ad filios equaliter revertatur, quia non possunt de paterna hereditate fraudari. <milestone unit="par" n="6"/> Quod si mater </supplied> ad alias nuptias forte transierit, ex ea die usufrucfuariam portionem, quam de bonis mariti fuerat consecuta, filii inter reliquas res paternas, qui ex eo nati sunt coniugio, vindicabunt.</p>
+            </div>
+            <div type="cap" n="323">
+               <p>CCCXXIII. <milestone unit="par" n="1"/> Maritus si cum servís uxoris vel suis in expeditione aliquid lucri fuerit consecutus, nihil exinde uxor a viro suo praesumat repetere, nec ipso vivente nec post eius obitum; sed vir, qui uxorem suam secundum Sanctam Scriptura(m) in potestate habet, similiter et in servis eius potestatem habebit, et omnia quae cum servis uxoris vel suis in expeditionem adquisivit in sua potestate permaneant; pro <supplied>eadem scilicet ralione quia si servi, dum cum domino suo in expeditione conversabantur, aliquid admisissent forte damnosum, ille qui eos secum duxerat ipse pro eis daturus esset conpositionem, ut sicut lucrum ita et damnum ad se dominus noverit pertinendum.</supplied>
+               </p>
+            </div>
+            <div type="cap" n="324">
+               <p>
+                  <supplied>CCCXXIIII</supplied>
+                  <supplied>
+                     <gap/>
+                  </supplied>... llam ad <supplied>
+                     <gap/>
+                  </supplied>it usus inter <supplied>
+                     <gap/>
+                  </supplied> tatem pa<supplied>
+                     <gap/>
+                  </supplied>ns que de <supplied>
+                     <gap/>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="325">
+               <p>
+                  <supplied> CCCXXV </supplied>
+                  <supplied>
+                     <gap/>
+                  </supplied> si <supplied>
+                     <gap/>
+                  </supplied> l la cipiis <supplied>
+                     <gap/>
+                  </supplied> au <supplied>
+                     <gap/>
+                  </supplied> et ipsum <supplied>
+                     <gap/>
+                  </supplied> filium post mortem <supplied>
+                     <gap/>
+                  </supplied> um con <supplied>
+                     <gap/>
+                  </supplied> re marito <supplied>
+                     <gap/>
+                  </supplied> tatum fi <supplied>
+                     <gap/>
+                  </supplied> s relin <supplied>
+                     <gap/>
+                  </supplied>
+                  <supplied>
+                     <gap/>
+                     <hi rend="italic">Desunt 6 versus (cap. 326) </hi>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="327">
+               <p>CCCXXVII. <milestone unit="par" n="1"/> In priori lege fuerat constitutum ut si patruus aut patrui filii cum matre <supplied>
+                     <gap/>
+                  </supplied> vindicarentur. <milestone unit="par" n="2"/> Nos modo meliori ordinatione censuimus ut patre defuncto, si filius decesserit, omnem facultatem eius sibi mater dibeat vindicare, quae tamen sit post obitum vidua. <milestone unit="par" n="3"/> Si vero qui moritur filios, nepotes et pronepotes relinquerit, ipsi omnes habeant facultates, ea condicione servata ut nepotes ex eo filio qui patre superstite mortuus fuerit integram de avi bonis quam fuerat pater eorum, si vixisset, habiturus percipia<supplied>n</supplied>t portionem; <milestone unit="par" n="4"/> nam nepotes ex ea filia quae ante patre(m) mortua est de ea portione quam mater fuerat habitura tertia(m) portionem perdant. <supplied>
+                     <gap/>
+                     <hi rend="italic"> Desunt 6 versus. / In primis 10 versibus singulae tantum litterae legi possunt. </hi>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="328">
+               <p>CCCXXVIII. <milestone unit="par" n="1"/> Qui moritur, si avum paternum et maternum relinquit, ad avum paternum hereditas mortui universa pertineat. <milestone unit="par" n="2"/> Si autem avum paternum et aviam maternam reliquerit, aequales capiant portiones.</p>
+            </div>
+            <div type="cap" n="329">
+               <p>CCCXXVIIII. <milestone unit="par" n="1"/> Qui moritur, si tantummodo amitam, hoc est patris sororem, et materteram, hoc <supplied>est matris sororem, relinquit, aequali iure succedant in hereditale defuncti.</supplied>
+                  <supplied>
+                     <gap/>
+                     <hi rend="italic">Desunt alii 4 versus (cap. 330) </hi>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="331">
+               <p>CCCXXXI. <milestone unit="par" n="1"/> Qui moritur, <supplied>si fratres et sorores non</supplied> reliquerit <supplied>et filios fratrum vel sororum </supplied>reliquerit et f<supplied>
+                     <gap/>
+                  </supplied> universa praes<supplied>
+                     <gap/>
+                  </supplied> hac heredi <supplied>
+                     <gap/>
+                  </supplied> vero ceterorum <supplied>
+                     <gap/>
+                  </supplied> et der <supplied>
+                     <gap/>
+                  </supplied> memoriae <supplied>
+                     <gap/>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="332">
+               <p>CCCXXXII. <milestone unit="par" n="1"/> Femina ad hereditatem patris aut matris, avorum vel aviarum tam paternorum quam maternorum <supplied>
+                     <gap/>
+                  </supplied> femina et <supplied>
+                     <gap/>
+                  </supplied> sive ad <supplied>
+                     <gap/>
+                  </supplied>
+                  <supplied>
+                     <gap/>
+                     <hi rend="italic"> Desunt 6 versus. (cap. 333) </hi>
+                  </supplied>
+               </p>
+            </div>
+            <div type="cap" n="334">
+               <p>CCCXXXIIII. <milestone unit="par" n="1"/> Maritus et uxor tunc sibi hereditario iure succedant quando nullus usque ad septimum gradum de propinquis aut quibuscumque parentibus invenitur.</p>
+            </div>
+            <div type="cap" n="335">
+               <p>CCCXXXV. <milestone unit="par" n="1"/> Clerici, monaci vel sanctimoniales qui usque ad septimum gradum non reliquerint heredes propinquos parentesve, si nihil de suis facultatibus ordinaverint, totam sibi ecclesia cui servierunt eorum substantiam vindicabit.</p>
+            </div>
+            <div type="cap" n="336">
+               <p>CCCXXXVI. <milestone unit="par" n="1"/> In hereditate illius qui moritur intestatus, si filii desunt, nepotibus debetur hereditas. Si nec nepotes fuerint, pronepotes vocantur ad hereditatem. <milestone unit="par" n="2"/> Si vero qui moritur nec filios nec nepotes nec pronepotes reliquerit, pater aut mater hereditatem sibi vindicabit. <milestone unit="par" n="3"/> Si personae desunt <supplied>
+                     <gap/>
+                  </supplied>
+               </p>
+            </div>
+         </div>
+      </body>
+   </text>
+</TEI>

@@ -41,7 +41,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
+        <citeStructure match="./div" use="@n" unit="paragraph" delim=":"/>
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -92,7 +96,7 @@
                </hi>
             </head>
             <div type="paragraph" n="1">
-               <milestone unit="row" n="riga 4 vol. VI Keil"/>
+               <milestone unit="row" n="riga4vol.VIKeil"/>
                <p> Liquentes autem litterae sunt quattuor, l, m, n, r. Liquentes vero ideo dicuntur, quod
       fluant et quasi intereant, tum cum sequuntur aliquam breuem syllabam cum quauis alia
       consonante. </p>
@@ -103,7 +107,7 @@
        habetur, quasi dixerit « ex infantibu paruis» subtracta ‛s’ littera. Hic enim ‛s’ littera
        interit. Ennius quoque ait: <lb/>
                      <quote type="poetry">«uita illa dignus locoque»</quote>
-                     <lb/> quasi dixerit ‛dignu locoque’ dixerit. Similiter Lucilius: <milestone unit="page" n="p. 217 vol. VI Keil"/>
+                     <lb/> quasi dixerit ‛dignu locoque’ dixerit. Similiter Lucilius: <milestone unit="page" n="p.217vol.VIKeil"/>
                      <lb/>
                      <quote type="poetry">«tum lateralis dolor, certissimus nuntius
         mortis»</quote>. Sic habetur quasi subtractis ‛sss’ litteris, quia licentius antiqui et ipsa
@@ -132,7 +136,7 @@
        syllabam pertinent, non semper positione longam syllabam faciunt, quam excipiunt, ut est: <lb/>
                      <quote type="poetry">«geminosque in limine Atridas»</quote>.<lb/> Hic ‛a’ breuis est, quoniam
        consonantes ambas sibi syllaba posterior uindicat, haeque, ut poetae uoluntas est, proinde
-       auxiliantur <milestone unit="page" n="p. 218 vol. VI Keil"/> aut cedunt, ut illi Vergilii
+       auxiliantur <milestone unit="page" n="p.218vol.VIKeil"/> aut cedunt, ut illi Vergilii
        uersus, quos praeposuimus: tales syllabas habeant consonantium coitu, non liquentium fluxu.
       </p>
                </div>
@@ -164,7 +168,7 @@
       spondeus. Hic autem uides posse alios dicere dactylum esse ratione coniunctarum syllabarum,
       quoniam ‛prae’ syllaba uocali finitur et excipitur ‛a’ uocali, quae est ‛e’. Sed cum synalipha
       fieri possit faciatque spondeum, cur non eam uiam sequamur, quam nobis consuetudo frequentior
-      tritam reliquit? Antenouissimus pes est huius uersus ‛enteca’. <lb/> Quam idcirco <milestone unit="page" n="p. 219 vol. VI Keil"/> praepono: cum synaliphae haec sit consuetudo, ut
+      tritam reliquit? Antenouissimus pes est huius uersus ‛enteca’. <lb/> Quam idcirco <milestone unit="page" n="p.219vol.VIKeil"/> praepono: cum synaliphae haec sit consuetudo, ut
       anterior uocalis excludatur, tunc tamen non excludi scias, cum sola syllabam facere potest
       interior, quae excludi non potest. Quod dico, huius modi est exemplum: ‛praeeunte’ per duas e
       scribitur; est ergo spondeus ‛orprae’. Sequunturque circa se duae uocales, ut
@@ -206,7 +210,7 @@
       breuis natura, sed quia habet uocalem, producitur. Quidquid enim in tur syllaba finitur, breue
       est, ut postea dicemus. Nec interest uocales illae, cum nouissima syllaba sint, solae an cum
       consonantibus sint. Vtroque enim modo dichronae sunt.<lb/> Vides tamen dichronas etiam hoc
-      compendio posse tradi, ut in heroico uersu cuiuscumque <milestone unit="page" n="p. 220 vol. VI Keil"/> pedis syllaba prior, cum a superiore uerbo remanserit, promiscue
+      compendio posse tradi, ut in heroico uersu cuiuscumque <milestone unit="page" n="p.220vol.VIKeil"/> pedis syllaba prior, cum a superiore uerbo remanserit, promiscue
       sit longa aut breuis, ut poeta uoluerit, quoniam in ea pars orationis impletur, quod quoque ut
       in uersu sic in uerbo non attendatur. </p>
             </div>
@@ -247,7 +251,7 @@
                   <quote type="poetry">«aquosus Orion»</quote>. </p>
             </div>
             <div type="paragraph" n="2">
-               <p> Nomina item quae <milestone unit="page" n="p. 221 vol. VI Keil"/> genetilicium in ‛es’
+               <p> Nomina item quae <milestone unit="page" n="p.221vol.VIKeil"/> genetilicium in ‛es’
       syllabam mittunt, eadem ipsa syllaba breuia sunt, ut Lingones, Mygdones, Teutones, Vascones,
       et accusatiuo:<lb/> «Vasconas armipotentes».</p>
             </div>
@@ -283,7 +287,7 @@
                <p> Hoc autem modo breuem intellegimus. Necesse est enim ut, qualis est prima syllaba in aliquo
       nomine prouinciali, eadem sit natura ipsa prouincia, ut Afer: prima longa est, in Africa eadem
       natura est prima littera. Ergo uideamus Italus, prima syllaba qualis sit. Dabit Virgilius
-      exemplum, ut <milestone unit="page" n="p. 222 vol. VI Keil"/>
+      exemplum, ut <milestone unit="page" n="p.222vol.VIKeil"/>
                   <quote type="poetry">
                      <lb/>
        «antiqua e cedro Italusque paterque Sabinus»</quote>. </p>
@@ -329,7 +333,7 @@
             <div type="paragraph" n="1">
                <p> Nominatiuus omnis numero singulari, qui ‛us’ syllaba terminatur, eadem ipsa syllaba natura
       breuis est, ut ‛doctus’, ‛carus’, ‛sanctus’ et alia.<lb/> Genetiuus omnis, qui ‛i’ littera
-      terminatur, natura longus est, ut ‛docti’, ‛cari’, ‛sancti’. <milestone unit="page" n="p. 223 vol. VI Keil"/>
+      terminatur, natura longus est, ut ‛docti’, ‛cari’, ‛sancti’. <milestone unit="page" n="p.223vol.VIKeil"/>
                   <lb/> Datiuus omnis, qui ‛o’ littera terminatur, natura longus est, ut ‛docto’, ‛caro’,
       ‛sancto’.<lb/> Accusatiuus omnis, qui ‛m’ littera terminatur, positionem expectat aut
       synalipham, quia nulla syllaba in ‛m’ litteram exit, quae non alterutrum quaerat.<lb/>
@@ -362,7 +366,7 @@
             <div type="paragraph" n="5">
                <p>Nomina generis feminini, quae in ‛es’ syllabam finiuntur, si eadem ipsa syllaba in genetiuo
       non producitur, tam in nominatiuo quam in ablatiuo breuia sunt. Si autem eadem syllaba in
-      genetiuo producitur, tam in nominatiuo quam <milestone unit="page" n="p. 224 vol. VI Keil"/>
+      genetiuo producitur, tam in nominatiuo quam <milestone unit="page" n="p.224vol.VIKeil"/>
       in ablatiuo longa est nouissima syllaba. <lb/> Quod dico huiusmodi est exemplum, ut ‛haec
       lues’: ‛es’ syllaba breuis est, quia genetiuus ‛luis’ facit; ‛haec fides’; ‛des’ syllaba longa
       est propterea, quia genetiuus producit eam; facit enim ‛huius fidei’. Quomodo est ‛haec
@@ -401,7 +405,7 @@
       quia ‛iustus’. <lb/> Rursum quae a nominibus deriuantur, si in ‛er’ syllabam exeunt, breuia
       sint necesse est, ut ‛duriter’, ‛turpiter’, ‛misericorditer’. <lb/> Quae autem in ‛m’ litteram
       finiunt, positionem aut synalipham expectant. <lb/> Item illa quae in ‛a’ exeunt litteram,
-      longa sunt, ut ‛ultra’, ‛una’. <milestone unit="page" n="p. 225 vol. VI Keil"/>
+      longa sunt, ut ‛ultra’, ‛una’. <milestone unit="page" n="p.225vol.VIKeil"/>
                </p>
             </div>
          </div>
@@ -430,7 +434,7 @@
       longa est, quia pluralis numerus eam producit: dicimus enim producta media syllaba ‛faxitis’,
       ‛adsitis’, ‛uelitis’. <lb/> Quae autem produci media in plurali numero non possunt, breuia
       sunt, ut ‛dicis’, ‛dicitis’, ‛legis’, ‛legitis’. Nam illa longa sunt, ut ‛audis’, ‛finis’,
-      quia producuntur <milestone unit="page" n="p. 226 vol. VI Keil"/> in plurali numero, ut
+      quia producuntur <milestone unit="page" n="p.226vol.VIKeil"/> in plurali numero, ut
       ‛auditis’, ‛finitis’. <lb/> Omnes uerbi nouissimae syllabae, quae sunt huius modi, ‛res’,
       ‛ses’, longae sunt, quia producit eas numerus pluralis, ut ‛audires’, ‛audiretis’,
       ‛clamasses’, ‛clamassetis’. <lb/> Omnes infinitiui, qui syllaba ‛re’ terminantur, breues sunt,
@@ -455,7 +459,7 @@
       producitur, ut ‛odi’, ‛oderam’, ‛odero’. Infinitiuus autem modus similiter in aliquibus uerbis
       praesenti tempore corripitur, ut ‛mouere’, ‛legere’; tempore praeterito uel futuro producitur,
       ut ‛mouisse’, ‛motum ire’, ‛legisse’, ‛lectum ire’. <lb/> Sed sunt plurima uerba, quae numquam
-      temporum uarietate mutantur. <lb/> Est igitur coniugatio prima semper correpta, <milestone unit="page" n="p. 227 vol. VI Keil"/> ut ‛uoco’; semper producta, ut ‛numero’. <lb/> Est
+      temporum uarietate mutantur. <lb/> Est igitur coniugatio prima semper correpta, <milestone unit="page" n="p.227vol.VIKeil"/> ut ‛uoco’; semper producta, ut ‛numero’. <lb/> Est
       similiter et secunda semper correpta, ut ‛doleo’; item semper producta, ut ‛soleo’. <lb/> Est
       aeque tertia semper correpta, ut ‛tero’, item semper producta, ut ‛munio’. <lb/> Sunt etiam
       aliqua participia similiter, quae in primis syllabis temporum uarietate mutantur, ut quae in
@@ -485,11 +489,11 @@
                <p>Haec prudenti satis sunt, hisque exemplis omnia in promptu habebit. Rhetoricam, id est
       eloquentiam, nosse non potest, nisi qui ad eam hoc uestigio uenerit, primum ut discat, quid
       sint pedes metrorum, deinde quae sit natura syllabarum in uerbis, quod iam hic docuimus;
-       <milestone unit="page" n="p. 228 vol. VI Keil"/> tum quid sit periodos; deinde quid sit
+       <milestone unit="page" n="p.228vol.VIKeil"/> tum quid sit periodos; deinde quid sit
       colon, quid comma; quid sit numerus: quid orationes solutae, quid numerosum; quae sint
       praeterea tres primae figurae dicendi, magno temperato subtili; postremo quae sint figurae
       uerborum, quae sententiarum. <lb/> His completis Ciceronis rhetoricas omniaque eius legere
-      incipiat, id est totam rhetoricam, seque cotidie exerceat. <milestone unit="page" n="p. 229 vol. VI Keil"/>
+      incipiat, id est totam rhetoricam, seque cotidie exerceat. <milestone unit="page" n="p.229vol.VIKeil"/>
                </p>
             </div>
          </div>
@@ -528,7 +532,7 @@
             <head>De syllabis longis et brevibus</head>
             <div type="paragraph" n="1">
                <p> Quae cum ita sint, ex his aut unius uocalis enuntiatione, ut ‛a’, aut conexione litterarum,
-      ut ‛prae’, syllaba <milestone unit="page" n="p. 230 vol. VI Keil"/> procreatur. </p>
+      ut ‛prae’, syllaba <milestone unit="page" n="p.230vol.VIKeil"/> procreatur. </p>
             </div>
             <div type="paragraph" n="2">
                <p> Scilicet syllaba aut breuis aut longa aut communis. Breuis est quae correptam uocalem
@@ -582,7 +586,7 @@
             <div type="paragraph" n="8">
                <p>aut cum correptam uocalem sequitur z; est enim longa ita:<lb/>
                   <quote type="poetry">«Mezenti ducis exuuias»</quote>,<lb/> breuis ita,<lb/>
-                  <quote type="poetry">«nemorosa Zacynthos»</quote>. <milestone unit="page" n="p. 231 vol. VI Keil"/>
+                  <quote type="poetry">«nemorosa Zacynthos»</quote>. <milestone unit="page" n="p.231vol.VIKeil"/>
                </p>
             </div>
          </div>
@@ -607,7 +611,7 @@
       corripitur. Ait enim Iuuenalis in satyris: <lb/>
                   <quote type="poetry">«conducunt comites sellam
        ceruical amicas»</quote>. </p>
-               <p> El terminatus corripitur, ut ‛mel’. Il finitus breuiatus est, ut ‛uigil’, <milestone unit="page" n="p. 232 vol. VI Keil"/> excepto uno Etrusco nomine ‛Tanaquil’. <lb/> Ol
+               <p> El terminatus corripitur, ut ‛mel’. Il finitus breuiatus est, ut ‛uigil’, <milestone unit="page" n="p.232vol.VIKeil"/> excepto uno Etrusco nomine ‛Tanaquil’. <lb/> Ol
       terminatus longus est, ut ‛sol’. <lb/> Vl finitus corripitur, ut ‛consul’. </p>
             </div>
             <div type="paragraph" n="1.3">
@@ -625,7 +629,7 @@
       sit, quae ‛a’ in genetiuo ante ultimam syllabam producunt, tamen auctoritate corripitur ut
       ‛subligar’. </p>
                <p> Er finitus in Latinis corripitur, ut ‛puer’, excepto uno monosyllabo ‛uer’. In Graecis
-      longus est, ut ‛aer’. <lb/> Ir terminatus corripitur, ut ‛uir’. <lb/> Or <milestone unit="page" n="p. 233 vol. VI Keil"/> finitus breuis est, ut ‛auctor’. <lb/> Vr terminatus
+      longus est, ut ‛aer’. <lb/> Ir terminatus corripitur, ut ‛uir’. <lb/> Or <milestone unit="page" n="p.233vol.VIKeil"/> finitus breuis est, ut ‛auctor’. <lb/> Vr terminatus
       corripitur, ut ‛murmur’, excepto uno ut ‛fur’. </p>
             </div>
             <div type="paragraph" n="1.6">
@@ -640,7 +644,7 @@
       ‛uis’, ‛lis’. <lb/> Os terminatus in Graecis tunc corripitur, cum genetiuus diphthongo
       terminatur, ut ‛Delos’, ‛Deloy’; in Latinis tunc breuis est, cum genetiuus ante ultimam
       syllabam ‛o’ non habuerit naturaliter longam, ut ‛os’, unde fit ‛ossis’. <lb/> Vs finitus
-      breuis <milestone unit="page" n="p. 234 vol. VI Keil"/> est, ut ‛doctus’, absque his
+      breuis <milestone unit="page" n="p.234vol.VIKeil"/> est, ut ‛doctus’, absque his
       nominibus, quae in genetiuo crescentia ‛u’ productam habuerint ante ultimam syllabam, ut
       ‛uirtus’ et uno indeclinabili, ‛pus’. </p>
             </div>
@@ -669,7 +673,7 @@
       breuis est, ut ‛docte’; in Graecis producitur, ut ‛Tydide’, exceptis his quorum nominatiuuus
       ‛os’ terminantur, ut ‛Phoebos’, ‛Phoebe’. <lb/> ‛i’ terminatus in Latinis longus est, ut
       ‛Mercuri’; in Graecis corripitur, ut ‛Nai’. </p>
-               <milestone unit="page" n="p. 235 vol. VI Keil"/>
+               <milestone unit="page" n="p.235vol.VIKeil"/>
                <p> O terminatus in Latinis breuis est, ut ‛Cato’, licet auctoritas uariet; in Graecis longus
       est, ut ‛Dido’. <lb/> V terminatus corripitur, ut ‛cornu’. <lb/> In consonantes uero desinens
       nominatiui sequitur regulam, exceptis Graecis nominibus, quae saepe mutantur uarietate
@@ -691,7 +695,7 @@
       si Graeca declinatio sit, ‛in’ terminatus datiuus corripitur, ut ‛Arcasin’; alias longus est,
       ut ‛Musis’. <lb/> Accusatiuus pluralis in Latinis nominibus, cum generis fuerit masculini uel
       feminini producitur, ut ‛doctos’, ‛Musas’; cum fuerit neutri, breuis est, ut ‛templa’. In
-      Graecis, <milestone unit="page" n="p. 236 vol. VI Keil"/> si ‛as’ fuerit terminatus et a
+      Graecis, <milestone unit="page" n="p.236vol.VIKeil"/> si ‛as’ fuerit terminatus et a
       genetiuo singulari uenerit ‛os’ finito, corripitur, ut ‛Arcados’, ‛Arcadas’; alias productione
       laetatur, ut ‛Musas’. </p>
             </div>
@@ -729,7 +733,7 @@
             </div>
             <div type="paragraph" n="2">
                <p>M quae finitur, corripitur, ut ‛legeram’. <lb/> R quae terminatur aeque breuis est, ut ‛legor’.
-      <lb/> S quae finitur, si ante <milestone unit="page" n="p. 237 vol. VI Keil"/> eam habuerit ‛a’
+      <lb/> S quae finitur, si ante <milestone unit="page" n="p.237vol.VIKeil"/> eam habuerit ‛a’
       uel ‛e’, producitur, ut ‛amas’, ‛doces’, excepto uno monosyllabo ‛sum’, ‛es’, et quae ex eo figurantur,
       ut ‛adsum’, ‛ades’. <lb/> Si uero ‛i’ ante eam habuerit, corripitur, ut ‛legis’, excepta secunda
       persona indicatiui modi temporis praesentis numeri singularis a tertia coniugatione producta,
@@ -749,7 +753,7 @@
       Quae ‛i’ finiuntur, longa sunt, ut ‛heri’, absque ‛ibi’ et ‛ubi’ et quae figurantur ex ipsis, ut
       ‛sicubi’. <lb/> Item quae ‛o’ terminantur, a se orta breuia sunt, ut ‛modo’; ab aliis originem
       ducentia producuntur, ut ‛falso’, licet auctoritas uariet in utroque. <lb/> Quae ‛u‛ finiuntur
-      longa sunt, ut ‛noctu’. <lb/> Quae ‛l’ terminantur correpta habentur, ut ‛semel’. <milestone unit="page" n="p. 238 vol. VI Keil"/>
+      longa sunt, ut ‛noctu’. <lb/> Quae ‛l’ terminantur correpta habentur, ut ‛semel’. <milestone unit="page" n="p.238vol.VIKeil"/>
                   <lb/> Quae m et n et r finiuntur, breuia esse constat, ut cursim, forsan, fortiter. <lb/> Quae
       s terminantur tunc tantum producta sunt, cum ante eam a habuerint, ut foras. <lb/> Quae ‛c’
       terminantur, producta sunt, ut ‛illuc’. </p>
@@ -779,7 +783,7 @@
                <p> Copulatiuae ‛et’ disiunctiuae ‛vel’, expletiuae ut ‛quidem’ coniunctiones breues sunt. <lb/> De
       causalibus et rationalibus quae ‛a’ terminantur, exceptis ‛ita’ et ‛quia’, longae sunt, ut ‛propterea’,
       ‛interea’. <lb/> Quae ‛i’ terminantur, excepta una ‛nisi’, producuntur, ut ‛si’, ‛etsi’. <lb/> Quae in
-      ‛n’ <milestone unit="page" n="p. 239 vol. VI Keil"/> desinunt, si ‛i’ ante eam habuerint,
+      ‛n’ <milestone unit="page" n="p.239vol.VIKeil"/> desinunt, si ‛i’ ante eam habuerint,
       producuntur, ut ‛sin’; alias breues sunt. <lb/> Ceteras uero omnes naturaliter correptas constat
       esse. </p>
             </div>
@@ -810,14 +814,14 @@
          <div type="chapter" n="25">
             <div type="paragraph" n="1">
                <p> Haec itaque, ut dixi, ad omnes partes orationis in ultimis syllabis obseruanda sunt,
-      exceptis scilicet positione longis uel diphthongis, quae per se admodum patent. <milestone unit="page" n="p. 240 vol. VI Keil"/>
+      exceptis scilicet positione longis uel diphthongis, quae per se admodum patent. <milestone unit="page" n="p.240vol.VIKeil"/>
                </p>
             </div>
          </div>
          <div type="chapter" n="26">
             <div type="paragraph" n="1">
                <p>
-                  <milestone unit="row" n="riga 2 vol. VI Keil"/> Caesurae sunt quattuor, penthemimeris,
+                  <milestone unit="row" n="riga2vol.VIKeil"/> Caesurae sunt quattuor, penthemimeris,
       hephthemimeris, cata triton trochaeon, bucolice ptomen. </p>
             </div>
             <div type="paragraph" n="2">

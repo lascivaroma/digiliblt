@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Scholia in orationes Ciceronis codicis rescripti Bobiensis (Ambrosiana recentiora)</title>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Beatrice Strona</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <author xml:id="AUT000000">
+               <persName type="usualname">Anonymus</persName>
+               <persName type="fullname">Anonymus</persName>
+               <date from="-0001" to="-0002"/>
+               <note type="bio" xml:lang="it">Autore anonimo</note>
+               <note type="bio" xml:lang="en">Anonymous author</note>
+            </author>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2020</date>
+            <availability status="free">
+               <p>Available under licence from the publishers.</p>
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+            </availability>
+            <idno>DLT000532</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="opera" xml:lang="it">
+               <p>Edizione di riferimento:</p>
+               <p>
+                  <hi rend="italic">Ciceronis Orationum Scholiastae. Asconius, Scholia Bobiensia etc</hi>., recensuit Th. Stangl, Hildesheim 1964, pp. 274-276 (Reprografischer Nachdruck der Ausgabe Wien 1912).</p>
+            </note>
+            <note type="opera" xml:lang="en">
+               <p>Reference edition:</p>
+               <p>
+                  <hi rend="italic">Ciceronis Orationum Scholiastae. Asconius, Scholia Bobiensia etc</hi>., recensuit Th. Stangl, Hildesheim 1964, pp. 274-276 (Reprografischer Nachdruck der Ausgabe Wien 1912).</p>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl type="FLAT" subtype="_">Ciceronis Orationum Scholiastae. Asconius, Scholia Bobiensia etc., recensuit Th. Stangl, Hildesheim 1964, pp. 274-276 (Reprografischer Nachdruck der Ausgabe Wien 1912).</bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="unknown" />
+      </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+            <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+            <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori: &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;</p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;</p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="CAT000037">
+                  <catDesc xml:lang="it">Scoliastica</catDesc>
+                  <catDesc xml:lang="en">Scholia</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+         <creation>
+            <date from="0399" to="0399">saec. IV</date>
+            <rs type="city"/>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body xml:lang="lat" n="urn:cts:latinLit:dlt000532.dlt000532.digilibLT-lat1">
+         <div n="14">
+            <p>
+               <hi rend="expanded">Sed quod ponderaret iudex ipse per se</hi>. Cecidit locus communis duplex: unus argumentis esse credendum, alter testibus non credendum.</p>
+            <p>
+               <hi rend="expanded">In ignoto teste</hi>. Quia, si notus testis est, argumentatione non opus sit.</p>
+         </div>
+         <div n="17">
+            <p>
+               <hi rend="expanded">Agmen tu mihi inducas Sardorum?</hi> Ex multitudine tollit fidem.</p>
+            <p>
+               <hi rend="expanded">Afrorum fremitu</hi>. Ab . . . . us enim . . . . . . o . . . . ne . . . . . . et bene: fremitu enim verba confundunt.</p>
+         </div>
+         <div n="20">
+            <p>
+               <hi rend="expanded">Tota est acies illa uno impetu prosternenda</hi>. Hoc dicit: cum sint impudentissimi testes, non debere singulis responderi, sed universis simul.</p>
+         </div>
+         <div n="22">
+            <p>
+               <hi rend="expanded">Dicam enim primum</hi>. Propositio.</p>
+         </div>
+         <div n="30">
+            <p>
+               <hi rend="expanded">Non tamen id more maiorum</hi>. Aput antiquos omni<hi rend="italic">bus in rebus publicis et privatis mos erat</hi> ut etiam ex nominibus sumerentur auspicia. Vnde aput eos consul factus, si coepisset colligere milites et novum sibi exercitum scribere, laborabat ut haec duo nomina prima induceret — et, si non fuissent his nominibus homines, fingebantur: necesse enim erat ut haec nomina prima essent in exercitu propter omen —: Valerius et Statorius. Ex Valeri autem nomine hoc omen trahebatur, ut valeret exercitus; ex Statori, ut staret. Dicit Cicero: forte tu ideo primum testem induxisti Valerium, propter omen: ut valeret accusatio. Sed quoniam hoc nomen faustum semper a maioribus putatum, ad salutem magis debere valere, non ad perniciem.</p>
+         </div>
+         <div n="34">
+            <p>
+               <hi rend="expanded">Qui sive patricius sive plebeius</hi>. <supplied>Centum senatores creavit Romulus, post totidem adlegit</supplied>. Postea Tarquinius Priscus addidit alios ce<hi rend="italic">ntum</hi> eo<hi rend="italic">sque</hi> conscripsit. Eone vocabulo conscriptis patribus dicti sunt ‘conscripti’? Post placuit populo addi familias plebeias ad senatum, et facti sunt senatores plebei. Tria sunt ergo genera quae venerunt ad senatum: primum patrum genus, secundum conscriptorum genus, tertium plebeium: sed conscriptorum et patriciorum unum est meritum. Non licebat patricium petere tribuniciam potestatem, sed, si plebeius esset, petebat. Patricius senator fuerat Clodius, <hi rend="italic">qui eiecit</hi> in exilium Ciceronem. Isti Claudi tres erant senatores fratres: unus qui modo consul est; alius qui Asiam tenebat praetorio imperio; tertius ille Claudius qui se de patricio plebeium fecerat. Pontifices non fiebant nisi de patriciis. Certi pontifices in saliatu <hi rend="italic">manebant</hi> et in ceteris quibusdam sacerdotiis quae solent administrare patricii. Vbi administrassent haec sacerdotia, fiebant consules. Lex erat autem <hi rend="italic">Licini St</hi>olonis ut unus fieret de patriciis, alius de plebeis. Lex etiam erat ut liceret duos plebeios esse, non liceret duos patricios: ergo necesse fuerat unus fieret plebeius, unus patricius. Priores quidem consules fiebant plebei; sed patricius admninstrabat inita sacerdotia <hi rend="italic">seroque</hi> perveniebat ad consulatum, contra plebeius cito veniebat. Sed melioris loci est patricius consul quam plebeius. Scaurus <hi rend="italic">olim pa</hi>tricius fuerat . . . Claudius, qui frater est Claudi consulis, aeque patricius fuit. Ambo patriciis migrave . . . igrare qui patricii erant. Claudius nondum . . . <hi rend="italic">aude</hi>bat competere . . . ernam putabat C. Claudio, ut perven<hi rend="italic">iret</hi> adhuc ad consulatus petitionem de gradu patricio. Scauro autem <hi rend="italic">ambo</hi> erant <hi rend="italic">eo hostiliore ani</hi>mo <hi rend="italic">quod C.</hi> Claudi<hi rend="italic">us sive</hi> patricius esset <hi rend="italic">a</hi>n plebeius, si . . bat sciebat quid . . . nam si pec . . bat . . patricius et melior erat . . o gradu petere consulatum non poterat . . . at inveniebat ante se Scaurum. Ideo vo<hi rend="italic">le</hi>bat accusationem intendere Marco Scauro, quod ei non poterat competere aut quasi patricius aut quasi plebeius.</p>
+         </div>
+         <div n="43">
+            <p>
+               <hi rend="expanded">Cn. Domitius Sincaius</hi>. Quem Pompeius civem Romanum fecerat.</p>
+         </div>
+         <div n="44">
+            <p>
+               <hi rend="expanded">Liberam civitatem</hi>. Aliae civitates sunt stipendiariae, aliae liberae. Stipendiariae, quae bello subiunguntur; liberae, quae ad amicitiam sponte veniunt. Dicit Cicero: in omnibus provinciis, quae contra nos bella gesserunt, invenimus aliquas civitates liberas quae ad amicitiam nostram sponte venerunt; sola Sardinia est in qua nulla civitas nobis amica sit.</p>
+         </div>
+         <div n="45">
+            <p>
+               <hi rend="expanded">Scipionum interitu</hi>. Scipiones, cum gererent in Hispania bellum, occisi ambo sunt. Deficientibus tunc omnibus Hispaniae civitatibus ab amicitia populi Romani, Gaditana sola civitas in fide mansit defectumque ac sine imperatoribus Romanum suscepit ac fovit exercitum.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

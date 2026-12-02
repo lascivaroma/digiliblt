@@ -31,7 +31,11 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="book">
+        <citeStructure match="./div" use="@n" unit="chapter" delim="."/>
+      </citeStructure>
+      </refsDecl>
             <projectDesc>
                 <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
                 <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -217,12 +221,12 @@
                         carcere taetro lang<supplied>u</supplied>ore periit. Senatus uero duplam
                             pecuniam reddendam censuit.</p>
                <p>
-                  <milestone unit="par" n="ext. 1"/> Eius deae
+                  <milestone unit="par" n="ext.1"/> Eius deae
                         opes rex Pyrrhus Locris populatus est, cumque nauigaret, subitis
                         tempestatibus cum classe illisus est, rapta autem in litore inuenta ac
                         reddita sunt.</p>
                <p>
-                  <milestone unit="par" n="ext. 2"/> Ad Masinissam
+                  <milestone unit="par" n="ext.2"/> Ad Masinissam
                             rege<supplied>m</supplied> inmensae magnitudinis elefanti dentes
                         praefectus classis detulit. Quos cum cognouisset e templo Iunonis Melitensis
                         ablatos, remisit, inscripsitque gentilibus litteris accepisse regem
@@ -231,7 +235,7 @@
                         <hi rend="bold">QVI RELIGIONEM DISSIMVLAVERINT VEL DE CONTEMPTV OBSERVANTIAE</hi>
                         </p>
                <p>
-                  <milestone unit="par" n="ext. 3"/> Dionysius Syracusanorum tyrannus
+                  <milestone unit="par" n="ext.3"/> Dionysius Syracusanorum tyrannus
                         Locris fanum Proserpinae spoliauit, et nauigans suis flatibus dixit ʻsic
                         sacrilegi nauigantʼ. Idem Dionysius Iouem Olympium pallio aureo nudauit,
                         quod Gelo de spoliis Carthaginis dederat, et apposuit laneum, dicens hoc
@@ -244,7 +248,7 @@
                 
                 <div type="cap" n="4">
                     <p>
-                        <milestone unit="par" n="ext. 2"/> Deiotaro regi tetrarchae in
+                        <milestone unit="par" n="ext.2"/> Deiotaro regi tetrarchae in
                             <supplied>i</supplied>ter necessarium intento saeuum augurium aquila
                         cecinit. Rex territus rediit. Ea nocte hospitium corruit quod regi fuit
                         praeparatum. </p>
@@ -308,7 +312,7 @@
                         capite apex flammae summus emicuit. Postea cecidit hostium milia xxxvii
                         plurimosque cepit. Dehinc Punicis castris potitus est.</p>
                <p>
-                  <milestone unit="par" n="nou. 1"/> Scipio, ut in Africanam terram descendit,
+                  <milestone unit="par" n="nou.1"/> Scipio, ut in Africanam terram descendit,
                         cecidit. Hoc factum pauente exercitu exclamauit ʻteneo te, terra Africaʼ, et
                             uicit.</p>
                <p>
@@ -396,7 +400,7 @@
                         Caesar, constantiae memor, ʻmiraris, si cor bos non habet?ʼ sed mox ei uitae
                         finis fuit.</p>
                <p>
-                  <milestone unit="par" n="ext. 1"/> Xerxi regi Persarum equa
+                  <milestone unit="par" n="ext.1"/> Xerxi regi Persarum equa
                         leporem peperit in castris. Quo prodigio pronuntiatum est milites eius
                         pauore fugituros. Omen secutum est: nam diu uictor miser recessit.</p>
                <p>Idem
@@ -404,7 +408,7 @@
                         patera excepit sanguinem: hoc iterum ac tertio. Tunc magi monuerunt ut ab
                         incepta intentione desisteret.</p>
                <p>
-                  <milestone unit="par" n="ext. 2"/> Midae
+                  <milestone unit="par" n="ext.2"/> Midae
                         regi futuro, cum paruus esset, formicae grana frumenti in os ingesserunt.
                         Ditissimus omnium fuit. </p>
                 </div>
@@ -447,7 +451,7 @@
                         species. Accenso dehinc lumine uigilatum est. Paucis post diebus iussu
                         Caesaris punitus est.</p>
                <p>
-                  <milestone unit="par" n="ext. 1"/> Hannibal
+                  <milestone unit="par" n="ext.1"/> Hannibal
                         somniauit iuuenem humana forma augustiorem, qui se hortaretur in excidium
                         Italiae, auctore Ioue secuturum. Deinde post tergum respiciens intueri sibi
                         uisus est serpentem uastum cuncta populantem, audire etiam caeli fragorem,
@@ -455,17 +459,17 @@
                         qui subsequatur. Ille ad haec ʻuidesʼ inquit ʻuides excidium Italiae: tace
                         et cetera permitte fatisʼ.</p>
                <p>
-                  <milestone unit="par" n="ext. 2"/> Alexander
+                  <milestone unit="par" n="ext.2"/> Alexander
                             Magn<supplied>u</supplied>s quiescens se interfici Cassandri dextera
                         uidit. Eodem ipso postea insidias ordinante, bibit uenenum.</p>
                <p>
-                  <milestone unit="par" n="ext. 3"/> Simonides poeta Graecus ad littus appulit et
+                  <milestone unit="par" n="ext.3"/> Simonides poeta Graecus ad littus appulit et
                         naufragum illic cadauer repertum sepeliuit. Dehinc quiescens ammonitus est
                         ab umbra sepulti ne die postero nauigaret. Quicumque soluerunt, in conspectu
                         eius summersi sunt. Simonides somnium uersibus cum laude
                             celebrauit.</p>
                <p>
-                  <milestone unit="par" n="ext. 4"/> Cum Persarum regi
+                  <milestone unit="par" n="ext.4"/> Cum Persarum regi
                         uisum est per quietem quod Atys filius suus
                         pulcherrim<supplied>u</supplied>s fortissim<supplied>u</supplied>sque ferro
                         interficeretur, iuuenem bellis abstinuit, armamentarium adire non siuit,
@@ -474,12 +478,12 @@
                         Optinuit. Sed lancea qua petitus aper fuerat ab eo adolescens cui commissus
                         fuerat occisus est.</p>
                <p>
-                  <milestone unit="par" n="ext. 8"/> Hamilcar dux
+                  <milestone unit="par" n="ext.8"/> Hamilcar dux
                         Carthaginiensium audissem sibi somnio uisus est quod Syracusis, quas
                         obsidebat, alio die cenaturus esset. Pugnauit spe uictoriae et in urbem
                             <supplied>h</supplied>arpagonibus raptus est.</p>
                <p>
-                  <milestone unit="par" n="ext. 9"/> Alcibiades somniauit pallio se opertum; et amicae suae
+                  <milestone unit="par" n="ext.9"/> Alcibiades somniauit pallio se opertum; et amicae suae
                         tecto interea opertus est. </p>
                 </div>
                                 
@@ -571,74 +575,74 @@
                         praetorius, mortuus rogoque impositus exclamauit, sed accensa extingui
                         flamma non potuit.</p>
                <p>
-                  <milestone unit="par" n="ext. 1"/> Pheretem Pamphilum
+                  <milestone unit="par" n="ext.1"/> Pheretem Pamphilum
                         uirum Plato scribit in acie cecidisse et post decem dies collectum biduo
                         iacuisse. Dehinc in rogo recepisse uitam, plurimaque locutum quae uidisset
                         in morte.</p>
                <p>
-                  <milestone unit="par" n="ext. 2"/> Athenis quidam uir longe
+                  <milestone unit="par" n="ext.2"/> Athenis quidam uir longe
                         doctissimus ictus lapide omnes sensus retinuit, oblitus est litterarum.
                         Durum homini, praesertim Atheniensi, damnum.</p>
                <p>
-                  <milestone unit="par" n="ext. 3"/> Nausimenis Atheniensis uxor in incestu deprehendit filiam
+                  <milestone unit="par" n="ext.3"/> Nausimenis Atheniensis uxor in incestu deprehendit filiam
                         filiumque permixtos. Muta exin perpetuo fuit.</p>
                <p>
-                  <milestone unit="par" n="ext. 4"/> E contrario Echecles Samius athleta, cum uicisset nec
+                  <milestone unit="par" n="ext.4"/> E contrario Echecles Samius athleta, cum uicisset nec
                         praemium ei daretur, antea mutus indignatione locutus est.</p>
                <p>
-                  <milestone unit="par" n="ext. 5"/> Gorgias, apud Epirotas longe primus, in feretro
+                  <milestone unit="par" n="ext.5"/> Gorgias, apud Epirotas longe primus, in feretro
                         matris natus est: nam dum mulieris cadauer effertur, subito uagitus auditus
                             est.</p>
                <p>
-                  <milestone unit="par" n="ext. 6"/> Pheraeo Iasoni uomica uitae
+                  <milestone unit="par" n="ext.6"/> Pheraeo Iasoni uomica uitae
                         periculum saepe faciebat. Hunc quidam gladio ex insidiis percussit et
                         uulnere rupit uomicam, sanauitque occisuri uoluntate.</p>
                <p>
-                  <milestone unit="par" n="ext. 7"/> Simonides cenabat apud Scopan in
+                  <milestone unit="par" n="ext.7"/> Simonides cenabat apud Scopan in
                             Thes<supplied>s</supplied>aliae oppido Cranone. Duo iuuenes ingressi
                         specie decora exegere Simonidem ut prodiret. Egresso eo triclinium cecidit
                         conuiuasque obruit. Cumque discerni ad sepulturam corpora confusa non
                         possent, Simonides ordinem quo quis accubuerat dixit, laudesque Pollucis et
                         Castoris salutis suae gratia carminibus celebrauit.</p>
                <p>
-                  <milestone unit="par" n="ext. 9"/> Consulenti Philippo Apollo respondit ut a
+                  <milestone unit="par" n="ext.9"/> Consulenti Philippo Apollo respondit ut a
                         quadriga caueret. Rex iussit equos numquam iugari. Vitauit etiam locum in
                             Boe<supplied>o</supplied>tia cui Arma nomen est. Sed princeps uel rex
                         Bithyniae Pausanias, qui eum uicit, <supplied>in</supplied> uagina gladii
                         cum quo Philippus occisus est caelatam quadrigam habuit.</p>
                <p>
-                  <milestone unit="par" n="ext. 10"/> Calanus Indus, uictus ab Alexandro Macedone,
+                  <milestone unit="par" n="ext.10"/> Calanus Indus, uictus ab Alexandro Macedone,
                         cum rogo se imposuisset, irridenter ab hoste uictore interrogatus est ecquid
                         uellet aut mandasset. Respondit ei Indus ʻcito te uideboʼ. Nec diu Alexander
                         superstes fuit. </p>
                <p>
-                  <milestone unit="par" n="ext. 12"/> Pausanias, filius
+                  <milestone unit="par" n="ext.12"/> Pausanias, filius
                         Prusiae Bithyni regis, pro superioribus dentibus unum os continuum pertinens
                         habuit, nec loquenti obstitit nouitas.</p>
                <p>
-                  <milestone unit="par" n="nou. 2"/> Pyrrhi regis Epirotarum pollex e dextro pede remedio erat, si cuius renes
+                  <milestone unit="par" n="nou.2"/> Pyrrhi regis Epirotarum pollex e dextro pede remedio erat, si cuius renes
                         tumentes eo tetigisset. Idem Pyrrhus, cum ab Antigono uictore iussus esset
                         exuri, sic arsit ut pollex igni inueniretur intactus. Qui digitus aureo
                         loculo inclusus est et in antiquissimo templo Dodonaei Iouis conditus.
                         Praedictus Pyrrhus et Pausanias unum os pro dentibus habuerunt, sed
                         distinctum ad dentium similitudinem.</p>
                <p>
-                  <milestone unit="par" n="ext. 13"/>
+                  <milestone unit="par" n="ext.13"/>
                         Mitridatis et Laudiciae filia Tricipitina geminatis dentium ordinibus turpis
                         fuit. Quae patrem a Pompeio uictum secuta est.</p>
                <p>
-                  <milestone unit="par" n="ext. 14"/> A Lilybaeo egredientes naues Clipea Africae ciuitate
+                  <milestone unit="par" n="ext.14"/> A Lilybaeo egredientes naues Clipea Africae ciuitate
                         Strabo quidam speculans numerabat.</p>
                <p>
-                  <milestone unit="par" n="ext. 15"/>
+                  <milestone unit="par" n="ext.15"/>
                         Aristomenes Messenius callidissimus aduersus Athenienses fuit. Quem tandem
                         captum aperuerunt, corque pilosum repererunt.</p>
                <p>
-                  <milestone unit="par" n="ext. 17"/> Polystratus et Hippoclides et uno die nati sunt et ambo
+                  <milestone unit="par" n="ext.17"/> Polystratus et Hippoclides et uno die nati sunt et ambo
                         Epicurei fuerunt, communibus usi discipulis sunt et patrimoniis, eodemque
                         momento sunt mortui.</p>
                <p>
-                  <milestone unit="par" n="ext. 18"/> Creteneses
+                  <milestone unit="par" n="ext.18"/> Creteneses
                         caprae, cum confixae sunt, herbam diptamum comedunt et tela uisceribus
                         eiectant.</p>
                <p>Caprae in Cephalia non semper aquas potant, sed per maiorem
@@ -646,18 +650,18 @@
                <p>In templo
                         Iunonis Laciniae numquam ex ara cinis uento depellitur.</p>
                <p>
-                  <milestone unit="par" n="nou. 3"/> In Assyria et apud Medos ea
+                  <milestone unit="par" n="nou.3"/> In Assyria et apud Medos ea
                             ui<supplied>s</supplied> interdum uento est ut correpti equites
                         peditesque in ducenta stadia per aerem leuentur.</p>
                <p>
-                  <milestone unit="par" n="ext. 19"/> Non est incognitum tantae magnitudinis serpentem exercitui
+                  <milestone unit="par" n="ext.19"/> Non est incognitum tantae magnitudinis serpentem exercitui
                         Atilii Reguli iuxta Bagradam Africae amnem infestum fuisse, ut pugna contra
                         eum esset in unda, cumque configi iaculis pro corii uastitate non posset,
                         balistis et saxis esse intere<supplied>m</supplied>ptum, eiusque tergum
                         centum et uiginti pedibus extentum in ostentationem miraculi Romam
                             missum.</p>
                <p>
-                  <milestone unit="par" n="nou. 4"/> Bura et Helice urbes in
+                  <milestone unit="par" n="nou.4"/> Bura et Helice urbes in
                         Achaico littore fluctibus obrutae sunt terraeque motu esse
                         desierunt.</p>
                <p>Item et Myrna, Asiae ciuitas potens. </p>
@@ -861,7 +865,7 @@
                         uultus pudore, quo<supplied>d</supplied> temulenti fuerant. Exinde usu
                         personarum est consuetudo seruata.</p>
                <p>
-                  <milestone unit="par" n="nou. 5"/>
+                  <milestone unit="par" n="nou.5"/>
                         Nobili cuique quaestum facere turpe erat Romae. Apud Poenos uero uel
                         turpiter lucrum facere honestum putabatur.</p>
                <p>
@@ -892,7 +896,7 @@
                         uideret alacriorque fieret, cum se uulnus intulisse
                             cognosceret.</p>
                <p>
-                  <milestone unit="par" n="nou. 6"/> Apud eosdem
+                  <milestone unit="par" n="nou.6"/> Apud eosdem
                         Spartanos pueri et mitti cocco flagris tenuissimis caedebantur, hortantibus
                         ad patientiam uerberum parentibus. Quorum puerorum si quis uel corpus
                         subtraxisset uel gestu aliquo doloris sensum significasset, remouebatur ut
@@ -936,16 +940,16 @@
                   <milestone unit="par" n="9"/> Cum telo portas hospes non ingrediebatur, ne esset
                             formidini.</p>
                <p>
-                  <milestone unit="par" n="nou. 7"/> Capillum rutilum sibi
+                  <milestone unit="par" n="nou.7"/> Capillum rutilum sibi
                         cocta faciebant Spartani. Docebant etiam filios furari.</p>
                <p>
-                  <milestone unit="par" n="nou. 8"/> Eraclei Thebanique permisere passim ut ingenui
+                  <milestone unit="par" n="nou.8"/> Eraclei Thebanique permisere passim ut ingenui
                         pueri amarentur, nec inhonestum putauere eosdem corrumpi.</p>
                <p>
-                  <milestone unit="par" n="nou. 9"/> Lacedaemonii osculorum licentiam dedere et
+                  <milestone unit="par" n="nou.9"/> Lacedaemonii osculorum licentiam dedere et
                         concubitus, uerum palliis interiectis.</p>
                <p>
-                  <milestone unit="par" n="nou. 10"/> Apud Romanos triennio pubes inducebantur in castra ante
+                  <milestone unit="par" n="nou.10"/> Apud Romanos triennio pubes inducebantur in castra ante
                             militiam.</p>
                <p>
                   <milestone unit="par" n="11"/> Cimbri et Celtiberi laeti
@@ -1037,11 +1041,11 @@
                         solitum non acciperet, ut ignominia affectos seruatae inhoneste uitae
                             pigeret.</p>
                <p>
-                  <milestone unit="par" n="ext. 1"/> Apud Carthaginienses
+                  <milestone unit="par" n="ext.1"/> Apud Carthaginienses
                         imp., si male usus consilio fuisset in bello, quam uictor cruci
                             figebatur.</p>
                <p>
-                  <milestone unit="par" n="ext. 2"/> Clearchus, dux
+                  <milestone unit="par" n="ext.2"/> Clearchus, dux
                         Lacedaemoniorum, dicebat a milite plus imp. timeri quam hostem
                         debere.</p>
                <p>Lacedaemoniorum matres procedentibus in bellum filiis dicebant
@@ -1147,7 +1151,7 @@
                         uigiles fefellit et conscenso equo per Tiberim Romam rediit. Statua ei
                         equestris ex senatus consulto data.</p>
                <p>
-                  <milestone unit="par" n="nou. 11"/>
+                  <milestone unit="par" n="nou.11"/>
                         Sertorius loricatus, hastam rixam oculo gerens, Rhodanum
                             transnatauit.</p>
                <p>

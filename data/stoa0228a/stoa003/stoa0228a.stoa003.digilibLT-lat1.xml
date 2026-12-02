@@ -31,13 +31,14 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div/div" use="@n" unit="unknown" />
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
          </projectDesc>
          <editorialDecl>
-  
             <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
@@ -65,19 +66,14 @@
       [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
             </p>
          </editorialDecl>
-   
       </encodingDesc>
       <profileDesc>
          <langUsage>
             <language ident="la">Latino</language>
          </langUsage>
       </profileDesc>
-  
    </teiHeader>
-
    <text>
-
-
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0228a.stoa003.digilibLT-lat1">
          <div type="opus">
             <head>VITA VIRGILII INCIPIT A FOCA GRAMMATICO VRBIS ROMAE VERSIBVS EDITA.</head>
@@ -120,7 +116,6 @@
                   <l>carmine sacro.</l>
                </lg>
             </div>
-      
             <div type="section">
                <head>Vita Vergilii</head>
                <l>Maeonii specimen uatis ueneranda Maronem</l>
@@ -215,7 +210,7 @@
                   </l>
                </lg>
                <l>hinc culicis tenui praelusit funera uersu:</l>
-               <lg> 
+               <lg>
                   <l>ʻParue culex, pecudum custos tibi tale merenti</l>
                   <l>funeris officium uitae pro munere reddit.ʼ</l>
                </lg>
@@ -271,5 +266,4 @@
          </div>
       </body>
    </text>
-
 </TEI>

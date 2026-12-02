@@ -31,12 +31,9 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
-            <refsDecl n="CTS">
-                <cRefPattern n="paragraphs" matchPattern="(\w+)"
-                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:p[@n='$1'])">
-                    <p>This pointer pattern extracts paragraphs</p>
-                </cRefPattern>
-            </refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/p" use="@n" unit="paragraphs" />
+      </refsDecl>
             <projectDesc>
                 <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
                 <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
@@ -94,7 +91,7 @@
     <text>
         <body xml:lang="lat" n="urn:cts:latinLit:stoa0012a.stoa001.digilibLT-lat1">
             <p n="1">
-                <milestone unit="page" n="p. 20 Thulin"/>
+                <milestone unit="page" n="p.20Thulin"/>
                 <gap/> aduersantur, ne quid in rerum natura finitum esse uideatur. ac si rationis
                 actum uniuersaliter adprehendere<del>t</del> proponimus, ut ab initio quodam ad
                     certa<supplied>m</supplied> finium dispositionem procedit et exigit ornatum,
@@ -108,7 +105,7 @@
                 neque duo pluraue, <supplied>et</supplied> a primo ad secundum tertiumque distantias
                 non substituamus, nullius ordinis modo <supplied>numero</supplied>rum rationalium
                 gradus distinguamus. et quid pluribus fatigamur exemplis? si ad rationem <milestone
-                    unit="page" n="p. 21 Thulin"/> homo pertinet, et rationis nexus humana tangitur
+                    unit="page" n="p.21Thulin"/> homo pertinet, et rationis nexus humana tangitur
                 prouidentia, ad quam puta<del>n</del>tur peruenire ne quidem institutus quisquam
                 mortalium potuisse, de contrario falsa persuasione decipimur, et naturaliter inesse
                 nobis etiam sapientiam credimus. custos est disciplina, nisi fallor,
@@ -139,7 +136,7 @@
                     conpun<supplied>g</supplied>ere animum et bonae mentis instrumentis fundare
                 debemus. si quidem secundum cognitas mihi artes huius partis si<del>n</del>t aut
                 experimenti copia, perferendi quoque suffeceri<del>n</del>t facultas, poterit
-                    labor<del>ar</del>i <milestone unit="page" n="p. 22 Thulin"/> nostro non inter
+                    labor<del>ar</del>i <milestone unit="page" n="p.22Thulin"/> nostro non inter
                     minim<supplied>ar</supplied>um utilitatium profectus locus uindicari.</p>
             <p n="4">Quoniam itaque de controuersiis meminimus agrorum, hae quot partibus dividantur et in
                 quot genera possessionum aut quas habea<supplied>n</supplied>t qualitates,
@@ -171,7 +168,7 @@
                     cognoscet<supplied>ur</supplied>, intra quae ager imperii Romani spatioso fine
                 diffunditur, cuius controuersias generaliter exsequi proposuimus.</p>
             <p n="6">
-                <milestone unit="page" n="p. 23 Thulin"/> Ager est <unclear/>finiruris <gap/> non
+                <milestone unit="page" n="p.23Thulin"/> Ager est <unclear/>finiruris <gap/> non
                 praetermittimus nomina consent<supplied>i</supplied>entia condicionibus
                 possessionum.</p>
             <p n="7">Prima enim condicio possidendi haec extat per Italiam; ubi nullus a<del>iu</del>ger
@@ -188,7 +185,7 @@
                 minus fines ex aequo ac si priuatorum agrorum. etenim ciuile est debere eos
                 discretum finem habere, quo unus quisque aut colere se sciat oportere aut ille qui
                 iure possidet possidere. nam et controuersias inter se tales mouent, quales in agris
-                inmunibus et priuatis <milestone unit="page" n="p. 24 Thulin"/> solent euenire.
+                inmunibus et priuatis <milestone unit="page" n="p.24Thulin"/> solent euenire.
                 uidebimus tamen an interdicere quis possit, hoc est ad interdictum prouocare, de
                 eius modi possessione<del>m</del>.</p>
             <p n="9">Multa enim et uaria incidunt, quae ad ius ordinarium pertinent, per prouinciarum
@@ -214,7 +211,7 @@
                     natura<supplied>m</supplied> colligere possint, quid potissimum sequi
                     debea<supplied>n</supplied>t. </p>
             <p n="12">
-                <milestone unit="page" n="p. 25 Thulin"/>Quamquam non ignorem,
+                <milestone unit="page" n="p.25Thulin"/>Quamquam non ignorem,
                     in<supplied>ter</supplied> professores inmodice coutrouersiarum
                     quaestione<supplied>m</supplied> frequenter agitata<supplied>m</supplied>,
                 necessariam studii exercitationem huius quoque partis existimaui. uno enim libro
@@ -242,7 +239,7 @@
                 quinta aut sexta et ceteros ordines, exercemus; ut non tantum artificiorum, uerum
                 etiam omnium rerum qualitates probabiliter ostendat. sed quoniam tant<del>um</del>a
                 naturalium rerum magnitudo exercitatioris acuminis exigit curam, non <milestone
-                    unit="page" n="p. 26 Thulin"/> facile geometria uulgari tangitur
+                    unit="page" n="p.26Thulin"/> facile geometria uulgari tangitur
                     opinione<del>m</del> et ad intellectum sui nisi quos ad naturalem philosophiam
                     proue<supplied>h</supplied>at admitti<supplied>t</supplied>. <gap/>
             </p>
@@ -265,7 +262,7 @@
                 status generales priuatos reuoca<supplied>n</supplied>tur. namque in ordine
                 coutrouersiarum haec quoque materia li<supplied>ti</supplied>s locum suum optinet. </p>
             <p n="16">
-                <milestone unit="page" n="p. 27 Thulin"/>De fine subtilior exigitur disputatio, quae
+                <milestone unit="page" n="p.27Thulin"/>De fine subtilior exigitur disputatio, quae
                 a rigore nullo modo distat nisi specie. De quibus est diligentius disputandum:
                 quotiens enim de fine aut de rigore dicimus, non p<del>l</del>usilla quaestio
                 oritur, una<supplied>m</supplied> pluresue lineas sentiamus; ne praeterea lex
@@ -292,7 +289,7 @@
             <p n="18">
                 <supplied>Falsa pro</supplied>positio est, cum controuersia alium habeat statum
                 generalem et alio ad litem deducatur. uera propositio est <milestone unit="page"
-                    n="p. 28 Thulin"/> cum per stat<supplied>um</supplied> generalem
+                    n="p.28Thulin"/> cum per stat<supplied>um</supplied> generalem
                     controuersia<del>m</del> ad litem deducitur. ex falso ergo in uerum
                 transcendentia est, cum a quolibet alio statu ad generalem statum controuersia
                 reuocatur. ex uero in falsum transcendent<supplied>ia</supplied> fit, cum relicto
@@ -324,7 +321,7 @@
                 iudices sortient<supplied>es</supplied> factum consignare malunt; disiunctiuus est
                 effectus, cum determinatio alterius partis solum desecat et ita
                     <del>ae</del>qualitate<supplied>m</supplied> agri diuersam
-                    <supplied>dis</supplied>simili <milestone unit="page" n="p. 29 Thulin"/> solo
+                    <supplied>dis</supplied>simili <milestone unit="page" n="p.29Thulin"/> solo
                 applicat, ut plerumque euenit <supplied>ut</supplied> ex prato siluae aliquid
                 adiungatur aut ex silua fine distincto adplicetur ad pratum, et similiter per alias
                 agrorum qualitates. spectiuus est effectus, cum est demonstratio finitimis
@@ -349,7 +346,7 @@
                 illo genere controuersiae nequiens habetur: at si uere de fine agatur et omnino
                     termin<supplied>at</supplied>us distinctio ei desit, manifeste transcendentia
                 eius non tantum nequiens sed interibilis apparet. eadem ratione in ceteris
-                    <milestone unit="page" n="p. 30 Thulin"/> controuersiis haec transcendentia
+                    <milestone unit="page" n="p.30Thulin"/> controuersiis haec transcendentia
                 adficitur, ut aut non necessaria aut nequiens <supplied>aut</supplied> interibilis
                 appareat. secunda controuersia de rigore, initialis status pertinentis ad materiam,
                     <supplied>cum</supplied> transcendit in controuersiam quae est loco tertio de
@@ -373,7 +370,7 @@
                 restituendus.</p>
             <p n="24">Facillimum est inperitia<supplied>m</supplied> artificis aliusue retundere non
                     putant<supplied>is</supplied> rationem inesse ordini: nam et frequenter
-                    <milestone unit="page" n="p. 31 Thulin"/> euenit, ut inperitia mensorum
+                    <milestone unit="page" n="p.31Thulin"/> euenit, ut inperitia mensorum
                     <del>an</del>audacia<supplied>m</supplied> possessoribus praebeat. numquam non
                 concurrentium inter se finium anguli, non tantum recti uerum etiam hebetes aut
                 acuti, habe<del>a</del>nt aliquam rationem; in qua<supplied>m</supplied>, si non
@@ -401,7 +398,7 @@
             </p>
             <p n="29">
                 <gap/>
-                <milestone unit="page" n="p. 32 Thulin"/> agetur. cum enim loci sit tanta iniquitas,
+                <milestone unit="page" n="p.32Thulin"/> agetur. cum enim loci sit tanta iniquitas,
                 et aut praerupta aut abrupta, quae aut ruere aut minui possent, uetus consuetudo est
                 terminos relatis pedibus in solido agro ponere. quamquam non era<del>n</del>t
                 necessarium, cum ipsa loci natura talis esset, ut neque inferiorem uicinum
@@ -421,7 +418,7 @@
                 contenti fuerunt terminos per summum iugum disponere, nullam secuti rationem. haec
                 tamen si occurrunt, non quasi noua intueri debebimus.</p>
             <p n="32">
-                <milestone unit="page" n="p. 33 Thulin"/> Plurimis deinde locis terminos
+                <milestone unit="page" n="p.33Thulin"/> Plurimis deinde locis terminos
                 sacrificales non in fine ponunt, sed ubi illud sacrificii potius opportunitas
                 suadet, hoc est loci conmoditas, in quo sacrificium abuti conmode possint. hos
                 terminos non statim finitimos obseruare debebimus, etiam si non longe a fine positi
@@ -449,7 +446,7 @@
                     sententia<supplied>m</supplied> non sit secutus, quando de alia re iudicem aut
                 arbitrum sumpserint.</p>
             <p n="36">De <del>hoc</del> loco, si possessio petenti firma est, etiam <milestone unit="page"
-                    n="p. 34 Thulin"/> interdicere licet, dum cetera ex interdicto diligenter
+                    n="p.34Thulin"/> interdicere licet, dum cetera ex interdicto diligenter
                 peraguntur: magna enim alea est litem ad interdictum deducere, cuius est executio
                 perplexissima. si uero possessio minus firma est, mutata formula iure Quiritium peti
                 debet proprietas loci; iudicari praeterea, si locus de quo agitur aut terminis aut
@@ -472,7 +469,7 @@
                     in<supplied>ter</supplied>iacentes culturae fuerint
                     propria<supplied>e</supplied>, non eri<del>n</del>t satis
                     illa<supplied>s</supplied> sui generis agro adsignare, sed <milestone
-                    unit="page" n="p. 35 Thulin"/> circuire oportebit totum fundum et ita fidem
+                    unit="page" n="p.35Thulin"/> circuire oportebit totum fundum et ita fidem
                 obligare, ne demonstratione neglegenter soluta appareat.</p>
             <p n="40">De modo controuersia <supplied>est</supplied> status effectiui: ante enim locus est
                 ibi quam modus nominetur: aeque recipiens ante dictarum controuersiarum omnes
@@ -496,7 +493,7 @@
             <p n="42">
                 <gap/> in hac controuersia, quod i<supplied>n</supplied>ter priuatos tractatur.</p>
             <p n="43">
-                <milestone unit="page" n="p. 36 Thulin"/> Nam inter res publicas non mediocriter
+                <milestone unit="page" n="p.36Thulin"/> Nam inter res publicas non mediocriter
                 eius modi controuersia solet exerceri, quam frequenter coloniae habent cum
                     coloni<supplied>i</supplied>s aut municipiis aut saltibus Caesaris aut priuatis.
                 nam et supra dictae controuersiae omnes euenire et rebus publicis possunt. nec enim
@@ -514,7 +511,7 @@
                     <supplied>res publicas</supplied> agatur au<supplied>t</supplied> rem publicam
                 et Caesarem, instrumentis forte ueteribus continebitur, ut solet, adaeratio; ne
                 falsa ueris dissimilia sint, sed persuasione similia fiant, hoc est falsa pro ueris
-                    <milestone unit="page" n="p. 37 Thulin"/> adprobentur. in conparatione tamen hoc
+                    <milestone unit="page" n="p.37Thulin"/> adprobentur. in conparatione tamen hoc
                 interest, quod falsa persuadendo adprobentur ueris, qua<supplied>e</supplied>
                 adprobatio in promptu<del>m</del> est et quodam modo in prima acie fertur, falsis
                 latentius hoc uera adprobentur. ita ut si conparare quis uelit hominis probationem
@@ -534,7 +531,7 @@
                 potest enim fieri, ut illa mille iugera secundum ordinationem mensoris a luco quidem
                 incipiant, at in diuersa<del>m</del> regione<del>m</del>. quod falsum manifesto
                 apparet: sed in demonstratione inperitis obscurissimum est dinoscere, an secundum
-                formam regio <milestone unit="page" n="p. 38 Thulin"/> conueniat praesens, si
+                formam regio <milestone unit="page" n="p.38Thulin"/> conueniat praesens, si
                     <supplied>u</supplied>t aquae diffusae regiones pareant et argumentis aut
                 arborum aut aliarum rerum careant; sicut in Africa, ubi spatiositas et inundatio
                 camporum eius modi controuersias facillime in errorem deducit. quod si eadem mille
@@ -556,7 +553,7 @@
                     <supplied>ea</supplied> docere nos angulorum positiones poterint. sic erit, ut
                 et artis sinceritas seruetur et ordo ueteris adsignationis non praetermittatur.</p>
             <p n="47">
-                <milestone unit="page" n="p. 39 Thulin"/>De proprietate <del>mundi</del>
+                <milestone unit="page" n="p.39Thulin"/>De proprietate <del>mundi</del>
                 controuersia est status effectiui: efficitur enim ex omnibus ante dictis
                 controuersiis. sed quarum status in hac propositione inriti habentur, dixi et
                 supra.</p>
@@ -577,7 +574,7 @@
                     <supplied>priuatas</supplied> personas pertinere. quae iure magis ordinario quam
                 mensuris explicantur. </p>
             <p n="53">
-                <milestone unit="page" n="p. 40 Thulin"/> Nunc ut ad publicas personas respiciamus,
+                <milestone unit="page" n="p.40Thulin"/> Nunc ut ad publicas personas respiciamus,
                 coloniae quoque loca quaedam habent adsignata in alienis finibus, quae loca solemus
                 praefecturas appellare. harum praefecturarum proprietas manifeste ad colonos
                 pertinet, non ad eos quorum fines sunt deminuti. solent et priuilegia quaedam habere
@@ -601,7 +598,7 @@
                 sentiri sine quadam loci latitudine<del>m</del> aut modo non possunt. ideoque
                 manifeste apparet supra dictarum controuersiarum status in <gap/> locum.</p>
             <p n="57">
-                <milestone unit="page" n="p. 41 Thulin"/> Subsiciuorum autem genera sunt duo; unum
+                <milestone unit="page" n="p.41Thulin"/> Subsiciuorum autem genera sunt duo; unum
                 quod extremis adsignatorum agrorum finibus centuria<del>ru</del>m non explet. aliud
                 etiam integris centuriis interuenit. de quo maximae controuersiae agitantur. cum
                 autem adsignatio in agro adsignato fieret, non potuit omnis modus intra IIII limites
@@ -622,7 +619,7 @@
                 recollegit. praestantissimus postea Domitianus ad hoc beneficium procurrit et uno
                 edicto totius Italiae metum liberauit. </p>
             <p n="58">
-                <milestone unit="page" n="p. 42 Thulin"/>Haec controuersia numquam a priuatis
+                <milestone unit="page" n="p.42Thulin"/>Haec controuersia numquam a priuatis
                 exercetur.</p>
             <p n="59">De alluuione controuersia est status effectiui: efficitur enim subinde et per tempora
                 mutatur. in hac controuersia plurimum sibi uindicat ius ordinarium. agitur enim de
@@ -641,7 +638,7 @@
                 ideo de hac re tractatur, ad quem pertinere debeat illud quod reliquerit, cum
                 iniuriam proximus possessor non mediocrem patiatur, per cuius solum amnis publicus
                 perfluat. nisi quod iuris periti aliter interpretantur, et negant illud solum, quod
-                    <milestone unit="page" n="p. 43 Thulin"/> solum p(opuli) R(omani) coepit esse,
+                    <milestone unit="page" n="p.43Thulin"/> solum p(opuli) R(omani) coepit esse,
                 ullo modo usu capi a<del>t</del> quoquam mortalium posse. et est uerisimile ita
                 neuter possessor excedere finem illum ueteris aquae ullo iure potest aut debet. hae
                 quaestiones maxime in Gallia to<supplied>ga</supplied>ta mouentur, quae multis
@@ -659,7 +656,7 @@
                     <supplied>a</supplied>quae accipere. primum quod exiguitas agrorum conditorem
                 ita suadebat. deinde <supplied>quod</supplied> non erat ingratum possessori proximum
                 esse aquae commodo. tertio quod, si sors ita tulerat, aequo animo ferendum habebat.
-                in his agris exigitur fere mensura secundum <milestone unit="page" n="p. 44 Thulin"
+                in his agris exigitur fere mensura secundum <milestone unit="page" n="p.44Thulin"
                 /> postulationem aeris formarumque. quo pertica cecidit, eatenus acceptae
                 designantur.</p>
             <p n="63">Videbimus an inter mensores et iuris peritos esse de hoc quaestio debeat,
@@ -679,7 +676,7 @@
                 Pisauro flumiui latitudo est adsignata eatenus, qua usque adlauabat.</p>
             <p n="64">De iure territorii controuersia est status iniectiui. inicitur enim solo quaedam
                 controuersia e persona: tum praecipue qui<supplied>d</supplied>quid est illud de quo
-                agitur, aut locus aut modus, <milestone unit="page" n="p. 45 Thulin"/> generalem
+                agitur, aut locus aut modus, <milestone unit="page" n="p.45Thulin"/> generalem
                 statum <supplied>a</supplied> iure ordinario trahit, etiam si multis locis
                 mensurarum exigat interuentum. haec enim controuersia non tantum inter res publicas
                 sed et inter rem p. et priuatos exercetur, nec tantum iure ordinario sed et arte
@@ -699,7 +696,7 @@
                 territorii sole<supplied>n</supplied>t mouere, quod aut indicere munera dicant
                 oportere in ea parte soli, aut<del>em</del> legere tironem ex uico, aut uecturas aut
                 copias deuehendas indicere, aliquando et ex quadam parte soli; quamuis alium statum
-                    <milestone unit="page" n="p. 46 Thulin"/> generalem controuersiae accipere
+                    <milestone unit="page" n="p.46Thulin"/> generalem controuersiae accipere
                 debeant, quae de loco non exiguo mouentur. res tamen publicae cum priuatis si agunt,
                 quasi iure territorii solent uindicare, et hunc statum generalem constituunt eis
                 locis quae loca res p. adserere conantur. eius modi lites non tantum cum priuatis
@@ -721,7 +718,7 @@
                     ab<supplied>a</supplied>lienari posse a re<del>i</del> publica<del>e</del>. item
                 siquid in tutelam aut templorum publicorum aut balneorum adiungitur.</p>
             <p n="70">
-                <milestone unit="page" n="p. 47 Thulin"/> Habent et res p. loca suburbana inopum
+                <milestone unit="page" n="p.47Thulin"/> Habent et res p. loca suburbana inopum
                 funeribus destinata, quae loca culinas appellant. habent et loca noxiorum poenis
                 destinata. ex his locis, cum sint suburbana, sine ulla religionis reuerentia solent
                 priuati aliquid usurpare et hortis suis adplicare. de his locis, si r. p. formas
@@ -739,7 +736,7 @@
                 controuersiae a rebus publicis solent moueri.</p>
             <p n="72">De locis sacris et religiosis controuersia est aeque status iniectiui: agitur enim de
                 locis, sed cum aut sacra aut religiosa nominentur, statum generalem a iure ordinario
-                accipiunt. <milestone unit="page" n="p. 48 Thulin"/> primum enim quaeritur, an ea
+                accipiunt. <milestone unit="page" n="p.48Thulin"/> primum enim quaeritur, an ea
                 loca ullo modo usu capi possint: deinde, quatenus possint, secundum locum habent
                 mensurae.</p>
             <p n="73">Locorum autem sacrorum secundum legem populi Rom. magna religio et custodia haberi
@@ -759,7 +756,7 @@
                 aut suburbanis locis a priuatis detinentur.</p>
             <p n="77">De aqua pluuia arcenda controuersia est status iniectiui: per quodcumque enim solum
                 transit, ad ius ordinarium magis respicit condicio eius quam ad mensuras; nisi si
-                    <milestone unit="page" n="p. 49 Thulin"/> per extremitatem finis uadat: propter
+                    <milestone unit="page" n="p.49Thulin"/> per extremitatem finis uadat: propter
                 quod statum generalem etiam alium accersire debet et quasi geminatione quadam
                 defendi, quod et per finem eat et sit lis de pluuia arcenda. haec controuersia per
                 regiones uari<supplied>i</supplied>s generibus exercetur, sed quasi ad eandem
@@ -782,7 +779,7 @@
                 ambitus. per quae loca quid liceat populo, iure continetur.</p>
             <p n="82">Satis, ut puto, dilucide genera contronersiarum exposui: nam et simplicius enarrare
                 condiciones earum existimaui, quo facilius ad intellectum peruenirent. nunc quem
-                admodum singulae <milestone unit="page" n="p. 50 Thulin"/> tractari debeant
+                admodum singulae <milestone unit="page" n="p.50Thulin"/> tractari debeant
                 persequendum est. respicio enim quantum sit quod mensori iniungatur, et puto
                 diligentius exequenda quae ad prouidentiam pertinenti<supplied>a</supplied> sunt
                 artificis. difficillimus autem locus hic est, quod mensori iudicandum est; sed nec
@@ -796,7 +793,7 @@
                 officium et hominem et artificem exigit egregium. erat aequissimum et in
                     aduocatione<del>m</del> eandem fidem exhiberi in controuersiam a mensoribus. sed
                 hoc possessores aequo animo ferre non possunt: nam cum his ueritas exposita est,
-                aduersus sinceritatem artis facere cogunt. <milestone unit="page" n="p. 51 Thulin"/>
+                aduersus sinceritatem artis facere cogunt. <milestone unit="page" n="p.51Thulin"/>
                 multa sunt in professione quae generaliter pro ueris offerantur, multa quae
                 specialiter, quaedam quae argumentaliter. coniecturaliter etiam mentiri artifices
                 coguntur. <gap/>

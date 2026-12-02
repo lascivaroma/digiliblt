@@ -31,7 +31,11 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="book">
+        <citeStructure match="./div" use="@n" unit="chapter" delim=":"/>
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -83,7 +87,7 @@
 
 
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0324.stoa001.digilibLT-lat1">
-         <div type="lib" n="I Spart. Hadr.">
+         <div type="lib" n="ISpart.Hadr.">
             <head>
                <supplied>AELII</supplied> SPARTIANI<lb/>
 DE VITA HADRIANI</head>
@@ -264,7 +268,7 @@ DE VITA HADRIANI</head>
                   <milestone unit="par" n="1"/>In mortuum eum a multis multa sunt dicta. Acta eius inrita fieri senatus volebat.<milestone unit="par" n="2"/>Nec appellatus es<supplied>se</supplied>t divus, nisi Antoninus rogasset.<milestone unit="par" n="3"/>Templum denique ei pro sepulchro aput Puteolos constituit et quinquennale certamen et flamines et sodales et multa alia, quae ad honorem quasi numinis pertinerent.<milestone unit="par" n="4"/>Qua re, ut supra dictum est, multi putant Antoninum Pium dictum. </p>
             </div>
          </div>
-         <div type="lib" n="II Spart. Ael. vel Hel.">
+         <div type="lib" n="IISpart.Ael.velHel.">
             <head>
                <supplied>AELII</supplied> SPARTIANI<lb/>
 AELIVS<lb/>
@@ -327,7 +331,7 @@ Diocletiano Augusto A<supplied>e</supplied>l<supplied>ius</supplied> Spartianus 
                   <milestone unit="par" n="4"/>Haec sunt, quae de Vero Caesare mandanda litteris fuerunt.<milestone unit="par" n="5"/>De quo idcirco non tacui, quia mihi propositum fuit omnes, qui <del>vel</del> post Caesarem dictatorem, hoc est divum Iulium, vel Caesares vel Augusti vel principes appellati sunt, quique in adoptationem venerunt, vel imperatorum filii aut parentes Caesarum nomine consecrati sunt, singulis libris exponere, meae satisfaciens conscientiae, etiamsi multis nulla sit neces<supplied>s</supplied>itas talia requirendi. </p>
             </div>
          </div>
-         <div type="lib" n="III Capitol. Pius">
+         <div type="lib" n="IIICapitol.Pius">
             <head>IVLI CAPITOLINI<lb/>
 ANTONINVS PIVS</head>
             <div type="cap" n="1">
@@ -400,7 +404,7 @@ ANTONINVS PIVS</head>
                   <milestone unit="par" n="3"/>A senatu divus est appellatus cunctis certatim adnitentibus, cum omnes eius pietatem, clementiam, ingenium, sanctimoniam laudarent. Decreti etiam sunt omnes honores, qui optimis principibus ante delati sunt.<milestone unit="par" n="4"/>Meruit et flaminem et circenses et templum et sodales Antoninianos solusque omnium prope principum prorsus <supplied>sine</supplied> civili sanguine et hostili, quantum ad se ipsum pertinet, vixit et qui rite compaietur Numae, cuius felicitatem pietatemque et securitatem cerimoniasque semper obtinuit. </p>
             </div>
          </div>
-         <div type="lib" n="IV Capitol. Aur.">
+         <div type="lib" n="IVCapitol.Aur.">
             <head>MARCI ANTONINI PHILOSOPHI<lb/>
 IVLI CAPITOLINI</head>
             <div type="cap" n="1">
@@ -551,7 +555,7 @@ IVLI CAPITOLINI</head>
                   <milestone unit="par" n="10"/>Enisa est Fabia, ut Faustina mortua in eius matrimonium coiret. Sed ille concubinam sibi adscivit procuratoris uxoris suae filiam, ne tot liberis superduceret novercam. </p>
             </div>
          </div>
-         <div type="lib" n="V Capitol. Ver.">
+         <div type="lib" n="VCapitol.Ver.">
             <head>IVLI CAPITOLINI<lb/>
 VERVS</head>
             <div type="cap" n="1">
@@ -609,7 +613,7 @@ VERVS</head>
                   <milestone unit="par" n="2"/>Nota est fabula, quam Marci non capit vita, quod partem vulvae veneno inlitam, cum eam exsecuisset cultro una parte venenato, Marcus Vero porrexerit.<milestone unit="par" n="3"/>Se<del>a</del>d hoc nefas est de Marco putari, quamvis Veri et cogitata et facta mereantur.<milestone unit="par" n="4"/>Quod nos non in medio relinquemus, sed totam purgatam confutatamque respuimus, cum adhuc post Marcum praeter vestram clementiam, Diocletiane Auguste, imperatorem talem nec adulatio videatur potuisse confingere. </p>
             </div>
          </div>
-         <div type="lib" n="VI Gallican. Avid.">
+         <div type="lib" n="VIGallican.Avid.">
             <head>AVIDIVS <supplied>CASSIVS</supplied>
                <lb/>
 VVLCACII GALLICANI V. C.</head>
@@ -690,7 +694,7 @@ VVLCACII GALLICANI V. C.</head>
                   <milestone unit="par" n="1"/>Nam extat epistola eius ad generum suum iam imperatoris huiusmodi:<milestone unit="par" n="2"/>‘misera res publica, quae istos divitiarum cupidos et divites patitur.<milestone unit="par" n="3"/>Miser<del>a</del> Marcus, homo sane optimus, qui, dum clemens dici cupit, eos patitur vivere, quorum ipse non probat vitam.<milestone unit="par" n="4"/>Vbi Lucius Cassius, cuius nos frustra tenet nomen? Vbi Marcus ille Cato Censorius? Vbi omnis disciplina maiorum? Quae olim quidem intercidit, nunc vero nec quaeritur.<milestone unit="par" n="5"/>Marcus Antoninus philosophatur et quaerit de elementis et de animis et de honesto et iusto nec sentit pro re p.<milestone unit="par" n="6"/>Vides multis opus esse gladiis, multis elogiis, ut in antiquum statum publica forma reddatur.<milestone unit="par" n="7"/>Ego vero istis praesidibus provinciarum — an ego proconsules, an ego praesides putem, qui ob hoc sibi a senatu et ab Antonino provincias datas credunt, ut luxurientur, ut divites fiant?<milestone unit="par" n="8"/>Audisti praef. praetorii nostri philosophi ante triduum quam fieret mendicum et pauperem, sed subito divitem factum. Vnde, quaeso, nisi de visceribus rei p. provincialiumque fortunis? Sint sane divites, sint locupletes: aerarium publicum refer<supplied>c</supplied>ient; tantum di faveant bonis partibus: reddent Cassiani rei p. principatum.’ Haec epistola eius indicat, quam severus et quam tristis futurus fuerit imperator. </p>
             </div>
          </div>
-         <div type="lib" n="VII Lampr. Comm.">
+         <div type="lib" n="VIILampr.Comm.">
             <head>
                <supplied>COMMODVS</supplied> ANTONINVS<lb/>
 AELI LAMPRIDI</head>
@@ -796,7 +800,7 @@ AELI LAMPRIDI</head>
                   <milestone unit="par" n="1"/>Et cum iussu Pertinacis Livius La<del>u</del>rensis, procurator patrimonii, Fabio Chiloni consuli designato dedisset, per noctem Commodi cadaver sepultum.<milestone unit="par" n="2"/>Senatus adclamavit: ‘quo auctore sepelierunt?<milestone unit="par" n="3"/>Parricida sepultus <del>s</del>eruatur, trahatur.’ Cingius Severus dixit: ‘iniuste sepultus est. Qua pontifex dico, hoc collegium pontificum dicit.<milestone unit="par" n="4"/>Quoniam laeta <supplied>ia</supplied>m percensui, nunc convertar ad necessaria: censeo, quae is, qui non nisi ad perniciem civium et ad dedecus suum vixit, ob honorem suum decerni coegit, abolenda<del>s</del>.<milestone unit="par" n="5"/>Statuas, quae undique sunt, abolendas, nomenque ex omnibus privatis publi<supplied>ci</supplied>sque monumentis eradendum mensesque his nominibus nuncupandos, quibus nuncupabantur, cum primum illud malum in re publica incubuit.’ </p>
             </div>
          </div>
-         <div type="lib" n="VIII Capitol. Pert.">
+         <div type="lib" n="VIIICapitol.Pert.">
             <head>
                <supplied>HELVIVS</supplied> PERTINAX<lb/>
 IVLI CAPITOLINI</head>
@@ -877,7 +881,7 @@ IVLI CAPITOLINI</head>
                   <milestone unit="par" n="6"/>Natus autem kal. Augustis Vero et Bibulo conss. interfectus est V. kal. Apr. Falcone et Claro conss. Vixit annis LX mensibus VII diebus XXVI. Imperavit mensibus II diebus XXV.<milestone unit="par" n="7"/>Congiarium dedit populo denarios centenos. Praetorianis promisit duodena milia nummum, sed dedit sena. Quod exercitibus promisstun est, datum non est, quia mors eum praevenit.<milestone unit="par" n="8"/>Horruisse autem illum imperium epistula docet, quae vitae illius a Mario Maximo apposita est. Quam ego inseri ob nimiam longitudinem nolui. </p>
             </div>
          </div>
-         <div type="lib" n="IX Spart. Did.">
+         <div type="lib" n="IXSpart.Did.">
             <head>DIDIVS IVLIANVS<lb/>
 AELI SPARTIANI</head>
             <div type="cap" n="1">
@@ -930,7 +934,7 @@ AELI SPARTIANI</head>
                   <milestone unit="par" n="3"/>Vixit annis quinquaginta sex mensibus quattuor. Imperavit mensibus duobus diebus quinque.<milestone unit="par" n="4"/>Reprehensum in eo praecipue, quod eos, quos regere auctoritate sua debuerat, regendae rei p. sibi praesules ipse fecisset. </p>
             </div>
          </div>
-         <div type="lib" n="X Spart. Sept. Sev.">
+         <div type="lib" n="XSpart.Sept.Sev.">
             <head>AELI SPARTIANI<lb/>
 SEVERVS</head>
             <div type="cap" n="1">
@@ -1050,7 +1054,7 @@ SEVERVS</head>
                   <milestone unit="par" n="3"/>Cum Septizodium faceret, nihil aliud cogitavit quam ut ex Africa venientibus suum opus occurreret<milestone unit="par" n="4"/>et, nisi absente <supplied>e</supplied>o per<del>e</del> praefectum urbis medium simulacrum eius esset locatum, aditum Palatinis aedibus, id est regium <supplied>in</supplied> atrium, ab ea parte facere voluisse perhibetur.<milestone unit="par" n="5"/>Quod etiam post Alexander cum vellet facere, ab aruspicibus dicitur esse prohibitus, cum hoc sciscitans non litasset. </p>
             </div>
          </div>
-         <div type="lib" n="XI Spart. Pesc.">
+         <div type="lib" n="XISpart.Pesc.">
             <head>PESCENNIVS NIGER<lb/>
                <supplied>AELI SPARTIANI</supplied>
             </head>
@@ -1148,7 +1152,7 @@ SEVERVS</head>
                   <milestone unit="par" n="7"/>Quos quidem versus Severus eradi noluit, cum hoc ei et praefecti suggererent et officiorum magistri, addens:<milestone unit="par" n="8"/>‘si talis fuit, sciant omnes, qualem vicerimus; si talis non fuit, putent omnes nos talem vicisse: immo sic sit, quia fuit talis.’ </p>
             </div>
          </div>
-         <div type="lib" n="XII Capitol. Alb.">
+         <div type="lib" n="XIICapitol.Alb.">
             <head>VITA CLODII ALBINI<lb/>
 IVLII CAPITOLINI</head>
             <div type="cap" n="1">
@@ -1237,7 +1241,7 @@ IVLII CAPITOLINI</head>
                   <milestone unit="par" n="6"/>Has litteras cum Pertinax invenisset, in Albini odium publica<del>sset</del>vit. Quare Albinus occidendi Pertinacis Iuliano auctor fuit. </p>
             </div>
          </div>
-         <div type="lib" n="XIII Spart. Carac.">
+         <div type="lib" n="XIIISpart.Carac.">
             <head>ANTONINVS CARACALLVS<lb/>
                <supplied>AELI SPARTIANI</supplied>
             </head>
@@ -1303,7 +1307,7 @@ IVLII CAPITOLINI</head>
                   <milestone unit="par" n="5"/>Hic tamen omnium durissimus et, ut uno conplectamur verbo, parricid<del>i</del>a et incestus, patris, matris, fratris inimicus, a Macrino, qui eum occiderat, timore militum et maxime praetorian<supplied>or</supplied>um inter deos relatus est.<milestone unit="par" n="6"/>Habet templum, habet salios, habet sodales Antoninianos, qui Faustinae templum et divale nomen eripuit,<milestone unit="par" n="7"/>certe templum, quod ei sub Tauri radicibus fundaverat maritus, in quo postea filius huius Heliogabalus Antoninus sibi vel Iovi<del>s</del> Syrio vel Soli — incertum id est — templum fecit. </p>
             </div>
          </div>
-         <div type="lib" n="XIV Spart. Geta">
+         <div type="lib" n="XIVSpart.Geta">
             <head>ANTONINVS GETA<lb/>
                <supplied>AELI SPARTIANI</supplied>
             </head>
@@ -1342,7 +1346,7 @@ IVLII CAPITOLINI</head>
                   <milestone unit="par" n="1"/>Funus Getae accuratius fuisse dicitur quam eius, qui fratri videretur occisus.<milestone unit="par" n="2"/>Inlatusque est maiorum sepulchro, hoc est Severi, quod est in Appia via euntibus ad portam dextra<del>m</del>, specie Septizodii extructum, quod sibi ille vivus ornaverat.<milestone unit="par" n="3"/>Occidere voluit et matrem Getae, novercam suam, quod fratrem lugeret, et mulieres, quas post reditum de curia flentes repperit.<milestone unit="par" n="4"/>Fuit praeterea eius inmanitatis Antoninus, ut his praecipue blandiretur, quos ad necem destinabat, ut eius magis blandimentum timeretur quam iracundia.<milestone unit="par" n="5"/>Mirum sane omnibus videbatur, quod mortem Getae totiens etiam ipse fleret, quotiens nominis eius mentio fieret, quotiens imago videretur aut statua.<milestone unit="par" n="6"/>Varietas autem tanta fuit Antonini Bassiani, immo <supplied>tan</supplied>ta sitis caedis, ut modo fautores Getae, modo inimicos occideret, quos fors obtulisset. Quo facto magis Geta desiderabatur. </p>
             </div>
          </div>
-         <div type="lib" n="XV Capitol. Opil.">
+         <div type="lib" n="XVCapitol.Opil.">
             <head>OPILIVS MACRINVS<lb/>
 IVLI CAPITOLINI</head>
             <div type="cap" n="1">
@@ -1452,7 +1456,7 @@ IVLI CAPITOLINI</head>
                   <milestone unit="par" n="3"/>Haec de Macrino nobis sunt cognita multis aliqua variantibus, ut se habet <del>h</del>om<del>i</del>nis historia.<milestone unit="par" n="4"/>Quae de plurimis collecta serenitati<del>s</del> tuae, Diocletiane Auguste, detulimus, quia te cupidum veterum imperatorum esse perspeximus. </p>
             </div>
          </div>
-         <div type="lib" n="XVI Lampr. Diad.">
+         <div type="lib" n="XVILampr.Diad.">
             <head>DIADVMENVS ANTONINVS<lb/>
                <supplied>AELII</supplied> LAMPRIDII</head>
             <div type="cap" n="1">
@@ -1523,7 +1527,7 @@ IVLI CAPITOLINI</head>
                   <milestone unit="par" n="4"/>Interfectis igitur ambobus et capitibus pilo circumlatis in Marcum Aurelium Antoninum caritate nominis inclinavit exercitus. Is filius Bassiani Caracalli ferebatur.<milestone unit="par" n="5"/>Erat autem templi Heliogabali<del>s</del> sacerdos, homo omnium inpurissimus et qui fato quodam Romanum deformarit imperium. De quo quidem, quia multa sunt, loco suo disseram. </p>
             </div>
          </div>
-         <div type="lib" n="XVII Lampr. Heliog.">
+         <div type="lib" n="XVIILampr.Heliog.">
             <head>AELI LAMPRIDII<lb/>
 ANTONINVS HELIOGABALVS</head>
             <div type="cap" n="1">
@@ -1704,7 +1708,7 @@ ANTONINVS HELIOGABALVS</head>
                   <milestone unit="par" n="1"/>Haec sunt de Heliogabalo, cuius vitam me invitum et retractantem ex Graecis Latinisque collectam scribere ac tibi offerre voluisti, cum iam aliorum ante tulerimus.<milestone unit="par" n="2"/>Scribere autem ordiar, qui post sequentur. Quorum Alexander optimus et cum cura dicendus e<supplied>s</supplied>t annorum tredecim princeps, semestres alii et vix annui et bimi, Aurelianus praecipuus et horum omnium decus auctor tui generis Claudius.<milestone unit="par" n="3"/>De quo<del>d</del> vereor ad clementiam tuam scribens vera dicere<del>nt</del>, ne malivolis adulator videar esse, sed absolvar contra livorem inproborum, cum et apud alios clarum esse perspexerint.<milestone unit="par" n="4"/>Hi<supplied>s</supplied> iungendi sunt Diocletianus, aurei parens saeculi, et Maximianus, ut vulgo dicitur, ferrei, ceterique ad pietatem tuam.<milestone unit="par" n="5"/>Te vero, Auguste venerabilis, multis paginis <del>h</del>isdemque disertioribus illi prosequentur, quibus id felicior natura detulerit.<milestone unit="par" n="6"/>His addendi sunt Licinius, Severus, Alexander atque Maxentius, quorum omnium ius in dicionem tuam venit, sed ita ut nihil eorum virtuti derogetur.<milestone unit="par" n="7"/>Non enim ego id faciam, quod plerique scriptores solent, ut de his detraham, qui victi sunt, cum intellegam gloriae tuae accedere, si omnia de illis, quae bona in se habuerint, vera praedicaro. </p>
             </div>
          </div>
-         <div type="lib" n="XVIII Lampr. Alex.">
+         <div type="lib" n="XVIIILampr.Alex.">
             <head>ALEXANDER SEVERVS<lb/>
 AELI LAMPRIDII</head>
             <div type="cap" n="1">
@@ -2068,7 +2072,7 @@ AELI LAMPRIDII</head>
                   <milestone unit="par" n="1"/>Et ut scias, qui viri in eius consilio fuerint: Fabius Sabinus, Sabini insignis viri filius, Cato temporis sui, Domitius Vlpianus, iuris peritissimus, Aelius Gordianus, Gordiani imperatoris . . . ipsa res, vir<del>i</del> insignis; Iulius Paulus, iuris peritissimus; Claudius Venacus, orator amplissimus; Catilius Severus, cognatus eius, vir omnium doctissimus; Aelius Serenianus, omnium vir sanctissimus; Quintilius Marcell<del>i</del>us, quo meliorem ne historiae quidem continent.<milestone unit="par" n="2"/>His tot atque aliis talibus viris quid mali potuit cogitari vel fieri, cum ad bonum consentirent?<milestone unit="par" n="3"/>Et hos quidem malorum cohors depulerat, quae circumvenerat Alexandrum primis diebus, sed prudentia iuvenis occisis atque depulsis et amicitia ista sancta convaluit.<milestone unit="par" n="4"/>Hi sunt, qui bonum principem Su<supplied>r</supplied>um fecerunt, et item amici mali, qui Romanos pessimos etiam posteris tradiderunt suis vitiis laborantes. </p>
             </div>
          </div>
-         <div type="lib" n="XIX Capitol. Maximin.">
+         <div type="lib" n="XIXCapitol.Maximin.">
             <head>MAXIMINI DVO<lb/>
 IVLI CAPITOLINI</head>
             <div type="cap" n="1">
@@ -2193,7 +2197,7 @@ IVLI CAPITOLINI</head>
                <p>
                   <milestone unit="par" n="1"/>Senatus consultum hoc fuit: recitatis in senatu<del>s</del> per Balbinum Augustum litteris adclamavit <supplied>senatus</supplied> :<milestone unit="par" n="2"/>‘senatus hostes, populi R. hostes dii persecuntur. Iuppiter optime, tibi gratias. Ap<del>p</del>ollo venerabilis, tibi gratias. Maxime Auguste, tibi gratias. Balbine Auguste, tibi gratias. Divis Gordianis templa decernimus.<milestone unit="par" n="3"/>Maximini nomen olim erasum nunc animis eradendum. Hostis publici caput in profluentem abiciatur. Corpus eius nemo sepeliat. Qui senatui mortem minatus est, ut merebatur, occisus est. Qui.senatui vincla minatus est, ut debebat, interemptus est.<milestone unit="par" n="4"/>Sanctissimi imperatores, gratias vobis agimus. Maxime, Balbine, Gordiane, di vos servent. Victores hostium omnes desideramus. Praesentiam Maximi omnes desideramus. Balbine Auguste, dii te servent. Praesentem annum consules vos ornetis. In loco Maximi<supplied>ni</supplied> Gordianus sufficiatur.’<milestone unit="par" n="5"/>Post rogatus sententiam Cuspidius Celerinus haec verba habuit: ‘p. c., eraso nomime Maximinorum appellatisque divis Gordianis victoriae causa principibus nostris Maximo, Balbino et Gordiano statuas cum elephantis decernimus, currus triumfales decernimus, statuas equestres decernimus, troph<supplied>a</supplied>ea decernimus.’<milestone unit="par" n="6"/>Post haec misso senatu supplicationes per totam urbem decretae.<milestone unit="par" n="7"/>Victores principes in Palatium se receperunt, de quorum vita in alio libro deinceps dicemus. </p>
             </div>
-            <div type="cap" n="27 (1)">
+            <div type="cap" n="27(1)">
                <p>
                   <hi rend="bold">
                      <supplied>MAXIMINVS IVNIOR</supplied>
@@ -2209,13 +2213,13 @@ IVLI CAPITOLINI</head>
                <p>
                   <milestone unit="par" n="5"/>Grammatico Latino usus est Filemone, iuris perito Modestino, oratore Titiano, filio Titiani seniori<supplied>s</supplied>, qui provinciarum libros pulcherrimos scripsit et qui dictus est simia temporis sui, quod cuncta esset imitatus. Habuit et Graecum r<supplied>h</supplied>et<del>h</del>orem Eugamium sui temporis clarum.<milestone unit="par" n="6"/>Desponsa illi erat Iunia Fadilla, proneptis Antoni<supplied>ni</supplied>, quam postea accepit Toxotius, eiusdem familiae senator, qui perit post praeturam, cuius etiam poemata exstant.<milestone unit="par" n="7"/>Manserunt autem apud ea<supplied>m</supplied> arrae regiae, quae tales, ut Iunius Cordus loquitur, (harum rerum persecutor es<supplied>t</supplied>) fuisse dicuntur:<milestone unit="par" n="8"/>monoli<supplied>n</supplied>um de albis novem, reticulum cum prasinis undecim, dextrocherium cum costula de <supplied>h</supplied>yac<del>h</del>in<del>c</del>t<supplied>h</supplied>is quattuor praeter vestes, auratas et omnes regias, ceteraque insignia sponsaliorum. </p>
             </div>
-            <div type="cap" n="28 (2)">
+            <div type="cap" n="28(2)">
                <p>
                   <milestone unit="par" n="1"/>Adulescens autem ipse Maximinus superbiae fuit insolentissimae, ita ut etiam, cum pater suus, homo crudelissimus, plerisque honoratis adsurgeret, ille resideret,<milestone unit="par" n="2"/>vitae laetioris, vini parcissimus, cibi avidus, maxime silvestris, ita ut nonnisi aprunam, anates, grues et omnia captiva ederet.<milestone unit="par" n="3"/>Infamabant eum ob nimiam pulchritudinem amici Maximi et Balbini et Gordiani et maxime senatores,<milestone unit="par" n="4"/>qui speciem illam velut divinitus lapsam incorruptam esse noluerunt. Denique illo tempore, quo circum Aquileiam muros circumiens cum patre deditionem urbis petebat, nihil aliud ei quam spurcities obiecta est, quae longe ab illius fuit vita.<milestone unit="par" n="5"/>Vestibus tam adcuratus fuit, ut nulla mulier nitidior esset in mundo.<milestone unit="par" n="6"/>Amicis paternis inmane quantum obsecutus est, sed ut donaret ac largiretur.<milestone unit="par" n="7"/>Nam in salutationibus superbissimus erat et manum porrigebat et genua sibi osculari patiebatur, nonnumquam etiam pedes; quod numquam passus est senior Maximinus, qui dicebat: ‘dii prohibeant, ut quisquam ingenuorum pedibus meis osculum figat.’ </p>
                <p>
                   <milestone unit="par" n="8"/>Et quoniam ad Maximi<supplied>num</supplied> s<supplied>eniorem</supplied> revertimur, res iucunda praetereunda<del>m</del> non est. Nam cum esset Maximinus pedum, ut diximus, octo et pro<del>e</del>pe semis, calciamentum eius, id est campagum regium, quidam in luco, qui est inter Aquileiam et Arciam, posuerunt, quod constitit pede<del>m</del> maius fuisse hominis vestigio mensura.<milestone unit="par" n="9"/>Vnde etiam vulgo tractum est, cum de longis et ineptis hominibus diceretur ‘caliga Maximini’.<milestone unit="par" n="10"/>Quod idcirco indidi, ne, quis Cordum legeret, me praetermisisse crederet aliquid, quod ad rem pertineret. Sed redeam ad filium. </p>
             </div>
-            <div type="cap" n="29 (3)">
+            <div type="cap" n="29(3)">
                <p>
                   <milestone unit="par" n="1"/>De hoc adulescente Alexander Aurelius ad matrem suam scribit Mam<supplied>a</supplied>eam, cupiens ei sororem suam Theocliam dare, in haec verba:<milestone unit="par" n="2"/>‘mi mater, si Maximinus senior dux noster et quidem optimus non aliquid in se barbarum contineret, iam ego Maximino iuniori Theocliam tuam dedissem.<milestone unit="par" n="3"/>Sed timeo, ne soror mea Graecis munditiis erudita barbarum socerum ferre non possit, quamvis ipse adulescens et pulcher et scolasticus et ad Graecas munditias eruditus esse videatur.<milestone unit="par" n="4"/>Haec quidem cogito, sed te tamen consulo, utrum Maximinum, Maximini filium, generum velis an Messalam ex familia nobili, oratorem potentissimum eundemque doctissimum et, nisi fallor, in rebus bellicis, si adplicetur, fortem futurum.’<milestone unit="par" n="5"/>Haec Alexander de Maximino. De quo nos nihil amplius habemus quod dicere.</p>
                <p>
@@ -2223,28 +2227,28 @@ IVLI CAPITOLINI</head>
                <p>
                   <milestone unit="par" n="10"/>Haec sunt quae de puero sciri et <del>di</del>dici decuit. Reliqua qui volet nosse de rebus Veneriis et amatoriis, quibus eum Cordus aspergit, eundem legat; nos enim hoc loco finem libri faciemus, ad alia, ut iubetur velut publico iure, properantes. </p>
             </div>
-            <div type="cap" n="30 (4)">
+            <div type="cap" n="30(4)">
                <p>
                   <milestone unit="par" n="1"/>Omina sane imperii haec fuerunt: serpens dormienti caput circumdedit. Posita ab eodem vitis intra annum ingentes uvas purpureas attulit et mirae magnitudinis facta est.<milestone unit="par" n="2"/>Scutum eius sub sole arsit. Lanceola sic fissa est fulmine, ut tota etiam per ferrum finderetur et duas partes faceret. Quando dixerunt haruspices duos imperatores non diuturnos ex una domo isdem nominibus futuros.<milestone unit="par" n="3"/>Lorica patris eius non, ut solet, ferrugine sed tota purpureo colore infecta a plurimis visa est.<milestone unit="par" n="4"/>Filio autem haec fuerunt: cum grammatico daretur, quaedam parens sua libros <supplied>H</supplied>omericos omnes purpureos dedit aureis litteris scriptos.<milestone unit="par" n="5"/>Ipse puerulus cum ad cenam ab Alexandro esset rogatus in patria honorem, quod ei deesset vestis c<del>a</del>enatoria, ipsius Alexandri accepit.<milestone unit="par" n="6"/>Cum infans esset, subito per publicum veniente vehiculo Antonini Caracalli, quod vacuum erat, conscendit et sedit et vix aegreque a mulionibus carrucariis deturbatus est.<milestone unit="par" n="7"/>Nec defuerunt, qui cavendum infantem dicerent Caracallo. Tum ille dixit: ‘longe est, ut mihi iste succedat.’ Erat enim illo tempore interignobiles et nimis parvus. </p>
             </div>
-            <div type="cap" n="31 (5)">
+            <div type="cap" n="31(5)">
                <p>
                   <milestone unit="par" n="1"/>Mortis omina haec fuerunt: venienti contra Maximum et Balbinum Maximino cum filio mulier quaedam passis crinibus occurrit lugubri habitu et exclamavit: ‘Maximini, Maximini, Maximini’, neque quicquam amplius dixit et mortua est; videbatur enim dicere voluisse: ‘succurrite.’<milestone unit="par" n="2"/>Canes circa tentorium eius in secunda mansione ultra duodecim ulularunt et animam quasi flendo posuerunt ac prima luce mortui sunt depr<del>a</del>ehensi.<milestone unit="par" n="3"/>Lupi urbem quingenti simul ingressi sunt <del>in eam urbem</del>, in qua<supplied>m</supplied> se Maximinus contulerat; plerique dicunt Hemonam, alii Archimeam, certe quae deserta a civibus venienti Maximino patuit.<milestone unit="par" n="4"/>Longum est omnia persequi, quae qui scire desiderat, is velim, ut saepe dixi, legat Cordum, qui haec omnia usque ad fabellam scripsit. </p>
                <p>
                   <milestone unit="par" n="5"/>Sepulchra eorum nulla extant. In prof<supplied>l</supplied>uentem enim cadavera eorum missa sunt, et capita eorum in campo Martio insultante populo exusta. </p>
             </div>
-            <div type="cap" n="32 (6)">
+            <div type="cap" n="32(6)">
                <p>
                   <milestone unit="par" n="1"/>Scribit Aelius Sabinus, quod praetermittendum non fuit, tantam pulchritudinem oris fuisse in filio, ut etiam caput eius mortui iam nigrum, iam sordens, iam maceratum, diffluente tabo, vel<supplied>ut</supplied> umbra pulchri oris videretur.<milestone unit="par" n="2"/>Denique cum ingens gaudium esset, quod caput Maximini videretur, prope par maeror erat, quod et filii pariter portaretur.<milestone unit="par" n="3"/>Addidit Dexippus tantum odium fuisse Maximini, ut interfectis Gordianis viginti viros senatus creaverit, quos opponeret Maximino. In quibus fuerunt Balbinus et Maximus, quos contra eum imperatores fecerunt.<milestone unit="par" n="4"/>Idem addidit in conspectu<del>m</del> Maximini iam deserti a militibus et praefectum praetorio ipsius et filium eius occisum.<milestone unit="par" n="5"/>Nec desunt historici, qui dicant ipsum Maximinum, ubi desertus est et ubi filium interemptum ante oculos suos vidit, manu sua se interfecisse, ne quid ei muliebre contingeret. </p>
             </div>
-            <div type="cap" n="33 (7)">
+            <div type="cap" n="33(7)">
                <p>
                   <milestone unit="par" n="1"/>Praetereundum ne illud quidem est, quod tanta fide Aquileienses contra Maximinum pro senatu fuerunt, ut funes de capillis mulie<supplied>b</supplied>ribus facerent, cum deessent nervi ad sagittas emittendas.<milestone unit="par" n="2"/>Quod aliquando Romae dicitur factum, unde in honorem matronarum templum Veneri Calvae senatus dicavit.</p>
                <p>
                   <milestone unit="par" n="3"/>Sane quod nullo in loco tacendum est: cum et Dexippus et Arrianus et multi alii Graeci scripserint Maximum et Balbinum imperatores contra Maximinum factos, Maximum autem cum exercitu<del>m</del> missum et apud Ravennam bellum parasse, Aquileia<supplied>m</supplied> autem nisi victorem non vidisse, Latini scriptor<del>or</del>es non Maximum sed Puppienum contra Maximinum apud Aquileiam pugnasse dixerunt eundemque vicisse.<milestone unit="par" n="4"/>Qui error unde natus sit, scire non possum, nisi forte idem est Puppienus qui Maximus.<milestone unit="par" n="5"/>Quod ideo testatum posui, ne quis me hoc nescisse crederet, quod re vera ma<supplied>g</supplied>num stuporem ac miraculum creat. </p>
             </div>
          </div>
-         <div type="lib" n="XX Capitol. Gord.">
+         <div type="lib" n="XXCapitol.Gord.">
             <head>GORDIAN<supplied>I TR</supplied>ES<lb/>
                <supplied>IVLI CAPITOLINI</supplied>
             </head>
@@ -2430,7 +2434,7 @@ IVLI CAPITOLINI</head>
                   <milestone unit="par" n="2"/>Gordiano sepulchrum milites apud Circe<supplied>s</supplied>ium castrum fecerunt in finibus Persidis, titulum huius modi addentes et Graecis et Latinis et Persicis et Iudaicis et Aegyptiacis litteris, ut ab omnibus lege<supplied>re</supplied>tur:<milestone unit="par" n="3"/>‘divo Gordiano victori Persarum, victori Gothorum, victori Sarmatarum, depulsori Romanarum seditionum, victori Germanorum, sed non victori Philipporum.’<milestone unit="par" n="4"/>Quod ideo videbatur additum, quia in campis Philippis ab Alanis tumultuario proelio victus abscesserat, simul etiam quod a Philippis videbatur occisus.<milestone unit="par" n="5"/>Quem titulum evertisse Licinius dicitur eo tempore, quo est nanctus imperium, cum se vellet videri a Philippis originem trahere.<milestone unit="par" n="6"/>Quae omnia, Constantine maxime, idcirco sum <supplied>per</supplied>secutus, ne quid tuae cognitioni deesset, quod dignum scientia videretur. </p>
             </div>
          </div>
-         <div type="lib" n="XXI Capitol. Max. Balb.">
+         <div type="lib" n="XXICapitol.Max.Balb.">
             <head>MAXIMVS <supplied>ET BALBINVS<lb/>
 IVLI CAPITOLINI</supplied>
             </head>
@@ -2525,7 +2529,7 @@ IVLI CAPITOLINI</supplied>
                   <milestone unit="par" n="1"/>Haec epistola probat Puppienum eundem esse, qui a plerisque Maximus dicitur.<milestone unit="par" n="2"/>Si quidem per haec tempora apud Graecos non facile Puppienus, apud Latinos non facile Maximus inveniatur, et ea, quae gesta sunt contra Maximinum, modo a Puppieno modo a Maximo acta dicantur. </p>
             </div>
          </div>
-         <div type="lib" n="XXII Treb. Valer. vel Val.">
+         <div type="lib" n="XXIITreb.Valer.velVal.">
             <head>
                <supplied>TREBELLI POLLIONIS</supplied>
                <lb/>
@@ -2576,7 +2580,7 @@ VALERIANI DVO</head>
                   <milestone unit="par" n="4"/>Non puto plus aliquid vel de maiore Valeriano vel de iuniore requirendum.<milestone unit="par" n="5"/>Et quoniam vereor, ne modum voluminis transeam, si Gallienum, Valeriani filium, de quo iam mul<supplied>tus</supplied> . . . . . . . . . . . nobis fuit se<supplied>rmo</supplied> . . . . . . . . . . . vel Saloninum fi<supplied>lium</supplied> etiam . . . . . . Gallieni, qui e<supplied>t . . . . . . . . . . . . Gal</supplied>lienus est dic<supplied>tus</supplied> . . . . . . . . . . . . libro adiunc<supplied>to</supplied> . . . . . . . . . . . . . . . ad aliud volumen transeam . . . . . . semper enim me vobis dedidi . . et famae, cui negare nihil possum. </p>
             </div>
          </div>
-         <div type="lib" n="XXIII Treb. Gall.">
+         <div type="lib" n="XXIIITreb.Gall.">
             <head>
                <supplied>TREBELLI POLLIONIS</supplied>
                <lb/>
@@ -2682,7 +2686,7 @@ GALLIENI DVO</head>
                <p>
                   <milestone unit="par" n="6"/>Longum est eius cuncta in litteras mittere, quae qui volet scire, legat Palfurium Suram, qui ephemeridas eius vitae composuit. Nos ad Saloninum revertamur. </p>
             </div>
-            <div type="cap" n="19 (1)">
+            <div type="cap" n="19(1)">
                <p>
                   <hi rend="bold">SALONINVS GALLIENVS</hi>
                   <lb/>
@@ -2692,11 +2696,11 @@ GALLIENI DVO</head>
                <p>
                   <milestone unit="par" n="7"/>Et haec quidem de Gallieno hoc interim libro dixisse suffi<supplied>ci</supplied>et. Nam et multa iam in Valeriani vita, <supplied>multa</supplied> in libro, qui de triginta tyrannis inscribendus est, iam loquemur, quae iterari ac saepius dici minus utile videbatur.<milestone unit="par" n="8"/>Huc accedit quod quaedam etiam studiose praetermisi, ne eius posteri multis rebus editis laederentur. </p>
             </div>
-            <div type="cap" n="20 (2)">
+            <div type="cap" n="20(2)">
                <p>
                   <milestone unit="par" n="1"/>Scis enim ipse, quales homines cum his, qui aliqua de maioribus eorum scripserint, quantum gerant bellum, nec ignota esse arbitror, quae dixit Marcus Tullius in Hortensio, quem ad exemplum protreptici scripsit.<milestone unit="par" n="2"/>Vnum tamen ponam, quod iucunditatem quandam sed vulgarem habuit, morem tamen novum fecit.<milestone unit="par" n="3"/>Nam cum cingula sua plerique militantium, qui ad convivium venerant, ponerent hora convivii, Saloninus puer sive Gallienus his auratos costilatosque balteos rapuisse perhibetur, et, cum esset difficile in aula Palatina requirere quod perisset ac tacitis vul<del>i</del>tibus viri detrimenta pertulissent, postea rogati ad convivium cincti adcubuerunt.<milestone unit="par" n="4"/>Cumque ab his quaereretur, cur non solverent cingulum, respondisse dicuntur: ‘Salonino deferimus’, atque hinc tractum more<supplied>m</supplied>, ut deinceps cum imperatore cincti discumberent.<milestone unit="par" n="5"/>Negare non possum aliun<supplied>d</supplied>e plerisque videri huius rei ortum esse morem: dicunt militare prandium, quod dictum est parandium ab eo, quod ad bellum milites paret, a cinctis initum; cui rei argumentum est, quod a discinctis etiam cum imperator<supplied>e</supplied> c<del>a</del>enatur. Quae idcirco posui, quia digna et memoratu videbantur et cognitu. </p>
             </div>
-            <div type="cap" n="21 (3)">
+            <div type="cap" n="21(3)">
                <p>
                   <milestone unit="par" n="1"/>Nunc transeamus ad viginti tyrannos, qui Gallieni temporibus contemptu mali principis extiterunt. De quibus breviter et pauca dicenda sunt;<milestone unit="par" n="2"/>neque enim digni sunt eorum plerique, ut volumen talium hominum saltim nominibus occuparetur, quamvis aliqui non parum in se virtutis habuisse videantur, multum etiam rei p. profuisse. </p>
                <p>
@@ -2705,7 +2709,7 @@ GALLIENI DVO</head>
                   <milestone unit="par" n="5"/>De anni<supplied>s</supplied> autem Gallieni et Valeriani ad imperium pertinentibus adeo incerta, traduntur, ut, cum quindecim annos eosdem imperasse constet, id est Gallienu<supplied>s</supplied> usque ad quintum decimum pervenisset, Valerianus vero sexto sit captus, alii novem annis, vix decem alii etiam Gallienum imperasse in litteras mittant, cum constet et decennalia Romae ab eodem celebrata, et post decennalia Gothos ab eo victos, cum Odenato pacem factam, cum Aureolo initam esse concordiam, pugnatum contra Postumum, contra Lollianum, multa etiam ab eo gesta, quae ad virtutem, plura tamen, quae ad dedecus pertinebant; <milestone unit="par" n="6"/>nam et semper noctibus popinas dicitur frequentasse et cum lenonibus, mimis scurrisque vixisse. </p>
             </div>
          </div>
-         <div type="lib" n="XXIV Treb. trig. tyr.">
+         <div type="lib" n="XXIVTreb.trig.tyr.">
             <head>
                <supplied>TREBELLI POLLIONIS</supplied>
                <lb/>
@@ -2959,7 +2963,7 @@ TYRANNI TRIGINTA</head>
                   <milestone unit="par" n="7"/>Habes integrum triginta numerum tyrannorum, qui cum malevolis quidem sed bono animo causabaris.<milestone unit="par" n="8"/>Da nunc cuivis libellum non tam diserte quam fideliter scriptum. Neque ego eloquentiam mihi videor pollicitus esse, sed rem, qui hos libellos, quos de vita principum <del>a</del>edidi, non scribo sed dicto, et dicto cum ea festinatione, quam, si quid vel ipse promisero vel tu petieris, sic perurgues, ut respirandi non habeam facultatem. </p>
             </div>
          </div>
-         <div type="lib" n="XXV Treb. Claud.">
+         <div type="lib" n="XXVTreb.Claud.">
             <head>
                <supplied>TREBELLI POLLIONIS</supplied>
                <lb/>
@@ -3065,7 +3069,7 @@ DIVVS CLAVDIVS</head>
                   <milestone unit="par" n="1"/>Habuit et senatus iudicia, priusquam ad imperium perveniret, ingentia. Nam cum esset nuntiatum illum cum Marciano fortiter contra gentes in Illyrico dimicasse, adclamavit senatus:<milestone unit="par" n="2"/>‘Claudi, dux fortissime, haveas! Virtutibus tuis, devotioni tuae! Claudio statuam omnes dicamus. Claudium consulem omnes cupimus.<milestone unit="par" n="3"/>Qui amat rem p., sic agit, qui amat principes, sic agit, antiqui milites sic egerunt. Felicem te, Claudi, iudicio principum, felicem te virtutibus tuis, consulem te, praefectum te. Vivas Valeri e<supplied>t</supplied> ameris a principe.’<milestone unit="par" n="4"/>Longum est tam multa, quam meruit vir ille, perscribere; unum tamen tacere non debeo, quod illum et senatus et populus et ante imperium et in imperio et post imperium sic dilexit, ut satis constet neque Traianum neque Antoninos neque quemquam alium principem sic amatum. </p>
             </div>
          </div>
-         <div type="lib" n="XXVI Vopisc. Aurelian.">
+         <div type="lib" n="XXVIVopisc.Aurelian.">
             <head>FLAVI VOPISCI SYRACVSII<lb/>
 DIVVS AVRELIANVS</head>
             <div type="cap" n="1">
@@ -3326,7 +3330,7 @@ DIVVS AVRELIANVS</head>
                   <milestone unit="par" n="5"/>Habuit tempus praeter seditiones quasdam domesticas fortunatissimum. Populus eum Romanus amavit, senatus et timuit. </p>
             </div>
          </div>
-         <div type="lib" n="XXVII Vopisc. Tac.">
+         <div type="lib" n="XXVIIVopisc.Tac.">
             <head>
                <supplied>FLAVI VOPISCI SYRACVSII</supplied>
                <lb/>
@@ -3395,39 +3399,39 @@ TACITVS</head>
                   <milestone unit="par" n="1"/>Et prima quidem illi cura imperatoris facti haec fuit, ut omnes, qui Aurelianum occiderant, interimere<del>n</del>t, bonos malosve, cum iam ille vindicatus esset.<milestone unit="par" n="2"/>Et quoniam a Maeotide multi barbari eruperant, hos eosdem consilio atque virtute<del>o</del> conp<del>e</del>ressit.<milestone unit="par" n="3"/>Ipsi autem Mae<supplied>o</supplied>tidae ita se gregabant, quasi accitu Aureliani ad bellum Persicum convenissent auxilium daturi nostris, si necessitas postularet.<milestone unit="par" n="4"/>M. Tullius dicit magnificentius esse dicere, quemadmodum <supplied>gesserit quam quemadmodum</supplied> ceperit consulatum: at in isto viro magnificum fuit quod tanta gloria cepit imperium; gessit autem propter brevitatem temporum nihil magnum.<milestone unit="par" n="5"/>Interemptus est enim insidiis militaribus, ut alii dicunt, sexto mense, ut alii, morbo interiit. Tamen constat factionibus eum oppressum mente atque animo defecisse.<milestone unit="par" n="6"/>Hic idem mensem Septembrem Tacitum appellari iussit, idcirco quod eo mense et natus et factus est imperator. </p>
                <p>Huic frater Florianus <supplied>in</supplied> imperio successit, de quo pauca ponenda sunt.</p>
             </div>
-            <div type="cap" n="14 (Flor.1)">
+            <div type="cap" n="14(Flor.1)">
                <p>
                   <milestone unit="par" n="1"/>Hic frater Taciti<del>s</del> germanu<supplied>s</supplied> fuit, qui post fratrem arripuit imperium, non senatus auctoritate sed suo motu, quasi hereditarium esse<supplied>t</supplied> imperium, cum sciret adiuratum esse in senatu Tacitum, ut, cum mori c<supplied>o</supplied>episset, non liberos suos sed optimum aliquem principem faceret.<milestone unit="par" n="2"/>Denique vix duobus mensibus imperium tenuit et occisus est Tarsi a militibus, qui Probum audierant imperare, quem omnis exercitus legerat;<milestone unit="par" n="3"/>tantus autem Probus fuit in<del>te</del> re militari, ut illum senatus optaret, miles eligeret, ipse p. R. adclamationibus peteret.<milestone unit="par" n="4"/>Fuit etiam Florianus morum fratris imitator, nec tamen uuque<supplied>qua</supplied>que. Nam effusionem in eo frater frugi reprehendit, e<supplied>t</supplied> haec ipsa imperandi cupiditas aliis eum moribus ostendit fuisse quam fratrem. </p>
                <p>
                   <milestone unit="par" n="5"/>Duo igitur principes una extiterunt domo, quorum alter sex mensibus, alter vix duobus imperaverunt, quasi quidam interreges inter Aurelianum et Probum. <del>post interregnum principes nuncupati.</del>
                </p>
             </div>
-            <div type="cap" n="15 (Flor.2)">
+            <div type="cap" n="15(Flor.2)">
                <p>
                   <milestone unit="par" n="1"/>Horum statuae fuerunt Interamnae duae pedum tricenum e marmore, quod illic eorum cenotafia constituta sunt in solo proprio; sed deiectae fulmine ita contritae sunt, ut membratim iaceant dissipatae.<milestone unit="par" n="2"/>Quo tempore responsum est ab haruspicibus quandocumque ex eorum familia imperatorem Romanum futurum seu per feminam seu per virum, qui det iudices Parthis ac Persis, qui Francos et <del>h</del>Alamannos sub Romanis legibus habeat, qui per omnem Africam barbarum non relinquat, qui Taprobanis praesidem inponat, qui ad Iuvernam insulam proconsulem mittat, qui Sarmatis omnibus iudicet, qui terram omnem, qua Oceano ambitur, captis omnibus gentibus suam faciat, postea tamen senatui reddat imperium et antiquis legibus vivat, ipse victurus annis centum viginti et sine herede moriturus.<milestone unit="par" n="3"/>Futurum autem eum dixerunt a die fulminis praecipitati<del>s</del> statuisque confractis post annos mille.<milestone unit="par" n="4"/>Non magna haec urbanitas haruspicum fuit, qui principem talem post mille annos futurum esse dixerunt, quia, si post centum annos praedicerent, forte possent eorum depr<del>a</del>ehendi mendacia . . . . . . pollicentes, cum vix remanere talis possit historia.<milestone unit="par" n="5"/>Ego tamen haec idcirco inserenda volumini credidi, ne quis me legens legisse non crederet. </p>
             </div>
-            <div type="cap" n="16 (Flor.3)">
+            <div type="cap" n="16(Flor.3)">
                <p>
                   <milestone unit="par" n="1"/>Tacitus congiarium p. R. intra sex menses vix dedit.<milestone unit="par" n="2"/>Imago eius posita est in Quintiliorum in una tabula quinquiplex, in qua semel togatus, semel clamydatus, semel armatus, semel palliatus, semel venatorio habitu.<milestone unit="par" n="3"/>De qua quidam epigrammatarius ita allusit, ut diceret: ‘non agnosco senem armatum, non clamydatum’ inter cetera, ‘sed agnosco togatum.’<milestone unit="par" n="4"/>Et Floriani liberi et Taciti multi extiterunt, quorum sunt posteri, credo, millesimum annuin expectantes. In quos multa epigrammata scripta sunt, qui<supplied>bus</supplied> iocati sunt aruspices imperium pollicentes. </p>
                <p>
                   <milestone unit="par" n="5"/>Haec sunt, quae de vita Taciti atque Floriani digna memoratu comper<del>r</del>isse <supplied>me</supplied> memini.<milestone unit="par" n="6"/>Nunc nobis adgrediendus est Probus, vir domi forisque conspicuus, vir Aureliano, Traiano, Hadriano, Antoninis, Alexandro, Claudioque praeferendus, nisi quia in illis varia, in hoc omnia praecipua iuncta fuere, qui post Tacitum omnium iudicio bonorum imperator est factus orbemque terrarum pacatissimum gubernavit, dele<del>c</del>tis barbaris gentibus, deletis etiam plurimis tyrannorum, qui eius temporibus extiterunt, de quo dictum est <supplied>dignum esse</supplied>, ut Probus diceretur, etiamsi Probus nomine non fuisset. Quem quidem multi ferunt etiam Sibyllinis libris promissum, qui si diutius fuisset, orbis terrae barbaros non haberet.<milestone unit="par" n="7"/>Haec ego in aliorum vita de Probo credidi praelib<del>er</del>anda, ne dies, <supplied>h</supplied>ora, momentum aliquid sibi vindicaret in me necessitate fatali ac Probo indicto deperirem.<milestone unit="par" n="8"/>Nunc quoniam interim meo studio satisfeci, claudam istud volumen satis factum arbitrans studio et cupiditati meae. </p>
             </div>
-            <div type="cap" n="17 (Flor.4)">
+            <div type="cap" n="17(Flor.4)">
                <p>
                   <milestone unit="par" n="1"/>Omina imperii Tacito haec fuerunt: fanaticus quidam in templo Silvani tensis membris exclamavit: ‘tacita purpura, tacita purpura’, idque septimo. Quod quidem postea om<supplied>i</supplied>ni deputatum est.<milestone unit="par" n="2"/>Vinum, quo libaturus <supplied>Ta</supplied>citus fuerat in templo Herculis Fundani, subito purpureum factum est.<milestone unit="par" n="3"/>Vitis, qu<supplied>a</supplied>e uvas Aminnias albas fereba<del>n</del>t, eo anno, quo ille imperium meruit, <supplied>pur</supplied>purascere . . . . . . plurima purpurea facta sunt.<milestone unit="par" n="4"/>Mortis omina haec fuerunt: patris sepulchrum subito disruptis ianuis se aperuit. Matris umbra se<del>m</del> per diem et Tacito et Floriano velut viventis optulit, nam diversis patribus nati ferebantur. In larario dii omnes seu terrae motu seu casu aliquo conciderunt.<milestone unit="par" n="5"/>Imago Apollinis, quae ab his colebatur, ex summo fastigio in lectulo posita sine hominis cuiuspiam manu deprehensa est. Sed quousque ultra progredimur? Sunt a quibus ista dicantur. Nos ad Probum et ad Probi gesta insignia reseruemus. </p>
             </div>
-            <div type="cap" n="18 (Flor.5)">
+            <div type="cap" n="18(Flor.5)">
                <p>
                   <milestone unit="par" n="1"/>Et quoniam me promisi aliquas epistulas esse positurum, quae creato Tacito principe gaudia senatus ostenderent, his additis finem scribendi faciam.<milestone unit="par" n="2"/>Epistulae publicae: ‘senatus amplissimus curi<supplied>a</supplied>e Carthaginensi salutem dicit. Quod bonum, faustum, felix salutareque sit rei p. orbique Romano, dandi ius imperii, appellandi principis, nuncupandi Augusti ad nos revertit.<milestone unit="par" n="3"/>Ad nos igitur referte, quae magna sunt. Omnis provocatio prae<supplied>fecti</supplied> urbis erit, quae tamen a proconsulibus et ab ordinariis iudicibus emerserit.<milestone unit="par" n="4"/>In quo quidem etiam vestram in antiquum statum redisse credimus dignitatem, si quidem primus hic ordo est, qui recipiendo vim suam ius suum ceteris servat.’<milestone unit="par" n="5"/>Alia epistula: ‘se<del>r</del>natus amplissimus curiae Trevirorum. Vt estis liberi et semper fuistis, laetari vos credimus. Creandi<del>s</del> principis iudicium ad senatum redit, simul etiam praefectur<supplied>a</supplied>e urbanae appellatio universa decreta est.’<milestone unit="par" n="6"/>Eodem modo scriptum est Antioc<supplied>h</supplied>ensibus, Aquileiensibus, Mediolanensibus, Alexandrinis, Thessalonicensibus, Corinthiis et Atheniensibus. </p>
             </div>
-            <div type="cap" n="19 (Flor.6)">
+            <div type="cap" n="19(Flor.6)">
                <p>
                   <milestone unit="par" n="1"/>Privatae autem epistulae haec fuerunt: ‘Autronio Iusto patri Autronius Tiberianus salutem. Nunc te, pater sancte, interesse decuit senatu<supplied>i</supplied> amplissimo, nunc sententiam dicere, cum tantum auctoritas amplissimi ordinis creverit, ut rever<supplied>s</supplied>a<supplied>e</supplied> in antiquum statum rei p. nos principes demus, nos faciamus imperatores, nos denique nuncupemus Augustos.<milestone unit="par" n="2"/>Fac igitur ut convalescas, curiae interfuturus antiqu<supplied>a</supplied>e. Nos recepimus ius proconsulare, redierunt ad praefectum urbi appellationes omnium potestatum et omnium dignitatum.’<milestone unit="par" n="3"/>Item alia: ‘Claudius Sapilianus Cereio M<supplied>a</supplied>eciano patruo salutem. Opti<supplied>nui</supplied>mus, pater sancte, quod semper optavimus: in antiquum statum senatus revertit. Nos principes facimus, nostri ordinis sunt potestates.<milestone unit="par" n="4"/>Gratias exercitui Romano et vere Romano: reddidit nobis, quam semper habuimus potestatem.<milestone unit="par" n="5"/>Abice Ba<del>t</del>ianos Puteolanosque secessus, da te urbi, da te curiae. Floret Roma, floret tota res p.; imperatores damus, principes facimus; possumus et prohibere, qui coepimus facere. Dictum sapienti sat est.’ </p>
                <p>
                   <milestone unit="par" n="6"/>Longum est omnes epistulas c<del>u</del>onectere, quas repperi, quas legi. Tantum illud dico senatores omnes ea esse laetitia elatos, ut in domibus suis omnes albas hostias c<supplied>a</supplied>ederent, imagines frequenter aperi<supplied>r</supplied>ent, albati sederent, convivia sumptuosiora praeb<del>en</del>erent, antiquitatem sibi redditam crederent. </p>
             </div>
          </div>
-         <div type="lib" n="XXVIII Vopisc. Prob.">
+         <div type="lib" n="XXVIIIVopisc.Prob.">
             <head>
                <supplied>FLAVI VOPISCI SYRACVSII</supplied>
                <lb/>
@@ -3558,7 +3562,7 @@ PROBVS</head>
                   <milestone unit="par" n="6"/>Hae<supplied>c</supplied> sunt, quae de Pro<supplied>bi</supplied> vita cognovimus vel quae digna memoratui aestimavimus.<milestone unit="par" n="7"/>Nunc in alio libro, et quidem brevi, de Firmo et Saturnino et Bonoso et Proculo dicemus.<milestone unit="par" n="8"/>Non enim dignum fuit, ut quadrig<supplied>a</supplied>e tyrannorum bono principi miscerentur. Post deinde si vita suppetit, Carum incipiemus propagare cum lib<supplied>e</supplied>ris. </p>
             </div>
          </div>
-         <div type="lib" n="XXIX Vopisc. quatt. tyr.">
+         <div type="lib" n="XXIXVopisc.quatt.tyr.">
             <head>
                <supplied>FLAVI VOPISCI SYRACVSII</supplied>
                <lb/>
@@ -3640,7 +3644,7 @@ PROCVLVS ET BONOS<supplied>VS</supplied>
                   <milestone unit="par" n="9"/>Haec me legisse teneo de Bonoso. Et potui quidem horum vitam praeterire, quos nemo quaerebat, attamen, ne quid fidei deesset, etiam de his, quae didiceram, intimanda curavi. Supersunt mihi Carus, Carinus et Numerianus, nam Diocletianus et qui secuntur stilo maiore dicendi sunt. </p>
             </div>
          </div>
-         <div type="lib" n="XXX Vopisc. Car.">
+         <div type="lib" n="XXXVopisc.Car.">
             <head>
                <supplied>FLAVI VOPISCI SYRACVSII</supplied>
                <lb/>

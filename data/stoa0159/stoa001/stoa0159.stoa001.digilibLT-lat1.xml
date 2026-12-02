@@ -30,14 +30,16 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei/text/body/div/div/div[@n='$1']))"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+      <refsDecl n="default" default="true">
+      <citeStructure match="/TEI/text/body/div" use="@n" unit="recension">
+        <citeStructure match="./div" use="@n" unit="chapter" delim="."/>
+      </citeStructure>
+      </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
          </projectDesc>
          <editorialDecl>
-    
-
             <p>
                <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
             </p>
@@ -65,24 +67,18 @@
       [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
             </p>
          </editorialDecl>
-   
       </encodingDesc>
       <profileDesc>
          <langUsage>
             <language ident="la">Latino</language>
          </langUsage>
       </profileDesc>
-  
    </teiHeader>
-
    <text>
-
-
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0159.stoa001.digilibLT-lat1">
-         <div type="section">
+         <div type="section" n="1">
             <head>Recensio 1</head>
             <p>INCIPIT CHRONICA ISIDORI</p>
-
             <div type="cap" n="1">
                <p> Breuem temporum per generationes et regna primus ex nostris Iulius Africanus sub imperatore Marco Aurelio Antonino simplici historiae stilo elicuit. Dehinc Eusebius Caesariensis atque sanctae memoriae Hieronymus chronicorum canonum multiplicem ediderunt historiam regnis simula c temporibus ordinatam. Post hos alii atque alii, inter quos praecipue Victor Tonnonensis ecclesiae episcopus recensitis praedictorum historiis gesta sequentium aetatum usque ad consulatum Iustini iunioris expleuit.
 </p>
@@ -101,7 +97,7 @@
 </p>
             </div>
             <div type="cap" n="5">
-               <p> 
+               <p>
                   <hi rend="bold">CCCCXXXV</hi> Seth annorum CCV genuit Enos, qui primus <hi rend="italic">coepit inuocare nomen domini</hi>.
 </p>
             </div>
@@ -116,17 +112,17 @@
 </p>
             </div>
             <div type="cap" n="8">
-               <p> 
+               <p>
                   <hi rend="bold">DCCCCLX</hi> Malalehel annorum CLXV genuit Iareth, qui interpretatur descendens siue roborans.
 </p>
             </div>
             <div type="cap" n="9">
-               <p> 
+               <p>
                   <hi rend="bold"> ĪCXXII</hi> Iareth annorum CLXII genuit Enoch, qui translatus est a deo quique etiam nonnulla scripsisse fertur, sed ob antiquitatem suspectae fidei a patribus refutata sunt.
 </p>
             </div>
             <div type="cap" n="10">
-               <p> 
+               <p>
                   <hi rend="bold">ĪCCLXXXVII</hi> Enoch annorum CLXV genuit Matusalam, qui iuxta annorum seriem uixisse quattordecim annis post diluuium reperitur. Propter quod eum nonnulli cum patre suo Enoch, qui translatus fuerat, aliquantulum fuisse, donec diluuium praeteriret, falsa opinione existimant.
 </p>
             </div>
@@ -148,7 +144,7 @@
 </p>
             </div>
             <div type="cap" n="15">
-               <p> 
+               <p>
                   <hi rend="bold">ĪDCXLII </hi>Lamech annorum CLXXXVIII genuit Noe, cuius diuino oraculo arca aedificare iubetur anno aetatis suae quingentesimo.
 </p>
             </div>
@@ -157,7 +153,7 @@
 </p>
             </div>
             <div type="cap" n="17">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪCCXLII</hi> Noe annorum DC factum legitur diluuium, cuius arcam Iosephus sedisse refert in montes Armeniae qui uocatur Ararat.
 </p>
             </div>
@@ -171,22 +167,22 @@
 </p>
             </div>
             <div type="cap" n="20">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪCCCLXXVIIII</hi> Arfatax annorum CXXXV genuit Salam, a quo antiqui Samaritae uel Indii.
 </p>
             </div>
             <div type="cap" n="21">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪDVIIII</hi> Sala annorum CXXX genuit Heber, a quo Hebrei nuncupati sunt.
 </p>
             </div>
             <div type="cap" n="22">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪDCXLIII</hi> Heber annorum CXXXIIII genuit Falech, cuius tempore turris aedificata est factaque linguarum diuisio. Huius turris altitudo quinque milia centum septuaginta quattuor dicitur tenere passuum, paulatim a latioribus in angustiis coartata ut pondus inminens facilius sustentaret. Describunt ibi templa marmorea lapidibus pretiosis auroque distincta et multa alia quae uidentur incredibilia. Hanc turrem Nebroth gigans construxit, qui post confusionem linguarum migrauit inde ad Persas eosque ignem colere docuit.
 </p>
             </div>
             <div type="cap" n="23">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪDCCLXXIII</hi> Falech annorum CXXX genuit Ragau.
 </p>
             </div>
@@ -195,7 +191,7 @@
 </p>
             </div>
             <div type="cap" n="25">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪDCCCCV</hi> Ragau annorum CXXXII genuit Seruch.
 </p>
             </div>
@@ -204,7 +200,7 @@
 </p>
             </div>
             <div type="cap" n="27">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪXXXV</hi> Seruch annorum CXXX genuit Nahor.
 </p>
             </div>
@@ -213,7 +209,7 @@
 </p>
             </div>
             <div type="cap" n="29">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪCXIIII</hi> Nahor annorum LXXVIIII genuit Thara.
 </p>
             </div>
@@ -222,7 +218,7 @@
 </p>
             </div>
             <div type="cap" n="31">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪCLXXXIIII</hi> Thara annorum LXX genuit Abraham.
 </p>
             </div>
@@ -235,12 +231,12 @@
 </p>
             </div>
             <div type="cap" n="34">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪCCLXXXIIII</hi> Abraham annorum C genuit Isaac ex Sarra libera. Nam primum ex ancilla Agar genuerat Ismahel, a quo Ismahelitarum genus, qui postea Agareni, ad ultimum Sarraceni sunt dicti.
 </p>
             </div>
             <div type="cap" n="35">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪCCCXLIIII</hi> Isaac annorum LX genuit geminos, quorum primus Esau. a quo Idumei, secundus Iacob, qui cognominatus est Israhel, a quo et Israhelitae sunt nuncupati.
 </p>
             </div>
@@ -341,7 +337,7 @@
 </p>
             </div>
             <div type="cap" n="59">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪDCCLV</hi> Iosue successor Moysi rexit populum annos XXVII.
 </p>
             </div>
@@ -350,7 +346,7 @@
 </p>
             </div>
             <div type="cap" n="61">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪDCCXCV</hi> Gothonihel annos XL.
 </p>
             </div>
@@ -367,7 +363,7 @@
 </p>
             </div>
             <div type="cap" n="65">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪDCCCLXXV</hi> Aoth annos LXXX.
 </p>
             </div>
@@ -434,7 +430,7 @@
 </p>
             </div>
             <div type="cap" n="81">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪDCCCCLVIII</hi> Abimelech annos III.
 </p>
             </div>
@@ -443,7 +439,7 @@
 </p>
             </div>
             <div type="cap" n="83">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪDCCCCLXXXI</hi> Tola annos XXIII.
 </p>
             </div>
@@ -456,7 +452,7 @@
 </p>
             </div>
             <div type="cap" n="86">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪIII</hi> Iait annos XXII.
 </p>
             </div>
@@ -482,7 +478,7 @@
 </p>
             </div>
             <div type="cap" n="92">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪXVI</hi> Abessa annos VII.
 </p>
             </div>
@@ -521,7 +517,7 @@
 </p>
             </div>
             <div type="cap" n="101">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪLXXXIIII</hi> Heli sacerdos annos XL.
 </p>
             </div>
@@ -534,7 +530,7 @@
 </p>
             </div>
             <div type="cap" n="104">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCXXIII</hi> Samuhel et Saul annos XL.
 </p>
             </div>
@@ -547,7 +543,7 @@
 </p>
             </div>
             <div type="cap" n="107">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCLXIIII</hi> Dauid regnauit annos XL. 
 </p>
             </div>
@@ -564,7 +560,7 @@
 </p>
             </div>
             <div type="cap" n="111">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCCIIII</hi> Salomon regnauit annos XL.
 </p>
             </div>
@@ -573,7 +569,7 @@
 </p>
             </div>
             <div type="cap" n="113">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCCXXI</hi> Roboam regnauit annos XVII.
 </p>
             </div>
@@ -590,7 +586,7 @@
 </p>
             </div>
             <div type="cap" n="117">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCCXXIIII</hi> Abia regnauit annos III.
 </p>
             </div>
@@ -670,7 +666,7 @@
 </p>
             </div>
             <div type="cap" n="135">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCCCCXXVII</hi> Ozias regnauit annos LII.
 </p>
             </div>
@@ -712,7 +708,7 @@
 </p>
             </div>
             <div type="cap" n="145">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCCCCLVIIII</hi> Achaz regnauit annos XVI.
 </p>
             </div>
@@ -725,7 +721,7 @@
 </p>
             </div>
             <div type="cap" n="148">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCCCCLXXXVIII</hi> Ezechias regnauit annos XXVIIII.
 </p>
             </div>
@@ -738,7 +734,7 @@
 </p>
             </div>
             <div type="cap" n="151">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDXLIII</hi> Manasses regnauit annos LV.
 </p>
             </div>
@@ -755,7 +751,7 @@
 </p>
             </div>
             <div type="cap" n="155">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDLV</hi> Amon regnauit annos XII.
 </p>
             </div>
@@ -764,7 +760,7 @@
 </p>
             </div>
             <div type="cap" n="157">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDLXXXVII</hi> Iosias regnauit annos XXXII.
 </p>
             </div>
@@ -777,7 +773,7 @@
 </p>
             </div>
             <div type="cap" n="160">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDCXVIII</hi> Ioachim regnauit annos XI.
 </p>
             </div>
@@ -807,7 +803,7 @@
 </p>
             </div>
             <div type="cap" n="167">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDCLXXVIIII</hi> Hebreorum captiuitas annos LXX, in quibus ignis ab altario sublatus et absconditus in puteo post septuagesimo regressionis anno adsumitur inuentus uiuus.
 </p>
             </div>
@@ -846,7 +842,7 @@
 </p>
             </div>
             <div type="cap" n="176">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDCCLXXIII</hi> Artaxerxes, qui et Longimanus, regnauit annos XL.
 </p>
             </div>
@@ -867,7 +863,7 @@
 </p>
             </div>
             <div type="cap" n="181">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDCCXCII</hi> Darius, qui et Notus, regnauit annos XVIIII.
 </p>
             </div>
@@ -876,7 +872,7 @@
 </p>
             </div>
             <div type="cap" n="183">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDCCCXXXII</hi> Artaxerxes regnauit annos XL.
 </p>
             </div>
@@ -889,7 +885,7 @@
 </p>
             </div>
             <div type="cap" n="186">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDCCCLVIII</hi> Artaxerxes, qui et Ochus, regnauit annos XXVI.
 </p>
             </div>
@@ -928,7 +924,7 @@
 </p>
             </div>
             <div type="cap" n="195">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDCCCLXXIII</hi> Alexander Macedo regnauit annos V. Huius enim quinque anni postremi in ordine numerantur, quibus monarchiam orbis obtinuit, nam septem eius priores in Persarum regibus supputantur. Dehinc Alexandriae reges incipiunt.
 </p>
             </div>
@@ -967,7 +963,7 @@
 </p>
             </div>
             <div type="cap" n="204">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDCCCCLXXVII</hi> Ptolomeus Euergetes regnauit annos XXVI.
 </p>
             </div>
@@ -1149,7 +1145,7 @@
 </p>
             </div>
             <div type="cap" n="243">
-               <p> 
+               <p>
                   <hi rend="bold">
                      <num value="5000">V</num>CCLI</hi> Claudius regnauit annos XIIII.
 </p>
@@ -1163,7 +1159,7 @@
 </p>
             </div>
             <div type="cap" n="246">
-               <p> 
+               <p>
                   <hi rend="bold">
                      <num value="5000">V</num>CCLXV</hi> Nero regnauit annos XIIII.
 </p>
@@ -1958,12 +1954,9 @@
                <p>Quando enim quisque de saeculo migrat, tunc illi <hi rend="italic">consummatio saeculi est</hi>.</p>
             </div>
          </div>
-
-
-         <div type="section">
+         <div type="section" n="2">
             <head>Recensio 2</head>
             <p>INCIPIT CHRONICA ISIDORI</p>
-
             <div type="cap" n="1">
                <p> Breuem temporum per generationes et regna primus ex nostris Iulius Africanus sub imperatore Marco Aurelio Antonino simplici historiae stilo elicuit. Dehinc Eusebius Caesariensis atque sanctae memoriae Hieronymus chronicorum canonum multiplicem ediderunt historiam regnis simula c temporibus ordinatam. Post hos alii atque alii, inter quos praecipue Victor Tonnonensis ecclesiae episcopus recensitis praedictorum historiis gesta sequentium aetatum usque ad consulatum Iustini iunioris expleuit.
 </p>
@@ -1981,7 +1974,7 @@
 </p>
             </div>
             <div type="cap" n="4">
-               <p> 
+               <p>
                   <hi rend="bold">CCXXX</hi> Adam annorum CCXXX genuit Seth, qui <hi rend="italic">pro Abel</hi> natus est interpretaturque resurrectio quia in ipso resuscitatum est semen iustum, quod est stirpis filiorum dei.
 </p>
             </div>
@@ -2005,17 +1998,17 @@
 </p>
             </div>
             <div type="cap" n="8">
-               <p> 
+               <p>
                   <hi rend="bold">DCCCCLX</hi> Malalehel annorum CLXV genuit Iareth, qui interpretatur descendens siue roborans.
 </p>
             </div>
             <div type="cap" n="9">
-               <p> 
+               <p>
                   <hi rend="bold">ĪCXXII</hi> Iareth annorum CLXII genuit Enoch, qui translatus est a deo quique etiam nonnulla scripsisse fertur, sed ob antiquitatem suspectae fidei a patribus refutata sunt.
 </p>
             </div>
             <div type="cap" n="10">
-               <p> 
+               <p>
                   <hi rend="bold">ĪCCLXXXVII</hi> Enoch annorum CLXV genuit Matusalam, qui iuxta annorum seriem uixisse quattordecim annis post diluuium reperitur. Propter quod eum nonnulli cum patre suo Enoch, qui translatus fuerat, aliquantulum fuisse, donec diluuium praeteriret, falsa opinione existimant.
 </p>
             </div>
@@ -2046,7 +2039,7 @@
 </p>
             </div>
             <div type="cap" n="17">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪCCXLII</hi> Noe annorum DC factum legitur diluuium, cuius arcam Iosephus sedisse refert in montes Armeniae qui uocatur Ararat.
 </p>
             </div>
@@ -2132,7 +2125,7 @@
 </p>
             </div>
             <div type="cap" n="32">
-               <p> 
+               <p>
                   <gap/>
                </p>
             </div>
@@ -2145,12 +2138,12 @@
 </p>
             </div>
             <div type="cap" n="34">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪCCLXXXIIII</hi> Abraham annorum C genuit Isaac ex Sarra libera. Nam primum ex ancilla Agar genuerat Ismahel, a quo Ismahelitarum gens, qui postea Agareni, ad ultimum Sarraceni sunt dicti.
 </p>
             </div>
             <div type="cap" n="35">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪCCCXLIIII</hi> Isaac annorum LX genuit geminos, quorum primus Esau. a quo Idumei, secundus Iacob, qui cognominatus est Israhel, a quo et Israhelitae sunt nuncupati.
 </p>
             </div>
@@ -2169,7 +2162,7 @@
                </p>
             </div>
             <div type="cap" n="39">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪCCCCXXXIIII</hi> Iacob annorum XC genuit Ioseph.
 </p>
             </div>
@@ -2335,7 +2328,7 @@
 </p>
             </div>
             <div type="cap" n="73">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪDCCCCXV</hi> Debbora annos XL.
 </p>
             </div>
@@ -2410,7 +2403,7 @@
 </p>
             </div>
             <div type="cap" n="86">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪIII</hi> Iait annos XXII.
 </p>
             </div>
@@ -2446,7 +2439,7 @@
                   <hi rend="bold">ĪĪĪĪXVI</hi> Abessa annos VII.
 </p>
             </div>
-            <div type="cap" n="(91)">
+            <div type="cap" n="(91a)">
                <p>Per idem tempus Alexander Helenam rapuit Troianumque bellum decennale surrexit.
 </p>
             </div>
@@ -2455,7 +2448,7 @@
 </p>
             </div>
             <div type="cap" n="94">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪXXIIII</hi> Abdon annos VIII.
 </p>
             </div>
@@ -2473,7 +2466,7 @@
                </p>
             </div>
             <div type="cap" n="98">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪXLIIII</hi> Samson annos XX.
 </p>
             </div>
@@ -2568,7 +2561,7 @@
 </p>
             </div>
             <div type="cap" n="119">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCCLXV</hi> Asa regnauit annos XLI.
 </p>
             </div>
@@ -2586,7 +2579,7 @@
 </p>
             </div>
             <div type="cap" n="123">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCCXCVIII</hi> Ioram regnauit annos VIII.
 </p>
             </div>
@@ -2595,7 +2588,7 @@
 </p>
             </div>
             <div type="cap" n="125">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪCCXCVIIII</hi> Ochozias regnauit annum I.
 </p>
             </div>
@@ -2720,7 +2713,7 @@
 </p>
             </div>
             <div type="cap" n="151">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDXLIII</hi> Manasses regnauit annos LV.
 </p>
             </div>
@@ -2967,7 +2960,7 @@
 </p>
             </div>
             <div type="cap" n="204">
-               <p> 
+               <p>
                   <hi rend="bold">ĪĪĪĪDCCCCLXXVII</hi> Ptolomeus Euergetes regnauit annos XXVI.
 </p>
             </div>
@@ -4269,9 +4262,7 @@
             <div type="cap" n="418">
                <p>Residuum saeculi tempus humanae inuestigationis incertum est. Omnem enim de hac re quaestionem Dominus Ihesus Xristus abstulit dicens <hi rend="italic">«non est uestrum scire tempora uel momenta quae Pater posuit in sua potestate»</hi> et alibi <hi rend="italic">«de die autem»</hi>, inquit, <hi rend="italic">«et hora nemo scit neque angeli caelorum nisi solus Pater»</hi>. Vnus quisque ergo de suo cogitet transitu, sicut sacra scriptura ait: <hi rend="italic">«in omnibus operibus tuis memorare nouissima tua, et in aeternum non peccabis»</hi>. Quando enim quisque de saeculo migrat, tunc illi <hi rend="italic">consummatio saeculi est</hi>.</p>
             </div>
-
          </div>
       </body>
    </text>
-
 </TEI>
