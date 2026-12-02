@@ -5,16 +5,13 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-     # Setup Python 
-      - name: Set up Python 3.x
-        uses: actions/setup-python@v2
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          # Semantic version range syntax or exact version of a Python version
-          python-version: '3.7'
-    # Display Version
-      - name: Install Hooktest
-        run: pip3 install HookTest
-      - name: Run Hooktest
+          python-version: '3.12'
+      - name: Install HookTest
+        run: pip install hooktest==2.0.0rc0
+      - name: Run HookTest
         run: |
-          hooktest ./ --scheme tei --workers 3 --verbose 7 --manifest --countword --console table --allowfailure 
+          hooktest --no-catalog --failures-only --verbosity details $(find data -name '*.xml' | sort)
