@@ -1,8 +1,11 @@
 """Run HookTest on data/ editions (no catalog) and print one compact line per failing file: file, test, count, first refs."""
 import re, subprocess, sys, glob, os
-exe = os.path.join(os.path.dirname(sys.executable), "hooktest")
+import re as _re
+entry = open(os.path.join(os.path.dirname(sys.executable), "hooktest")).read()
+_m = _re.search(r"from (\S+) import (\w+)", entry)
+exe = [sys.executable, "-c", "from %s import %s; import sys; sys.argv[0]='hooktest'; sys.exit(%s())" % (_m.group(1), _m.group(2), _m.group(2))]
 files = sys.argv[1:] or sorted(glob.glob("data/*/*/*lat[0-9].xml"))
-out = subprocess.run([exe, "--no-catalog", "-f", "-v", "details"] + files, capture_output=True, text=True).stdout
+out = subprocess.run(exe + ["--no-catalog", "-f", "-v", "details"] + files, capture_output=True, text=True).stdout
 rows, cur = [], None
 for l in out.splitlines():
     if l.startswith("| data/"):
