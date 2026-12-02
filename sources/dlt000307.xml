@@ -1,0 +1,658 @@
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>De uiris illustribus urbis Romae</title>
+        <respStmt xml:id="RESFPRCHSWNUGERSCOM">
+          <resp>Correzione linguistica</resp>
+          <name>Fabio Poncina</name>
+        </respStmt>
+        <respStmt xml:id="RESJGGWNGNNP538WZIJ">
+          <resp>Codifica XML</resp>
+          <name>Nadia Rosso</name>
+        </respStmt>
+        <respStmt xml:id="RES000007">
+          <resp xml:lang="it">ideazione e direzione del progetto (ambito linguistico-letterario); preparazione testi e codifica XML; realizzazione schede autori e opere</resp>
+          <resp xml:lang="en">project conception and management (language and literature); text editing; XML encoding; author of introductions to individual authors and works</resp>
+          <persName>
+            <name>Raffaella Tabacco</name>
+            <roleName xml:lang="en">Full Professor</roleName>
+            <roleName xml:lang="it">Professore ordinario</roleName>
+            <orgName type="email">raffaella.tabacco@uniupo.it</orgName>
+            <orgName type="inst">Dip. Studi Umanistici - Univ. Piemonte Orientale A.Avogadro</orgName>
+            <orgName type="web"> </orgName>
+          </persName>
+        </respStmt>
+        <author xml:id="AUT000106">
+          <persName type="usualname">Isidorus</persName>
+          <persName type="fullname">Isidorus Hispalensis</persName>
+          <date from="0599" to="0699"/>
+          <note type="bio" xml:lang="it">
+            <p>Isidoro di Siviglia (<hi rend="italic">ca</hi>. 560-636), vescovo di Siviglia sin da almeno l’anno 602, fu uno scrittore poliedrico, famoso tra i suoi coetanei per la sua saggezza ed erudizione. Le sue opere di maggiore spicco, e probabilmente anche le ultime ad essere scritte della sua produzione, sono le <hi rend="italic">Sententiae</hi> e le <hi rend="italic">Etymologiae</hi>, due preziosi e sostanziosi compendî di saperi spirituali ed enciclopedici. Precedentemente Isidoro aveva steso almeno altre quattordici opere di carattere molto vario. Probabilmente i due libri di <hi rend="italic">Differentiae</hi> costituivano una delle sue prime realizzazioni scritte. Di contenuto eminentemente esegetico sono, invece, le opere propedeutiche allo studio e alla conoscenza della Bibbia: il trattato <hi rend="italic">De ortu et obitu Patrum</hi>, i <hi rend="italic">Prooemia</hi>, le <hi rend="italic">Allegoriae</hi>, le <hi rend="italic">Expositiones in Vetus Testamentum</hi> – forse non portata a compimento -, nonché il <hi rend="italic">Liber numerorum</hi>, oggi ritenuto sicuramente di paternità isidoriana. Isidoro ha scritto anche i <hi rend="italic">Synonyma</hi>, il cui particolare stile compositivo, concepito sostanzialmente come un’estesa serie di variazioni sinonimiche, fu perciò noto appunto come “isidoriano”. Alla sua cura pastorale sono da collegare la <hi rend="italic">Regula monachorum</hi>, il <hi rend="italic">De ecclesiasticis officiis</hi> nonché il trattato <hi rend="italic">De fide catholica contra Iudaeos. </hi>A diversi generi storiografici appartengono il trattato <hi rend="italic">De</hi> <hi rend="italic">uiris illustribus</hi>, i <hi rend="italic">Chronica</hi>, e la <hi rend="italic">Historia Gothorum</hi>, <hi rend="italic">Vandalorum et Sueborum</hi>. Di queste due ultime ci sono pervenute due redazioni di autore, datate in momenti diversi (615 e 626 le cronache, 621 e 626 le storie). Inoltre, Isidoro stese un trattato naturalistico, il <hi rend="italic">De natura rerum</hi>, dedicato al re Sisebuto. Conserviamo allo stesso modo diverse lettere (famose particolarmente le due tramandate di solito prima delle <hi rend="italic">Etymologiae</hi>, risposte a quelle mandategli dal suo amico Braulione di Saragozza) e una raccolta di versi che probabilmente servirono ad adornare gli armadi della sua biblioteca. Vi è infine tutta una serie di testi attribuiti a Isidoro ma di paternità dubbia (e.g. il <hi rend="italic">De haeresibus</hi>) o sicuramente pseudepigrafi (e.g. <hi rend="italic">Liber de numeris, Liber de ordine creaturarum</hi>).  [María Adelaida Andrés Sanz]</p>
+          </note>
+          <note type="bio" xml:lang="en"/>
+          <ref type="geomap" source="#"/>
+          <ref type="resp" source="#RES000007"/>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>digilibLT</publisher>
+        <pubPlace>Vercelli</pubPlace>
+        <date>2018</date>
+        <availability status="free">
+          <p>Available under licence from the publishers.</p>
+          <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+        </availability>
+        <idno>DLT000307</idno>
+      </publicationStmt>
+      <notesStmt>
+        <note type="opera" xml:lang="it">
+          <p>Edizione di riferimento:</p>
+          <p>Carmen Codoñer Merino, <hi rend="italic">El De viris illustribus urbis Romae</hi>. Estudio y edición crítica, Salamanca 1964.</p>
+          <p>Scheda in allestimento</p>
+        </note>
+        <note type="opera" xml:lang="en">
+          <p>Reference edition:</p>
+          <p>Carmen Codoñer Merino, <hi rend="italic">El De viris illustribus urbis Romae</hi>. Estudio y edición crítica, Salamanca 1964.</p>
+          <p>Work in progress</p>
+        </note>
+      </notesStmt>
+      <sourceDesc>
+        <bibl type="FLAT" subtype="_" xml:id="BIBXK4WROUV2QQBTAGK">Carmen Codoñer Merino, El De viris illustribus urbis Romae. Estudio y edición crítica, Salamanca 1964.</bibl>
+        <bibl xml:id="BIB000203" type="MI" subtype="_">
+          <title>Isidorus medicus: Isidoro de Sevilla y los textos de medicina</title>
+          <author>Ferraces, A.</author>
+          <publisher>Universidad de A Coruña</publisher>
+          <pubPlace>A Coruña</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000204" type="AM" subtype="_">
+          <title>Isidore de Séville, lecteur de Gargilius Martialis</title>
+          <author>Maire, B.</author>
+          <publisher>Universidad de A Coruña</publisher>
+          <pubPlace>A Coruña</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="197" to="213"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000929" type="MI" subtype="_">
+          <title>Ways of Approaching Knowledge in Late Antiquity and the Early Middle Ages. Schools and Scholarship (Studia Classica et Medievalia 8)</title>
+          <author>Farmhouse Alberto P. Paniagua D.</author>
+          <publisher>Traugott Bautz</publisher>
+          <pubPlace>Nordhausen</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="348" to="348"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB001507" type="AM" subtype="_">
+          <title>Le età del mondo romano: tra mitologia e storia</title>
+          <author>Bertini, F.</author>
+          <publisher>D.AR.FI.CL.ET</publisher>
+          <pubPlace>Genova</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="15" to="20"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000871" type="MI" subtype="_">
+          <title>FuturAntico 2, Collana di studi linguistico-letterari sull'antichità classica del D.AR.FI.CL.ET. Francesco Della Corte</title>
+          <author>Zaffagno, Elena</author>
+          <publisher>D.AR.FI.CL.ET</publisher>
+          <pubPlace>Genova</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="262" to="262"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002241" type="ED" subtype="_">
+          <title>Las historias de los Godos, Vandalos y Suevos de Isidoro de Sevilla</title>
+          <author>Rodríguez Alonso C.</author>
+          <publisher>Centro de Estudios e Investigación San Isidoro</publisher>
+          <pubPlace>León</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002249" type="MO" subtype="_">
+          <title>The politics of identity in Visigothic Spain. Religion and power in the Histories of Isidore of Seville</title>
+          <author>Wood, J.</author>
+          <publisher>BRILL</publisher>
+          <pubPlace>Leiden and Boston</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002243" type="AR" subtype="e-Spania">
+          <title>The Chronica Maiora of Isidore of Seville</title>
+          <author>Koon, S.; Wood, J.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>2008</date>
+          <series>6</series>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002248" type="AR" subtype="AC">
+          <title>Revisiones de autor y de copistas en las obras de Isidoro de Sevilla. A propósito de la Historia Gothorum</title>
+          <author>Velázquez Soriano, I.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>2015</date>
+          <series>23</series>
+          <biblScope unit="page" from="65" to="77"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002247" type="MI" subtype="_">
+          <title>La storiografia altomedievale 1</title>
+          <author>AA. VV.</author>
+          <publisher/>
+          <pubPlace>Spoleto</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002246" type="MI" subtype="_">
+          <title>Wisigothica. After M. C. Díaz y Díaz</title>
+          <author>Codoñer, C.; Farmhouse Alberto, P.</author>
+          <publisher>SISMEL Edizioni del Galluzzo</publisher>
+          <pubPlace>Firenze</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002245" type="AM" subtype="_">
+          <title>Isidore's Histories in the Mozarabic scholarship of the eighth and the early ninth centuries</title>
+          <author>Furtado, R.</author>
+          <publisher>Traugott Bautz</publisher>
+          <pubPlace>Nordhausen</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="264" to="287"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002244" type="AR" subtype="RUM">
+          <title>La historia universal en la España visigoda</title>
+          <author>Carreras Ares, J. J.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1957</date>
+          <series>6</series>
+          <biblScope unit="page" from="157" to="197"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002242" type="AR" subtype="MEFRA.">
+          <title>Les intentions idéologiques et politiques dans la Chronique d'Isidore de Séville</title>
+          <author>Reydellet, M.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1970</date>
+          <series>87</series>
+          <biblScope unit="page" from="363" to="400"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002238" type="ED" subtype="_">
+          <title>Isidori hispalensis chronica (CCSL 112)</title>
+          <author>Martín, J. C.</author>
+          <publisher>Brepols</publisher>
+          <pubPlace>Turnhout</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002236" type="AR" subtype="RBen">
+          <title>Les remaniements de la second rédaction de la Chronique d'Isidore de Séville: typologie et motivations</title>
+          <author>Martín, J. C.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>2005</date>
+          <series>115</series>
+          <biblScope unit="page" from="5" to="26"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002235" type="AR" subtype="RHT">
+          <title>La tradition indirecte de la Chronique d'Isidore de Séville</title>
+          <author>Martín, J. C.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>2003</date>
+          <series>31</series>
+          <biblScope unit="page" from="167" to="225"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002234" type="AR" subtype="Iberia">
+          <title>La crónica universal de Isidoro de Sevilla: circunstancias históricas e ideológicas de su composición y traducción de la misma</title>
+          <author>Martín, J. C.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>2001</date>
+          <series>4</series>
+          <biblScope unit="page" from="199" to="239"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002233" type="AR" subtype="H&amp;T">
+          <title>The use of history in the Chronicon of Isidore of Seville</title>
+          <author>Basset, P. M.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1976</date>
+          <series>15</series>
+          <biblScope unit="page" from="278" to="292"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002237" type="MO" subtype="_">
+          <title>El género historiográfico de la Crónica. Las crónicas hispanas de época visigoda</title>
+          <author>Galán Sánchez, P. J.</author>
+          <publisher/>
+          <pubPlace>Cáceres</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002239" type="MI" subtype="_">
+          <title>La trasmissione dei Testi Latini del Medioevo 2</title>
+          <author>Chiesa, P.; Castaldi, L.</author>
+          <publisher>SISMEL edizioni del Galluzzo</publisher>
+          <pubPlace>Firenze</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002240" type="MI" subtype="_">
+          <title>L'édition critique des oeuvres d'Isidore de Séville. Les recensions multiples. Actes du colloque organisé à la Casa de Velázquez et à l'Université Rey Juan Carlos de Madrid (14-15 janvier 2002)</title>
+          <author>Elfassi, J.; Andrés Sanz, A.; Martín, J. C.</author>
+          <publisher/>
+          <pubPlace>Paris</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002250" type="MI" subtype="_">
+          <title>Historiographie im frühen Mittelalter</title>
+          <author>Scharer, A.; Scheibelreiter, G.</author>
+          <publisher>Oldenbourg</publisher>
+          <pubPlace>Wien-München</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002251" type="AM" subtype="_">
+          <title>In how many ways can a text be written? The textual tradition of Isidore's Histories</title>
+          <author>Furtado, R.</author>
+          <publisher>SISMEL Edizioni del Galluzzo</publisher>
+          <pubPlace>Firenze</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="421" to="476"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002252" type="AM" subtype="_">
+          <title>Historiography in Visigothic Spain</title>
+          <author>Hillgarth, J. N.</author>
+          <publisher/>
+          <pubPlace>Spoleto</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="261" to="311"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002253" type="MI" subtype="_">
+          <title>Filologia mediolatina. Studies in Medieval Latin Texts and their Transmission 11</title>
+          <author>AA. VV.</author>
+          <publisher>SISMEL Edizioni del Galluzzo</publisher>
+          <pubPlace>Firenze</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002254" type="MO" subtype="_">
+          <title>Die Historien und die Chroniken des Isidorus von Sevilla</title>
+          <author>Herzberg, H.</author>
+          <publisher/>
+          <pubPlace>Göttingen</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002255" type="MI" subtype="_">
+          <title>MGH. Auct. ant. 11. Chronica minora</title>
+          <author>Mommsen, Th.</author>
+          <publisher/>
+          <pubPlace>Berolini</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002264" type="AM" subtype="_">
+          <title>Additamentum I. Dedicatio historiarum Isidori ad Sisenandum</title>
+          <author>Mommsen, Th.</author>
+          <publisher/>
+          <pubPlace>Berolini</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="304" to="304"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002259" type="AM" subtype="_">
+          <title>Isidori Iunioris episcopi Hispalensis historia Gothorum Wandalorum Sueuorum</title>
+          <author>Mommsen, Th.</author>
+          <publisher/>
+          <pubPlace>Berolini</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="241" to="303"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002263" type="AM" subtype="_">
+          <title>Isidori Iunioris episcopi Hispalensis chronica maiora</title>
+          <author>Mommsen, Th.</author>
+          <publisher/>
+          <pubPlace>Berolini</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="391" to="488"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002262" type="AM" subtype="_">
+          <title>Le problème des recensions multiples dans la Chronique d'Isidore de Séville</title>
+          <author>Martín, J. C.</author>
+          <publisher/>
+          <pubPlace>Paris</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="127" to="151"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002258" type="AM" subtype="_">
+          <title>Isidorus Hispalensis Ep. 10. De origine Getarum, Vandalorum, Sueborum</title>
+          <author>Martín, J. C.</author>
+          <publisher>SISMEL edizioni del Galluzzo</publisher>
+          <pubPlace>Firenze</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="370" to="379"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002261" type="AM" subtype="_">
+          <title>Isidorus Hispalensis Ep. 9. Chronica</title>
+          <author>Martín, J. C.</author>
+          <publisher>SISMEL edizioni del Galluzzo</publisher>
+          <pubPlace>Firenze</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="362" to="370"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002260" type="AM" subtype="_">
+          <title>La doble redacción de la Historia Gothorum de Isidoro de Sevilla</title>
+          <author>Velázquez Soriano, I.</author>
+          <publisher/>
+          <pubPlace>Paris</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="91" to="126"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002257" type="AM" subtype="_">
+          <title>Isidore, Maximus and the Historia Gothorum</title>
+          <author>Collins, R.</author>
+          <publisher>Oldenbourg</publisher>
+          <pubPlace>Wien-München</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="345" to="358"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002256" type="AM" subtype="_">
+          <title>Réflexions sur la tradition manuscrite de trois oeuvres d'Isidore de Séville: le De natura rerum, la Regula monachorum et le De origine Getarum, Vandalorum, Sueborum</title>
+          <author>Martín, J. C.</author>
+          <publisher>SISMEL Edizioni del Galluzzo</publisher>
+          <pubPlace>Firenze</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="244" to="263"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002396" type="MI" subtype="_">
+          <title>Bivium. Homenaje a Manuel C. Díaz y Díaz</title>
+          <author>AA. VV.</author>
+          <publisher>Gredos</publisher>
+          <pubPlace>Madrid</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002395" type="MO" subtype="_">
+          <title>Las Antigüedades de Hispania</title>
+          <author>de Carlos Villamarín, H.</author>
+          <publisher>CSIM</publisher>
+          <pubPlace>Spoleto</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002394" type="MO" subtype="_">
+          <title>Hispania-Idee und Gotenmythos</title>
+          <author>Messmer, H.</author>
+          <publisher/>
+          <pubPlace>Zürich</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002397" type="AM" subtype="_">
+          <title>¿Por qué la Dedicatio ad Sisenandum no puede ser de Isidoro de Sevilla?</title>
+          <author>Vázquez de Parga, L.</author>
+          <publisher>Gredos</publisher>
+          <pubPlace>Madrid</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="285" to="286"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB002836" type="AM" subtype="_">
+          <title>La presenza di Solino e di Isidoro nel Supplementum Adnotationum super Lucanum e nei Commenta Bernensia</title>
+          <author>Tabacco, R.</author>
+          <publisher/>
+          <pubPlace>Lyon</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="247" to="268"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003887" type="ED" subtype="_">
+          <title>Isidoro de Sevilla. Diferencias, libro I</title>
+          <author>Codoñer, C.</author>
+          <publisher>Les Belles Lettres</publisher>
+          <pubPlace>Paris</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003889" type="AR" subtype="RHT">
+          <title>Historia del texto del libro I de las Differentiae de Isidoro de Sevilla</title>
+          <author>Codoñer, C.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1986</date>
+          <series>14-15</series>
+          <biblScope unit="page" from="7" to="95"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003888" type="ED" subtype="_">
+          <title>Isidori Hispalensis episcopi Liber differentiarum [II]</title>
+          <author>Andrés Sanz, M. A.</author>
+          <publisher>Brepols</publisher>
+          <pubPlace>Turnhout</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003891" type="AR" subtype="RHT">
+          <title>Relación y numeración de los tres libros de Differentiae atribuidos a Isidoro de Sevilla (PL 83)</title>
+          <author>Andrés Sanz, M. A.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>2000</date>
+          <series>30</series>
+          <biblScope unit="page" from="239" to="262"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003894" type="ED" subtype="_">
+          <title>El De viris illustribus urbis Romae</title>
+          <author>Codoñer Merino, C.</author>
+          <publisher/>
+          <pubPlace>Salamanca</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003892" type="AR" subtype="VetChr">
+          <title>Il 'Liber de Differentiis Rerum' di Isidoro di Siviglia</title>
+          <author>Brugnoli, G.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1964</date>
+          <series>1</series>
+          <biblScope unit="page" from="65" to="82"> </biblScope>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+        <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>
+          <hi rend="bold">Modifiche apportate al testo dell'edizione di riferimento </hi>
+        </p>
+        <p>Si è corretto l’errore di stampa “copiossisime” in “copiosissime” (XIV).</p>
+        <p>
+          <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+        </p>
+        <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+        <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+        <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+        <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+        <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+        <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: <![CDATA[<del>testo</del>]]> si visualizza [testo] <lb/> integrazioni: <![CDATA[<supplied>testo</supplied> si visualizza <testo>]]><lb/> <hi rend="italic">loci desperati</hi>: <![CDATA[ <unclear>testo</unclear> o <unclear/> testo]]> si visualizzano †testo† e †testo<lb/> lacuna materiale: <![CDATA[<gap/>]]> si visualizza [...]<lb/> lacuna integrata dagli editori: <![CDATA[<supplied><gap/></supplied> si visualizza <...>]]></p>
+        <p>Sono stati marcati i termini in lingua greca <![CDATA[<foreign xml:lang="grc">αβγ</foreign>]]></p>
+        <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref></p>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="TAXYBPECLWKFIQQE8P">
+          <category xml:id="CAT000038">
+            <catDesc xml:lang="it">Storiografia</catDesc>
+            <catDesc xml:lang="en">Historiography</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="la">Latino</language>
+      </langUsage>
+      <creation>
+        <date from="0599" to="0699">saec. VI-VII</date>
+        <rs type="city"/>
+      </creation>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="index" n="index">
+        <p>I. Osius episcopus Cordubensis<lb/> II. Itacius Hispaniarum episcopus cognomento Clarus <lb/> III. Siricius Romanae urbis episcopus<lb/> IV. Paulinus presbyter<lb/> V. Proba uxor Adelphi proconsulis<lb/> VI. Iohannes Constantinopolitanus episcopus <lb/> VII. Sedulius presbyter<lb/> VIII. Possidonius Africanae prouinciae episcopus <lb/> IX. Primasius Africanus episcopus<lb/> X. Proterius Alexandrinus episcopus<lb/> XI. Paschasinus Siciliensis episcopus<lb/> XII. Iulianus cognomento Pomerius<lb/> XIII. Eugipius abba<lb/> XIV. Fulgentius Ruspensis episcopus<lb/> XV. Eucherius Galliensis episcopus<lb/> XVI. Hilarius Arelatensis episcopus<lb/> XVII. Apringius Pacensis Hispaniae episcopus <lb/> XVIII. Iustinianus imperator<lb/> XIX. Facundus Ermianensis episcopus<lb/> XX. Iustinianus Valentiae ciuitatis episcopus <lb/> XXI. Iustus Orgellitanus episcopus<lb/> XXII. Martinus Dumiensis Galliciae episcopus <lb/> XXIII. Auitus episcopus<lb/> XXIV. Dracontius episcopus<lb/> XXV. Victor Tunnunensis Africae episcopus<lb/> XXVI. Iohannes sanctus Constantinopolitanus episcopus <lb/> XXVII. Gregorius Papa Romanus<lb/> XXVIII. Leander Hispalensis episcopus<lb/> XXIX. Licinianus Carthaginiensis episcopus <lb/> XXX. Seuerus Malacitanus episcopus<lb/> XXXI. Iohannes Gerundensis episcopus<lb/> XXXII. Eutropius Valentinus episcopus<lb/> XXXIII. Maximus Caesaraugustanus episcopus</p>
+      </div>
+      <div type="cap" n="1" xml:id="CIDOQSMLD2X83KFIK4S">
+        <p>Osius Cordubensis ciuitatis episcopus scripsit ad sororem de laude uirginitatis epistolam pulchro ac diserto comptam eloquio. In Sardicensi etiam concilio quamplurimas ipse edidit sententias. Hic autem post longum senium uetustatis, accersitus a Constantio principe minisque perterritus, metuens ne senex et diues damna rerum uel exilium pateretur, illico arrianae impietati consensit; cuius quidem uitam, ut meruit, confestim exitus crudelis finiuit. Nam post impiam, ut ait quidam, Osii praeuaricationem, dum sanctus Gregorius Eliberritanus episcopus in Cordubensi urbe iuxta imperiale decretum fuisset adductus ac minime uellet illi communicare, commotus Osius dicit Clementino Constantii praefecto uicario ut mitteret eum in exilio. At ille inquit: non audeo episcopum in exilium mittere, nisi prius eum ab episcopatu deieceris. Vt autem uidit sanctus Gregorius quod Osius uellet dare sententiam, appellat Christum totis fidei suae uisceribus exclamans: Christe Deus, qui uenturus es iudicare vivos et mortuos, ne patiaris hodie humanam praeferri sententiam aduersus me minimum seruum tuum, qui pro fide nominis tui ut reus assistens expectaculum factus sum, sed tu ipse, quaeso, in causa tua hodie iudica, ipse sententiam praeferre dignare per ultionem. Non ego quasi metuens de exilio fugere cupio, cum mihi pro tuo nomine nullum supplicium grave sit, sed ut multi praeuaricationis errore liberentur, cum praesentem uiderint ultionem. His dictis, ecce repente Osius, residens fastu quasi regalis imperii, cum sententiam conaretur exprimere, os uertit distorquens pariter et ceruicem, ac de sessu in terram eliditur, atque illico expirauit.</p>
+        <p>Tunc admirantibus cunctis, etiam Clementinus ille gentilis expauit, et licet esset iudex, tamen timens ne in se simile supplicium iudicaretur, prostrauit se ad pedes sancti uiri, obsecrans ut sibi parceret, qui in eum diuinae legis ignoratione peccasset, et non tam proprio arbitrio quam mandatus imperio. Inde est quod solus Gregorius ex numero uindicantium integram fidem, nec in fugam uersus est nec passus est exilium; unusquisque enim timuit de illo ulterius iudicare.</p>
+      </div>
+      <div type="cap" n="2" xml:id="CIDF7IQUQNV1ABXXG64">
+        <p>Itacius Hispaniarum episcopus, cognomento et eloquio Clarus, scripsit quemdam librum sub apologetici specie, in quo detestanda Priscilliani dogmata et maleficiorum eius artes libidinumque eius probra demonstrat: ostendens, Marcum quemdam Menpheticum, magiae scientissimum, discipulum fuisse Manis et Priscilliani magistrum. Hic autem cum Vrsatio episcopo ob necem eiusdem Priscilliani cuius accusatores extiterant, ecclesiae communione priuatus exilio condemnatur, ibique diem ultimum fungitur, Theodosio maiore et Valentiniano regnantibus.</p>
+      </div>
+      <div type="cap" n="3" xml:id="CIDJUPXRPB0FK8J2YCI">
+        <p>Siricius clarissimus pontifex et Romanae sedis antistes, scripsit decretale opusculum, directum ad Eumerium Tarraconensem episcopum: in quo inter alias ecclesiasticas disciplinas constituit haereticorum baptisma nequaquam ab ecclesia rescindenda. Reperimus et aliam eius epistolam ad diuersos episcopos missam, in qua condemnat Iouinianum haereticum atque Auxentium ceterosque eorum sequaces. Praefuit Romae annos quattuordecim obiitque sub Theodosio et Valentiniano imperatoribus.</p>
+      </div>
+      <div type="cap" n="4" xml:id="CID7SP7JJMCWH1LR4A">
+        <p>Paulinus presbyter explicuit in benedictionibus patriarcharum triplici intelligentiae genere libellum, satis succinta breuitate compositum. Idem etiam, petente Augustino, conscripsit Ambrosii uitam, signis florentem atque doctrinis et meritis apostolorum non imparem. Siquidem et Constantius episcopus Germani uitam contexuit obitumque Paulini Oranius edidit.</p>
+      </div>
+      <div type="cap" n="5" xml:id="CIDQERD7ZFJYOP29NTT">
+        <p>Proba uxor Adelphi proconsulis femina inter uiros ecclesiasticos idcirco posita sola pro eo quod in laude Christi uersata est, componens centonem de Christo uirgilianis coaptatum uersiculis. Cuius quidem non miramur studium sed laudamus ingenium. Quod tamen opusculum legitur inter apochryphas scripturas insertum.</p>
+      </div>
+      <div type="cap" n="6" xml:id="CID6FCILH9HSLIBOCSL">
+        <p>Iohannes Constantinopolitanae sedis episcopus, cognomento Chrisostomus, cuius oratio et plurimam cordis compunctionem et magnam suauiloquentiam tribuit, condidit iste graeco eloquio multa et praeclara opuscula. E quibus utitur latinitas duos eius de lapsis libellos scriptos ad quemdam Theodorum Iamentis et exhortationibus plenos utpote illum a bona conuersatione deiectum. Et quia monachi uitam cum eo in uno eodemque monasterio exercuerat, ideo conuersationis ibi factae eum in libris ipsis admonuit, prouocans eum ad propositum atque ostendens nulli peccatori uel impio, si ad poenitentiam redeat, desperandum.</p>
+        <p>Legimus eiusdem etiam librum alium, cuius praenotatio est: neminem posse laedi ab alio nisi a semetipso. Ad personam quoque cuiusdam nobilissimae matronae Gregoriae reperitur opus eius insigne de conuersatione uitae et institutione morum siue de compugnantia uirtutum ac uitiorum. Est etiam et alius liber eiusdem apud latinos de compunctione cordis. Alter quoque scriptus ad quemdam Eutropium, cum palatio pulsus ad altarium confugisset.</p>
+        <p>Multos praeterea composuit diuersosque tractatus, quos enumerare perlongum est. Cuius quidem studii, etsi non omnia, tamen quamplurima eloquentiae eius fluenta de graeco in latino sermone translata sunt. Hic autem tertio decimo anno episcopatus sui, discordia Theophili Alexandrini episcopi oppressus, fauentes episcopi nostri Arcadio imperatori damnauerunt eum innocentem atque ab episcopatu deiectum Pontu in exilium retruserunt.</p>
+      </div>
+      <div type="cap" n="7" xml:id="CID4NKXWCCLQLOTJY">
+        <p>Sedulius presbyter edidit tres libros dactilico heroico metro compositos, quorum primus signa et uirtutes ueteris testamenti potentissime resonat, reliqui uero gestorum Christi sacramenta uel miracula intonant.</p>
+      </div>
+      <div type="cap" n="8" xml:id="CIDXPMQAMIEIPLKPHEC">
+        <p>Possidonius Africanae prouinciae episcopus. Hic stilo prosecutus est uitam sancti Augustini cuius etiam operi subiecit indiculum scriptorum eius, enumerans quanta idem beatissimus doctor scripserit, ubi plusquam quadringentorum librorum uolumina supputantur. Homiliarum uero et epistolarum quaestionumque infinitus modus ita ut pene uix possit quisquam articulo suo aliena tanta scribere quanta ille proprio labore composuit.</p>
+      </div>
+      <div type="cap" n="9" xml:id="CIDYEDOS3ZMJ4WC2YY">
+        <p>Primasius Africanus episcopus composuit sermone scholastico de haeresibus tres libros directos ad Fortunatum episcopum, explicans in eis, quod olim beatissimus Augustinus in libro haereseorum imperfectum, morte interueniente, reliquerat: in primo namque ostendens, quid haereticum faciat, in secundo et tertio digerens, quid haereticum demonstret.</p>
+      </div>
+      <div type="cap" n="10" xml:id="CIDMUBEFMH3KRCU7NIB">
+        <p>Proterius Alexandrinae antistes ecclesiae scripsit epistolas ad Leonem, Romanae sedis episcopum, de festiuitate paschali. Hunc autem Leonis Augusti temporibus Dioscori haeretici succesores, auctore Timotheo, seditione facta, crudelissime peremerunt, ipsumque Timotheum sibi pro Alexandrino episcopo statuerunt.</p>
+      </div>
+      <div type="cap" n="11" xml:id="CIDHRPKYOQPK3B4DWPC">
+        <p>Paschasinus Siciliensis episcopus, edidit unam paschalem epistolam ad Leonem supradictum papam directam, in qua refert paschalis mysterii his uerbis: "Est, inquit, possessio, quae appellatur Meltinas, in montibus arduis ac siluis densissimis constituta; illic perparua atque uili opera constructa ecclesia est, in cuius baptisterio, nocte sacrosancta paschali baptizandi hora, cum nullus canalis sit uel fistula nec aqua omnino uicina, fons ex se repletur, paucisque qui fuerint consecratis, cum deductorium nullum sit, ut uenerat aqua, ex se discedit". Claruit sub Theodosio iuniore, Arcadii imperatoris filio.</p>
+      </div>
+      <div type="cap" n="12" xml:id="CIDLROKQSX4S7RXZNT">
+        <p>Iulianus quidam, cognomento Pomerius, hic octo libros de animae natura in dialogi more conscripsit. Quorum primus continet, quid sit anima uel qualiter credatur ad Dei imaginem facta. In secundo loquitur, utrum anima corporea an incorporea sit. In tertio disserit, primo homini unde sit anima facta. In quarto utrum noua anima sine peccato fiat, an peccatum primi hominis ex illo propagata originaliter trahat. In quinto describit, quae sit facultas animae. In sexto eloquitur unde sit ea discordia qua carni spiritus uel caro spiritui aduersatur. In septimo autem scribit de differentia uitarum ac mortium, uel resurrectione carnis et animae et de eius resurrectione. In octauo loquitur de his, quae in fine mundi futura sunt, uel de questionibus quae solent de resurrectione proponi, siue de finibus bonorum atque maIorum.</p>
+        <p>Hic tamen in secundo eiusdem operis libro, Tertulliani erroribus consentiens, animam corpoream esse dixit, quibusdam hoc fallacibus argumentis astruere contendens. Edidit etiam unum libellum de uirginibus instituendis, alios quoque tres de futurae uitae contemplatione, uel actuali conuersatione, necnon etiam de uitiis atque uirtutibus.</p>
+      </div>
+      <div type="cap" n="13" xml:id="CIDDD0IKDULILRVGNRM">
+        <p>Eugipius abba, hic ad quemdam Paschasium diaconum libellum de uita sancti monachi Seuerini transmissum breui stilo composuit. Scripsit etiam regulam monachis consistentibus in monasterio sancti Seuerini, quam eisdem moriens quasi testamentario iure reliquit. Claruit post consulatum Importuni iunioris, Anastasio imperatore regnante.</p>
+      </div>
+      <div type="cap" n="14" xml:id="CIDIPJQUXNWXSEOH7X3">
+        <p>Fulgentius Afer ecclesiae Ruspensis episcopus, in confessione fidei clarus, in scripturis diuinis copiosissime eruditus, in loquendo quoque dulcis, in docendo ac disserendo subtilis, scripsit multa. E quibus legimus de gratia Dei et libero arbitrio libros responsionum septem, in quibus Fausto Galliae Regiensi urbis episcopo, pelagianae prauitati consentienti, respondens obnititur eius profundam destruere calliditatem.</p>
+        <p>Legimus et eiusdem librum de Sancta Trinitate ad Felicem directum notarium. Librum quoque regulae uerae fidei, et alium de sacramento incarnationis Domini nostri Ihesu Christi. Extant et duo eiusdem libri de ueritate praedestinationis ad episcopos missi, in quibus demonstrat, quod gratia Dei in bonis uoluntatem humanam praeueniat, et quod Deus quosdam praedestinationis suae munere iustificans praeelegit, quosdam uero in suis reprobis moribus occulto quodam iudicio derelinquit.</p>
+        <p>Est et liber altercationis eius, quo de fide cum Trasamundo rege idem beatus Fulgentius disputauit. Ad Ferrandum quoque, ecclesiae Carthaginiensis diaconum, unum de interrogatis quaestionibus scripsit libellum. Inter haec composuit multos tractatus quibus sacerdotes in ecclesiis uterentur. Plurima quoque feruntur ingenii eius monumenta. Haec tantum ex pretiosis doctrinae eius floribus carpsimus. Sors melior, cui delicias omnium librorum eius praestiterit Dominus. Claruit sub Trasamundo rege wandalorum Anastasio imperatore regnante.</p>
+      </div>
+      <div type="cap" n="15" xml:id="CIDN5MV8PFBSRS4LACF">
+        <p>Eucherius episcopus, elegans sententiis, ornatus in uerbis, edidit ad Hilarium Arelatensem antistitem, heremi deserta petentem, unum opusculum de laude eiusdem heremi, luculentissime et dulci sermone dictatum, in quo opere laudamus doctorem etsi pauca tamen pulchra dicentem. Breuitas enim, ut ait quidam, laus est interdum in alia parte dicendi, in uniuersa eloquentia laudem non habet.</p>
+      </div>
+      <div type="cap" n="16" xml:id="CIDOBTNL58MVTSOAOC">
+        <p>Hilarius Arelatensis episcopus scripsit uitam parentis et prodecessoris sui sanctissimi ac uenerabilis Honorati episcopi, suaui ac praeclaro praedicatam eloquio.</p>
+      </div>
+      <div type="cap" n="17" xml:id="CIDAHM1T7WRHSREGQDG">
+        <p>Apringius ecclesiae Pacensis Hispaniarum episcopus, disertus lingua et scientia eruditus, interpretatus est Apocalipsin Iohannis apostoli, subtili sensu atque illustri sermone, melius pene quam ueteres ecclesiastici exposuisse uidentur. Scripsit et nonnulla quae tamen ad notitiam nostrae lectionis minime peruenerunt. Claruit temporibus Theudi principis Gothorum.</p>
+      </div>
+      <div type="cap" n="18" xml:id="CIDNP9YJSYIKVINLTAA">
+        <p>Iustinianus imperator quosdam libros de incarnatione Domini edidit, quos etiam per diuersas prouincias misit. Condidit quoque et rescriptum contra Illiricianam sinodum et aduersus africanos episcopos, in quo tria capitula damnare contendit, id est, Theodori Mopsuesteni episcopi, dicta siue rescripta Theodoreti et epistolam quae dicitur Hibae Edesseni episcopi.</p>
+      </div>
+      <div type="cap" n="19" xml:id="CIDOX4ZETGUDCIYDAH3">
+        <p>Facundus Hermianensis ecclesiae episcopus, duodecim libros pro defensione trium capitulorum scripsit, quorum stilo elicuit, praefata tria capitula in proscriptione apostolicae fidei et Chalcedonensis sinodi impugnatione fuisse damnata, id est, epistolam Hibae Edesseni episcopi, ad Marim Persam directam, et Theodorum Mopsuestenum episcopum, et Theodoreti Cyri episcopi dicta. Claruit post consulatum Basilii anno decimo, regnante Iustiniano imperatore.</p>
+      </div>
+      <div type="cap" n="20" xml:id="CIDBKWZZUBAYBUFAPZB">
+        <p>Iustinianus ecclesiae Valentinae episcopus, ex quattuor fratribus et episcopis eadem matre progenitis unus, scripsit librum responsionum ad quemdam Rusticium de interrogatis quaestionibus, quarum prima responsio est de Spiritu Sancto; secunda est contra Bonosiacos, qui Christum adoptiuum et non proprium dicunt; tertia responsio est de baptismo Christi, quod iterare non licet; quarta responsio est de distinctione baptismi lohannis et Christi; quinta responsio est, quia Filius sicut Pater inuisibilis sit. Floruit in Hispaniis temporibus Theudi principis Gothorum.</p>
+      </div>
+      <div type="cap" n="21" xml:id="CID0VH5ZNWGSXH7AHP">
+        <p>Iustus Orgellitanae ecclesiae episcopus et frater praedicti Iustiniani, edidit libellum expositionis in Canticis Canticorum, totum ualde breuiter atque aperte per allegoriarum sensum discutiens. Huius quoque fratres Nebridius et Elpidius quaedam scripsisse feruntur, quibus quia incogniti sumus magis reticenda fatemur.</p>
+      </div>
+      <div type="cap" n="22" xml:id="CID5MJSSX0PQ1ITMTZW">
+        <p>Martinus Dumiensis monasterii sanctissimus pontifex, ex Orientis partibus nauigans Galliciam uenit, ibique conuersis ab arriana impietate ad fidem catholicam Sueuorum populis regulam fidei et sanctae religionis constituit, ecclesias informauit, monasteria condidit, copiosaque praecepta piae institutionis composuit.</p>
+        <p>Cuius quidem ego ipse legi librum de differentiis quattuor uirtutum, et aliud uolumen epistolarum in quibus hortatur uitae emendationem et conuersationem fidei, orationis instantiam, elemosynarum distributionem, et super omnia cultum uirtutum omnium pietatem. Floruit regnante Theodemiro rege Sueuorum, temporibus illis, quibus Iustinianus in re publica et Athanagildus in Hispaniis imperium tenuere.</p>
+      </div>
+      <div type="cap" n="23" xml:id="CIDGKSBZKWD3GM6Z9I">
+        <p>Auitus episcopus, scientia secularium litterarum doctissimus, edidit quinque libellos heroico metro compositos, quorum primus est de origine mundi, secundus de originali peccato, tertius de sententia Dei, quartus de diluuio mundi, quintus de transitu maris Rubri. Scripsit et ad Fuscinam sororem de laude uirginitatis librum unum pulcherrimo compositum et eleganti epigrammate coaptatum.</p>
+      </div>
+      <div type="cap" n="24" xml:id="CID9HUMNENYUXAQPM4R">
+        <p>Dracontius composuit heroicis uersibus Hexameron creationis mundi, et luculente quidem compositeque scripsit.</p>
+      </div>
+      <div type="cap" n="25" xml:id="CIDRMT4VGVKFCLVLOB0">
+        <p>Victor Tunnunensis ecclesiae Africanae episcopus. Hic a principio mundi usque ad primum Iustini iunioris imperii annum breuem per consules annuos bellicarum ecclesiasticarumque rerum nobilissimam promulgauit historiam, laude et notatione illustrem ac memoria dignam. Hic pro defensione trium capitulorum a Iustiniano Augusto exilio in Aegypto transportatur.</p>
+        <p>Vnde rursus Constantinopolin euocatus, dum lustiniano imperatori et Euthicio Constantinopolitanae urbis episcopo obtrectatoribus eorumdem trium capitulorum resisteret, rursus in monasterio eiusdem ciuitatis custodiendus mittitur, atque in eadem damnatione, ut dicunt, permanens moritur.</p>
+      </div>
+      <div type="cap" n="26" xml:id="CIDXIKMTN5SXCFBNHDV">
+        <p>Iohannes sanctae memoriae Constantinopolitanus episcopus, natione Cappadox, uir inaestimabilis abstinentiae, et elemosynis tantum largissimus, ut etiam zelo auaritiae aduersus eum imperator Mauricius permotus, urbe pauperes pellendos ediceret.</p>
+        <p>Hic graeco eloquio edidit de sacramento baptismatis rescriptum ad beatae recordationis dominum meum et praedecessorem Leandrum antistitem, in quo nihil proprium ponit, sed tantummodo antiquorum Patrum replicat de trina mersione sententias. Claruit temporibus Mauricii principis, defunctusque est Augusto eodem regnante.</p>
+      </div>
+      <div type="cap" n="27" xml:id="CIDZNRT9F1DKFQWDRF">
+        <p>Gregorius Papa Romanae sedis apostolicae praesul, compunctione timoris Dei plenus et humilitate summus, tantoque per gratiam Spiritus Sancti scientiae lumine praeditus, ut non modo illi praesentium temporum quisquam doctorum, sed nec in praeteritis quidem par fuerit unquam. Hic in exordio episcopatus sui edidit librum regulae pastoralis directum ad lohannem Constantinopolitanae sedis episcopum. In quo docet, qualis quisque ad officium regiminis ueniat, uel qualiter dum uenerit uiuere uel docere subiectos studeat. Idem etiam, efflagitante Leandro episcopo, librum beati Iob mystico ac morali sensu disseruit, totamque eius prophetiae historiam in triginta quinque uoluminibus largo eloquentiae fonte explicuit. In quibus quidem quanta mysteria sacramentorum aperiantur, quantaque sint in amorem uitae aeternae morum praecepta uel quanta clareant ornamenta uerborum, nemo sapiens explicare ualebit, etiam si omnes artus eius uertantur in linguam.</p>
+        <p>Scripsit etiam et quasdam epistolas ad praedictum Leandrum, e quibus una in eisdem libris lob titulo praefationis adnectitur; altera eloquitur de mersione baptismatis, in qua inter cetera ita scriptum est: Reprehensibile, inquit, esse nullatenus potest infantem in baptismate mergere, uel semel uel ter, quando in tribus mersionibus personarum Trinitas, et in una potest Diuinitatis singularitas designari.</p>
+        <p>Fertur tamen idem excellentissimus uir et alios libros morales scripsisse, totumque textum quattuor euangeliorum sermocinando in populis exposuisse, incognitum scilicet nobis opus. Felix tamen et nimium felix, qui omnium studiorum eius potuit cognoscere dicta. Floruit autem Mauricio Augusto imperante, obiitque in ipso exordio Phocati Romani principis.</p>
+      </div>
+      <div type="cap" n="28" xml:id="CIDA3IHKKTCIOF7LKZ0">
+        <p>Leander, genitus patre Seueriano, Carthaginiensis prouinciae Hispaniae, professione monachus et ex monacho Hispaliensis ecclesiae prouinciae Baeticae constitutus episcopus, uir suauis eloquio, ingenio praestantissimus, uita quoque tantum atque doctrina clarissimus, ut etiam fide eius atque industria populi gentis Gothorum ab arriana insania ad fidem catholicam reuerterentur. Hic namque in exilii sui peregrinatione composuit duos aduersus haereticorum dogmata libros, eruditione sacrarum scripturarum ditissimos, in quibus uehementi stilo arrianae impietatis confodit ac detegit prauitatem; ostendens scilicet, quid contra eosdem habeat catholica ecclesia uel quantum distet ab eis religione uel fidei sacramentis.</p>
+        <p>Extat et laudabile eius opusculum aduersus instituta arrianorum, in quo propositis eorum dictis, suas responsiones opponit. Praeterea edidit unum ad Florentinam sororem de institutione uirginum et contemptu mundi libellum, titulorum distinctionibus praenotatum. Siquidem et in ecclesiasticis officiis idem non paruo elaborauit studio: in toto enim psalterio duplici editione orationes conscripsit, in sacrificiis quoque, laudibus atque psalmis multa dulci sono composuit.</p>
+        <p>Scripsit et epistolas multas: ad Papam Gregorium de baptismo unam, alteram ad fratrem, in qua praemonet, cuiquam mortem non esse timendam. Ad ceteros quoque coepiscopos plurimas promulgauit familiares epistolas, etsi non satis splendidas uerbis, acutas tamen sententiis. Floruit sub Recharedo, uiro religioso ac principe glorioso, cuius etiam temporibus mirabili obitu mortalis uitae terminum clausit.</p>
+      </div>
+      <div type="cap" n="29" xml:id="CIDGP2BPDXKR81XZEL">
+        <p>Licinianus Carthaginis Spartariae episcopus, in Scripturis doctus, cuius quidem nonnullas epistolas legimus: de sacramento denique baptismatis unam, et ad Eutropium abbatem, qui postea Valentiae episcopus, plurimas. Reliqua uero industriae et laboris eius ad nostram notitiam minime uenerunt. Claruit temporibus Mauricii Augusti; occubuit Constantinopoli, ueneno, ut ferunt, extinctus ab aemulis; sed, ut scriptum est: Iustus quacumque morte praeoccupatus fuerit, anima eius in refrigerio erit.</p>
+      </div>
+      <div type="cap" n="30" xml:id="CIDTBVNQR7WI6HXJP8">
+        <p>Seuerus, Malacitanae sedis antistes, collega et socius Liciniani episcopi, edidit libellum unum aduersus Vincentium, Caesaraugustanae urbis episcopum, qui ex catholico in arrianam prauitatem fuerat deuolutus. Est et alius eiusdem de uirginitate ad sororem libellus, qui dicitur annulus, cuius quidem fatemur cognouisse titulum, ignorare eloquium. Claruit temporibus praedicti imperatoris, quo etiam et regnante uitam finiuit.</p>
+      </div>
+      <div type="cap" n="31" xml:id="CIDB2JHPBFJFBPICH0X">
+        <p>Iohannes, Gerundensis ecclesiae episcopus, natione Gothus, prouinciae Lusitaniae Scallabi natus. Hic, cum esset adolescens, Constantinopolim perrexit, ibique graeca et latina eruditione nutritus, septimo demum anno in Hispanias reuersus est, eodem tempore, quo incitante Leouigildo rege, arriana feruebat insania. Hunc supradictum rex, cum ad nefandae haeresis credulitatem compelleret, et hic omnino resisteret, exilio trusus, Barcinona relegatus, per decem annos multas insidias et persecutiones ab arrianis perpessus est.</p>
+        <p>Qui postea condidit monasterium quod nunc Biclaro dicitur, ubi congregata monachorum societate, scripsit regulam ipsi monasterio profuturam, sed et cunctis Deum timentibus satis necessariam. Addidit et in libro Chronicorum ab anno primo Iustini iunioris principatus usque in annum octauum Mauricii principis Romanorum, et quartum Recharedi regis annum, historico compositoque sermone ualde utilem historiam. Et multa alia scribere dicitur, quae ad nostram notitiam non peruenerunt.</p>
+      </div>
+      <div type="cap" n="32" xml:id="CIDS8GTDLVY2HXSPICL">
+        <p>Eutropius, ecclesiae Valentinae episcopus, dum adhuc in monasterio Sirbitano degeret et pater esset monachorum, scripsit ad Papam Licinianum, cuius supra fecimus mentionem, ualde utilem epistolam, in qua petit ab eodem, pro qua re baptizatis infantibus chrisma, post haec unctio tribuatur. Scripsit et ad Petrum, episcopum Ircauicensem, de districtione monachorum, salubri sermone compositam epistolam et ualde monachis necessariam.</p>
+      </div>
+      <div type="cap" n="33" xml:id="CID1QSJHL2B15BCQPY2">
+        <p>Maximus, Caesaraugustanae urbis episcopus, multa uersu prosaque componere dicitur. Scripsit et breui stilo historiolam de iis quae temporibus Gothorum in Hispaniis acta sunt, historico et composito sermone. Sed et multa alia scribere dicitur, quae necdum legi.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

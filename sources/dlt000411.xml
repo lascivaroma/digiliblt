@@ -1,0 +1,670 @@
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber medicinae recensio α</title>
+        <respStmt xml:id="RESP6K9HXXEXTVERPT">
+          <resp>Correzione linguistica</resp>
+          <name>Sara Centrella e Beatrice Strona</name>
+        </respStmt>
+        <respStmt xml:id="RESFK4YH4RPUQYGZCK">
+          <resp>Codifica XML</resp>
+          <name>Nadia Rosso</name>
+        </respStmt>
+        <author xml:id="AUT000162">
+          <persName type="usualname">Placitus</persName>
+          <persName type="fullname">Sextus Placitus Papiriensis</persName>
+          <date from="0499" to="0499"/>
+          <note type="bio" xml:lang="it"/>
+          <note type="bio" xml:lang="en"/>
+          <ref type="geomap" source="#"/>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>digilibLT</publisher>
+        <pubPlace>Vercelli</pubPlace>
+        <date>2021</date>
+        <availability status="free">
+          <p>Available under licence from the publishers.</p>
+          <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+        </availability>
+        <idno>DLT000411</idno>
+      </publicationStmt>
+      <notesStmt>
+        <note type="opera" xml:lang="it">
+          <p>Edizione di riferimento:</p>
+          <p><hi rend="italic">Antonii Musae De herba uettonica liber, Pseudoapulei Herbarius, Anonymi De taxone liber, Sexti Placiti Liber medicinae ex animalibus etc</hi>., edd. E. Howald, H. E. Sigerist, Leipzig-Berlin, 1927, 235-286 (<hi rend="italic">Corpus medicorum latinorum</hi>, 4).</p>
+          <p>Scheda in allestimento</p>
+        </note>
+        <note type="opera" xml:lang="en">
+          <p>Reference edition:</p>
+          <p><hi rend="italic">Antonii Musae De herba uettonica liber, Pseudoapulei Herbarius, Anonymi De taxone liber, Sexti Placiti Liber medicinae ex animalibus etc</hi>., edd. E. Howald, H. E. Sigerist, Leipzig-Berlin, 1927, 235-286 (<hi rend="italic">Corpus medicorum latinorum</hi>, 4).</p>
+          <p>Work in progress</p>
+        </note>
+      </notesStmt>
+      <sourceDesc>
+        <bibl type="FLAT" subtype="_" xml:id="BIB84TXCQWVIHTEMRGP">Antonii Musae De herba uettonica liber, Pseudoapulei Herbarius, Anonymi De taxone liber, Sexti Placiti Liber medicinae ex animalibus etc., edd. E. Howald, H. E. Sigerist, Leipzig-Berlin, 1927, 235-286 (Corpus medicorum latinorum, 4)</bibl>
+        <bibl xml:id="BIB003265" type="MI" subtype="_">
+          <title>Fito-zooterapia antigua y altomedieval medieval. Textos y doctrinas </title>
+          <author>Ferraces Rodríguez, A.</author>
+          <publisher>Universidade da Coruña</publisher>
+          <pubPlace/>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003570" type="AM" subtype="_">
+          <title>Problemas textuales en la obra de Sexto Plácido</title>
+          <author>Santos Paz, J. C.</author>
+          <publisher>Universidade da Coruña</publisher>
+          <pubPlace/>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="121" to="146"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000064" type="ED" subtype="_">
+          <title>Corpus medicorum latinorum. Vol. IV</title>
+          <author>Howald, E. - Sigerist, H. E.</author>
+          <publisher>Teubner</publisher>
+          <pubPlace>Lipsiae-Berolini</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="347"> </biblScope>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+        <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>
+          <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+        </p>
+        <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+        <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+        <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+        <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+        <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+        <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: <![CDATA[<del>testo</del>]]> si visualizza [testo] <lb/> integrazioni: <![CDATA[<supplied>testo</supplied> si visualizza <testo>]]><lb/> <hi rend="italic">loci desperati</hi>: <![CDATA[ <unclear>testo</unclear> o <unclear/> testo]]> si visualizzano †testo† e †testo<lb/> lacuna materiale: <![CDATA[<gap/>]]> si visualizza [...]<lb/> lacuna integrata dagli editori: <![CDATA[<supplied><gap/></supplied> si visualizza <...>]]></p>
+        <p>Sono stati marcati i termini in lingua greca <![CDATA[<foreign xml:lang="grc">αβγ</foreign>]]></p>
+        <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref></p>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="TAXTHRCN8SQUJN6UUEA">
+          <category xml:id="CAT000024">
+            <catDesc xml:lang="it">Medicina</catDesc>
+            <catDesc xml:lang="en">Medicine</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="la">Latino</language>
+      </langUsage>
+      <creation>
+        <date from="0499" to="0499">saec. V (dub.)</date>
+        <rs type="city"/>
+      </creation>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="cap" n="I" xml:id="CIDWFHCEWTU6BUPQLDV">
+        <head> DE CERVO</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad omnes humores</hi>.<lb/> Cornus ceruinus habet uim omnes humores siccandi et ideo ex eo in colliriis ocularibus utuntur.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Dentes si laxi fuerint</hi>.<lb/> Cornus conbustus, tritus dentes, qui mouentur, confirmat, si ex eo pro dentifricio utatur.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ad capitis dolorem</hi>.<lb/> Cinerem corni ceruini dragmam I cum uini sextario et aquae II bibat.<lb/> Etiam et uentris dolorem arcet.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad profluuium mulieris</hi>.<lb/> Cornus ceruinus tunsus, cum uino mixtus, bibat, sanabitur.</p>
+        </div>
+        <div type="par" n="5">
+          <p><hi rend="expanded">Ad lumbricos necandos</hi>.<lb/> Cornus ceruinus conbustus, in aqua calida bibat, lumbricos necat et eicit.</p>
+        </div>
+        <div type="par" n="6">
+          <p><hi rend="expanded">Ad serpentes necandos</hi>.<lb/> Cornum ceruinum conbure, ubi fuerint serpentes, effugat eas.</p>
+        </div>
+        <div type="par" n="7">
+          <p><hi rend="expanded">Mulier si a uulua obfucatur, quod nequissimum uitium Graece isterice pnix dicitur</hi>.<lb/> Corni ceruini puluerem per triduum potui cum uino dato, si febricitat, in aqua calida, miraberis effectum.</p>
+        </div>
+        <div type="par" n="8">
+          <p><hi rend="expanded">Ad splenis dolorem aut si in eo humor fuerit</hi>.<lb/> Cornum ceruinum conbustum ex oximelli datur potui, splenem siccat et dolorem tollit.</p>
+        </div>
+        <div type="par" n="9">
+          <p><hi rend="expanded">Ad inpetigines sanandas</hi>.<lb/> Cornum ceruinum conbustum, cum aceto tritum, mirifice sanat.</p>
+        </div>
+        <div type="par" n="10">
+          <p><hi rend="expanded">Ad inpetigines de facie tollendas</hi>.<lb/> Cornum ceruinum conbustum, in sole faciem line et detersa subinde renoua, sed hoc sub ortu solis facias, mire sanat.</p>
+        </div>
+        <div type="par" n="11">
+          <p><hi rend="expanded">Ad intertriginum dolores</hi>.<lb/> Cornum ceruinum conbustum dragmas III, adiecta spuma argenti dragmis II, ex ceroto macerato mixtum, intertrigines dolentes mire sanat.</p>
+        </div>
+        <div type="par" n="12">
+          <p><hi rend="expanded">Ad inguina, quae exeunt et surgunt</hi>.<lb/> Patella ceruina, hoc est genu, si tecum habeas, non surgunt inguina et quae ante surrexerunt, eadem tacta recedunt.</p>
+        </div>
+        <div type="par" n="13">
+          <p><hi rend="expanded">Ad concubitum excitandum</hi>.<lb/> Testiculum ceruinum siccum, aliquam partem, potui cum uino dato tritum, concubitum excitat.<lb/> Item moium eius tritum et potui sumptum idem facit ad quod supra.</p>
+        </div>
+        <div type="par" n="14">
+          <p><hi rend="expanded">Ad serpentium morsus</hi>.<lb/> Natura ceruina sicca et cum rosa sicca dragma I, in sorbitione ouali sumpta; idem potatus uiperarum morsus efficacissime curat.</p>
+        </div>
+        <div type="par" n="15">
+          <p><hi rend="expanded">Ad stranguiriam uel aborsum</hi>.<lb/> Pili ceruini, ex his subfumigabis, mulier sanabitur.</p>
+        </div>
+        <div type="par" n="16">
+          <p><hi rend="expanded">Vt mulier concipiat</hi>.<lb/> Ossacula similiter inueniuntur in corde cerui aut in uulua eius; quae idem praestant; nam si brachio eum ossiculum suspendas, efficacissime mulier concipit.</p>
+        </div>
+        <div type="par" n="17">
+          <p><hi rend="expanded">Ad intestinorum dolorem et si turmina fuerint</hi>.<lb/> Medulla ceruina remissa in aqua calida, potui dabis, mire sanat.</p>
+        </div>
+        <div type="par" n="18">
+          <p><hi rend="expanded">Ad serpentes fugandos</hi>.<lb/> Medulla ceruina incensa, de ea subfumigabis, aut tecum habeas, effugat serpentes.</p>
+        </div>
+        <div type="par" n="19">
+          <p><hi rend="expanded">Ad perniones</hi>.<lb/> Seuum ceruinum conbustum simul cum ostrea testa minuta conmixtum et factum quasi malagma, inpone, mire sanat.</p>
+        </div>
+      </div>
+      <div type="cap" n="II" xml:id="CIDX9SE6QRVG20PYCYY">
+        <head> DE VVLPE</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad mulieres, quae in locis inferioribus subfocationem patiuntur</hi>.<lb/> Articulamenta uulpis in oleo ueteri una cum bitumine pro cataplasma subposita mulieribus subfocationem sanat.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad alopicias sanandas</hi>.<lb/> Simili modo ut supra inlitum capiti mire sanat.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ad aurium dolores</hi>.<lb/> Simili modo ut supra instillato, mire sanat.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad splenis dolorem</hi>.<lb/> Pulmo uulpis in cinere calido coctus et tritus, in potione datus splenem mirifice sanat.<lb/> Iecur autem ut supra potui datum mire sanat.</p>
+        </div>
+        <div type="par" n="5">
+          <p><hi rend="expanded">Ad suspirium</hi>.<lb/> Pulmo uulpis, ex uino nigro ut supra potui datum mire sanat.</p>
+        </div>
+        <div type="par" n="6">
+          <p><hi rend="expanded">Ad parotidas</hi>.<lb/> Testiculum uulpis, saepius ex hoc parotidas confricato, dissoluit eas.</p>
+        </div>
+        <div type="par" n="7">
+          <p><hi rend="expanded">Ad inguinum dolorem</hi>.<lb/> Testiculum uulpis, ut supra si saepius confricauerit, cito sanat.</p>
+        </div>
+        <div type="par" n="8">
+          <p><hi rend="expanded">Ad faucium dolorem uel tumorem</hi>.<lb/> Renes uulpis in melle, saepius fauces tumentes confrica.</p>
+        </div>
+        <div type="par" n="9">
+          <p><hi rend="expanded">Ad capitis dolorem</hi>.<lb/> Natura uulpis circumaddita capitis dolorem statim tollet.</p>
+        </div>
+        <div type="par" n="10">
+          <p><hi rend="expanded">Ad coitum</hi>.<lb/> Summa pars caudae uulpis in brachio suspensa, inritamentum ad coitum credat.</p>
+        </div>
+        <div type="par" n="11">
+          <p><hi rend="expanded">Ad morbum articulorum</hi>.<lb/> Vulpem uiuam in uaso amplo decoctam, ut sola ossa relinquantur, mire sanat, si saepius in aqua tamquam in <unclear/>uaso descenderit. Debet autem quotannis hoc adiutorium uti.<lb/> Si quis uoluerit, idem praestat oleum, ubi decocta fuerit, si quis illo modo hoc opus utatur.</p>
+        </div>
+        <div type="par" n="12">
+          <p><hi rend="expanded">Ad aurium dolorem</hi>.<lb/> Fel uulpis in aurem cum oleo stillatur, mire sanat.</p>
+        </div>
+        <div type="par" n="13">
+          <p><hi rend="expanded">Ad caliginem oculorum</hi>.<lb/> Fel uulpis cum melle Attico conmixtum, oculi inuncti mire sanantur.</p>
+        </div>
+        <div type="par" n="14">
+          <p><hi rend="expanded">Ad aurium dolorem</hi>.<lb/> Adipem uulpis remissum, instillatum mire sanat.</p>
+        </div>
+        <div type="par" n="15">
+          <p><hi rend="expanded">Ad pedum dolorem</hi>.<lb/> De uulpina pelle interior pars calciamentorum fiat, et podager ex eo oleo unguat pedes, leuiores habebit accessiones.</p>
+        </div>
+      </div>
+      <div type="cap" n="III" xml:id="CIDRKKIOZKEWTOHAG8H">
+        <head> DE LEPORE</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad submeiulos</hi>.<lb/> Cerebrum leporis ex uino potui datum mire emendat.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad oculorum dolorem</hi>.<lb/> Leporis pulmo subpositus et adligatus dolores sanat.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ad perniones uel si pedes laesi fuerint</hi>.<lb/> Leporis pulmo inpositus supra pedibus mire sanat, si sub accessionem ei suspendas.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad locosas mulieres</hi>.<lb/> Leporis cor siccum et potui datum mire sanat.</p>
+        </div>
+        <div type="par" n="5">
+          <p><hi rend="expanded">Ad caducos</hi>.<lb/> Leporis cor siccum deradito partem tertiam, turis mannam ex uino albo dato bibere per dies VII, his uero, qui saepius cadunt diebus XXX. <unclear>Potio decocta in die debet crescere et pondere uino</unclear>.</p>
+        </div>
+        <div type="par" n="6">
+          <p><hi rend="expanded">Ad eas mulieres, quae post partum a quibusdam locis laborant</hi>.<lb/> Idem <supplied>ut</supplied> supra <supplied>ex</supplied> aqua calida potui dato ieiunae, sanabitur.</p>
+        </div>
+        <div type="par" n="7">
+          <p><hi rend="expanded">Ad caliginem oculorum</hi>.<lb/> Leporis fel cum melle mixtum et inunctum, ad claritatem oculi perueniunt.</p>
+        </div>
+        <div type="par" n="8">
+          <p><hi rend="expanded">Ad eos, qui uertiginem patiuntur</hi>.<lb/> Fel leporis simul et iocinera mustelae, conmixtum, dragmas III, castorei dragmam I, mirrae dragmas IV, ex aceto mulso dragma I, ex melle aut ex passo bibant, sanabuntur.</p>
+        </div>
+        <div type="par" n="9">
+          <p><hi rend="expanded">Ad calculos</hi>.<lb/> Leporis renes siccos, in sale coctos, derasos, in potione mire sanant.</p>
+        </div>
+        <div type="par" n="10">
+          <p><hi rend="expanded">Ad araneorum morsus</hi>.<lb/> Renes leporis, fulicis etiam bestiae, qui ab araneis laborant, si crudos gluttiant, sanabuntur. Nausiosis etiam hi cocti dantur.</p>
+        </div>
+        <div type="par" n="11">
+          <p><hi rend="expanded">Ad capillos fluentes</hi>.<lb/> Leporis uentriculum coctum in sartagine admixto oleo mirtino inpone capiti, capillos fluentes continent et cogunt crescere.</p>
+        </div>
+        <div type="par" n="12">
+          <p><hi rend="expanded">Vt mulier masculum pariat</hi>.<lb/> Leporis uuluam siccam derasam, in potionem tritam bibant utrique. Si autem sola mulier biberit, androgine nascitur, hoc est nec masculus nec femina.</p>
+        </div>
+        <div type="par" n="13">
+          <p><hi rend="expanded">Item et quod supra</hi>.<lb/> Testiculum leporis mulieri post purgationem in uinum potui dato masculum pariet.</p>
+        </div>
+        <div type="par" n="14">
+          <p><hi rend="expanded">Ad auricularum dolores</hi>.<lb/> Leporis coagulum dragmas IV in potionem dato, uiro de masculo, feminae de femina, statim faciant coitum et post abstineat se, statim concipit, et pro cibo fungis utatur, et a balneo unctionibus utatur, mire concipit.</p>
+        </div>
+        <div type="par" n="15">
+          <p><hi rend="expanded">Ad scorpionum et serpentium morsus</hi>.<lb/> Coagulum leporis cum uino potui datum sanat.</p>
+        </div>
+        <div type="par" n="16">
+          <p><hi rend="expanded">Vt infantibus dentes sine dolore exeant</hi>.<lb/> Cerebrum leporis coctum, si ex eo gingiuas infantibus defrices, sanae efficiuntur.</p>
+        </div>
+        <div type="par" n="17">
+          <p><hi rend="expanded">Ad uentris dolores</hi>.<lb/> Talum leporis tolle et in uentrali portato, mire sanat.</p>
+        </div>
+      </div>
+      <div type="cap" n="IV" xml:id="CID4D2OL46BL9INELZ8">
+        <head> DE CAPRA SILVATICA</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad ciliacos</hi>.<lb/> Iecur coctum dato, manducet, sanabitur. Item si intinguat in uino austeri, ita facit.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad oculorum dolores</hi>.<lb/> Iecur contritum ex uino dato, bibat cum aqua calida, sed mera, tum in feruore sanabitur.<lb/> Item hi, qui ab hora X non uident, eius potionis uaporem oculi excipiant, et ex eadem aqua oculos foueat, et iecur edant, et liquefacto inunguatur.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ad sanguinem fluentem</hi>.<lb/> Iecur conbustum et aspersum sanguinem fluentem statuet.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad sanguinem de naribus nimium profluentem</hi>.<lb/> Iecur caprae siluaticae contritum et ex aceto in naribus obfultum mire statuet.</p>
+        </div>
+        <div type="par" n="5">
+          <p><hi rend="expanded">Ad oculorum claritatem</hi>.<lb/> Fel caprae siluaticae cum melle Attico conmixtum ungues, claritatem praestat.</p>
+        </div>
+        <div type="par" n="6">
+          <p><hi rend="expanded">Ad faucium dolores</hi>.<lb/> Simili modo ut supra, sed eodem melle cum felle caprae fauces tange, mire sanat.</p>
+        </div>
+        <div type="par" n="7">
+          <p><hi rend="expanded">Ad uitia omnia, quae in faucibus nascuntur</hi>.<lb/> Fel caprae cum melle Attico adiecta mirra et pipere et croco aequis ponderibus, simul omnia coquis in uino, donec contrahitur, ex eo fauces cotidie tange, donec sanescat.</p>
+        </div>
+        <div type="par" n="8">
+          <p><hi rend="expanded">Ad caliginem oculorum</hi>.<lb/> Fel caprae siluaticae dragma I et modicum uinum cum melle, ut possit teri, inungue, sanabitur.<lb/> Idem facit et ad cicatrices et argema, nefelion et glaucomata et pterigas, si ex eo melle inunguatur.<lb/> Item ex eo felle inunguuntur palpebrae cum hederae suco, extractos pilos non sinit renasci.<lb/> Facit et ad ruptiones ex ictu tunicularum cum lacte mulieris tepido. Hoc autem fel quanto uetustius fuerit, tanto melius erit.</p>
+        </div>
+        <div type="par" n="9">
+          <p><hi rend="expanded">Ad ustionem in facie</hi>.<lb/> Fel caprae siluaticae cum aqua mixtum, inlitum in faciem ustam a sole, sanat.</p>
+        </div>
+        <div type="par" n="10">
+          <p><hi rend="expanded">Ad lentigines in facie</hi>.<lb/> Fel caprae siluaticae seruatum, inlitum, lentigines de facie purgat et omnes maculas extenuat.<lb/> Item <unclear>scrogonatae</unclear> cum melle et nitro conmixto et spongia conbusta et sulfur uiuum, ad mellis crassitudinem redactum, faciem inlinatam emendat.</p>
+        </div>
+        <div type="par" n="11">
+          <p><hi rend="expanded">Ad auricularum sonitum</hi>.<lb/> Fel caprae siluaticae cum rosacio aut suco porri, tepefactum auriculis infunde, mire sanat.</p>
+        </div>
+        <div type="par" n="12">
+          <p><hi rend="expanded">Ad dentium dolores</hi>.<lb/> Fel caprae siluaticae cum rosacio idem ut supra sanat.</p>
+        </div>
+        <div type="par" n="13">
+          <p><hi rend="expanded">Ad uentrem soluendum</hi>.<lb/> Fel caprae siluaticae subpositum ano cum suco ciclaminis herbae et alumine aliquantulo aut nitro, conbustum, induito, sed caue, ne emorroidas habeat.</p>
+        </div>
+        <div type="par" n="14">
+          <p><hi rend="expanded">Ad ueretri exulcerationem</hi>.<lb/> Fel caprae siluaticae mixtum cum melle aut suco rubi, adpositum mire sanat.</p>
+        </div>
+        <div type="par" n="15">
+          <p><hi rend="expanded">Ad uoluptatem feminae</hi>.<lb/> Fel mixtum cum orticae semine et ture, ueretrum linito ante concubitum, uoluntatem percipit femina in coitum.</p>
+        </div>
+        <div type="par" n="16">
+          <p><hi rend="expanded">Ne infans caducus sit aut fantasma experiatur</hi>.<lb/> Cerebrum caprae siluaticae per anulum aureum traiectum si dederis infanti gluttire, antequam lac ducat, sanus erit.</p>
+        </div>
+        <div type="par" n="17">
+          <p><hi rend="expanded">Ad torminosos</hi>.<lb/> Splen caprae siluaticae potatum mire sanat.</p>
+        </div>
+        <div type="par" n="18">
+          <p><hi rend="expanded">Ad labiorum fissuras</hi>.<lb/> Caprae siluaticae sebum remissum et adipem anserinum et medullam ceruinam et cepae cum resina simul et calce uiua, factum ut malagma inpone, mire sanat.</p>
+        </div>
+      </div>
+      <div type="cap" n="V" xml:id="CIDM1I7ET7S4HRT7RCY">
+        <head> DE CAPRA</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad ignem sacrum</hi>.<lb/> Cornum caprae contra focum teneto, euersato crustas, excuties in uaso nouo, donec consumetur, deinde conteris cum aceto acro et inducis, ignem sacrum sanat.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad somnum</hi>.<lb/> Caprae cornum capiti subpositum uigilias in somnum conuertit.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ad inguinum dolorem</hi>.<lb/> Ex pilis caprae subfumigabis eum, qui in inguine dolet, sanabitur.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad letargos</hi>.<lb/> Pili caprae usti letargos excitant.</p>
+        </div>
+        <div type="par" n="5">
+          <p><hi rend="expanded">Ad sanguinem, de naribus qui fluit</hi>.<lb/> Infricato <gap/> sanguinem reprimit.</p>
+        </div>
+        <div type="par" n="6">
+          <p><hi rend="expanded">Ad feruores uel punctiones oculorum</hi>.<lb/> Caseus caprae recens oculis superpositus mire subuenit.</p>
+        </div>
+        <div type="par" n="7">
+          <p><hi rend="expanded">Ad capitis dolores</hi>.<lb/> Caseus simili modo ut supra fronti inpositus mire sanat.</p>
+        </div>
+        <div type="par" n="8">
+          <p><hi rend="expanded">Ad podagram</hi>.<lb/> Caseus simili modo pedibus superinpositus mire sedat.</p>
+        </div>
+        <div type="par" n="9">
+          <p><hi rend="expanded">Ad serpentium morsus</hi>.<lb/> De corno caprae puluis cum origano et lac eiusdem caprae cum uino ciatis III, bibat, mire uenenum discutit.</p>
+        </div>
+        <div type="par" n="10">
+          <p><hi rend="expanded">Ad uentris fluxum</hi>.<lb/> Cornu caprae rasum, cum melle mixtum et pisatum et meditatum uentris fluxum reprimet.</p>
+        </div>
+        <div type="par" n="11">
+          <p><hi rend="expanded">Ad peduclosos</hi>.<lb/> Simili modo ut supra. Aqua, quae in caprae <supplied>lacte est</supplied> paulatim effunditur, quicquid consederit, misceatur cum melle et sale et ex eo corpus et caput perfricetur.</p>
+        </div>
+        <div type="par" n="12">
+          <p><hi rend="expanded">Ad uentris duritiam</hi>.<lb/> Idem ut supra bibitur et uentrem strictum soluit, et si plus biberit, purgat.</p>
+        </div>
+        <div type="par" n="13">
+          <p><hi rend="expanded">Ad humores</hi>.<lb/> Sanguis caprae potus remediat.</p>
+        </div>
+        <div type="par" n="14">
+          <p><hi rend="expanded">Ad torminosos</hi>.<lb/> Caprae sanguis cum resina et polenta mixtus et uentri subpositus mire sanat.</p>
+        </div>
+        <div type="par" n="15">
+          <p><hi rend="expanded">Ad omnium serpentium morsus</hi>.<lb/> Sebum caprae admixta sandaraca et cerotum ex illo conpositum, in sorbitione accipiat, sanabitur.</p>
+        </div>
+        <div type="par" n="16">
+          <p><hi rend="expanded">Ad idropicos</hi>.<lb/> Caprae sebum in sorbitione coniectum, sed supersorbere aquam frigidam debet simul et lotium caprae, mirifice sanat. Item hircinum lotium, si eminam biberit, et spica nardi <unclear>et ebulum cynna uari</unclear>; melius est lotium, si <unclear>idem</unclear> pasti fuerint.</p>
+        </div>
+        <div type="par" n="17">
+          <p><hi rend="expanded">Ad aurium dolorem</hi>.<lb/> Lotium caprae missum in auribus dolorem sedat, si cum mulsa misceat, et si pus habeat, eiciet.</p>
+        </div>
+        <div type="par" n="18">
+          <p><hi rend="expanded">Ad menstrua prouocanda</hi>.<lb/> Lotium caprae mulier bibat, menstrua prouocat.</p>
+        </div>
+        <div type="par" n="19">
+          <p><hi rend="expanded">Ad pariotidas</hi>.<lb/> Caprae stercus cum melle conmixtum mire sanat.</p>
+        </div>
+        <div type="par" n="20">
+          <p><hi rend="expanded">Ad articulorum dolores</hi>.<lb/> Simili modo ut supra articuli peruncti sanantur.</p>
+        </div>
+        <div type="par" n="21">
+          <p><hi rend="expanded">Ad femorum dolores</hi>.<lb/> Gummen, caprae stercus, si conmisceas et factum quasi malagma, femora unguis, mire sanat.</p>
+        </div>
+        <div type="par" n="22">
+          <p><hi rend="expanded">Ad morbum articulorum</hi>.<lb/> Stercus caprae cum aceto acerrimo mixtum sanat. Idem colicis pro fomento positum aut ex aceto potatum sanat.</p>
+        </div>
+        <div type="par" n="23">
+          <p><hi rend="expanded">Ad cancerosos</hi>.<lb/> Stercus caprae cum melle mixtum et uulneri adpositum sanat.</p>
+        </div>
+        <div type="par" n="24">
+          <p><hi rend="expanded">Ad luxum</hi>.<lb/> Idem stercus facit ad luxum et tumores discutit et non patitur postmodum consurgere.</p>
+        </div>
+        <div type="par" n="25">
+          <p><hi rend="expanded">Ad neruorum contractionem</hi>.<lb/> Idem stercus caprae mixtum cum aceto et superinlinitum mire sanat et confirmat.</p>
+        </div>
+        <div type="par" n="26">
+          <p><hi rend="expanded">Ad carbunculos</hi>.<lb/> Idem stercus caprae cum melle conmixtum et superpositum carbunculos, qui in uentre nascuntur, discutit.</p>
+        </div>
+        <div type="par" n="27">
+          <p><hi rend="expanded">Ad secundas eiciendas</hi>.<lb/> Caprae secundas ex uino potas, mulierum secundas eiciunt.</p>
+        </div>
+      </div>
+      <div type="cap" n="VI" xml:id="CIDZHV60O4WZKTJMNWF">
+        <head> DE ARIETE</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad locorum dolorem</hi>.<lb/> Lanam arietis nigram tinctam in aqua, deinde in oleo, superinposita locis dolorem tollit et effumigata prolapsam uuluam reprimet.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad clauculos</hi>.<lb/> Liquor arietis, quem de pulmonibus concoquis, stilla, superpositus clauculos, qui in manibus nascuntur aut in ueretris, inlitus tollit.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ad liuores et sugillationes</hi>.<lb/> Pulmo arietis concisus minutatim et inpositus statim sanat et nigras cicatrices ad candorem perducit et pedes calciamentis laesos sanat.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad scabias</hi>.<lb/> Sebo arietis scabiam ungue admixta sandaraca et subinde rade. Hoc et ad perniones facit, sed cum alumine mixtum.</p>
+        </div>
+      </div>
+      <div type="cap" n="VII" xml:id="CID70QFXUAVYF0ALER">
+        <head> DE VERRE SIVE APRO</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad omnes dolores</hi>.<lb/> Cerebrum apri coctum et potatum cum uino omnes dolores sedat.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad ueretri dolores</hi>.<lb/> Cerebrum coctum ex melle inpositum mire sanat.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ad serpentium morsus</hi>.<lb/> Cerebrum coctum ex melle mire sanat.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad pedes exulceratos a calciamentis</hi>.<lb/> Pulmo eius cum melle conmixtus, ut malagma in pedibus superinpone, sanabuntur.</p>
+        </div>
+        <div type="par" n="5">
+          <p><hi rend="expanded">Ad uentris fluxum</hi>.<lb/> Iecur uerris recens ex uino potatum mire stringit.</p>
+        </div>
+        <div type="par" n="6">
+          <p><hi rend="expanded">Ad flegmata soluenda</hi>.<lb/> Iecur eius in cortice mali Punici potatus flegmata soluet.</p>
+        </div>
+        <div type="par" n="7">
+          <p><hi rend="expanded">Ad aures purulentas</hi>.<lb/> Iecur eius ut supra infusum et auribus stillatum mire sanat.</p>
+        </div>
+        <div type="par" n="8">
+          <p><hi rend="expanded">Ad uoluptatem uiri</hi>.<lb/> Fel uerrinum, uir sibi ueretrum si linuerit, magnam capit uoluptatem.</p>
+        </div>
+        <div type="par" n="9">
+          <p><hi rend="expanded">Ad caducos</hi>.<lb/> Testiculos uerris ex aqua aut ex uino potatos, remediabis.</p>
+        </div>
+        <div type="par" n="10">
+          <p><hi rend="expanded">Ad uomitum et somnum</hi>.<lb/> Spuma uerris adiecto adipe, in eminis III ad tertias decoctum et datum sanabit, ita ut hic, qui biberit, aliud putet remedium esse.</p>
+        </div>
+        <div type="par" n="11">
+          <p><hi rend="expanded">Ad stranguiriam et uesicae dolores</hi>.<lb/> Vesica apri cum suo lotio infusa si suspenderis et passa fuerit, donec aquaticus humor afluat, et discoctum dederis manducare his, qui patiuntur, mire sanantur.</p>
+        </div>
+        <div type="par" n="12">
+          <p><hi rend="expanded">Ad submeiulos</hi>.<lb/> Vesica assa uerris, dato manducare submeiulis, sanantur.</p>
+        </div>
+        <div type="par" n="13">
+          <p><hi rend="expanded">Ad caducos</hi>.<lb/> Lotium uerris cum oximelli bibant, remediabuntur.</p>
+        </div>
+        <div type="par" n="14">
+          <p><hi rend="expanded">Ad coxios</hi>.<lb/> Stercus agrestis apri et sulfur colatum et emina uini picati, potum coxios emendat.</p>
+        </div>
+      </div>
+      <div type="cap" n="VIII" xml:id="CID5V912ASEUZNUU073">
+        <head> DE LVPO</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad daemoniacos uel umbrosos</hi>.<lb/> Carnem lupi conditam qui ederit, a daemonibus uel umbris, quae per fantasma adparent, non tam inquietabitur.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad somnum</hi>.<lb/> Caput lupi subpositum sub puluino, dormiet aeger.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ne lupus noceat</hi>.<lb/> Lupus, cuius prior uestigia prospexeris, tibi ipse non nocet, quod si ille te ante notauerit, caudae summam partem si habueris tecum in itinere, sine metu iter conficies. Eadem ratione lupus ipse sollicitatur.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad febres cotidianas</hi>.<lb/> Oculum dextrum lupi adligato, febres nocturnas uel diurnas discutit.</p>
+        </div>
+        <div type="par" n="5">
+          <p><hi rend="expanded">Ad glaucomata</hi>.<lb/> Oculum ut supra dextrum confricatum et inlitum glaucoma extenuat et tollit stigma, et linitur, si ante punctum fuerit.</p>
+        </div>
+      </div>
+      <div type="cap" n="IX" xml:id="CIDDJLBKAHL8TAW9GDY">
+        <head> DE CANE</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad omnem dolorem</hi>.<lb/> Adhuc non uidentem catellum conditum prima aetate si edas, nullum sentis dolorem.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad torminosos</hi>.<lb/> Sanguinem canis bibant, mire sanantur.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ne canes sint molesti</hi>.<lb/> Cor canis si quis secum habuerit, canes molesti non erunt.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad uulnera cancerosa</hi>.<lb/> Canis non rabidi caput conbustum et cinis eius aspersus cancerosa uulnera sanat.</p>
+        </div>
+        <div type="par" n="5">
+          <p><hi rend="expanded">Ad pterigia, quae nascuntur <supplied>in digitis</supplied></hi>.<lb/> Caput canis ustum cinisque eius adpositum pterigia, quae nascuntur in digitis, urit et cicatricem tollit.</p>
+        </div>
+        <div type="par" n="6">
+          <p><hi rend="expanded">Ad ficos, qui in ano nascuntur</hi>.<lb/> Caput canis ustum et cinus eius aspersum mire sanat.</p>
+        </div>
+        <div type="par" n="7">
+          <p><hi rend="expanded">Ad canis rabidi morsum</hi>.<lb/> Caput canis ustum et adpositum ragadia et omnem spurcitiam et eos, qui cane rabioso morsi fuerint, persanat.</p>
+        </div>
+        <div type="par" n="8">
+          <p><hi rend="expanded">Item ad canis rabidi morsum</hi>.<lb/> Caput canis rabiosi et iecur coctum dato ei, qui morsus fuerit, sanat. Vermiculus canis mortui in collo suspensus facit ut supra.</p>
+        </div>
+        <div type="par" n="9">
+          <p><hi rend="expanded">Ad dentium dolores</hi>.<lb/> Dentem canis conbure et cinerem eius in uini emina decoque et ex eo gargarizet et sanabitur.</p>
+        </div>
+        <div type="par" n="10">
+          <p><hi rend="expanded">Ad tumores gingiuarum</hi>.<lb/> Dens canis conbustus et tritus, gingiuis infantium inpositus sanat.</p>
+        </div>
+        <div type="par" n="11">
+          <p><hi rend="expanded">Vt dentes sine dolore crescant</hi>.<lb/> Dens canis conbustus et cum melle tritus gingiuas reprimit, id est pro dentifricio.</p>
+        </div>
+        <div type="par" n="12">
+          <p><hi rend="expanded">Ad idropicos</hi>.<lb/> Canis rabidi id, quod sub lingua habet, acceptum et potatum cum aqua calida uel ex uino mirifice sanat.</p>
+        </div>
+        <div type="par" n="13">
+          <p><hi rend="expanded">Ad splenem</hi>.<lb/> Canis uiui splenem, exemptum et potatum cum uino sanat. Quidam incisum fissumque catellum supra splenem ponunt.</p>
+        </div>
+        <div type="par" n="14">
+          <p><hi rend="expanded">Ad pilos contrarios</hi>.<lb/> Lac caninus euulsos pilos non patitur recrescere, si locum statim linieris, unde sublati sunt.</p>
+        </div>
+        <div type="par" n="15">
+          <p><hi rend="expanded">Ad mulieres, quae mortuum in utero habent</hi>.<lb/> Lac catuli eiciet mortuum, si continuo biberit cum melle et uino pari mensura.</p>
+        </div>
+        <div type="par" n="16">
+          <p><hi rend="expanded">Ad dentes infantium</hi>.<lb/> Lacte canino si assidue infantibus gingiuas tangas, dentes eis sine dolore crescunt.</p>
+        </div>
+        <div type="par" n="17">
+          <p><hi rend="expanded">Ad pilos contrarios</hi>.<lb/> Lac caninum, lacrima ederae et lac titimalli, in uino mixtum euulsos pilos non patietur crescere, si mox linieris locum. Quod facit, ne pueris pili crescant.</p>
+        </div>
+        <div type="par" n="18">
+          <p><hi rend="expanded">Ad callos et uerrucas tollendas</hi>.<lb/> Lotium caninum, lutum factum, in lana collectum mire callos et uerrucas tollit.</p>
+        </div>
+        <div type="par" n="19">
+          <p><hi rend="expanded">Ad eos, qui minus audiunt</hi>.<lb/> Adipem caninum naturaliter cum absintii suco et oleo ueteri remisse stillato in aures, sordes emendat.</p>
+        </div>
+        <div type="par" n="20">
+          <p><hi rend="expanded">Ad canis rabidi morsus</hi>.<lb/> Vermes, qui sub lingua canis rabiosi inueniuntur, excisos et circa arbores fici perlatos et datos, qui ab eo morsus fuerit, sanabitur.</p>
+        </div>
+        <div type="par" n="21">
+          <p><hi rend="expanded">Ad febres amfimerinas</hi>.<lb/> Coxa dextra canis mortui nigri brachio suspensa discutit febres.</p>
+        </div>
+        <div type="par" n="22">
+          <p><hi rend="expanded">Ne super canis lotium mingat</hi>.<lb/> Super urinam canis qui minxerit, quidam aiunt eum in corpore conuerti nec posse eum, cum uenerit femina, conburi.</p>
+        </div>
+        <div type="par" n="23">
+          <p><hi rend="expanded">Ad caducos</hi>.<lb/> Stercus canis albi potatum ex cinere delexiuo, caducos mire sanat.</p>
+        </div>
+        <div type="par" n="24">
+          <p><hi rend="expanded">Ad tineas infantium</hi>.<lb/> Stercus canis conbustum et cum melle inlitum tineas tollit.</p>
+        </div>
+        <div type="par" n="25">
+          <p><hi rend="expanded">Ad ragadia, quae in ore nascuntur</hi>.<lb/> Stercus canis cum rosa tritum et inpositum statim sanat.</p>
+        </div>
+        <div type="par" n="26">
+          <p><hi rend="expanded">Ad idropicos</hi>.<lb/> Stercus canis siccum et in potionem aspersum idropicos sanat.</p>
+        </div>
+        <div type="par" n="27">
+          <p><hi rend="expanded">Ad uerrucas tollendas</hi>.<lb/> Stercus canis albi tunsum cum farina, turundulam factam ante horam accessionis dato aegro, manducet et sanatur. Si autem nocte ad eum accedunt, simili ratione dato ante accessionem, uehemens fit accessio, deinde minuitur et recedet.</p>
+        </div>
+        <div type="par" n="28">
+          <p><hi rend="expanded">Ad idropicos</hi>.<lb/> Vomitum canis idropico super uentrem inpone, loco incipit per secessum aquam emittere.</p>
+        </div>
+        <div type="par" n="29">
+          <p><hi rend="expanded">Ad omnem dolorem</hi>.<lb/> Bestiola, quae inuenitur adhaerens sinisteriore parte masculi canis, quam Graeci <supplied><foreign xml:lang="grc">κρότων</foreign></supplied> dicunt, suspensum in brachio omnem dolorem sedat.</p>
+        </div>
+        <div type="par" n="30">
+          <p><hi rend="expanded">Ad tumores testiculorum</hi>.<lb/> Caluaria canis trita et inposita mire sanat.</p>
+        </div>
+        <div type="par" n="31">
+          <p><hi rend="expanded">Ad morbum regium</hi>.<lb/> Canis rabiosi caput contusum et conmixtum, potui cum uino datum mire sanat.</p>
+        </div>
+        <div type="par" n="32">
+          <p><hi rend="expanded">Ad aliquam fracturam</hi>.<lb/> Cerebrum canis inlitum et in lana inpositum, subinde subfundatur fracturis diebus XIV, solida autem fractura debebit solidam adligationem uti.</p>
+        </div>
+        <div type="par" n="33">
+          <p><hi rend="expanded">Ad glaucomata oculorum</hi>.<lb/> Caluaria canis, findite, si dexter oculus glaucomatis laborat, in dexteriorem partem specellum dimittitur; si sinister, sinistram.</p>
+        </div>
+      </div>
+      <div type="cap" n="X" xml:id="CIDKUZ9PPY9N2ZNKSJ">
+        <head> DE LEONE</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad eos, qui fantasma patiuntur</hi>.<lb/> Carnem leonis manducent, fantasma non patiuntur.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad aurium dolorem</hi>.<lb/> Adipem leonis remissum in strigile, ex eo in aures stillatur, sanabitur.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ad omnem dolorem</hi>.<lb/> Adipem leonis remissum, statim mixtum, omnem dolorem sedat.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad neruorum et geniculorum dolorem</hi>.<lb/> Adipem leonis cum medulla ceruina et lactuca teres et conmisces, tunc demum perungues corpus, sanabitur.</p>
+        </div>
+      </div>
+      <div type="cap" n="XI" xml:id="CIDQUXYHJIOA7MS7TW">
+        <head> DE TAVRO</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad serpentes fugandos</hi>.<lb/> Tauri cornum conburis eo loco, ubi serpentes sunt, et fugiunt omnes.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad maculas de facie tollendas</hi>.<lb/> Sanguis tauri inlitus omnes maculas de facie tollit.</p>
+        </div>
+        <div type="par" n="3">
+          <p><hi rend="expanded">Ad subfusionem uel caliginem oculorum</hi>.<lb/> Fel taurinum cum mulsa et melle Attico ungues et sanabis mire.</p>
+        </div>
+        <div type="par" n="4">
+          <p><hi rend="expanded">Ad uentrem soluendum</hi>.<lb/> Fel taurinum in lana conlectum et subpositum ano uentrem soluit. Idem facit et infantibus super umbilicum positum, lumbricos proiciunt.</p>
+        </div>
+        <div type="par" n="5">
+          <p><hi rend="expanded">Ad auricularum dolores</hi>.<lb/> Fel taurinum, mulsum, infusum et auribus stillatum mire sanat.</p>
+        </div>
+        <div type="par" n="6">
+          <p><hi rend="expanded">Ad lentigines, quae in facie nascuntur</hi>.<lb/> Fel tauri inlitum in facie lentigines purgat.</p>
+        </div>
+        <div type="par" n="7">
+          <p><hi rend="expanded">Ad morsum simiae et hominis</hi>.<lb/> Fel tauri inlitum super morsum persanat.</p>
+        </div>
+        <div type="par" n="8">
+          <p><hi rend="expanded">Ad omnem duritiam</hi>.<lb/> Sebum tauri cum resina et creta Cimolia inpone, omnem duritiam discutit.</p>
+        </div>
+        <div type="par" n="9">
+          <p><hi rend="expanded">Ad torminosos</hi>.<lb/> Medulla tauri in uino macerata et pota emendat.</p>
+        </div>
+        <div type="par" n="10">
+          <p><hi rend="expanded">Ad omnes dolores</hi>.<lb/> Fimum tauri cum aqua calida potatum mire sanat.</p>
+        </div>
+        <div type="par" n="11">
+          <p><hi rend="expanded">Ad alopicias</hi>.<lb/> Fimum calidum tauri alopiciis inponito.</p>
+        </div>
+        <div type="par" n="12">
+          <p><hi rend="expanded">Ad conbusturas</hi>.<lb/> Fimum tauri conbustum et asparsum igne aut aqua feruenti conbustum sanat.</p>
+        </div>
+        <div type="par" n="13">
+          <p><hi rend="expanded">Vt splendidam faciem facias</hi>.<lb/> Mugium tauri in aceto maceratum et contritum, inlinitum splendidam faciem facit.</p>
+        </div>
+        <div type="par" n="14">
+          <p><hi rend="expanded">Ad coitum faciendum</hi>.<lb/> Testiculum tauri aridum cum uino potui dato, ad concubitum paratior erit.</p>
+        </div>
+      </div>
+      <div type="cap" n="XII" xml:id="CIDU6K3JUHE8CGMA8KO">
+        <head> DE ELEFANTO</head>
+        <div type="par" n="1">
+          <p><hi rend="expanded">Ad maculas tollendas</hi>.<lb/> Ebur elefanti cum melle contritum et inpositum mire maculas tollit.</p>
+        </div>
+        <div type="par" n="2">
+          <p><hi rend="expanded">Ad plagas de facie tollendas</hi>.<lb/> Idem ebur elefanti, mulier de puluere si cotidie faciem suam fricauerit, plagas mundabit.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="it"><head>
+  <link rel="icon" type="application/octet-stream" href="/media/main-logo.png?sk=sz-1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>
+   DigilibLT - Biblioteca digitale di testi latini tardoantichi
+  </title>
+  <link rel="stylesheet" href="/css/themes/dark/palette.css">
+  <link rel="stylesheet" href="/css/themes/dark/colors.css">
+  <link rel="stylesheet" href="/css/themes/dark/theme.css">
+  <link rel="stylesheet" href="/css/themes/commons/tei-variables.css">
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/css/override/app.css">
+  <link rel="stylesheet" href="/css/override/default.css">
+  <script defer="" src="/js/check-math-engine.js" crossorigin="anonymous"></script>
+  <meta name="description" content="Biblioteca digitale di testi latini tardoantichi">
+  <meta name="keywords" content="latino,greco,digiliblt,biblioteca">
+  <script type="text/javascript" async="" src="/js/app.js" crossorigin="anonymous" integrity=""></script>
+  <script type="text/javascript" async="" src="/js/clipboard.js" crossorigin="anonymous" integrity=""></script>
+  <style>
+   .appname {
+}
+  </style>
+ </head>
+ <body class="layout-default">
+  <section class="section header-section navbar-section">
+   <div class="container">
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+     <div class="navbar-brand">
+      <a class="navbar-item" href="https://digiliblt.it/">
+          <img class="main-logo" src="/media/main-logo.png">
+          <span class="appname-block">              
+            <span class="appname font-type"><span class="appname-start">digilib</span><span class="appname-end">LT</span></span><br>          
+            <span class="subappname font-type">biblioteca digitale di testi latini tardo-antichi</span>
+          </span> 
+        </a>
+     </div>
+     <input type="checkbox" class="navbar-trigger" id="navbarMainTrigger">
+      <label class="navbar-label" for="navbarMainTrigger">
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarMain">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </label>
+     <div id="navbarMain" class="navbar-menu navbar-panel">
+      <div class="navbar-start"></div>
+      <div class="navbar-end">
+       <div class="rows">
+        <div class="columns">
+         <div class="ox-navbar-container">
+          <ul class="ox-navbar">
+           <li data-ref="level-home">
+            <a class="navitem-home" href="/">
+            Home
+          </a>
+           </li>
+           <li data-ref="project-item">
+            <a>Il progetto</a>
+            <ul data-dir="stack">
+             <li data-ref="level-2-1">
+              <a href="/digiliblt/project">DigilibLT</a>
+             </li>
+             <li data-ref="level-2-2">
+              <a href="/digiliblt/team">Persone</a>
+             </li>
+             <li data-ref="level-2-3">
+              <a href="/digiliblt/sponsors">Sponsor</a>
+             </li>
+             <li data-ref="level-2-4">
+              <a href="/digiliblt/contributions">Contribuire al progetto</a>
+             </li>
+             <li data-ref="level-2-5">
+              <a href="/classic-digiliblt">Classic DigilibLT</a>
+             </li>
+            </ul>
+           </li>
+           <li data-ref="level-1-2">
+            <a href="/teidocs">Biblioteca</a>
+           </li>
+           <li data-ref="authors-item">
+            <a>Autori</a>
+            <ul data-dir="stack">
+             <li data-ref="level-2-1">
+              <a href="/teidocs/authors">Autori</a>
+             </li>
+             <li data-ref="level-2-2">
+              <a href="/teidocs/canone">Canone</a>
+             </li>
+             <li data-ref="level-2-3">
+              <a href="/teidocs/bibliography">Bibliografia</a>
+             </li>
+            </ul>
+           </li>
+           <li data-ref="item-search">
+            <a>Ricerche</a>
+            <ul data-dir="stack">
+             <li data-ref="level-2-1">
+              <a href="/teidocs/searches/text">Ricerca testo</a>
+             </li>
+             <li data-ref="level-2-2">
+              <a href="/teidocs/searches/fulltext">Ricerca avanzata (full text)</a>
+             </li>
+             <li data-ref="level-2-3">
+              <a href="/teidocs/searches/fuzzy">Ricerca approssimata (fuzzy)</a>
+             </li>
+             <li data-ref="level-2-4">
+              <a href="/teidocs/searches/metadata">Ricerca metadata</a>
+             </li>
+            </ul>
+           </li>
+           <li data-ref="exp-item">
+            <a>Esperienze</a>
+            <ul data-dir="stack">
+             <li data-ref="level-2-1">
+              <a href="/schools">Scuole superiori</a>
+             </li>
+             <li data-ref="level-2-2">
+              <a href="/stages">Tirocini universitari</a>
+             </li>
+             <li data-ref="level-2-3">
+              <a href="/post-lauream">Post-Lauream</a>
+             </li>
+            </ul>
+           </li>
+           <li data-ref="level-1-6">
+            <a href="/spacelat">SpaceLat</a>
+           </li>
+           <li data-ref="partnerships-item">
+            <a>Collaborazioni</a>
+            <ul data-dir="stack">
+             <li data-ref="level-2-1">
+              <a href="/partnerships/lalalexit">LaLaLexiT</a>
+             </li>
+             <li data-ref="level-2-2">
+              <a href="/partnerships/italo-lana">Italo Lana</a>
+             </li>
+             <li data-ref="level-2-3">
+              <a href="/partnerships/progetto-echla">EChLA</a>
+             </li>
+            </ul>
+           </li>
+           <li data-ref="help-item">
+            <a>Aiuto</a>
+            <ul data-dir="stack">
+             <li data-ref="level-2-1">
+              <a href="/contact/request">Contatti</a>
+             </li>
+             <li data-ref="level-2-2">
+              <a href="/downloads">Download</a>
+             </li>
+             <li data-ref="level-2-3">
+              <a href="/resources">Risorse esterne</a>
+             </li>
+             <li data-ref="level-2-4">
+              <a href="/late-antique-web-reference">Tardoantico nel web</a>
+             </li>
+            </ul>
+           </li>
+           <li data-ref="level-login" itemprop="menu" id="authAccountMenu"><a class="account" href="/auth/signin">Accedi</a><ul data-dir="stack" id="authAccountMenuItems"></ul></li>
+           <li data-ref="navitem-locale">
+            <a class="navitem-locale" href="/options/locale/en">
+            <i class="nf nf-fa-language"></i>
+            <span class="current-locale-info">it</span>
+          </a>
+           </li>
+           <li data-ref="navitem-theme">
+            <a class="navitem-theme" href="/options/theme/light">
+            <i class="nf nf-md-theme_light_dark"></i>
+          </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </nav>
+   </div>
+  </section>
+  <section class="section content-section">
+   <section class="container">
+    <div class="columns is-desktop">
+     <div class="column">
+      <h1 class="title">
+       Pagina non trovata
+      </h1>
+      <div class="block">
+       Siamo spiacenti ma il documento non esiste, torna alla
+        <a href="/"> Home </a>
+      </div>
+     </div>
+    </div>
+   </section>
+  </section>
+  <footer class="section footer-section footer">
+   <div id="footer_default" class="footer-brand">
+    <div class="brands-list">
+     <div role="paragraph">
+      <a href="https://www.uniupo.it"><img src="/media/logo-upo?sk=x250" alt="Università degli Studi del Piemonte Orientale “Amedeo Avogadro”"></a>
+     </div>
+     <div role="paragraph">
+      <a href="https://european-union.europa.eu"><img src="/media/logo-fun-eu?sk=x250" alt="Funded by European Union"></a>
+     </div>
+     <div role="paragraph">
+      <a href="https://www.mur.gov.it"><img src="/media/logo-mur?sk=x250" alt="MUR"></a>
+     </div>
+     <div role="paragraph">
+      <a href="https://www.italiadomani.gov.it/it/home.html"><img src="/media/logo-italiadomani?sk=x250" alt="Italia Domani"></a>
+     </div>
+     <div role="paragraph">
+      <a href="https://www.mur.gov.it/it/aree-tematiche/ricerca/programmi-di-finanziamento/progetti-di-rilevante-interesse-nazionale-prin"><img src="/media/logo-prin?sk=x250" alt="Progetti di Rilevante Interesse Nazionale (PRIN)"></a>
+     </div>
+     <div role="paragraph">
+      <a href="https://www.regione.piemonte.it/"><img src="/media/logo-regione-piemonte?sk=x250" alt="Regione Piemonte"></a>
+     </div>
+     <div role="paragraph">
+      <a href="https://www.fondazionecrvercelli.it/"><img src="/media/logo-fondazione-cassa-di-risparmio-vercelli?sk=x250" alt="Fondazione Cassa di Risparmio di Vercelli"></a>
+     </div>
+     <div role="paragraph">
+      <a href="https://www.unito.it/"><img src="/media/logo-unito?sk=x250" alt="Università di Torino"></a>
+     </div>
+    </div>
+   </div>
+   <nav>
+    <a href="/"> Home </a>
+<a href="/privacy"> Privacy Policy </a>
+   </nav>
+   <div class="copy-brand">
+    Devil3 1.0.0.20260820 © Pragmas 2024-2026
+   </div>
+  </footer>
+ 
+
+</body></html>

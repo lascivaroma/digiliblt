@@ -1,0 +1,707 @@
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ad Theodoricum regem Francorum epistula de obseruatione ciborum</title>
+        <respStmt xml:id="RESPRXRSRNEOPQBVQGD">
+          <resp>Correzione linguistica</resp>
+          <name>Raffaella Tabacco</name>
+        </respStmt>
+        <respStmt xml:id="RES8DTZUKP4SXDHEZ">
+          <resp>Codifica XML</resp>
+          <name>Nadia Rosso</name>
+        </respStmt>
+        <respStmt xml:id="RES000007">
+          <resp xml:lang="it">ideazione e direzione del progetto (ambito linguistico-letterario); preparazione testi e codifica XML; realizzazione schede autori e opere</resp>
+          <resp xml:lang="en">project conception and management (language and literature); text editing; XML encoding; author of introductions to individual authors and works</resp>
+          <persName>
+            <name>Raffaella Tabacco</name>
+            <roleName xml:lang="en">Full Professor</roleName>
+            <roleName xml:lang="it">Professore ordinario</roleName>
+            <orgName type="email">raffaella.tabacco@uniupo.it</orgName>
+            <orgName type="inst">Dip. Studi Umanistici - Univ. Piemonte Orientale A.Avogadro</orgName>
+            <orgName type="web"> </orgName>
+          </persName>
+        </respStmt>
+        <author xml:id="AUT000011">
+          <persName type="usualname">Anthimus</persName>
+          <persName type="fullname"/>
+          <date from="0599" to="0599"/>
+          <note type="bio" xml:lang="it">
+            <p>Di Antimo, autore del trattatello di dietetica <hi rend="italic">De observatione ciborum</hi>, si sa ben poco; per primo provò a ricostruirne l’identità Valentin Rose nell’introduzione all’<hi rend="italic">editio princeps</hi> dell’opera (1870), arrivando ad identificarlo con l’omonimo medico bizantino attivo a Ravenna presso la corte del re ostrogoto Teodorico il Grande, e si è generalmente concordi con questa identificazione (cf. <hi rend="italic">PLRE</hi>, s.v. <hi rend="italic">Anthimus</hi> 3, vol. II, p. 100; <hi rend="italic">Der Neue Pauly</hi>, s.v. <hi rend="italic">Anthimos</hi> [1], vol. 1, col. 733; più recentemente l’indagine sull’origine greco-bizantina di <hi rend="italic">Anthimus </hi>è stata estesa anche a fonti epigrafiche, cf. Paolucci 2002, p. 7 sgg.). [Paola Tempone]</p>
+          </note>
+          <note type="bio" xml:lang="en"/>
+          <ref type="geomap" source="#"/>
+          <ref type="resp" source="#RES000007"/>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>digilibLT</publisher>
+        <pubPlace>Vercelli</pubPlace>
+        <date>2021</date>
+        <availability status="free">
+          <p>Available under licence from the publishers.</p>
+          <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+        </availability>
+        <idno>DLT000013</idno>
+      </publicationStmt>
+      <notesStmt>
+        <note type="opera" xml:lang="it">
+          <p>Edizione di riferimento:</p>
+          <p>Anthimi <hi rend="italic">De obseruatione ciborum : ad Theodoricum regem Francorum epistula</hi>, iteratis curis edidit et in linguam germanicam transtulit E. Liechtenhan, Berolini 1963 (Corpus medicorum latinorum, 8. 1). </p>
+          <p>L’<hi rend="italic">Epistula Anthimi De observatione ciborum</hi> è un piccolo trattato medico-dietetico in forma epistolare (cf. Boscherini 2000), scritto agli albori del VI secolo, il cui destinatario è il re dei Franchi Teodorico, che regnò a Metz fra il 511 e il 534 (anni che costituiscono i termini <hi rend="italic">post quem</hi> e <hi rend="italic">ante quem</hi> per la datazione dell’opera; sono state anche avanzate proposte per una cronologia più precisa, cf. Paolucci 2002, p. 12 sgg.).</p>
+          <p>Il testo dell’epistola è trasmesso da nove manoscritti collocabili fra il IX e il XVII secolo, indicativi della notevole fortuna del testo nel corso del tempo (cf. Caparrini 2008, p. 333; sulla tradizione manoscritta dell’<hi rend="italic">Epistula Anthimi</hi>, cf. Liechtenhan 1963 pp. XI-XVIII; Grant 1996, p. 43-44).</p>
+          <p> L’opera, che si situa all'intersezione di tre generi letterari (il trattato medico-dietetico, l’epistola, il ricettario, cf. Paolucci 2002, p. 57), contiene indicazioni per una corretta alimentazione, secondo una terapeutica praticata mediante <hi rend="italic">remedia</hi>; le indicazioni di natura pragmatica, espresse con uno stile sintetico e un lessico pregnante, ed organizzate secondo una funzionale <hi rend="italic">dispositio materiae</hi>, hanno per lo più carattere preventivo.</p>
+          <p>Ne emerge un concetto di <hi rend="italic">diaeta</hi> essenzialmente coincidente con l’<hi rend="italic">observatio ciborum</hi>, col corretto comportamento alimentare, volta al mantenimento della<hi rend="italic"> sanitas</hi>, che si ottiene attraverso l’assunzione di cibi ben cucinati e facilmente digeribili, e poca importanza è dedicata alle δυνÃŽÂ¬μεις dei cibi; nel corso nell’opera sono disseminati sparuti cenni all’antica teoria umorale.</p>
+          <p>L’<hi rend="italic">Epistula Anthimi </hi>si configura anche come lettera aperta, funzionale alla divulgazione; accanto infatti all’utenza dichiarata, Teodorico, si affiancano anche altri destinatari (i sani e gli infermi, i Franchi, i Goti - come è evidente dalla presenza di lessemi eterogenei del testo - e chiunque voglia seguire i suoi precetti). I copisti hanno subito còlto questa potenzialità della destinazione testuale ed hanno inventato per le loro <hi rend="italic">inscriptiones</hi> anche destinatari anacronistici. Il trattatello di Antimo è anche un libro di cucina e mostra interessanti relazioni intertestuali con altri ricettari prodotti nei medesimi ambienti di circolazione (ad esempio il coevo ricettario di Vinidario, preservato nel celebre codice Salmasiano, <hi rend="italic">Par. Lat. 10318</hi>).</p>
+          <p>L’<hi rend="italic">Epistula Anthimi</hi> presenta un singolare <hi rend="italic">pastiche </hi>linguistico (cf. Jax 1953; Flobert 1999): l’opera è infatti scritta in un latino di VI secolo, che Antimo apprese alla corte dei Goti, arricchito di gallicismi, germanismi (cf. Klein 1953) e grecismi (utilizzati dall’autore a livello lessicale e sintattico, più o meno consapevolmente).</p>
+          <p>L’<hi rend="italic">Epistula</hi> è stata in passato accomunata ad altri prodotti di arti minori e ritenuta senza pregio letterario (si è parlato di <hi rend="italic">barbaries</hi> linguistica), ma recentemente sono stati evidenziati un significativo dominio della scrittura da parte dell’autore ed un notevole grado di elaborazione retorica nella prefazione (cf. Paolucci 2002, p. 97 sgg.). Quest’ultima, infatti, dominata da uno schema oppositivo, semantico e sintattico, è caratterizzata dalla ricerca della <hi rend="italic">perspicuitas</hi> del testo - attraverso l’uso di una ricca aggettivazione, di paragoni, similitudini, aneddoti, proverbi - nonché dall’impiego del <hi rend="italic">cursus</hi> <hi rend="italic">trispondaicus</hi> e del <hi rend="italic">planus</hi> nei luoghi salienti dell’opera, e si differenzia dal resto della trattazione, che ha volutamente un livello stilistico inferiore.</p>
+          <p>Per quanto riguarda le fonti da cui Antimo ricava i suoi <hi rend="italic">praecepta</hi>, va detto che egli cita genericamente degli <hi rend="italic">auctores</hi>, ma non ne svela l’identità: la loro identificazione, rimasta pressoché intentata fino agli inizi di questo secolo (cf.  Paolucci 2002, 23 sgg.), ha condotto all’individuazione di fonti greche (il <hi rend="italic">De alimentorum facultatibus</hi> e l’<hi rend="italic">Ad Glauconem de medendi methodo </hi>di Galeno, il Dioscoride greco) e latine (Gargilio Marziale, i <hi rend="italic">Dynamidia</hi>).  [Paola Tempone]</p>
+        </note>
+        <note type="opera" xml:lang="en">
+          <p>Reference edition:</p>
+          <p>Anthimi <hi rend="italic">De obseruatione ciborum : ad Theodoricum regem Francorum epistula</hi>, iteratis curis edidit et in linguam germanicam transtulit E. Liechtenhan, Berolini 1963 (Corpus medicorum latinorum, 8. 1). </p>
+          <p>Work in progress</p>
+        </note>
+      </notesStmt>
+      <sourceDesc>
+        <bibl type="FLAT" subtype="_" xml:id="BIBXY206QTOOXFNEYLN">Anthimi De obseruatione ciborum : ad Theodoricum regem Francorum epistula, iteratis curis edidit et in linguam germanicam transtulit E. Liechtenhan, Berolini 1963 (Corpus medicorum latinorum, 8. 1).</bibl>
+        <bibl xml:id="BIB000523" type="AR" subtype="170.BStudLat">
+          <title>Volgarizzamenti tardoantichi della teoria umorale in ambito dietetico. Esempi da Anthimus medicus</title>
+          <author>Paola Paolucci</author>
+          <publisher/>
+          <pubPlace/>
+          <date>0</date>
+          <series>41</series>
+          <biblScope unit="page" from="115" to="131"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000130" type="MO" subtype="_">
+          <title>Medical Latin in the Roman Empire</title>
+          <author>Langslow, D.</author>
+          <publisher>Oxford University Press</publisher>
+          <pubPlace>Oxford</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="517"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000022" type="AR" subtype="Latomus.">
+          <title>Anthimus, De obs. cib. 32 (p. 15,l. 10-11 Liechtenhan): un texte correctement établi, mais en apparence seulement</title>
+          <author>Deroux, Carl</author>
+          <publisher/>
+          <pubPlace/>
+          <date>2006</date>
+          <series>65</series>
+          <biblScope unit="page" from="1009" to="1011"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000024" type="AR" subtype="Latomus.">
+          <title>Ein brennendes Problem: Anthimus, praef., p. 3, 6 Liechtenhan (Note de lecture. 351)</title>
+          <author>Fischer, Kl.-D.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1989</date>
+          <series>48</series>
+          <biblScope unit="page" from="880" to="881"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000021" type="AR" subtype="RhM.">
+          <title>A Problematical Word in Anthimus' De Observatione Ciborum Epistula 43</title>
+          <author>Grant, Mark</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1993</date>
+          <series>136</series>
+          <biblScope unit="page" from="377" to="378"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000023" type="AR" subtype="CPh.">
+          <title>Remarks on Anthimus De observatione ciborum</title>
+          <author>Messing, Gordon M.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1942</date>
+          <series>37</series>
+          <biblScope unit="page" from="150" to="158"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003819" type="AR" subtype="L&amp;F">
+          <title>Per un approfondimento dei germanismi dell'Epistula Anthimi de observatione ciborum: bridum / spiss, sodinga / prue</title>
+          <author>Caparrini, M.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>2009</date>
+          <series>29</series>
+          <biblScope unit="page" from="179" to="196"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003820" type="ED" subtype="_">
+          <title>Die deutsche Bearbeitung der Epistula Anthimi de observatione ciborum. Edition und Kommentar</title>
+          <author>Caparrini, M.</author>
+          <publisher>Kümmerle Verlag</publisher>
+          <pubPlace>Göppingen</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003836" type="MO" subtype="_">
+          <title>Anthimus de observatione ciborum. Text, Commentary with a Study of the Latinity</title>
+          <author>Weber, S. H.</author>
+          <publisher/>
+          <pubPlace>Leiden</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003834" type="AR" subtype="Gnomon">
+          <title>Anthimi de observatione ciborum ad Theodoricum regem Francorum epistula recensuit Eduardus Liechtenhan. Leipzig, Teubner 1928. IXI 57 S. 6 M (Corpus Medicorum Latinorum editum consilio et auctoritate Instituti Puschmanniani Lipsiensis 8, 1)</title>
+          <author>Niedermann, M.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1929</date>
+          <series>5</series>
+          <biblScope unit="page" from="569" to="575"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003833" type="MI" subtype="_">
+          <title>Atti del XVI Congresso Nazionale della Società Italiana di Storia della Medicina</title>
+          <author>AA.VV.</author>
+          <publisher/>
+          <pubPlace>Bologna-Ravenna</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003832" type="MI" subtype="_">
+          <title>Latin vulgaire - latin tardif. V. Actes du V Colloque international sur le latin vulgaire et tardif. Heidelberg 5-8 septembre 1997</title>
+          <author>Petersmann, H.; Kettemann, R.</author>
+          <publisher/>
+          <pubPlace>Heidelberg</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003831" type="ED" subtype="_">
+          <title>Anthimi De observatione ciborum ad Theodoricum regem Francorum epistula</title>
+          <author>Liechtenhann, E.</author>
+          <publisher/>
+          <pubPlace>Berolini</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003818" type="MO" subtype="_">
+          <title>Profilo di una dietetica tardoantica. Saggio sull'Epistula Anthimi de observatione ciborum ad Tehodoricum regem Francorum</title>
+          <author>Paolucci, P.</author>
+          <publisher/>
+          <pubPlace>Napoli</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003825" type="MI" subtype="_">
+          <title>Lettura di testi tedeschi medioevali</title>
+          <author>Dolcetti Corazza, V. - Gendre, R.</author>
+          <publisher>Edizioni dell'Orso</publisher>
+          <pubPlace>Alessandria</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003824" type="ED" subtype="_">
+          <title>Anthimi de observatione ciborum epistula ad Theudericum regem Francorum</title>
+          <author>Rose, V.</author>
+          <publisher/>
+          <pubPlace>Lipsiae</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003830" type="AR" subtype="IBK">
+          <title>Die germanischen Wörter bei Anthimus</title>
+          <author>Klein, K. K.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1953</date>
+          <series>1</series>
+          <biblScope unit="page" from="124" to="126"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003829" type="AR" subtype="IBK">
+          <title>Adnotationes, quae pertinent ad latinitatem, qua composita est Anthimi Medici de observatione ciborum epistula</title>
+          <author>Jax, K.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1953</date>
+          <series>1</series>
+          <biblScope unit="page" from="115" to="123"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003828" type="MO" subtype="_">
+          <title>Lexicon Anthimeum</title>
+          <author>Groen, N.</author>
+          <publisher/>
+          <pubPlace>Amstelodami</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003841" type="AM" subtype="_">
+          <title>Le latin à la cour de Clovis selon Anthime</title>
+          <author>Flobert, P.</author>
+          <publisher/>
+          <pubPlace>Heidelberg</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="19" to="29"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003840" type="AR" subtype="AJPh">
+          <title>Anthimi De observatione ciborum ad Theodoricum regem Francorum epistula. recensuit Eduardus Liechtenhan</title>
+          <author>Heidel, W. A.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1930</date>
+          <series>51</series>
+          <biblScope unit="page" from="198" to="199"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003823" type="MI" subtype="_">
+          <title>Anecdota Graeca et Graecolatina II</title>
+          <author>Rose, V.</author>
+          <publisher/>
+          <pubPlace>Berlin</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003839" type="MO" subtype="_">
+          <title>Anthimus. Eine Diätetik aus dem sechsten Jahrhundert. Einführung und sprachlicher Kommentar</title>
+          <author>Herbst, C.</author>
+          <publisher/>
+          <pubPlace>Salzburg</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003838" type="AM" subtype="_">
+          <title>Il medico bizantino Antimo (VI secolo) e la sua epistola "De observatione ciborum"</title>
+          <author>Gentili, G.</author>
+          <publisher/>
+          <pubPlace>Bologna-Ravenna</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="209" to="224"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003837" type="AM" subtype="_">
+          <title>La rielaborazione in tedesco dell'Epistula Anthimi De observatione ciborum</title>
+          <author>Caparrini, M.</author>
+          <publisher>Edizioni delll'Orso</publisher>
+          <pubPlace>Alessandria</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="333" to="346"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003827" type="ED" subtype="_">
+          <title>Anthimus. De observatione ciborum. On Observance of Foods</title>
+          <author>Grant, M.</author>
+          <publisher/>
+          <pubPlace>Totnes-Devon</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003826" type="MI" subtype="_">
+          <title>Voeding en geneeskunde: Alimentation et médecine</title>
+          <author>Jansen-Sieben, R.; Daelemans, F.</author>
+          <publisher/>
+          <pubPlace>Bruxelles</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003822" type="AR" subtype="RBPhH">
+          <title>Anthime, un médecin gourmet du début des temps mérovingiens</title>
+          <author>Deroux, C.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>2002</date>
+          <series>80/4</series>
+          <biblScope unit="page" from="1107" to="1124"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003821" type="AR" subtype="GIF">
+          <title>Alcune particolarità lessicali nel "De observatione ciborum" di Antimo</title>
+          <author>Cecchini, P.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1993</date>
+          <series>45</series>
+          <biblScope unit="page" from="247" to="251"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB000194" type="MI" subtype="_">
+          <title>Les textes médicaux latins comme littérature. Actes du VIe Colloque international sur textes médicaux latins (1-3 septembre 1998, Nantes)</title>
+          <author>Pigeaud, A. - Pigeaud, J.</author>
+          <publisher>Université de Nantes</publisher>
+          <pubPlace>Presses Université de Nantes</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="389" to="389"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003842" type="AM" subtype="_">
+          <title>La dottrina medica comunicata per epistulam. Struttura e storia di un genere</title>
+          <author>Boscherini S.</author>
+          <publisher>Presses Université de Nantes</publisher>
+          <pubPlace>Nantes</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="1" to="11"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003843" type="AM" subtype="_">
+          <title>Alimentation et médecine dans la Diététique d'Anthime</title>
+          <author>Deroux C.</author>
+          <publisher/>
+          <pubPlace>Bruxelles</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="57" to="67"> </biblScope>
+        </bibl>
+        <bibl xml:id="BIB003835" type="AR" subtype="CR">
+          <title>Anthimi de observatione ciborum ad Theodoricum regem Francorum epistula recensuit Eduardus Liechtenhan</title>
+          <author>Souter, A.</author>
+          <publisher/>
+          <pubPlace/>
+          <date>1928</date>
+          <series>42</series>
+          <biblScope unit="page" from="244" to="245"> </biblScope>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+        <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>
+          <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+        </p>
+        <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+        <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+        <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+        <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+        <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+        <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: <![CDATA[<del>testo</del>]]> si visualizza [testo] <lb/> integrazioni: <![CDATA[<supplied>testo</supplied> si visualizza <testo>]]><lb/> <hi rend="italic">loci desperati</hi>: <![CDATA[ <unclear>testo</unclear> o <unclear/> testo]]> si visualizzano †testo† e †testo<lb/> lacuna materiale: <![CDATA[<gap/>]]> si visualizza [...]<lb/> lacuna integrata dagli editori: <![CDATA[<supplied><gap/></supplied> si visualizza <...>]]></p>
+        <p>Sono stati marcati i termini in lingua greca <![CDATA[<foreign xml:lang="grc">αβγ</foreign>]]></p>
+        <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref></p>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="TAX6QI10JYAKN0NGPUK">
+          <category xml:id="CAT000014">
+            <catDesc xml:lang="it">Epistolografia</catDesc>
+            <catDesc xml:lang="en">Epistolography</catDesc>
+          </category>
+          <category xml:id="CAT000024">
+            <catDesc xml:lang="it">Medicina</catDesc>
+            <catDesc xml:lang="en">Medicine</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="la">Latino</language>
+      </langUsage>
+      <creation>
+        <date from="0599" to="0599">511-533</date>
+        <rs type="city"/>
+      </creation>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="pr" n="pr" xml:id="PIDR6DAHUTYW1VX1AFQ">
+        <p>uiri inlustris comitis et legatarii ad gloriosissimum Theudoricum regem Francorum <del>de obseruationem ciborum</del><lb/> <lb/> <del>Qualiter omnes cibos comedantur, ut bene digerantur, ut sanitatem praestare debeant, nam non infirmitatem stomachi nec anxietatem humani corporis,</del> ratio obseruationis uestrae pietatis secundum praecepta auctorum medicinalium ut potui uobis exponere profutura generaliter procuraui, quoniam prima sanitas hominum in cibis congruis constat, id est, si bene adhibiti fuerint, bonam digestionem corporis faciunt; si autem non bene fuerint cocti, grauitatem stomacho et uentri faciunt; etiam et crudus humoris generant et acidiuas, carbunculus et ructus grauissimus faciunt. Exinde etiam fumus in capite ascendit, unde escotomaticis et caligines graues fieri solent. Etiam et uentris corruptilla ex ipsa indierie fiet, aut certe desursum per ore uomitus fit, quando stomachus cibus crudus conficere non potuerit. Si autem bene praeparati fuerint cibi, digestio bona et dulcis fiet, et humoris boni nutriuntur. In hoc etiam prima sanitas constat ita, ut, qui se taliter uoluerint obseruare, aliis medicaminibus non indigebunt<lb/>Similiter et de potu tantum oportit adhibere, quantum cum cibis concordat. Ceterum si plus praesumptum fuerit et maxime frigido, stomachus ipse infrigedatus nihil praeualet, unde etiam corruptilla nascitur et illa, quae superius diximus. Vnum tamen exemplum suggerimus: quomodo in fabrica domus parietis si calcem et aquam quis tantum temperauerit, quantum ratio poscit, ut spissa sit ipsa mixtio, proficit in fabrica et tenit, si autem satis aqua missa fuerit, nihil proficit, sic et in cibis uel potu ratio debet cognosci. Ergo et, sicut supra diximus, prima sanitas ex cibis bene coctis et bene digestis constat<lb/>Nam si quis dicat: ‘homo in expeditione positus uel iter agens longum quomodo potest se taliter obseruare?’ et ego suggero: ubi focus est uel uacat, quae praedicta sunt, fieri debent; nam si necessitas exierit carnis uel alia crudiora manducare, non ad nimietatem, sed parcius. Sed quid plus quam quod ab antiquis dictum est: omnia nimia nocent. Nam et de potu si quis cabalicando et in labore festinando amplius potum praesumpserit, commouendo se in equo uexabitur et in uentre peiora nascuntur quam de cibis<lb/>Sed forte dicitur mihi: ‘quare gentes alias crudioris carnis manducant et sanguinolentas et sani sunt?’ et licet nec illi omnino sani sunt, quia ipsi sibi medicinas faciunt — cum male sibi senserint, ustulant se foco in stomacho et uentre et per alia loca, quomodo caballi furias ustulantur — tamen et inde reddo rationem: illi unum cibum manducant sicut lupi, nam non multus, quia non habent nisi carnis et lactis et ipsud, quod habuerint, manducant, et uidentur esse sani de paucitate ciborum. Nam de potu est, quando habent, est, quando longo tempore non habent, et paucitas ipsa uidetur ipsis sanitatem praestare. Nam nos, qui diuersis cibis et diuersis diliciis et diuersis poculis nos agimus, necesse habemus nos gubernare taliter, ut non pro nimietate adgrauemur, sed magis parcius agentes sanitatem obteneamus. Si quis uero delectatus fuerit cibum qualemcumque manducare, sed inprimo bene factum cibum praesumat, et de aliis rebus parcius ita, ut lucret hoc, quod primum accepit, et bene digerat<lb/>Propterea diligenter constat obseruare, quae a nobis suggesta sunt, auxilio diuinae maiestatis et domini nostri Iesu Christi, a cuius <supplied>gratia</supplied> longiorem uitam et praecipuam sanitatem habeamus; ratio ergo diuersorum ciborum, quemadmodum uti debeantur secundum praecepta diuersorum auctorum, ut potest intellectus noster habere, suggerimus.</p>
+      </div>
+      <div type="par" n="1">
+        <p>Inprimis <hi rend="expanded">panem</hi> nitidum bene fermentatum, non azimum, sed bene coctum comedendum, et ubi locus fuerit, cotidie calentem, quia talis panis melius digerentur; nam si non bene leuatum fuerit, satis grauat stomachum. <del>Tamen fortior est hordeo: melius nutrit, sed non sic egeritur neque ipse neque sucus eius. Panis uero masclaris melius nutrit quidem et melius egeritur.</del></p>
+      </div>
+      <div type="par" n="2">
+        <p>
+          <del><hi rend="expanded">Hordei</hi> natura humida et frigida, et purgatorium sucus palearum. Hoc ut agnoscas, hordeum non frixum sic coque in aqua et uidebis defluentem sucum copiosissimum.</del>
+        </p>
+      </div>
+      <div type="par" n="3">
+        <p>De <hi rend="expanded">carnibus</hi> uero <hi rend="expanded">uaccinis</hi> uaporatas factas et in sodinga coctas utendum, etiam et in iuscello, ut prius expromatas una unda mittat, et sic in nitida aqua, quantum ratio poscit, coquantur, ut non addatur aqua, et cum cocta fuerit caro, mittis acetum acerrimum quantum media bucula, et mittis capita porrorum et puledium modicum, apii radicis uel finiculum, et coquat in una hora, et sic addis mel quantum medietatem de aceto uel quis dulcedinem habere uoluerit, et sic coquat lento foco agetando ipsa olla frequenter manibus, et bene ius cum carne ipsa temperetur, et sic teri: piper grana L, costo et spicanardi per singula quantum medietatem solidi, et cariofili quantum pinsat tremissis I. Ista omnia simul trita bene in mortario fictile addito uino modico, et cum bene tribulatum fuerit, mittis in olla et agetas bene ita, ut, antequam tollatur de foco, modicum sentiat et remittat in ius uirtutem suam. Vbi tamen fuerit mel aut sapa uel carenum, unum de ipsis, sicut superius contenit, mittatur, et in bucculare non coquat, sed in olla fictile meliorem saporem facit.</p>
+      </div>
+      <div type="par" n="4">
+        <p><hi rend="expanded">Verbicinas</hi> uero carnis et si frequenter utantur aptae sunt et in iuscello simplici et in assatura, ut delonge a foco coquat. Nam si proxima fuerit foco, ardet caro deforis et deintus deuenit cruda et potius nocet quam iuuet. Sed, ut dixi, delonge et diutius; quomodo uaporata sic deueniat, et salis cum uino mixtus, quando assatur, cum pinna diffundatur.</p>
+      </div>
+      <div type="par" n="5">
+        <p><hi rend="expanded">Agnelinas</hi> uero carnis aut de <hi rend="expanded">edis</hi> optimae sunt qualiter uolueris, aut uaporatas aut elixas in iuscello; etiam et assas bonas sunt.</p>
+      </div>
+      <div type="par" n="6">
+        <p><hi rend="expanded">Ceruinae</hi> uero carnis elixae et uaporatae accipiuntur, sed interdum utendae. Assaturae uero, si de nouello fuerint ceruo, bonae sunt; nam si de uetusto ceruo, grauioris sunt.</p>
+      </div>
+      <div type="par" n="7">
+        <p>Carnis de <hi rend="expanded">enuleis</hi> uero et de <hi rend="expanded">capriolis</hi> et ipsae congruae sunt; quantum nouellae fuerint, melioris sunt.</p>
+      </div>
+      <div type="par" n="8">
+        <p>De <hi rend="expanded">aprunis</hi> uero quantum recentioris fuerint, leuioris sunt, sed elixae utendae, et assaturae enim si fiunt, ut longe de foco et diutius, quomodo de uerbicinas indicauimus.</p>
+      </div>
+      <div type="par" n="9">
+        <p>De <hi rend="expanded">porco domestico</hi> et elixae et assatae. Quantum tamen recentiores sunt, tantum leuioris sunt et aptae ad digestionem; praeterea de lumbis porcelinis expedit assos manducare, quia apti sunt et bene conficiuntur, ita, ut sale in aqua soluto cum pinnis, quando assantur, tangantur; et si durioris fuerint, quando manducantur, melius est, sic tamen, ut in sale puro intingantur. Nam liquamen ex omni parte prohibimus.</p>
+      </div>
+      <div type="par" n="10">
+        <p><hi rend="expanded">Lactantis</hi> uero satis apti et congrui elixi uel in iuscello et assi in furno, ut non grandis sit uapor et ne satis ustulentur, sed magis ut deueniant quasi uaporati, et inde intingendo in oximelli simplici ad hora facto, ut duas partis de mel et una pars de aceto adhibeatur, et sic coquat in uas fictile, et sic intingantur carnis ipsae, quando manducantur.</p>
+      </div>
+      <div type="par" n="11">
+        <p>De <hi rend="expanded">bualibus</hi> uero qui tenerioris sunt, sic apti sunt. Caro ipsa sumatur elixa uel uaporata, et si delectatus fuerit quis, assas comedere potest, ut longius foco assentur. <del>Tamen non bene accipiunt.</del></p>
+      </div>
+      <div type="par" n="12">
+        <p>Carnis uero <hi rend="expanded">uaccinae</hi> uel <hi rend="expanded">bualinae</hi> insalatae non sunt congruae nisi necessitas exierit, ut sumantur, quia pinguido de ipsis carnibus de sale defluit et deueniunt siccae ipsae carnis et non bene conficiuntur.</p>
+      </div>
+      <div type="par" n="13">
+        <p><hi rend="expanded">Leporis</hi> uero si nouellae fuerint, et ipsi sumendi in dulci piper habentem, parum cariofilum et gingiber, costo et spicanardi uel folio. <del>Leporem licet comedere et bona est pro dissenteria, et fel eius miscendum cum pipere pro dolore aurium.</del></p>
+      </div>
+      <div type="par" n="14">
+        <p>De <hi rend="expanded">laredo</hi> uero, unde non est, qualiter exire dilicias Francorum, tamen, qualiter melius comedatur, ad hora expono. Si assatum fuerit ad hora quomodo bradonis, pinguamen ipsum defluit in foco et laredus deueniet siccus, ut, qui manducauerit, laeditur, nam non iuuatur; etiam et malus humoris generat et indigestionem facit. Sed elixatum laredum et refrigeratum si manducatur, melius iuuat et uentrem constrictum temperat et bene digeritur. Sed bene debet elixari. Certe si de perna, plus debet coqui. De cute uero ipsa nihil praesumatur, quia non conficitur. Frixum uero laredum penitus non praesumendum, quia satis nocet. Pinguamen ipsius laredi, quod in cibo aliquo supermissum fuerit uel super olera, ubi oleum non fuerit, non nocet; nam illa frictura penitus non expedit<lb/>De <hi rend="expanded">crudo</hi> uero <hi rend="expanded">laredo</hi>, quod solent, ut audio, domni Franci comedere, miror satis, quis illis ostendit talem medicinam, ut non opus habeant alias medicinas, qui sic crudum illut manducant, quia beneficium grandem et pro antidotus sanitatem illis praestat, beneficio ipsius quia ita omnia uiscera quomodo medicamentum bonum, et si qua uitia sunt in uisceribus uel intestinis, per ipso sanatur, et si lumbrici uel tineae adnatae fuerint, expellit hoc. Nam et uentrem temperat et, quod illis melius est, per isto cibo sanioris ab aliis sunt. Nam ut exemplum magnum dicatur, ut credatur, quae diximus: tota uulnera quae foris et in corpore nata fuerint uel de plaga facta, laredum crassum adpositum adsidue et purgat putridinem uulneris illius et sanat. Sic enim et ad interiora uiscera poterit prodesse, sicut superius diximus. Ecce quale beneficium in laredo crudo, ut, quod medici in medicamentis uel potionibus temptant sanare uel inplastris uulnera curare, de laredo crudo Franci sanantur.</p>
+      </div>
+      <div type="par" n="15">
+        <p><hi rend="expanded">Ceruisa</hi> bibendo uel <hi rend="expanded">medus</hi> et <hi rend="expanded">aloxinum</hi> quam maxime omnibus congruum est ex toto, quia ceruisa, qui bene facta fuerit, beneficium prestat et rationem habet, sicut et tesanae, quae nos facimus alio genere. <del>Tamen generaliter frigida est.</del> Similiter et de <hi rend="expanded">medus</hi> bene factum, ut mel bene habeat, multum iuuat.</p>
+      </div>
+      <div type="par" n="16">
+        <p><hi rend="expanded">Renis</hi> de porco penitus non expedit manducare nisi latera ipsorum, quia ipsa sunt congrua et bene digeruntur. Nam renis de nullo animale manducetur.</p>
+      </div>
+      <div type="par" n="17">
+        <p>De <hi rend="expanded">uentre</hi> uero bouis uel ueruicis auctoris iubent manducare, praeterea illa quae sunt spissa; sed elixa, nam non assa.</p>
+      </div>
+      <div type="par" n="18">
+        <p><hi rend="expanded">Vulua</hi> porcina et ipsa optima est, sed elixa.</p>
+      </div>
+      <div type="par" n="19">
+        <p><hi rend="expanded">Sumen</hi> porcino et ipsut bonum est et frixum et elixum.</p>
+      </div>
+      <div type="par" n="20">
+        <p>De <hi rend="expanded">uacca</hi> tenera uenter elixus congruus est. <hi rend="expanded">Laredum</hi> uero in fartalia missum interdum permittimus comedere.</p>
+      </div>
+      <div type="par" n="21">
+        <p>De <hi rend="expanded">ficato</hi> porcino frixo penitus non expedit nec sanis nec infirmis. Sani tamen, si uolunt, sic manducent: inciso bene in graticula ferrea, quae habet latas uirgas, unguat aut de oleo aut de uncto et sic in subtilis carbonis assent ita, ut crudastros sint, et calentis ipsos manducent cum oleo et sale et coriandro minutato desuper.</p>
+      </div>
+      <div type="par" n="22">
+        <p>De <hi rend="expanded">auibus</hi> uero, hoc est de <hi rend="expanded">fasianus</hi> pastas et <hi rend="expanded">ansaris</hi>, quia pascuntur, pectus illorum congruum est. Tamen qui tantum carnem albam habent, ipsa magis expediunt. Nam posteriora ipsorum non praesumatur, quia grauat stomachum, quia non est illa sagina naturalis, sed adiecta.</p>
+      </div>
+      <div type="par" n="23">
+        <p><hi rend="expanded">Gallinas</hi> uel <hi rend="expanded">pullus</hi> pinguioris, qui non tamen saginantur, congrui sunt ita, ut hiuerno tempore ante biduo occidantur — nam stiuis diebus ante sera tantum — quia capriati facti melius comeduntur, maxime pectora ipsorum et ascellas, quia ista melioris humoris et sanguinem bonum nutriunt. Nam posteriora omnium auium sanis quidem hominibus apta sunt, et ista et omnia. Nam auctoris ista <supplied>quaerunt</supplied>, quae sunt praecipua membra inter diuersa genera ad uiros diliciose uiuentis et diuersa cibora sumentes; pro ipsis exposita est ista ratio, praeterea illis, qui infirmioris sunt corpore. Nam inter diuersa bona commixta in prandio si unus cibus non congruus et crudior fuerit, illa alia bona dissipat et non bonam digestionem permittit uentrem habere. Supra scriptas uero auis in iuscello bene coctae congruae sunt, et si uaporatae, ad hora occisae, bene tamen coctae; aptae etiam et assae, ut delonge a foco cautius assentur.</p>
+      </div>
+      <div type="par" n="24">
+        <p>De <hi rend="expanded">pauonibus</hi> uero, si fuerint, illi maxime, qui sunt senioris, ante quinque aut sex dies occidantur, et caprient bene, quia talis carnis habent; aut in uno missu aut singulatim in iuscello cocti sumantur ita, ut, cui delectat, mel modicum et piper mittat in ipso iuscello, postea cum coctum fuerit. Minoris uero pauonis uel tenerioris ante una die aut biduo occidantur.</p>
+      </div>
+      <div type="par" n="25">
+        <p>De agrestibus uero auibus <hi rend="expanded">turturis</hi> quidem qui saginantur in domum scitur ab omnibus grauioris sunt, quia miseras carnis habent et melancolicum humorem generant, nisi forte pro desiderio aliquis interdum sumat. In campis uero qui nascuntur, elleborum herbam, quae Latine dicitur sitri, ipsud manducant et persecuntur, sicut auctoris nostri dicent. Quodsi quis adpraehenderit agrestem turturem, et de illam herbam ipsam contigerit manducasse, et aliquis de ipsa comederit, grandem periculum patitur, et usque proxime mortem hominem adducit ita, ut agnoscens aliquis putet uenenum se ab aliquo accipisse, in tantum, ut et corruptillam uentris nimia subsequatur, aut certe uomitus ita, ut partem facies constringat. Istud et ego in tempora mea probaui in prouincia mea: in uilla duo rustici sic ad hora captum comederunt, et ita illis contigit, et unus illorum sanguinem deiuso produxit nimium et periclitatus est usque ad mortem. Remedium ergo istius rei uinum uetus et oleum tepidum assidue dare illis bibendo, ut possit illum uenenum contemperare.</p>
+      </div>
+      <div type="par" n="26">
+        <p>Nam de <hi rend="expanded">sturnis</hi> adserent auctoris cicutam herbam plus amare et comedere quam alias herbas; unde contigit illis comestis ad grauitatem perducere.</p>
+      </div>
+      <div type="par" n="27">
+        <p>Carnis uero de <hi rend="expanded">gruis</hi> interdum pro desiderio, quia ipsae nigras carnis habent et melancolicam humorem generant.</p>
+      </div>
+      <div type="par" n="28">
+        <p><hi rend="expanded">Perdices</hi> bonae sunt, maxime pectora ipsorum, coctas, non assas. Praeterea illis congrua sunt, qui fluxum uentris patiuntur, uel desentericis, ut elixae bene sint in aqua pura sine ulla conditura, et, si potest fieri, nec sale mittendum nec oleum nisi unum fasciculum de coriandro, et coquat cum ipso. Pectus tantum comedatur, si potuerit sine sale; si non uero, intingat in sale.</p>
+      </div>
+      <div type="par" n="29">
+        <p><hi rend="expanded">Columbi agrestis</hi> non sunt congrui. De domesticis uero columbis pipionis ipsorum apti et boni et sanis et infirmis, et cocti et assati maxime. Cum assant, de salemoria lene tangantur.</p>
+      </div>
+      <div type="par" n="30">
+        <p><hi rend="expanded">Passaris</hi>, qui in parietibus nutriunt, pullus ipsorum bene assus aut elixus praesumere.</p>
+      </div>
+      <div type="par" n="31">
+        <p><hi rend="expanded">Ficitulas</hi> et ipsas bonas et aptas sunt uel alia genera aucellorum, qui albas carnis habent, uel alias auis teneras praesumantur.</p>
+      </div>
+      <div type="par" n="32">
+        <p><hi rend="expanded">Anetis</hi> et ipsi tenerioris sunt; interdum praesumatur pectus illorum.</p>
+      </div>
+      <div type="par" n="33">
+        <p><hi rend="expanded">Auis</hi>, quae dicitur <hi rend="expanded">auetarda</hi>, bona est; sed puto hic non habere<lb/><hi rend="expanded">Esicium</hi> uero, quod de gallinas uel de pullos fit, tenerior magis fiat quam durior, ut de ouo plus mittatur; nam si durior fuerit, non digeritur, sed corruptilla uentris generat; si autem tenerior fuerit, et bene conficitur et bonus humores generat.</p>
+      </div>
+      <div type="par" n="34">
+        <p><hi rend="expanded">Afratus</hi> Graece quod Latine dicitur spumeo, quod de pullo fit et de albumen de oua; sed multum albumen ouarum mittatur, ita, ut quomodo spuma sic deueniat opus ipsut afratu, quod desuper iuscello facto et in egrogario in gauata conponatur quomodo monticlos, et sic gauata ponitur in carbonis et sic uapore ipsius iuscelli coquat ipsut afratu, et sic ponitur in medio missorio grauata ipsa, et superfunditur modicum mero et mel et sic cum cocliar uel nouela tenera manducatur. Tamen solimus et de pisce bono in ipsa opera admiscere aut certe de pectenis marinos, quia et ipsi optimi sunt et satis aput nos abundant. Et de ipsos puros pectenis fient sferae niueae.</p>
+      </div>
+      <div type="par" n="35">
+        <p>De <hi rend="expanded">oua gallinarum</hi> quantum plus quis uoluerit praesumat, sorbilia tamen, et sale modicum mittendum, et si ieiunus quis accipiat quanta potuerit, ad uirtutem proficit corporis melius quam alter cibus et sanis hominibus et infirmis; ita tamen fiant, ut in tepida aqua mittantur uel maxime in frigida, et sic coquant lento foco, aut in carbonis paulatim caleficiat illa aqua: sic penetrat intus; nam si in feruenti aqua missa fuerint, albumen coacolat et mediolum illut tarde sentit; deuenit intemperatum et, qui sic acciperit, nocet. Nam <supplied>si</supplied> sicut superius dixi, ita fuerint facta, bene conueniunt, et tamen semper cocus agitet cum spatula. Tamen recentiora oua meliora sunt.</p>
+      </div>
+      <div type="par" n="36">
+        <p><hi rend="expanded">Dura</hi> uero <hi rend="expanded">oua</hi> aut ex casu quomodo in enpisa ponuntur; mediolum tamen praesumatur. Nam albumen duro facto non conficitur penitus, sed corruptilla generat uentri et non iuuat, sed magis nocet. Cauendo ergo omnino albumina ouarum dura facta; nam mediola ouarum etiam sorbilia facta plus congrua sunt corpori, sicut auctoris docent.</p>
+      </div>
+      <div type="par" n="37">
+        <p><hi rend="expanded">Ansarina</hi> uero <hi rend="expanded">oua</hi> sani hominis comedant, tamen et ipsa plus sorbilia; nam et ipsa si dura fuerint, illum albumen grauiter nocet.</p>
+      </div>
+      <div type="par" n="38">
+        <p><hi rend="expanded">Fasianina oua</hi> bona sunt, sed meliora gallinacia<lb/><del>Omne genus <hi rend="expanded">boleti</hi> graues sunt et indigesti, <hi rend="expanded">mussiriones</hi> uero et <hi rend="expanded">tuferas</hi> meliores ab aliis boletis sunt.</del></p>
+      </div>
+      <div type="par" n="39">
+        <p>De <hi rend="expanded">piscium</hi> ratione, quae in his partibus sunt: <hi rend="expanded">Tructa</hi> et <hi rend="expanded">perca</hi> aptioris sunt ab aliis piscibus.</p>
+      </div>
+      <div type="par" n="40">
+        <p><hi rend="expanded">Lucius</hi> piscis et ipse bonus; opera uero, qui de ipso fit — spumeo albumen de oua sic miscat, ut modice tenerum sit quam durum et <supplied>sic</supplied> commixtum — non nocet.</p>
+      </div>
+      <div type="par" n="41">
+        <p>De <hi rend="expanded">isoce</hi> uero quando recens fuerit, comedatur. Si de plures dies fuerit, grauat stomachum; praeterea si salsi sunt, grauis sunt et malus humoris nutriunt. Cutem uero isocis ipsius quomodo frixum fuerit, penitus non manducetur, quia grauiter nocet.</p>
+      </div>
+      <div type="par" n="42">
+        <p><hi rend="expanded">Platinsis</hi> uero uel <hi rend="expanded">solea</hi> unum genus est. Quae bonae et congruae sunt elixae in sale et oleo. Quae etiam et infirmis satis conueniunt.</p>
+      </div>
+      <div type="par" n="43">
+        <p><hi rend="expanded">Anguilae</hi> uero, quae in glarea aspera uel in saxosis locis nascuntur, melioris sunt quam illi, qui in limosis locis uel lutosis nascuntur. Assae ita, ut cappellentur partes et sic in brido assentur, aptioris sunt quam elixae, ita, ut in salemoria tangantur, dum assant, ut magis durior fiat ipsa caro.</p>
+      </div>
+      <div type="par" n="44">
+        <p><hi rend="expanded">Trucanti</hi> illi minuti pisciunculi assi uel frixi apti sunt pro fastidio.</p>
+      </div>
+      <div type="par" n="45">
+        <p><hi rend="expanded">Tecconis</hi> dicuntur esse filii isocum. Tamen ipsi boni sunt et sanis et infirmis elixi in sale et oleo.</p>
+      </div>
+      <div type="par" n="46">
+        <p>De pisce <hi rend="expanded">cracatio</hi> caro fortior est. Sani hominis possent manducare.</p>
+      </div>
+      <div type="par" n="47">
+        <p><hi rend="expanded">Naupridas</hi> uero nec nominare nec sanis nec infirmis hominibus, quia malam carnem habent et melancolicam ita, ut grauis et malas humoris et sanguinem nigrum nutriunt et causas malas generant<lb/>Omne uero genus piscium comedatur recente; nam si oluerint, satis grauiter possunt nocere<lb/><hi rend="expanded">Pectenis</hi> uel <hi rend="expanded">ostria</hi>.</p>
+      </div>
+      <div type="par" n="48">
+        <p><hi rend="expanded">Pectenis</hi> optima caro elixi facti et assati in testo suo, et opera inde fiat; et congrui sunt et sanis et infirmis, sed tamen et ipsi, si recentis fuerint.</p>
+      </div>
+      <div type="par" n="49">
+        <p><hi rend="expanded">Ostria</hi> uero necesse habet pro desiderio permittere interdum, quia frigida sunt et fleumatica; tamen si assata fuerint, quomodo sunt clausa in testa sua, aptiora sunt. Cruda uero qui comedent, uel expondolo puro manducet, quod est callosum, et illud, quod in giro pendit, sublatum. Ostria uero si olent et quis manducauerit, alterum ueninum opus non habet.</p>
+      </div>
+      <div type="par" n="50">
+        <p>De <hi rend="expanded">oleribus</hi> uero <hi rend="expanded">malua</hi>, <hi rend="expanded">beta</hi>, <hi rend="expanded">porrus</hi> congrua sunt semper, et stiuo et hiberno, <hi rend="expanded">caulis</hi> uero hiemis tempore; nam stiuis diebus melancolici sunt.</p>
+      </div>
+      <div type="par" n="51">
+        <p><hi rend="expanded">Lactucae</hi> uno more sunt, praeterea si ad hora collectae manducantur; si autem fuerint biduo aut triduo, si forte, pro desiderio accipiantur<lb/><hi rend="expanded">Intuba</hi> uero bona sunt et cruda et elixa et sanis et infirmis. Cruda uero una die exsucent ad sole et sic manducentur.</p>
+      </div>
+      <div type="par" n="52">
+        <p><hi rend="expanded">Napi</hi> boni sunt. Elixi in sale et oleo manducentur, siue cum carnibus uel laredo cocti ita, ut acetum pro sa pore in coctura mittatur.</p>
+      </div>
+      <div type="par" n="53">
+        <p><hi rend="expanded">Pastanacae</hi> bonae sunt bene elixae, et <supplied>in sale et oleo</supplied> comestae etiam urinas prouocant; si enim frixae comeduntur, primo in calda perdurent.</p>
+      </div>
+      <div type="par" n="54">
+        <p><hi rend="expanded">Asparagi</hi> uero satis boni sunt et domestici et agrestis et urinas prouocant, si in calda illorum apii radicem admixtam, uel finiculi radicis, coriandro modicum ad hora missum uel menta cum uino ipsa calda bibatur. Et asparagi uero non debent nimium elixare, nam perdent uirtute et saporem, nisi fortioris sint, et in sale et oleo comedantur.</p>
+      </div>
+      <div type="par" n="55">
+        <p><hi rend="expanded">Apium</hi> uero, <hi rend="expanded">coriandrum</hi> et <hi rend="expanded">anetum</hi> uel <hi rend="expanded">porrionis</hi> in omni ciborum coctura miscuntur ita, ut porri modico perdurent.</p>
+      </div>
+      <div type="par" n="56">
+        <p><hi rend="expanded">Cocurbitas</hi> uero rariter praesumendas, quia et ipsae frigidae sunt, nisi sanis hominibus. Tamen aput nos et febricitantibus iugiter sine frigore offerimus. Delicatas cocurbitas elixas bene in sale et oleo comestas ad contemperandas febris faciunt.</p>
+      </div>
+      <div type="par" n="57">
+        <p><hi rend="expanded">Cucumeris</hi> enim etsi hic non sunt, tamen, quando fuerint, semen illorum, quod intus est, manducetur; congruum est praeterea ad renium uitia, sicut et semen de cucumere in aliquibus confectionibus pro renium uitia iusserunt auctoris mitti.</p>
+      </div>
+      <div type="par" n="58">
+        <p><hi rend="expanded">Melonis</hi> uero si bene maturi fuerint, et ipsorum abintus maxime interiora cum semine quod est mixtum, melior est, quam si purum manducetur. Nam si pusca, ut alii faciunt, et puleium admixtum sic comedantur, satis conuenit. Nam qui uitia renium habent uel uissicae, non conuenit pusca, quia inimicum est satis aceto crudo renibus et uissicae et epati non expedit.</p>
+      </div>
+      <div type="par" n="59">
+        <p><hi rend="expanded">Atriplicis</hi> olera bona sunt et sanis et infirmis.</p>
+      </div>
+      <div type="par" n="60">
+        <p><hi rend="expanded">Radicis</hi> uero sanis uel fleumaticis aptae sunt, tamen ut quinque aut amplius dies collecti maturent; nam si ad hora collecta fuerint, grauare solent.</p>
+      </div>
+      <div type="par" n="61">
+        <p><hi rend="expanded">Alium</hi> bonum est et fleumaticis uel qui stomachum frigidum habent, et in uia longa maxime bonum est. Facit etiam ad aquas diuersas; qui autem uitiosus renis habent, parcius utantur.</p>
+      </div>
+      <div type="par" n="62">
+        <p><hi rend="expanded">Cepae</hi> humerosae sunt;</p>
+      </div>
+      <div type="par" n="63">
+        <p><hi rend="expanded">Ascalonia</hi> uero meliora.</p>
+      </div>
+      <div type="par" n="64">
+        <p>De <hi rend="expanded">legumina</hi> uero <hi rend="expanded">tesinas</hi>, qui de <hi rend="expanded">ordeo</hi> fiunt, qui scit facere, bonae sunt et sanis et febricitantibus<lb/>Fit etiam de ordeo opus bonum, quod nos Graeci dicimus alfita, Latine uero polenta, Gothi uero barbarice fenea, magnum remedium cum uino caledo temperatum, et de ipsa re cocliar plenum et sic admixtum bene bibatur paulatim, et iuuat satis stomachum defectum et pascit. Facit autem et ad desentericus mirifice cum uino puro calefactum et sic admixtum cocliar unum, et bene mixtum ieiunus accipiat, uel nocte post pullorum cantus uel quando delectatus fuerit infirmus, ita, ut, cum hoc acceperit, alio cibo continuo non accipiat, usque dum istut digerat. Solemus dare de hoc ipsut febricitantibus cum aqua pura tepida non spissum, sed rarum factum. Conuenit ergo et in tempore ieiuniorum in quadragesimo accipere hoc primitus cum calda, quia et confortat stomachum et pascit.</p>
+      </div>
+      <div type="par" n="65">
+        <p><hi rend="expanded">Faua</hi> uero integra cocta bene et in iuscello, et in oleo, conditura uel sale melius congrua est quam illa faua fresa, quia grauat stomachum.</p>
+      </div>
+      <div type="par" n="66">
+        <p><hi rend="expanded">Cicer</hi>, si bene coxerit, ut omnino liquiscat, conditum oleo et sale bonum est; etiam et renibus congruum. Si autem crudiuum fuerit, penitus nec sanis suadeo comedere, quia facit inflationis grauissimas et indegeries malas et corruptilla uentris.</p>
+      </div>
+      <div type="par" n="67">
+        <p><hi rend="expanded">Lenticula</hi> uero et ipsa bene lauata et bene elixa in aqua pura ita, ut illa prima calda fundatur et alia calda missa cum ratione, non satis, et sic coquat lente in carbonis ita, ut, cum cocta fuerint, acetum modicum mittatur pro sapore, et addatur ibi species illa, quae dicitur rusiriaco, pulueris factos quantum cocliar plenum, et spargat super lenticula, dum in foco est, et commiscat bene, tollat de foco et manducet. Tamen oportet pro sapore oleum gremiale, dum coquet in secunda aqua, mitti cocliar bonum plenum et coriandrum unum aut duos cum radicibus suis, non minutatum, sed integrum, et modicum de sale pro sapore faciendum.</p>
+      </div>
+      <div type="par" n="69">
+        <p><hi rend="expanded">Fasiolum</hi> bonum est, etiam siccum, ut bene coquatur.</p>
+      </div>
+      <div type="par" n="69a">
+        <p>
+          <del>De <hi rend="expanded">lauricus</hi> nisi pro desiderio non manducetur, quia satis indigestissimi sunt, et si cum aceto comeduntur.</del>
+        </p>
+      </div>
+      <div type="par" n="70">
+        <p>De <hi rend="expanded">oriza</hi> enim et ipsa bene cocta facit; nam si crudior fuerit, nocet. Facit enim oriza et ad desentericus, ut bene coquatur et sic comedatur, etiam et elixa in pura aqua ita, ut, quando incipit bene coquere, aqua illa exculetur, et sic mittantur lactis capruni. Et ponatur olla in carbonibus et coquat lente, ut unum corpus deueniat, ita, ut sine sale et oleo comedatur caleda, et non frigida.</p>
+      </div>
+      <div type="par" n="71">
+        <p><hi rend="expanded">Milium</hi> uero uel <hi rend="expanded">panicium</hi> ipsam rationem prope habent, quomodo et de oriza dictauimus, maxime ad desentericus; et milium in calda pura primo praeduretur, et quando incipit frangere granum, coquatur in aqua et sic lactis capruni mittantur, et sic coquant lente, quomodo de oriza diximus.</p>
+      </div>
+      <div type="par" n="72">
+        <p>
+          <del><hi rend="expanded">Lupini</hi> natura quidem calidi et fortissimi sunt, sed cocti leuioris et frigidioris sunt et egeruntur.</del>
+        </p>
+      </div>
+      <div type="par" n="73">
+        <p>
+          <del><hi rend="expanded">Cicer</hi> album et nigrum molliunt, urinam prouocant et nutriunt, quidem id, quod in illis carnosum est; quod uero dulce fuerit, prouocat urinam et egeritur.</del>
+        </p>
+      </div>
+      <div type="par" n="74">
+        <p>De <hi rend="expanded">reliqua legumina</hi> si coctiua fuerint, quando necesse est, comedas, nam si crudiua, satis grauissime nocit. <del>Nam faua fracta, ut superius dixi, grauat satis.</del></p>
+      </div>
+      <div type="par" n="75">
+        <p>De <hi rend="expanded">lactis</hi> uero si desentericis, caprunus qui fiunt cum petras rotundas scandentis in foco, et sic missas in lacte sine foco; cum bullierint, illis cotalis sublatis de pane cocto candido et bene fermentato bucellas cappellatas et minutas in ipso lacte missas in carbonis lente coquat, in olla tamen, nam non in aeramen; et sic cum bullierit, bucellas illas post infunderint, cum cocliar manducentur, et sic melius expedit, quia cibus iste pascit. Nam si puri lactis ipsi bibiti fuerint, contra perexunt et uix stant in corpore.</p>
+      </div>
+      <div type="par" n="76">
+        <p>De lactibus uero sanis hominibus; si quis crudos lactis uult bibere, mel habeant admixtum uel uinum aut medus; et si non fuerit aliquid de istis poculis, sale mittatur modicum, et non coacolat intus in hominibus; nam si purum acceptum fuerit, aliquibus coacolat intus in epar et in stomachum et solet grauiter laedere. Si tamen, quomodo mulgitur, contra calidum bibitum fuerit, si taliter, non nocet. Tamen et ipso, si admixtum fuerit mel modicum aut uinum, melius accipitur, et si cautius uult quis facere, ut in praesentia sua uacca aut capra aut ouis mulgatur ita, ut uas illut fictile sit et bene scaldetur, ut, quomodo mulgitur, non refrigeret, sed caledum bibatur. Praeterea et tisicis sic expedit: ita, dum calet, seu uaccinum seu caprunum lacte sic bibatur, et statim supinus se ponat, ut diutius circa pulmonis operetur; cum mel mixtum et calefactum sic melius iuuat.</p>
+      </div>
+      <div type="par" n="77">
+        <p>Similiter et de <hi rend="expanded">butero</hi> recentem si acceperit tisecus, sed buter ipsum sale nec penitus non habeat. Nam si habuerit sale, peius exterminat. Si purum et recentem et mel modicum admixtum fuerit, sic linguat cata modicum et supinus se ponat. Tamen de tisecus diximus esse aptum, quos non longo tempore obtinuerit causa; nam si uulneratus fuerit pulmo, et purulenta excreant, nec illis congruum.</p>
+      </div>
+      <div type="par" n="78">
+        <p><hi rend="expanded">Oxygala</hi> uero Graece, quod Latine uocant melca, quod <supplied>est lacte quod</supplied> acetauerit, auctoris dicunt sanis hominibus esse aptum, quia non coacolat in uentre; tamen et ipsud aut mel admixtum aut, quando fuerit, oleum gremialem.</p>
+      </div>
+      <div type="par" n="79">
+        <p><hi rend="expanded">Caseum</hi>, quantum dicent, non solum infirmus, sed et sanus grauat, maxime epaticus uel renium uitia habentes et qui splenetici sunt, quia coacolatur in renibus, et lapidis exinde generant.</p>
+      </div>
+      <div type="par" n="80">
+        <p><hi rend="expanded">Caseum</hi> uero <hi rend="expanded">recentem</hi> et <hi rend="expanded">dulce</hi>, quod non sit salsum, sanis congruum est; tamen quod omnino recentem fuerit, in mel intingere bonum est.</p>
+      </div>
+      <div type="par" n="81">
+        <p><hi rend="expanded">Caseum</hi> uero <hi rend="expanded">assum</hi> uel <hi rend="expanded">elixum</hi> qui manducauerit, alterum uenenum opus non habet, quia exsucata alia pinguido lapidis puras efficitur; sed ne elixum, quia amissa alia pinguedine similiter ut salis deuenit. Nam ut credat quis, elixet caseum et tollat et dimittat illum refrigerare, et omnino quomodo lapis aut salis sic deuenit. Similiter et assatum intus ingressum quid potest prodesse nisi lapidis puras ingenerare?</p>
+      </div>
+      <div type="par" n="82">
+        <p><hi rend="expanded">Simela</hi> uero et ipsa grauis etiam sanis; pro necessitate desenteriae, qui sanguine producunt, ut illis fiat ita, ut in lactis caprunus coquat in carbonis; quomodo buter sic fiat<lb/>De <hi rend="expanded">pomorum ratione</hi>.</p>
+      </div>
+      <div type="par" n="83">
+        <p><hi rend="expanded">Citonia</hi> bona et optima maxime desentericis, qui longo tempore sanguine deponunt, ita: incisa in cruce elixentur bene in uas fictile in aqua pura dulce et sic manducentur, et aliter assa, si bene sub cinere diutius fuerint, <del>et sic manducentur cum melle: meliorem digestionem faciunt</del>.</p>
+      </div>
+      <div type="par" n="84">
+        <p><hi rend="expanded">Mela</hi> bene matura in arbore, qui dulcia sunt, bona sunt; nam ilia acida non sunt congrua, nam dulcia sanis et infirmis, et <hi rend="expanded">pera</hi> dulcia et bene in arbore maturata; nam dura et aceta grauiter nocent.</p>
+      </div>
+      <div type="par" n="85">
+        <p><hi rend="expanded">Pruna</hi> et ipsa maturata bene et dulcia, et <hi rend="expanded">perseca</hi> uel duracina omnino in arbore maturata, uel <hi rend="expanded">ceresia</hi> aut diuersa alia genera pomorum, si in arbore maturata fuerint, congrua sunt; si autem collecta cruda et per dies aliquos admollierint, illud ad putridinem computamus, nam non ad maturitatem, quia, dum manducantur, putredus humoris intus generant.</p>
+      </div>
+      <div type="par" n="86">
+        <p><hi rend="expanded">Mora</hi> siue domestica siue saluatica maxime congrua sunt sanis et infirmis, <supplied>sed</supplied> et ipsa omnino matura in suo arbore aut in rubo.</p>
+      </div>
+      <div type="par" n="87">
+        <p><hi rend="expanded">Ficus</hi> bonae sunt, sed et ipsas maturas omnino.</p>
+      </div>
+      <div type="par" n="88">
+        <p><hi rend="expanded">Castania</hi> elixa bene apta sunt uel assa; nam cruda non bene degerentur.</p>
+      </div>
+      <div type="par" n="89">
+        <p><hi rend="expanded">Auellanas</hi> grauant, si in aliqua confectione cum alias species miscantur.</p>
+      </div>
+      <div type="par" n="90">
+        <p><hi rend="expanded">Amigdolas</hi> bonas sunt; praeterea si amarioris fuerint, epaticis congrua sunt. Sed in tepida missas cortix ipsa purgetur et sic manducentur. Item et tribulata bene sine cute in melle optimo tisicis congrua sunt uel in catarro, quando incipit maturare.</p>
+      </div>
+      <div type="par" n="91">
+        <p><hi rend="expanded">Pistacia</hi> uero et ipsa bona et apta sunt.</p>
+      </div>
+      <div type="par" n="92">
+        <p><hi rend="expanded">Dactali</hi> et ipsi boni sunt, sed non frequenter, quia solent facere inflationem et capitis dolorem, si satis comesti fuerint.</p>
+      </div>
+      <div type="par" n="93">
+        <p><hi rend="expanded">Carecas</hi> bonas et aptas, praeterea ad catarrum incipiente ita, ut diutius in ore masticentur, et quibus faucis exasperantur et qui raucam uocem habent, bonas sunt manducare.</p>
+      </div>
+      <div type="par" n="94">
+        <p><hi rend="expanded">Vua passa</hi> similiter ipso genere de uuas dulcis et albas. Vmfacium de uua cruda fit</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,371 @@
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Scholia in Germanici Aratea Basileensia</title>
+        <respStmt xml:id="RESCBTVAOP1DFBUXKR">
+          <resp>Correzione linguistica</resp>
+          <name>Raffaella Tabacco e Beatrice Strona</name>
+        </respStmt>
+        <respStmt xml:id="RESDRL31UAL9IV98F3">
+          <resp>Codifica XML</resp>
+          <name>Nadia Rosso</name>
+        </respStmt>
+        <author xml:id="AUT000000">
+          <persName type="usualname">Anonymus</persName>
+          <persName type="fullname">Anonymus</persName>
+          <date from="-0001" to="-0002"/>
+          <note type="bio" xml:lang="it">Autore anonimo</note>
+          <note type="bio" xml:lang="en">Anonymous author</note>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>digilibLT</publisher>
+        <pubPlace>Vercelli</pubPlace>
+        <date>2020</date>
+        <availability status="free">
+          <p>Available under licence from the publishers.</p>
+          <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+        </availability>
+        <idno>DLT000445</idno>
+      </publicationStmt>
+      <notesStmt>
+        <note type="opera" xml:lang="it">
+          <p>Edizione di riferimento:</p>
+          <p>A. Dell'Era, <hi rend="italic">Gli Scholia Basileensia a Germanico</hi>, Roma 1979 («Atti dell'Accademia Nazionale dei Lincei: Memorie», Serie VIII, volume XXIII, f. 4).</p>
+          <p>Scheda in allestimento</p>
+        </note>
+        <note type="opera" xml:lang="en">
+          <p>Reference edition:</p>
+          <p>A. Dell'Era, <hi rend="italic">Gli Scholia Basileensia a Germanico</hi>, Roma 1979 («Atti dell'Accademia Nazionale dei Lincei: Memorie», Serie VIII, volume XXIII, f. 4).</p>
+          <p>Work in progress</p>
+        </note>
+      </notesStmt>
+      <sourceDesc>
+        <bibl type="FLAT" subtype="_" xml:id="BIBHKYJ2VAV4BYBURHX">A. Dell'Era, Gli Scholia Basileensia a Germanico, Roma 1979 («Atti dell'Accademia Nazionale dei Lincei: Memorie», Serie VIII, volume XXIII, f. 4).</bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+        <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>
+          <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+        </p>
+        <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+        <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+        <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+        <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+        <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+        <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: <![CDATA[<del>testo</del>]]> si visualizza [testo] <lb/> integrazioni: <![CDATA[<supplied>testo</supplied> si visualizza <testo>]]><lb/> <hi rend="italic">loci desperati</hi>: <![CDATA[ <unclear>testo</unclear> o <unclear/> testo]]> si visualizzano †testo† e †testo<lb/> lacuna materiale: <![CDATA[<gap/>]]> si visualizza [...]<lb/> lacuna integrata dagli editori: <![CDATA[<supplied><gap/></supplied> si visualizza <...>]]></p>
+        <p>Sono stati marcati i termini in lingua greca <![CDATA[<foreign xml:lang="grc">αβγ</foreign>]]></p>
+        <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref></p>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="TAXFKW8IIJ2Q5ROIE6">
+          <category xml:id="CAT000037">
+            <catDesc xml:lang="it">Scoliastica</catDesc>
+            <catDesc xml:lang="en">Scholia</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="la">Latino</language>
+      </langUsage>
+      <creation>
+        <date from="0199" to="0299">saec. II-III ante Lactantium</date>
+        <rs type="city"/>
+      </creation>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="cap" n="I (post Germ. 1-16)" xml:id="CIDPR6OUKA4CYGOWDU">
+        <p>Quaeritur: quare ab Ioue coepit et non a Musis ut Homerus? Conueniens magis hoc aestimauit principium Phaenomenis, uti Iouem inuocaret, quoniam et ipsarum Camenarum est origo Iuppiter. Non solus autem ita coepisse uidetur Aratus, sed et Crates comicus a Vesta incipiens <del>et</del> profari carmina et Sophron in mimo, qui ‘Nuntius’ scribitur, ‘a Vesta incipiens omnis inuoco deos, Iouem omnium principem’.</p>
+        <p>Et quaeritur cuius Iouis meminerit, utrumne fabulosi an naturalis. Et philosophorum quidem plurimi naturalis aiunt eum Iouis meminisse, Crates autem Iouem dictum caelum, inuocatum uero merito aerem et aetherem, quod in his sint sidera. Et Homerum Iouem dixisse in aliqua parte caelum</p>
+        <l>
+          <foreign xml:lang="grc">ὡς δ’ ὅτε ταρφεῖαι νεφέλαι Διὸς ἐκποτέονται</foreign>
+        </l>
+        <p>et ipsum Aratum</p>
+        <lg>
+          <l>
+            <foreign xml:lang="grc">αὐτὰρ ὁ Ἵππος</foreign>
+          </l>
+          <l>
+            <foreign xml:lang="grc">ἐν Διὸς εἱλεῖται,</foreign>
+          </l>
+        </lg>
+        <p>cum dicit Herodotus Iouem dictum aera et Cratem eiusdem opinionis testemque esse Phil<supplied>em</supplied>onem comicum, qui dicit</p>
+        <lg>
+          <l>
+            <foreign xml:lang="grc">ὃν οὐδὲ εἷς λέληθεν οὐδὲ ἓν ποιῶν</foreign>
+          </l>
+          <l>
+            <foreign xml:lang="grc">οὔτε κακὸν οὐδέ γε ἐσθλόν, οὗτός εἰμ’ ἐγώ</foreign>
+          </l>
+          <l>
+            <foreign xml:lang="grc">Ἀήρ, ὃν ἄν τις ὀνομάσειε καὶ Δία.</foreign>
+          </l>
+        </lg>
+        <p>Hoc autem constat et ipsum Aratum dicere</p>
+        <lg>
+          <l>
+            <foreign xml:lang="grc">τὸν οὐδέποτ’ ἄνδρες ἐῶμεν</foreign>
+          </l>
+          <l>
+            <foreign xml:lang="grc">ἄρρητον.</foreign>
+          </l>
+        </lg>
+        <p>Namque quoniam nihil aliud est uox quam percussus aer, uidetur conuenienter dixisse, auctoritatemque rei praestat ‘plenas Ioue uias’ referens et ‘omnis hominum conuentus’. Nihil eorum, quae in terra sint, sine aere est. Ratione etiam ‘omnes Iouis usum desideramus’. Nam cuncti mortales ostendunt usum suspirio, sed per quem uiuimus aere indigent. At quod ait ‘dextra monstra<supplied>t</supplied>’ ad auguria pertinet auium. Propter quod et Stoici Iouem esse adfirmant, qui per materiam manat spiritus. Et similis nostra anima. Zenodotus autem Aetolus et Diodorus aiunt nec fabuloso Ioui sufficere eius modi opinionem. Esse enim talem causam Iouem et conuenire ‘omnes uias eo confertas’, quas tamquam loco eius describit. Dicendo autem ‘nos etiam genus eius’ ostendit animae inmortalitatem. Bene praeterea quod ‘lenem’ ait, nouerat enim uirtuti aliquid aemulum futurum, ‘deum’ igitur aduersus delicta ‘lenem’. Sed quoniam omnium in totum bonorum causa est, rationabiliter et omnium parens adfirmatur et non solum hominum, sed etiam deorum.</p>
+      </div>
+      <div type="cap" n="II (post Germ. 17-64) " xml:id="CIDOCG9ICGWI8MJ9MDM">
+        <p>Hanc Hesiodus dicit Lycaonis filiam in Arcadia solitam cum Diana uenari et in montibus uagari, quae uitiata ab Ioue celauerit Dianam. Quam grauidam nudam lauantem cum aspexisset irata dea, efferauit eam. Et dum esset ursa, Arcada esse enixam.</p>
+        <p>Amphis comicus poeta refert Iouem Dianae effigie transfiguratum in uenatione Callisto conpressisse. Tempore partus pleno cum uexaretur, Dianae culpam indicasse; iratam Dianam in ursam transfigurasse. Quae dum in montibus uagaretur, a quibusdam pastoribus conprensam cum puero et perductam ad Lycaonem. Post tempus in Lycaei Iouis templo confugiens, ubi nefas erat intrare eam, cum eam Arcas filius persequeretur, <supplied>et</supplied> ab Arcadibus utrique interfici possent, Iuppiter utrosque caeli astris intulit Vrsamque eam nominauit.</p>
+        <p>Ouidius a Iunone ob pelicatum in ursam transfiguratam eam scribit.</p>
+        <p>Habet stellas in capite VII et in singulis humeris singulas obscuras, in armo I, in pectore I, in pede priore claras II, in summa cauda claram I, in uentre claram I, in crure posteriore II, in extremo pede II, in cauda III. Fiunt <unclear/>XXIII.</p>
+      </div>
+      <div type="cap" n="III" xml:id="CIDHY6FCFIOYRP3016P">
+        <p>Vrsa minor a pluribus Phoenice uocatur. Ex eadem ratione, qua superior, astris inlata beneficio Dianae. Prius quod <supplied>Iuppiter</supplied> eam infamasset, efferasse. Quo cognito miseratam inmortalitate donasse submutasse et aliam posuisse ursam, ut essent II eius beneficia <del>II ursas fecisse</del>.</p>
+        <p>Aglaosthenes autem <del>inquid</del> in Naxiacis Cynosuram dicit Iouis fuisse nutricem, unam ex Idaeis nymphis, a qua in Cretae oppido Istoe, quod Nicostratus conposuit, portum et circa cum locum Cynosuram appellatam. Haec Cynosura fuit cum Telchinis, qui dicuntur Curetes Idaei.</p>
+        <p>Aratus Cynosuram et Helicen Cretenses Iouis nutrices fuisse dicit, ob quod sunt caelesti donatae honore.</p>
+        <p>Habet stellas in ipso latere IV, in IV angulis claras et in cauda claras III. Fiunt VII. Sub eis maximum apparet sidus, quod uocatur Polus a quibusdam, circum quod putatur totus orbis uerti. <unclear/>Praedicti autem II reliqui uocantur Choreutae de circuitu.</p>
+      </div>
+      <div type="cap" n="IV" xml:id="CIDDOL24XZ0B0LCTE">
+        <p>Hic est amplissimus inter utrosque Septentriones medius positus. Qui putatur hortorum Hesperidum custos fuisse et ab Hercule interfectus a Iunone astris inlatus, quae eum horti sui custodem posuerat. Dicit enim cum Iuno Ioui nuberet, auctore Pherecyde, deos omnis ei munera attulisse et Terram mala aurea cum ramulis suis attulisse muneri, quae Iuno in hortis suis inseri iusserit. Cum a filiis Atlantis saepe uexarentur, custodem horti Draconem adposuisse, quem Hercules occiderit.</p>
+        <p>Hunc alii Iouem memoriae uirtutis Herculis astris instituisse dicunt, <supplied>alii a Gigantibus</supplied> Mineruae obiectum, quem illa contortum caelo inmiserit et inter Septentriones locauerit.</p>
+        <p>Habet stellas in capite claras V, in corpore toto usque ad caudam complures. Quae fiunt XV.</p>
+      </div>
+      <div type="cap" n="V (post Germ. 65-69)" xml:id="CIDXXFKX9GUSS1LGUQO">
+        <p>Hic est Hercules super anguem incumbens, claua reiecta, pelle leonis opertus. Dicitur, cum ad mala aurea profectus esset, ut refert Panyasis Heraclea, Serpens hortorum custos inmensae magnitudinis insomnisque fuisse. Qui cum Herculi obstiterit uictorque maximo periculo Hercules ab<supplied>ierit</supplied>, Iouis hunc laborem memoriae dignum honorauit et utrosque sideribus intulit, ita ut in certamine fuere eorum habitus: Serpentis caput iam defectum, Herculem super genu prementem, altero <supplied>pe</supplied>de caput calcantem, dextra manu claua tenta, sinistra leonis pelle obuoluta.</p>
+        <p>Habet stellam in capite I, in brachio I, in humeris singulis claras, in sinistro cubito I, in ipsa manu I, in ilio utroque I (clariorem in sinistra parte), in dextro femore II, <foreign xml:lang="grc">ἐπὶ γόνατος</foreign> I, in crure II, in pede I, supra dextram manum I, quae appellatur Claua, in leonina pelle IV. Summa XIX.</p>
+      </div>
+      <div type="cap" n="VI" xml:id="CIDT9F7I8WJIGCKSPW">
+        <p>Haec Corona dicitur esse Ariadnes, quam Liber astris intulisse dicitur, cum eius nuptias dei in insula Dia celebrarent, cogitans praeclaram facere, qua primum noua nupta coronata est. Quam acceperat ab Horis et Venere.</p>
+        <p>Sed qui Cretica conscripsit refert, cum Liber ad Minoem uenisset, ut eam uxorem duceret, coronam donum Ariadnae dedisse, Vulcani opere factam ex auro et gemmis. At eodem dono dicitur Thesea ex labyrintho liberasse: tali fulgore fuit. Quae post astris adfixa, cum in Naxo utrique uenissent, signum amoris. Eius et crinem esse, qui fulget sub cauda Leonis.</p>
+        <p>Habet stellas Corona IX in orbe positas, quarum III clarae, quae contra caput Draconis sunt eius, qui est inter Septentriones.</p>
+      </div>
+      <div type="cap" n="VII (post Germ. 70-89)" xml:id="CIDOAXB9NKKSA5VQL6">
+        <p>Hic est qui supra Scorpionem stat tenens duabus manibus Anguem. Qui esse dicitur Aesclapius, rogatu Apollinis patris ab Ioue astris inlatus. Qui ab eo fulmine erat interfectus, quod esset indignatus Iuppiter, eum arte sua rursus post obitum defunctis animas restituere ad uitam. Cuius stella clarior est.</p>
+        <p>Habet stellas ipse XVII et Anguis, quem tenet, stellas <unclear/>XXIII. Habet stellas in capite claram I, in singulis humeris claras, in singulis pedibus claras, in sinistra manu III, in dextera IV (ex his II in extrema manu claras), in cubitis singulis singulas, in singulis genibus singulas, in dextro crure clariorem. Summa XVII. Serpentis in orificio II, in capite spissas IV. Vsque ad manum Asclepii aliae II et ad manum est clarior. Cum corpore Asclepii VIII. In prima flexura IV et secunda flexura ad tertiam usque ad caudam VI. Omnes Serpentis fiunt <unclear/>XXVIII.</p>
+      </div>
+      <div type="cap" n="VIII" xml:id="CIDFSUWK6BYDAJAUPZH">
+        <p>Hic ob magnitudinem in II domicilia partitur; etenim aliud attendunt brachia eius, aliud corpus et cauda <del>intelleguntur ad aculeum</del>. Hunc ferunt ex terra ortum submissumque, qui Oriona interficeret ob eius loquacitatem, quod ex uenatione nullam se feram relinquere diceret. Isque Oriona percussit et occidit. Ob quod a Ioue astris inlatus est, ut eius naturam futuri homines intellegerent.</p>
+        <p>Nigidius ita dicit: Scorpionem ad perniciem Orionis in insula Chio in monte Pelinaeo ortum uoluntate atque ope Dianae. Nam quodam tempore memorat is Iouem cum ceteris inmortalibus apud Nisaeum, regem Bisthoniorum, hospitio dapsili copiosoque adfectu praestito hilaritate constitisse in uno loco et in corio tauri, qui tum eis immolatus fuerat corum gratia, minxisse eoque loco <del>in</del> lotium terra obrutum, ex quo natus sit Orion. Quo ex facto adolescens digna deorum forma atque egregia uirtute, incitatus inmortali memoria, <supplied>non iam</supplied> obtemperabat quibus ortus dicebatur. Nam cum in monte Pelinaeo uenaretur, inridens Dianam contemnebat, eius opera, quae in monte constituebat, obterens. Itaque Dianam misisse Scorpionem, qui Orionem uita priuaret et postea inpetrasse ut Scorpios XII signorum memoria constitueretur. Iuppiter <del>memoria</del> porro Oriona uita priuatum sideribus constituit.</p>
+        <p>Scorpios habet stellas XIX: in singulo cornu binas, primas maiores, insequentes claram et obscuram, in fronte III, quarum una clarior in media. In dorso III clarae, in uentre II, in cauda V, in aculeo II. Summa XIX. Ex his priores, quae sunt in cornibus eius IV, II clarae, II obscurae, Librae adsignantur, quae Chelae dicuntur. Stella autem una, quae est in ore Canis, Sirius dicitur.</p>
+      </div>
+      <div type="cap" n="IX (post Germ. 90-95)" xml:id="CIDC7SNLOKRJMSGSIY">
+        <p>Hunc dicunt Arcadem esse Iouis ex Callisto filium, quem Lycaon, cum Iouem hospitio recepisset, infantem membratim lacerauit cum exitio Iouique in epulis posuit. Quomque Iouis domum Lycaonis fulmine incendisset Lycaonemque in lupum uertisset, Arcadem autem conpactis membris ad uitam reduxisset, pastori cuidam dedit nutriendum. Qui cum <supplied>ad</supplied> adultam aetatem uenisset, matri inscius uim ferre uoluit. Quos utrosque incolae Lycaei montis cum occidere uellent, Iuppiter utrosque ereptos astris intulit. Qui, ut res gesta est, ita manent: illa ursae natura, ille impetum faciens, quem Booten Homerus uocat. Arcturus est stella media.</p>
+        <p>Habet stellas in dextera manu IV, quae non occidunt, in capite I claram, ex singulis humeris singulas, in mamillis singulas (lucidior est in dextera), sub mamma I obscuram, in dextro cubito claram I, inter genua utraque claram et magnam I, quae est Arcturus, in singulis pedibus singulas. Fiunt numero XIV.</p>
+      </div>
+      <div type="cap" n="X (post Germ. 96-146)" xml:id="CIDDP9RUQIOBQYTEV">
+        <p>Hanc Hesiodus Iouis et Themidis filiam esse dicit, nomine Iustitiam, quae cum mortalibus in terris morabatur, uirorum aspectu se abstinere solitam, cum feminis consuetam ludere. Nondum inter homines nequitiam neque nauigationem fuisse, sed eam in terra moratam uitam alere aequitatemque eis praestitisse eo saeculo, quod aureum dicebatur. Sed postquam minus aequi essent homines, minime cum eis conuersatam. Postquam uero hominum mores in deterius uersi sunt, in toto se e terris abstulit et in ea parte caeli habitauit, qua et nunc moratur.</p>
+        <p>Alii dicunt eam esse Cererem, quod spicas teneat, alii Atargatin, alii Fortunam. Ob quam rem sine capite astris refertur.</p>
+        <p>Nigidius de Virgine ita refert: Virginem Iustitiam dici siue Aequitatem, quae ab hominibus recesserrit et ad inmortales merito peruenerit. Cum inter mortales conueniret, omnibus locis conciliabulisque solitam consistere et praecipere hominibus, ne temere ab aequitate atque iustitia discederent: quamdiu mortales monitis oboedissent, tamdiu in uita si ne cura ac sollicitudine futuros. Sed cum neglegentius aequitatem obseruarent in insidiasque declinassent, cupiditate et auaritia alter alterum deciperet, ab hominibus discessisse. Digna caelesti numero inmortale praemium pietatis possedit.</p>
+        <p>Sunt qui aliter memorent. Erigonem Atheniensem, Icari filiam, fuisse. Quod cum Liber inuentum suum uinum suauitate inter mortales inlustraret, ueritus ne, cum ciuibus suis obtulisset saporis nobilitatem, ebrietatis iucunditatem arbitrarentur maleficium, persuasit Icario amicissimo sibi ut is inferret in ciuitatem quam uellet <del>hoc est uinum</del>. Quod et libens animo Icarius tulit et distribuit in Attice. Hi capti nobilitate uini, languore subito uacillantes, ueriti ne non augendae uoluptatis, sed minuendae ualetudinis <supplied>causa ministratum esset</supplied> <del>id est sensum sibi sublatum</del>, commoti uino praecordiaque transpulsi Icarium interfecerunt. Quod pro iucundissimo <supplied>acerbissimum</supplied> praemium est adeptus. Conterrita mora patris Erigone commiseratur ululatu mortem, mortuum requirens. Canis leni uestigio eam accersitam ad patris corpus perduxit. Quae eius corpus sepelit ipsaque se in Hymetto monte contulit ibique sibi laqueo mortem adsciuit. Tum dicitur Liber ab Ioue petisse, propter quod Icarius pater Erigones fuisset, siderum signis nobilitaretur. Adaeque uirgines Athenienses quotannis diem festum instituerunt aeoras, quas oscilla Latine dicimus, ideo quia illam pendentem <del>qui</del> iactari conspexerunt, quod est apud Graecos <foreign xml:lang="grc">αἰωρεῖσθαι</foreign>. Ex quo factum et ut olim oscillo iactarentur homines.</p>
+        <p>Icarius autem pater uirginis nominatur stella Arcturus. Quae, cum exoritur, spurcissimas tempestates mari terraeque efficit, quod meminit sibi pro beneficio exitium fuisse a mortalibus.</p>
+        <p>Canis autem Icarii, qui ululans ante pedes pendentis uirginis mortuus est, astrum Cyon nominatur, quam nos Canis stellam nominamus. Qui ob eandem causam, quando exoritur, summam pestilentiam mortalibus portat.</p>
+        <p>Virgo figuratur stellis <unclear/>XIX. Habet stellam in capite obscuram nimis I, in singulis humeris singulas, in sinistra ala obscuram. In dextra ab humero et ab ala extrema, <supplied>quae</supplied> uocatur <foreign xml:lang="grc">Προτρυγητήρ</foreign>. In singulis cubitis singulas, in singulis manibus <del>in</del> ultimis singulas. In sinistra clarior, quae uocatur Spica. In tunica stellas obscuras VI, in singulis pedibus singulas. Summa <unclear/>XIX.</p>
+      </div>
+      <div type="cap" n="XI (post Germ. 147-148)" xml:id="CIDTYFA0FELPNXMEHQU">
+        <p>Hi dicuntur Castor et Pollux fratres, maxima concordia iuncti. Ex quibus cum unus excidisset in pugna, quam aduersus Athenienses gerebant, partem alternam inmortalitatis accepit. Quos Iuppiter caelo intulit sideribusque. Geminos nominauit, qui salutares sunt appellati.</p>
+        <p>Alii uolunt Zethum et Amphionem esse. Ideo unus zonam, alter citharam habet.</p>
+        <p>Quorum prior habet stellas IX. Alter eorum <supplied>X, quarum una</supplied> Propus appellatur. Gemini figura<supplied>ntur stellis XIX</supplied>. Is, qui iuxta Cancrum est, habet stellas in capite claram I, in singulis humeris singulas claras, in dextro cubito I, in eadem manu I, in singulis genibus singulas, in pedibus singulis singulas. Fiunt prioris IX.</p>
+        <p>Alter habet stellas in capite I, in mammis singulas, in sinistro cubito II, in manu ultima I, in sinistro genu I, in pedibus singulas. In sinistro pede distans ultimo I, quae uocatur <foreign xml:lang="grc">Πρόπους</foreign>. Fiunt X. XII inter signa haec sunt, sed in medio circulo aequinoctiali tropici hiemalis, qui notius appellatur, sita sunt.</p>
+        <p>Nigidius deos Samothracas dicit, quorum argumentum nefas sit enuntiare praeter eos, qui mysteriis praesunt. Item dicit Castorem et Pollucem Tyndaridas Geminorum honore decoratos, quod hi principes dicantur mare tutum <supplied>a</supplied> praedonibus maleficiisque pacatum reddidisse. Et quo in tempore nauigauerint cum Iasone atque Hercule ad pellem inauratam auferendam, multis laboribus tempestatibusque conflicti, periculorum atque nimborum experti, inpendio potius quam libentius nauigantes laboribus liberare studuerunt, auxilium ferre precantibus instituerunt. Itaque cum ab Ioue sunt elati, petiuerunt a patre, sibi liceret in eo caelo constitui, unde mortalibus auxiliantes prospicere possent. Quas ob res uenia data inmortali memoria locoque constituit ut plerisque mortalibus auxiliandi gratia conspectus exhibeant.</p>
+        <p>Sunt qui dicunt Herculem Theseumque esse Geminos; horum memoriam propalam possidere ideo, quod II maxime dicuntur artissimi sodalitate parique industria atque egregia uirtute decorati sapientiaque ceteris mortalibus praestantes. Namque Hercules XII athlis perfectis, quae ab Eurystheo sunt ei imperata, propter Iunonis Iouisque certationem inmortali memoria contentionis ***; <supplied>Theseus autem partem terrae</supplied> a minantibus exputandae causa, partem ceteris hominibus auxiliandi gratia egregios memorandosque labores perpessus eximia nobilitate praeter ceteros est peruulgatus. Eorumque alter est Iouis, alter Neptuni filius, quorum non abest propinquitas.</p>
+      </div>
+      <div type="cap" n="XII" xml:id="CIDNWBIEIEEQJUMH4I">
+        <p>Cancer in astris positus esse dicitur beneficio Iunonis, quod, cum Hercules cum Hydra ad fontem Lernaeum depugnaret, hic Cancer Herculis pedem morsu deprehendit, ut Panyasis auctor dicit. Quem iratus Hercules calcatum contriuit. Beneficioque Iunonis magnis honoribus decoratus XII signorum numero adnumeratur.</p>
+        <p>Sunt in hoc signo in eius testa aliae stellae, quas Asinos appellant; Graeci enim <foreign xml:lang="grc">Ὄνους</foreign> dicunt. Quos Liber astris intulit, quod, cum ab Iunone insania obiecta fugeret ad occasus, <supplied>ut in</supplied> Dodonaei Iouis templo responsa peteret, ut Philiscus refert, <supplied>et</supplied> magnis imbribus cum grandine ortis stagna, quae transiturus erat, inundata detinerent iter eius, asini ex contrario transierunt per aquas. Ex his uno insidens et ipse transuectus est sine periculo insaniaque liberatus dicitur. Vno itaque ex his fecisse, ut uoce humana loqueretur <del>alterum</del> cetera uita. Qui cum sensum accepisset, post paucum tempus cum Priapo de membro naturali contendere coepit. Priapus conpressum asinum occidere uoluit. Quem Iouis beneficio subtractum et pro eo alterum subpositum occisumque. Ambosque <supplied>Iouis</supplied> inmortali honore donatos astris intulit. Est autem eis adpositum et Praesepium.</p>
+        <p>Est et altera origo, quae infertur ab aliis. Cum aduersus Gigantas di bellum gererent, Liber et Vulcanus et Satyri asinis insidentes profecti ad pugnam. Quod genus inuisum Gigantibus. Magnam uocem cum audirent, territi Gigantes hac uoce fugerunt. Ob quod sunt astris inlati et in signo notabilis Cancri positi, cuius cursus ad occasum tendit.</p>
+        <p>Cancer habet stellas in pectore II claras (hi sunt Asini) - Praesepium autem ut nubes iuxta paret -, in dextris pedibus singulas. Fiunt IV obscurae. In sinistris in pede priore II clarae, in altero II, in tertio I, in quarta extremo <supplied>I</supplied>, in ore I, in dextro cornu III similes non magnae, in sinistro II. Fiunt <unclear/>XVII. Ex quibus super testam Cancri sunt II clarae, quae <foreign xml:lang="grc">Ὄνοι</foreign> appellantur. Quod autem nubium circa eum uidetur Praesepium dicitur. Asini autem stellas habent IV, II claras, II obscuras. Reliquae fiunt XII.</p>
+      </div>
+      <div type="cap" n="XIII (post Germ. 147-156)" xml:id="CIDOREVAYZJKHKRLYR">
+        <p>Hic notabilis et maximus inter signa est, Iouis beneficio, quod uirtute praeter ceteras bestias praecellat.</p>
+        <p>Aliis placet, quod primus Herculis labor esset, memoriae honorificae traditum, ut refert Pisandrus Rhodius.</p>
+        <p>Nigidius refert hunc Leonem nutritum apud Lunam iussu Iunonis ad Herculis exitium demissumque caelo a Iunone in terram Arcadiam in regionem Nemeae. In qua speluncam esse, ubi hic Leo uictus memoratur, quae Amphidymon nomine fuerit. Quem Hercules iussu Eurysthei interfecit cum Molorcho hospite suo, cuius clauam <del>quam</del> uiribus tributam <supplied>tum</supplied> principio est adeptus eaque Leonem interfecit. Itaque postea claua pro gladio, pelle pro scuto in reliquo tempore uti instituit et apud omnes mortales gratus ob uirtutem haberi coeptus est. Iunoni porro magis in odio peruenerat. Quapropter Leonem caelesti memoria dignari uoluntate Iunonis arbitrantur.</p>
+        <p>Plerique Nemeae gymnicos ludos ab hoc arbitrantur Leone institutos.</p>
+        <p>Hic totus figuratur.</p>
+        <p>Leo habet stellas in capite III, in collo II, in pectore I, in spina III, in cauda media I, in ultima cauda claram I, sub pectore II, in priori pede claram I, sub uentre claram I, in medio uentre claram I, in <foreign xml:lang="grc">ἰσχίῳ</foreign> I, in posteriore genu I, in <foreign xml:lang="grc">πρόποδι</foreign> claram I; summa XIX. Videntur aliae iuxta caudam eius stellae obscurae VII, quae uocantur Crines Berenices <foreign xml:lang="grc">Εὐεργέτιδος</foreign>. Dicuntur et earum uirginum, quae Lesbo perierunt.</p>
+      </div>
+      <div type="cap" n="XIV (post Germ. 157-173)" xml:id="CIDGHNOSRVW5WI76ESM">
+        <p>Hic Erichthonius dicitur, qui primus equos IV iunxit, quem Iouis miratus similitudinem Solis quadrigis fecisse et quod primus Panathenaea constituisset, astris receptum memoriae tradidit habitu agitatoris.</p>
+        <p>De huius initio deinde refert Vulcanum Mineruam dilexisse et quae secuntur dum Erichthonius nasceretur. In hoc signo et Capra est, quae Iouem nutriuit itemque Haedi eius filii.</p>
+        <p>Vt Musaeus refert, dat Rhea Iouem infantem nutriendum Themidi. Et Amaltheae Themis <del>amalthea</del> eum tradidit. Haec fuit domina Caprae, quae ex ea Iouem nutriuit. Esse autem hanc capellam Solis filiam, cuius aspectus tam atrox fuisse dicitur, ut Titanes eam timerent rogarentque matrem Terram ut eam abderet. Terra autem in antro clausam Amaltheae tradidit custodiendam ibique Iouem infantem cum cura Amaltheae educasse. Qui cum esset iuuenis et contra Titanas inermis uellet pugnare, eius pelle dicitur accepta pro scuto usus esse, quod semper Titanis agitata timori fuerat et quod dicebatur media pelle Gorgoneum caput habere. Eo tutus tegimento illius caprae terga alia pelle tecta restituit uitae et eam inmortalitate donauit caelique astris intulit. Etiam <foreign xml:lang="grc">Αἰγίοχος</foreign> appellatur.</p>
+        <p>Alii dicunt agitatorem Myrtilum, Mercurii filium, Oenomai aurigam, a patre astris inlatum.</p>
+        <p>Habet stellas VIII. Ex eis quae Capra dicitur stella I in sinistro genu eius clara. Qui Haedi dicuntur in sinistra manu eius sitae stellae sunt II. Agitator stellas habet V, Capra I, Haedi II. Fiunt stellae VIII. Habet stellas in capite I, in singulis humeris singulas - sinister clarior qui appellatur Capra -, in singulis genibus singulas, in manu ultima II, item in sinistra II (hi uocantur Haedi <foreign xml:lang="grc">Ἡνιόχου</foreign>). Summa IX.</p>
+      </div>
+      <div type="cap" n="XV (post Germ. 174-183)" xml:id="CIDQYZNVPRTCPCQXVCW">
+        <p>Hunc Iuppiter a Neptuno fratre per gratiam dicitur abduxisse. Qui figuram tauri, sensum humanum haberet. Quem Iouis Sidonem misit ut Europam, Agenoris filiam, ad se portaret. Is per pelagus Sidoniam uenit ibique Europam inter aequales suas ludentem in templo Aesculapi conspexit eamque repentino abreptu in dorso conlocatam suo deuexit ad Iouem in insulam Cretam. Ob hanc igitur causam Iuppiter sideribus Taurum dignatus est inmortalique memoria adfecit. Haec Nigidius.</p>
+        <p>Eratosthenes dicit bouem esse, quae fuit <supplied>Io</supplied>, ob id ab Ioue honorata. Cuius priores partes parent, reliquum corpus non adparet; spectat autem orientem.</p>
+        <p>In signo autem Tauri frons cum facie Hyades uocantur, quas Pherecydes Athenaeus nutrices Liberi dicit VII, quot et stellae sunt. Quae Dodonides nymphae uocantur. Quarum nomina Phaesule Ambrosia Coronis Eudora Polixo Phaeo Thyene. Quae cum a Lycurgo captiuitatem timentes fugerent Thebas, subito, ne ab Iunone aliquid paterentur, Iouis caelo inlatas sideribus honorauit. Hyadas appellauit, quod nascente Libero eas inuenerit. Temporis signum posuit, quod sint pluuiales - <foreign xml:lang="grc">ὕειν</foreign> enim pluere est - et earum ortus imbres concitet.</p>
+        <p>Musaeus ita refert: Aethra ex Oceano procreauit filias XII, ex quibus V stellis figuratas Hyadas, VII autem Pliadas. His unus fuit frater Hyas, quem omnes sorores dilexere. Quem in uenatu alii ab leone, alii ab apro interfectum dicunt. Quae flentes eum obierunt, Pliadas nuncupatas, alias Hyadas.</p>
+        <p>Alii contra sentientes dicunt, quod hoc signa largi imbres fundantur, quod <foreign xml:lang="grc">ὕειν</foreign> pluere dicatur, Hyadas appellatas.</p>
+        <p><unclear>Alii ob eandem causam quae supra est uelut quidam Septentriones id est Arcton aut Amaxam dicunt uersa minus ab aliis quod Graeca lingua Arctos amata dicatur</unclear>.</p>
+        <p>Myrtilus a utem Hyadas V filias Cadmi esse dicit.</p>
+        <p>Habet stellas Taurus in capite V, quae Hyades appellantur, reliquas XIII, ab abscissioneque Tauri usque ad Rachin uocantur Pliades. Sunt per stellas VII, quas dicunt Atlantis filias esse VII. Ex quibus VI clarae sunt, I obscura; quod VI cum deis concubuerunt, ex quibus III cum Ioue. Ex Electra Dardanum natum, Maia Mercurium, Taygete Lacedaemona. Cum Neptuno II: Alcyone, ex qua Hyrieus, Celaeno, e qua Lycus. Cum Marte Asterope, ex <supplied>qua</supplied> Oenomaus. Merope cum Sisypho. Magnam apud homines dignitatem habent, quod omnibus horis significant. Taurus <supplied>non totus</supplied> figuratur. Habet stellas in frontis utraque parte <supplied>id est in cornibus</supplied> I (clarior sinistra est), in oculis singula, in naso I (hae stellae V Hyades appellantur), in sinistro <unclear/>cornu I, in dextro I, in ungula III, in collo II, in dorso III. Vltima clarior. Sub uentre I, in pectore I clara. Fiunt XV. Ab abscissione Tauri ad id, quod uocatur <foreign xml:lang="grc">Ῥάχις</foreign>, VII stellae, quas Atlantidas appellant, quae non uidentur simul nisi VI: septima obscura.</p>
+      </div>
+      <div type="cap" n="XVI (post Germ. 184-191)" xml:id="CIDFTABDR6QEAT2RWY">
+        <p>Hic in ordine quarto loco situs, quem septentrionalis circulus occupat a pedibus usque ad pectus. Reliquus medius est inter arctici et aestiui tropici circulum.</p>
+        <p>Vt Euripides dicit, hic Aethiopum rex, pater Andromedae, cuius filia obiecta Ceto a Perseo seruata eiusque causa et ipse pater sit astris inlatus beneficio Mineruae.</p>
+        <p>Cepheus habet stellas in capite claras II, in dextera manu claram I, in cubito obscuram I, in sinistra manu claram I, in sinistro humero I, in cinctu III obliquas, in dextera coxa I, in sinistro genu II, in pede ultimo I, supra pedem alias III. Fiunt XVII. Hae autem in septentrionali climate positae sunt.</p>
+      </div>
+      <div type="cap" n="XVII (post Germ. 192-200)" xml:id="CIDHMPSEPWBVOSJHPDJ">
+        <p>Hanc refert Sophocles praeposuisse formam suam Nereidibus, ob quod ira Neptuni Ceto inmisso uastabatur eorum terra. Expostulatamque Andromedam et Ceto propositam. Ob quam rem longe habitus eorum diuersus est. Id est autem Cassiepia in sella <foreign xml:lang="grc">ἀνακλίτῳ</foreign> sedens.</p>
+        <p>Habet in capite stellam claram I, in singulis humeris singulas claras, in dextra mamilla claram I, in dextro <unclear/>umero I, ad manum claram et magnam I, claras in sinistro femore II, in genu claram I, in basi sellae, in qua sedet, in utrisque angulis claras singulas. Summa <unclear/>XIV.</p>
+      </div>
+      <div type="cap" n="XVIII (post Germ. 201-206)" xml:id="CID1NPO0UJTRUU9JBWG">
+        <p>Haec quoque in sideribus recepta dicitur beneficio Mineruae, ut labor Persei aeternus pareret, manibus expassis quemadmodum Ceto fuit proposita. Quae cum a Perseo esset liberata, neque patri neque matri uoluit commorari, sed continuo cum Perseo Argis est profecta. Ita autem Euripides profert.</p>
+        <p>Habet stellas in capite <del>stellam</del> splendidam I, in singulis humeris singulas, in dextro cubito I, in manu claram I, in sinistro cubito I claram, in brachio I, in cinctu III, supra zonam IV, in genibus singulis claras singulas, in dextro pede II, in sinistro I. Summa <unclear/>XX.</p>
+      </div>
+      <div type="cap" n="XIX (post Germ. 207-223)" xml:id="CIDAL2UMUGOZPFIR6IE">
+        <p>Hic dimidius est in priore parte parens usque ad umbilicum.</p>
+        <p>Aratus dicit eum super Helicona montem situm. Hunc dicit qui Hippocrenem fecit.</p>
+        <p>Alii hunc Pegasum dicunt ad astra euolasse, posteaquam Bellerophonten a se excusserit.</p>
+        <p>Euripides dicit Melanippen, Chironis filiam, esse astris inlatam <del>cum esset interfecta in Pelio monte eamque naturalem speciem conseruasse</del>. Namque ab Aeolo <del>cum</del> conpressa grauida profugit ob pudorem Pelio monte. Quam cum pater requireret, ne ei se offerret aduenienti, deorum misericordia uersa in equum puerum genuit. Quam ob eius patrisque pietatem Diana astris intulit, unde Centauro non appareat. Chiron autem dicitur is esse. Ideoque auersa caeli parte ab eo positam filiae effigiem, ut non agnosceretur.</p>
+        <p>Habet stellas in facie claras II, in capite I, in coxa I, ad singulas auris singulas claras, in collo IV (proximo capiti claram), in armo I, in pectore I, in umbilico ultimam claram I, in genibus prioribus duobus <supplied>II</supplied>, in singulis unguibus singulas. Fiunt summa <unclear/>XVIII.</p>
+      </div>
+      <div type="cap" n="XX (post Germ. 225-233)" xml:id="CID76RCC9VAX9F8K8">
+        <p>Hunc putant quidam esse qui Phrixum et Hellen Colchos <del>portam</del> pertulit. Nebula eum his dedit aureo uellere cata Hesiodum, qui eos perferret. Deinde iungit decidisse Hellen, a qua Hellespontum dictum. Quam Neptunum compressisse, ex qua filios genuerit. Phrixum autem perlatum Colchos <del>eius</del> Arietem inmolasse pellemque eius auream Ioui sacrasse. Ideo eum pallere ait Eratosthenes, quod deposito uellere aureo in caelum sit receptus.</p>
+        <p>Habet stellas XVIII. Caput autem eius ad Taurum uersum spectat.</p>
+        <p>Nigidius hunc Arietem dicit ducem et principium esse signorum, inmortali autem memoria dignatum, quod, cum Liber exercitum in Africam duceret, aquarum inopia deminuebatur eius multitudo. Post deinde aliquot dies Aries casu repentino apparuit Liberumque et exercitum dux ad aquam diuinitus perduxit. Ab hoc facto Liber eum Arietem Iouem Hammonem appellauit eique fanum eo loco, quo reperta est aqua, magnificum aedificauit <del>memorauitque</del> eumque <del>locum</del> inmortali nobilitauit honore. Id fanum abest ab Alexandria iter dierum IX; harenosum est. Serpentium est multitudo. Quod ab harena Hammon eat nominatum. Igitur propterea Aries dux aquae inmortalis nobilitatus est et caeli sidera consecutus. Cetera ut superius scripta sunt refert.</p>
+        <p>Aries stellas habet in capite I, in naribus III, in collo II, in imo pede dextro I claram et in dorso IV, in cauda I, in imo pede sinistro I. Fiunt XIII. Conuertit autem caput ad Taurum. Ipse autem signis adsignatur.</p>
+      </div>
+      <div type="cap" n="XXI (post Germ. 234-242)" xml:id="CID3Z3A3U054XDJV4RG">
+        <p>Hoc est super caput Arietis situm. Quod obscurus esse dicitur, hoc ei Iuppiter signum posuit.</p>
+        <p>Alii dicunt Aegypti esse effigiem stellis figuratam in III angulis, id est in trigono, et Nilum inundationem facientem.</p>
+        <p>Habet stellas III: in singulis angulis singulas.</p>
+      </div>
+      <div type="cap" n="XXII (post Germ. 243-247)" xml:id="CIDCSPZIS8UGL54MFEJ">
+        <p>Hi sunt maioris Piscis <foreign xml:lang="grc">ἔγγονοι</foreign>, cuius originem suo loco dicemus. Horum autem piscium singuli in diuersis locis siti sunt inmutantes. Quorum alter boreus appellatur, alter notius. Habent inter se alligamentum continens usque ad priores pedes Arietis.</p>
+        <p>Boreus piscis habet stellas XII, notius XV. Linea autem, qua continentur, in partem borei stellas habet III, in notii III, ad occidentem III. Fiunt stellae XXXVI.</p>
+        <p>Nigidius hoc dicit Pisces in Euphrate flumine ingentis magnitudinis ouum inuenisse, uoluentis eiecisse in terram atque ibi columbam insedisse et post aliquot dies exclusisse deam Syriam benignissimam maximeque misericordem multaque, quae ad homines pertinebant <del>quae ad utilitatem hominibus uterentur</del>, ea dicitur inquisisse. Quae quoniam Iouis saepius a Mercurio laudari nominarique audiret, quod in deos religiosa, in hominibus officiosa diligenter fuerit, rogata ab Ioue, quid sibi optanti tribui postularet, illa ait Piscis, qui suam originem seruarent, ut inmortali praemio adficerentur. Itaque Iuppiter in XII signis siderum splendore decorauit, unde hodieque Syri neque hos pisces edunt et columbas deorum potestate decorant.</p>
+      </div>
+      <div type="cap" n="XXIII (post Germ. 251-254)" xml:id="CIDIM7ATRMNOOVNMDOJ">
+        <p>Ex Danae et imbre aureo natus Perseus, qui missus a Polydecte, rege insulae Seriphi, ad Gorgonem interficiendam. Qui accepit talaria et arpen a Mercurio. Per aera uectus est.</p>
+        <p>Aeschylus arpen adamantinam a Vulcano dicit eum accepisse.</p>
+        <p>Gorgonum custodes ferunt III uno oculo inter se communicantes seruare uigilias. Persea autem in traditione oculum intercepisse et in Tritona lacum deiecisse. Qui cum Gorgones dormientes inuenisset, caput Medusae abscidit, tum pectori Mineruae inposuit, ob quod a Minerua astris est inlatus.</p>
+        <p>Habet stellas in singlis humeris singulas claras, in dextra manu claram I, in manu sinistra, in qua putatur tenere caput Gorgonis, III, in uentre I, in dextero latere claram I, in genu I, in pede I claram, in sinistro femore claram I, in tibia II, <unclear>in sinistra manu</unclear> I, circa caput Gorgonis claras III. Summa <unclear/>XXIX. Caput autem et arpe singulis stellis <supplied>non</supplied> notantur, per caliginem uix uidentur.</p>
+      </div>
+      <div type="cap" n="XXIV (post Germ. 258-269)" xml:id="CIDETFDCQMDMDEFZ7BO">
+        <p>Pliades sunt per stellas VII, quas dicunt Atlantis filias fuisse VII. Ex quibus VI clarae sunt, I obscura. Cum diis concubuerunt, ex quibus III cum Ioue: ex Electra Dardanum <supplied>natum</supplied>, Maia Mercurium, Taygete Lacedaemona. Cum Neptuno II: Alcyone, ex qua Hyrieus, Celaeno, ex qua Lycus. Cum Marte Asterope, ex qua Oenomaus. Merope cum Sisypho. Magnam apud homines dignitatem habent, quod omnibus horis significant.</p>
+      </div>
+      <div type="cap" n="XXV (post Germ. 273-277)" xml:id="CIDBXXSVW5ZCNUIQGX">
+        <p>Haec nono loco posita est Lyra Musarum, quam initio fecit Mercurius ex testudine et de Apollinis bouum cornibus intenditque chordis VII Atlantidum numero. Quam postea Apollini datam, alii Orpheo dicunt, Calliopes Musae filio. Chordas IX fecit a numero Musarum. Qui tantam mollitudinem eis expressit, ut ad cantum saxa arbores ferasque mulceret traheretque. Qui cum ob coniugis Eurydices desiderium ad inferos descendisset <supplied>et</supplied> quae ibi essent animaduertisset, neglegentius Liberum colere coepit solemque Apollinem dixit esse. Is adsidue nocte in Pangaeo monte ascendens, ut orientem solem uideret, unde surgeret, Liber indignatus misit Bacchas, ut Aeschylus scribit, quae eum membratim discerpsere. Recollectis membris <supplied>Musae eum</supplied> sepelierunt in Lesbiis montibus eiusque Lyram Musaeo dederunt Iouemque rogauerunt ut eius memoriam astris inferret.</p>
+        <p>Habet stellas in utrisque pectinibus singulas, in cacumine cornuorum singulas, in humeris singulas, in fundo I, in dorso I. Fiunt VIII.</p>
+      </div>
+      <div type="cap" n="XXVI (post Germ. 281-283)" xml:id="CIDXRPWXIMYVPO1ZAZA">
+        <p>Hic est Cygnus, in quem ferunt Iouem se transfigurasse et transuolitasse in terram Atticam Rhamnunta ibique conpressisse Nemesim, ut ait Cratinus, tragoediarum scriptor, eamque edidisse ouum, unde nata sit Helena. Sed quoniam Iuppiter rursus in caelum in Cygnum transfiguratus se receperat, ut fuit pennis tentus, simulacrum eius sideribus reliquit.</p>
+        <p>Habet stellam in capite claram I, in alis utrisque quinas, in corpore I, in cauda I, quae est amplissima. Fiunt omnes XIII.</p>
+      </div>
+      <div type="cap" n="XXVII (post Germ. 287-288)" xml:id="CIDGAQ3SPMHPDVQ8">
+        <p>Hic nomen accepisse dicitur, quod eius exortu imbres plurimi fiant.</p>
+        <p>Quidam uolunt Ganymedem eum esse, quem figuratum in ministerium oenochoi et quod imbris infundit suo sidere nectar dici.</p>
+        <p>Habet stellas Aquarius XVIII, sed Fusio aquae fit ex stellis XXXI, ex quibus II clarae sunt, reliquae <supplied>obscurae</supplied>.</p>
+        <p>Nigidius Hydrochoea siue Aquarium existimat esse Deucalionem Thessalum, qui maximo cataclysmo fertur relictus cum uxore Pyrrha. Et posteaquam se et uxorem suam in terra relictos sensit, orbitatisque uastitatisque miseratus ab inmortalibus precari coepit, ut aut et ipsi interirent, aut hominum genus restitueretur. Iuppiter responsum ei per sortem indicauit, uti lapides, quos ante se repperissent, post se iactarent. Reuersi itaque. Quosquos Deucalion misit, uiri fiebant, quos Pyrrha feminae. Quo pacto rursus hominum genus esse natum, ex quo Graece <foreign xml:lang="grc">λαοί</foreign> homines uocarentur.</p>
+        <p>Ab antiquis quidem dici Aristaeum Apollinis filium, quare nobilitatem possidere. Quem Apollo fertur ex Cyrene procreasse, quam conpressit in monte <unclear/>Orpheo, qui Cyrenis appellatur. Aristaeus dicitur omnibus modis artibusque adfinis fuisse, quibus artibus ceteros homines ad bonas fruges utilitatemque perducebat. Isque cum Caniculae signum pestiferum oriretur et statim praesentes fructus lacerarentur interciderentque homines aut diuturnis morbis aut pestilentia, res diuinas maxime Ioui, parenti, Neptuno, aliis tempestatibus et uentis summa diligentia precans faciebat, ne paterentur genus hominum indignis calamitatibus adfici. Factum est, ut ab iis inpetrari possit. Itaque uenia data constitutum est ab inmortalibus, uti post Caniculae exortus etesiae uenti perflarent circiter dies XL eiusque pestilentiae uim absciderent. Quapropter Aristaeus dicitur a diis splendido loco dignatus esse.</p>
+        <p>Aquarius habet stellas in capite II obscuras, in humeris singulas utrasque amplas, in sinistro cubito I claram, in dextro cubito I et in manu I, in mammis singulas, in dextro crure I, in pedibus singulas claras. Summa <unclear/>XVIII. Sed aquae Fusio fit ex stellis XXXI, ex quibus clarae II, ceterae obscurae.</p>
+      </div>
+      <div type="cap" n="XXVIII" xml:id="CIDDNE6XJJKQ8GRSN5">
+        <p>Capricornus hic similitudinem Aegipanos habet: ab eo enim est factus. Habet posteriorem partem piscis, sed priorem caprae cornua habentis. Hunc honorem adsecutus dicitur, quod cum Ioue esset nutritus.</p>
+        <p>Epimenides dicit in Ida utrosque nutritos et ad Titanorum bellum cum Ioue profectum. Victorque Iuppiter astris eum intulit, quod eius opera dei armati essent, item matrem eius capram. Et quod cochlon inuenisset in mari, ideo piscis cauda esse notatum.</p>
+        <p>Habet stellas XXVI.</p>
+        <p>Nigidius de Capricorno sic refert: inmortali honore donatum, quo in tempore Typhon in monte Tauro speluncam haberet et Aegyptum incoleret. Inmortalis consessum habuisse, num possent ei obsistere, cum eis consilium Pan daret, si neque terras relinquere uellent neque Typhonis inmanitati resistere possent, ut consulte figuras inmutarent, in quam quis uellet seu bestiam seu uolucrem piscem pecudem, dum tempus ad ulciscendum se ostenderet. Namque terras relinquere non dari potestatem inmortalibus, considere autem cum sceleribus eius indignum deorum potestatis, sed ratione impios poenas pendere diuini consilii. Itaque inmortales mutatis figuris ignoti Typhonis ante oculos crebro uersabantur, unde adhuc multas bestias pro deis obseruant coluntque Aegyptii. Eo Typhon cum uenit et neminem deorum ibi uidet aduersari sibimet, uacuam terram cognouit dominantibus. Arbitratus deos se ueritos fugisse, propter metum dominabatur, inperitus et fortunae uarietatem et periculi instantis magnitudinem. Nam post XVIII dies, ut dicitur, consilio deum repentino a dis discerptus. Ob id factum hodie quoque in Aegypto hos dies XVIII festos perpetuos quotannis instituerunt. In quibus diebus si qui<supplied>d</supplied> nascitur, amplius quam eos dies non uiuit. Typhon autem interficitur in templo Apidis Memphi, ubi mos fuit solio regio decorari reges, qui regna ineunt. Ibi enim sacris initiantur. Primum, ut dicitur, satis religiose tunicatos tauro, quem Apim appellant, iugum portant, quem deum maximum Aegyptii existimant. Et <supplied>eum</supplied> per uicum unum<supplied>quemque</supplied> perducentes, ut labore periti existimentur humanae necessitatis, ne crudelius quae sub eis sunt abutantur, deducuntur a sacerdote Isidis in locum, qui nominatur adytos, et iureiurando adiguntur, neque mensem neque diem intercalandum iurare neque minus festum diem <supplied>non</supplied> inmutaturos, sed CCCLXV peracturos, sicut institutum sit ab antiquis. Deinde alterum illis iusiurandum inponi, sementim semper terram aquamque custodiendam conparandamque. Tum demum diademate inposito potiuntur Aegyptiorum regno. Sed ut illo reuertamur; unde digressi sumus, igitur dii inmortales posteaquam Typhonem desidem poena adfecerunt, quamquam consilio sine turba tumultuque interfecerunt, Pana sancta astrorum memoria decorauerunt et ei nomen Aegipana inposuerunt, quod, cum ceteri se in bestias conuertissent, Pan se in capram transfigurasset, oppidumque magnificum in Aegypto aedificauerunt idque Panopolin nominauerunt.</p>
+        <p>Capricornus habet stellas in singulis cornibus singulas, in naso I claram, in capite II, sub collo I, in pectore II, in pede priore I, in summo pede I, in dorso VII, in uentre V, in cauda II claras. Sunt in summa XXIV.</p>
+      </div>
+      <div type="cap" n="XXIX (post Germ. 291-314)" xml:id="CIDE3PVHEE0HAZIZGJ">
+        <p>Hic Sagittarius, quem quam plures Centaurum putant, alii negant, quod quadrupes esse non uideatur, sed stans bipes sagittetur, neque centaurus ullus sagittis usus est. Hic autem homo equinis pedibus est et caudam habet ueluti Satyri.</p>
+        <p>Hic dicitur Crotus, Euphemes Musarum nutricis filius, ut Sositheus tragoediographus refert. Inhabitasse Helicona atque sagittarum uenatu uitam exigere <unclear/>aetatis. Qui inter Musas saepius moratus plausu cantus earum distinguebat <del>id est ad pedem manibus plaudebat</del>, quem <supplied>cum</supplied> alii imitarentur, hunc Musae beneficio Iouis astris intulere. Cuius artes inter mortalis mansere plausus et sagittae.</p>
+        <p>Sub hoc sita est Nauis.</p>
+        <p>Habet Sagittarius stellas XIII et Nauis VII.</p>
+        <p>Nigidius de Croto eadem dicit, sed non conuersatum Musis, sed cum illae cantus chorosque celebrarent, hunc procul abditum repentino plausu ad pedem ferientem oblectare canentes. Ob hoc eum ab Ioue inmortali memoria earum rogatu donatum, quod esset nutricis earum filius, Oceani nepos.</p>
+        <p>Alii eum Chironem esse dixerunt, Saturni et Philyrae filium, <supplied>qui</supplied> iustissimus maximeque pius atque hospitalis esset. A quo Aeseulapius medicina<supplied>m</supplied>, Achilles cithara<supplied>m</supplied>, <unclear/>in astrologia<supplied>m</supplied>, Hercules litteras didicisse dicantur, propterea deorum numero uidetur esse relatus.</p>
+        <p>Sagittarius habet stellas in capite II, in acumine sagittae II, in dextro ancone I, in manu I, in uentre I claram, in dorso II, in cauda I, in genu priore I. Fiunt summa XI. In summo pede I, in posteriore genu I. Fiunt XIII.</p>
+        <p>Nauis autem VII stellae reliquae sub crure similes sunt posteriorum, quae non ostenduntur, quod Centaurus duplex sit.</p>
+      </div>
+      <div type="cap" n="XXX (post Germ. 318-320)" xml:id="CIDOTB5AR0CKCWNALDE">
+        <p>Haec esse dicitur Sagitta Apollinis, qua Cyclopes interfecit eos, qui Iouis fulmen fecerunt, quod eo telo Aesculapius, filius eius, a Ioue esset interfectus. Quam Sagittam astris inlatam memoriam uirtutis suae reliquisse.</p>
+        <p>Habet stellas IV: in summo I, in medio I, ultra II in fundo Sagittae.</p>
+        <p>Aquila haec est, quae Ganymedem rapuit in caelum Ioui ministrum. Est enim ea et signum Iouis, quod sola auium Solis radiis non terreatur. Namque ita est spectans ad orientem pennis tensis.</p>
+        <p>Aglaosthenes dicit Iouem, cum ex Naxo aduersus Titanas proficisceretur et sacrificium faceret, aquilam ei in auspicio apparuisse, quam bono omine acceptam tutelae suae subiecisse.</p>
+        <p>Habet stellas IV; ex his media clara est.</p>
+      </div>
+      <div type="cap" n="XXXI (post Germ. 324-327)" xml:id="CIDHBLDRWKHBYYPHZQH">
+        <p>Hic causam talem habet cur astris sit inlatus. Neptunus cum Amphitritem deligeret uxorem quam haberet, et illa intellexisset, confugit ad Atlantem, ut suam uirginitatem custodiret. Quae cum se occulisset, Neptunus multos misit, qui eam peterent, inter quos et Delphinum. Qui cum circa insulas Atlantides rimaretur, repperit eam nuntiauitque Neptuno. Quam ille persuasionibus ad suam perduxit uoluntatem Delphinoque maximos honores in mari tribuit, quem et astris intulit consecrauitque et ipse in manu sua habere instituit, ut Artemidorus refert.</p>
+        <p>Habet stellas IX indeque musicum dicitur, quod numero Musarum stellas habet: in ore I, in lofia II, in uentris pinnulis III, in dorso I, in cauda II.</p>
+      </div>
+      <div type="cap" n="XXXII (post Germ. 331-332)" xml:id="CIDDHGUASSEIGHVLT50">
+        <p>Hunc Hesiodus ait Neptuni et Euryales filium, cui donum datum, ut supra fluctus ambularet ueluti super terram. Qui eum Chium uenisset, Meropen, Oenopionis filiam, conpressit. Quem Oenopion ob iniuriam excaecauit et finibus suis expulit. Ipse cum Lemnum uenisset, Vulcani auxilio usus, dedit ei caballum, qui eum ferret. Qui cum ad ortus Solis uenisset, a Sole dicuntur ei lumina restituta esse. Versus ad Oenopionem, qui cum a ciuibus <supplied>in</supplied> terram absconderetur, Orion desperata eius inuentione Cretam est profectus. Ibi cum inmodicum uenaretur et ab Diana et Latona corriperetur, ait se nullam feram in terris relicturum. Tellus indignata Scorpionem extulit inmani magnitudine, qui poenas magniloquentiae eius exigeret. Orionem ob uirtutem Iouis astris intulit. Idem rogatu Dianae et Latonae Scorpionem caelo inter astra XII locauit. Quorum contra magnitudinem stellae quoque eorum amplissimae sunt. Ceterique auctores de eis idem proferunt.</p>
+        <p>Aristomachus ait <unclear/>caubrisa quendam Thebis uoto petisse, ut filium haberet, penes quem Iouis et Mercurius et Neptunus in hospitio deuenerunt inperaueruntque ei hostiam deiceret, uti filius nasceretur. Cuius bouis pelle detracta dei in eam urinam fecere iussuque Mercurii terra obruta, unde supra dictus sit natus, quem Oriona appellauerunt. Inlatus a Ioue astris.</p>
+        <p>Similem originem refert Hesiodus.</p>
+        <p>Hic Latine Iugula appellatur, quem ad modum et apparet stellis figuratus VIII.</p>
+        <p>Orion habet stellas in capite III claras, in singulis humeris singulas claras, in dextro cubito I obscuram, in ipsa manu I, in balteo III, in enchiridio III claras, in genibus singulas claras, in pedibus singulas. Fiunt XVII. <unclear>Vt iuga II et temo II singula claras</unclear>. Omnes reliquae X stellae obscuriores. Fiunt stellae XVII. Aeternae Balteus eius et Gladius esse existimantur.</p>
+      </div>
+      <div type="cap" n="XXXIII (post Germ. 336-340)" xml:id="CIDQP6R52EZEG2BOCPW">
+        <p>Hunc dicunt custodem datum Europae una cum dracone. Quae utraque postea Minos accepit. Eadem postea ob medicinam Procridi muneri ab eo data, quae postea Cephalus utraque possederit, uir Procridis. Quem cum Thebas adduxisset ad uulpem, quae Thebanorum agros infestabat - huic enim Cani fuit fatum, ne ab ullo posset interfici, item fuit et uulpi -, Iuppiter uulpem in lapidem conuertit, Canem in caeli astris intulit.</p>
+        <p>Cuius exortus origine continetur tali, ut Amphis, comoediarum scriptor, refert. Cum <unclear>sub hominibus</unclear> stellae relinquerent locum, missus legatus Canis ad Oporam. Cum uidit eo tempore tempestiuam esse, adamauit. Qui cum flagraret amore nec posset frui, magis asperius urebatur. At homines calamitate accepta deos adiutores inuocare coeperunt. Tunc Aquilo misit filios adulescentes, qui Oporam Cani traderent. Ipse flatu suo Canis ardorem sedauit. Qui flatus etesiae dicuntur. Amoris autem memoria remansit: eo tempore, quo Opora <del>id est pomatio</del> est, aestum oriri feruentissimum. Quae autem est stella in capite eius Isis dicitur, quam quidam Sirium dicunt ab ardore.</p>
+        <p>Alii autem hanc esse dicunt Orionis Canem eumque omnibus feris inmitem fuisse cum Orione sideribus collocatum.</p>
+        <p>Habet stellas <unclear/>XX. Sed Canis habet stellam in lingua I, quam Caniculam appellamus, claram, in armis singulis singulas obscuras, in pectore II, in pede priore III, in uentre II, in sinistro femore I, in extremo pede claram I, in cauda IV. Fiunt <unclear/>XX. Situm signum inter hiemalem tropicum et arcticon subterraneum, quod notium uocatur. Quae est in lingua eius Canicula dicitur.</p>
+      </div>
+      <div type="cap" n="XXXIV (post Germ. 342-343)" xml:id="CIDJIPMDVGJLCJFQSBF">
+        <p>Hic dicitur Orionis Canem fugere uenantis. Nam cum, ut apartebat, eum uenatorem finxissent, uoluerunt etiam significare aliqua de causa. Itaque Leporem ei ad pedes fugientem finxerunt, quem nonnulli a Mercurio constitutum dixerunt eique datum praeter cetera lepora animalium, ut alios haberet in uentre.</p>
+        <p>Qui autem ab hac causa dissentiunt, negant tam nobilem tamque magnum uenatorem, de qua ante in Scorpione diximus signo et postea in ipsius figura dicemus, oportere leporem uenari; Callimachum quoque accusare, quod, cum Dianae scriberet laudes, eum leporino sanguine gaudere et eos uenari dixerit. Itaque Oriona cum Tauro decertantem fecerunt.</p>
+        <p>Leporis autem hanc historiam prodiderunt: apud antiquos in insula Lero nullum leporem fuisse, sed ex eorum ciuitate adulescentulum quendam studio generis ab exteris gentis finibus leporem feminam praegnantem et ad eius partum diligentissime quae opus essent administrasse. Itaque cum peperisset, compluris eius ciuitatis ad studium incidisse et partem pretio, partem beneficio mercatos esse; omnes lepores alere coepisse et ita non longo interuallo tantam multitudinem leporum procreatam, ut insula ab eis occupata uideretur. Quibus cum nihil daretur, in semine eorum impetu facto insulam calamitas adflixit. Totius consilium ciuitatis uti ex eos ex singula abigerent. Itaque postea leporis figuram in astris contulissent, ut homines meminissent nihil his exoptandum in uita, si insolenter utantur, plus doloris quam laetitiae capere posterius cogantur.</p>
+        <p>Stellas habet in oculis singulas, in corpore II, in extrema cauda I, in posterioribus pedibus singulis singulas. Fiunt VII.</p>
+      </div>
+      <div type="cap" n="XXXV (post Germ. 347-355)" xml:id="CID6LOC49D7TA0RP3Q">
+        <p>Haec beneficio Mineruae astris inlata quaeque prima nauis ab ea fabricata dicitur et uocalis fuisse, exemplar posteris nauibus futura. Quam non totam in caelo figurauit, sed a gubernaculis usque ad malum, animi aequitatem nauti factura.</p>
+        <p>Habet stellas XXVII: in puppe IV, in catastroma V, in malo summo III, sub carina V. Summa XXVII.</p>
+      </div>
+      <div type="cap" n="XXXVI (post Germ. 359-362)" xml:id="CIDA06WMPNWLOSDL6">
+        <p>Haec est cui Andromeda proposita erat, quam Perseus interfecit. Cuius ut memoria actus maneret, ab Ioue astris inlatus.</p>
+        <p>Habet stellas XIII, in cauda claras II et a cauda usque ad flexus eius V, sub uentre VI. Fiunt XIII.</p>
+      </div>
+      <div type="cap" n="XXXVII (post Germ. 366-378)" xml:id="CIDTAS61KXIIRHXUALK">
+        <p>Huius initium ad pedem Orionis sinistrum est. Qui cata Aratum Eridanus uocatur sed nullum exemplum proferentem.</p>
+        <p>Aliis placet aequissimum Nilum appellari. Hic enim unus a meridie fluit et subest etiam ei stella, quae Canopus appellatur, quam contingit gubernaculis Argo. Qua nullum sidus inferius paret, ob quod terrestris uocatur.</p>
+        <p>Habet stellas in primo flexu III, in secundo III, in tertio usque ad nouissimum VII, quae dicuntur ora Nili. Summa stellae XIII.</p>
+      </div>
+      <div type="cap" n="XXXVIII (post Germ. 382-392)" xml:id="CIDOFVS4JJE6DQL2ZA7">
+        <p>Hic est qui maior uocatur, quem dicunt Aquarii Fusionem urnae ebibere. Hic prima memoria <foreign xml:lang="grc">κατὰ Βαμβύκην</foreign> fuisse fertur, quod Dercetis est transfigurata. Quam Syri deam nominauerunt. Huius dicuntur et priores pisces II ex genere esse. Quos omnes ob eam, quod Veneris esset filia, honorauerunt et in caelum rettulerunt. Eaque regione pisces religiose colunt, aureos argenteosque sacrantes in templis.</p>
+        <p>Habet stellas XII. <del>Haec sunt astra siue signa, quae Planetae appellantur</del>.</p>
+      </div>
+      <div type="cap" n="XXXIX (post Germ. 396-413)" xml:id="CIDFCA4NMFO2KIIEXU">
+        <p>Hoc est in quo dei primum coniurationem fecerunt, cum Iouis contra Saturnum fecit. Quod memoriae <supplied>causa</supplied> non solum astris inlatum, sed etiam homines hoc habere instituerunt. Quod et in agonibus, id est in ludis quinquennalibus, <unclear>coronae habetur ut foederis testem adhiberent, itemque uates per quos per ignem fura responderent et in symposiis domibusque consecrarunt</unclear>.</p>
+        <p>Habet stellas IV: II in carbonibus et in basi II.</p>
+      </div>
+      <div type="cap" n="XL (post Germ. 417-425)" xml:id="CIDP4OILDHTMS4PCHDO">
+        <p>Hic est Chiron, qui dicitur Saturni et Philyrae filius. Habitauit Pelium montem, inter homines aequissimus, magister Aesculapii et Achillis auctorque eorum. Cuius hospitio Hercules usus ex pharetra delapsa sagitta Chironis pedem uulnerauit. Qua exutus inmortalitate ab Ioue astris inlatus. In manu fert quod Therion appellatur.</p>
+        <p>Situs contra Argo.</p>
+        <p>Habet stellas Centaurus in singulis humeris singulas et in cubitis binas, in pectore IV, in reliquo corpore X, in pedibus II, in ueste VI, in thyrso IV, in Therio <supplied>id est</supplied> Bestiola, quam tenet in manu, X, in capite V, ipsius in manu II. Fiunt LIII.</p>
+      </div>
+      <div type="cap" n="XLI (post Germ. 429-430)" xml:id="CIDRDFMQVZ30E2X6DTR">
+        <p>Hoc signum commune est, quod est factum enarges. Honoratus est autem Coruus ab Apolline *** sacrificio facto deis sponden adferre de lacu quodam, quod fuit castum, antequam uinum ostenderetur. Qui cum uidisset ad fontem ficus grossos arbores habentes, uolans consedit in eis, donec maturae fierent. Post paucos dies peractos <unclear/>agro et ille ficus comedit. Cum sensisset se peccasse, eripit ex eo fonte Anguem. Attulit cum ipso Cratere dicens ebibisse, quod fuerit in fonte aquae. Re cognita Apollo Coruo inter homines poenam ad paucum tempus dedit sitim - ut Aristoteles dicit in eo libro, qui de bestiis scribitur <del>item Isidorus in naturalibus id est physicis memoriae tradidit</del> - ut ipse peccati poenas daret. Quem postea astris intulit. Cratera autem cum aqua medio posuit Angue, caudam autem Anguis Coruum rostro adpetentem, neque posse iuxta ascendere, ut bibat. Habet Anguis stellas in rostro III claras, in prima flexura VI (I obscuram ex eis ad ultimum), in secunda flexura III, in tertia IV, in quarta II, in quinta usque ad caudam IX claras. Fiunt XXVII.</p>
+        <p>Coruus in cauda spectans occasum habet in acie stellam I claram, in pinnis II, in cauda II, in pedibus singlas ad unguis. Fiunt VII.</p>
+        <p>Paulum ultra primam flexuram Crater situs est, inclinatus ad genua Virginis. Habet in labris stellas II obscuras, in medio III, in fundo II. Fiunt <unclear/>X. <del><unclear>Stellas angulis XII</unclear> Coruus autem, qui est ad ultimam eius caudam spectans occasum habet stellas VII. Crater in prima curuatura Anguis positus ad genu Virginis habet stellas X</del>.</p>
+      </div>
+      <div type="cap" n="XLII (post Germ. 433)" xml:id="CIDBDY2EJP5NOT5IOK">
+        <p>Hic prior dicitur, qui<supplied>a prior</supplied> oritur quam maior Canis, qui Orionis Canis dicitur eique tributus, quod studio uenandi est deditus. Ob quod Vrsa ei proxima paret et aliae bestiae.</p>
+        <p>Habet stellas III, cuius prior <supplied>clara</supplied> est et idem paret ut Canis maior. Ideo et Procyon uocatur, quod ante maiorem oria<supplied>tur</supplied>.</p>
+        <p>Reliquae sunt stellae ob signorum circulum, quem Sol perambulat in XII mensibus, quod et ipsae XII sint.</p>
+      </div>
+      <div type="cap" n="XLIII (post Germ. 437-439)" xml:id="CIDQBNTE3D84MSONGXU">
+        <p>De V stellis, quas Planetas uocant ob adsiduos earum motus. V deis adsignauerunt.</p>
+        <p>De his Phaenon, quem Heraclides Ponticus refert a Prometheo pulcherrimum fictum hominem. Quem cum occulisset et Cupido eum Ioui indicasset, misit Mercurium, qui eum tanquam ad inmortalitatem uocaret. Qui non ante adnuit, quam potione accepta caelo receptus est honoratus. Iouis est stella Phaenon.</p>
+        <p>Secundus Phaethon, qui cognominatus dicitur ab Solis filio Phaethonte. Post fulminis ictum caelo receptus. Hanc stellam quidam Saturni dicunt.</p>
+        <p>Tertium sidus Martis, qui Pyrois uocatur, non maximum, igneum colore. Qui putatur iuxta Venerem situs hac ex causa: petisse, quod Venerem <del>ipse</del> Vulcanus haberet uxorem, ipse de sideribus ei esset iunctus. Pyrois dicitur a suo feruore et celeritate.</p>
+        <p>Quartum sidus Veneris, Phosphoros colore albo, maior omnibus sideribus. Quem Hesperum et Phosphorum esse dicunt. Est autem <unclear>pes et caput</unclear>, <supplied>quem</supplied> ob amorem ex Attice rapuit et cum eo concubuit. Ex hoc honoratus caelo, ex utrisque eius partibus Phosphoros et Hesperus uocatur.</p>
+        <p>Quintum sidus Mercurii Stilbon uocatur quem pusillum sed clarum Mercurio adtribuunt, quod is primus constituit ordinem caeli et stellarum et horarum. Stilbo uocatur hac ex causa ***.</p>
+      </div>
+      <div type="cap" n="XLIV (post Germ. 443-458)" xml:id="CIDZPDN2MFWJ1DUCN1W">
+        <p>Ostenditur autem unus inter circulos caeli, qui Lacteus uocatur, quod albis nubibus denotetur circuitus eius, quod Iuno <supplied>lac</supplied> mamillis effudisse dicitur, cum animaduertisset Herculem filium suum non esse.</p>
+        <p>Alii dicunt per Saturnum factum, cum lapidem Ops pro Ioue attulit ei, dicens hoc esse, quod peperisset. Quia ob naturam Saturnus non crederet eam peperisse, mamillis elatis expressisse et ostendisse lac iratam. Effusum est lac et facta est circuli albi species.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

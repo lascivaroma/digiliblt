@@ -1,0 +1,510 @@
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>De simplici medicina liber</title>
+        <respStmt xml:id="RESZZPECL06EKNCURPJ">
+          <resp>Correzione linguistica</resp>
+          <name>Beatrice Strona</name>
+        </respStmt>
+        <respStmt xml:id="RESYMOCPP7SREK1BMVR">
+          <resp>Codifica XML</resp>
+          <name>Nadia Rosso</name>
+        </respStmt>
+        <author xml:id="AUT000193">
+          <persName type="usualname">Theodorus Priscianus (Ps.)</persName>
+          <persName type="fullname"/>
+          <date from="-1" to="-1"/>
+          <note type="bio" xml:lang="it"/>
+          <note type="bio" xml:lang="en"/>
+          <ref type="geomap" source="#"/>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>digilibLT</publisher>
+        <pubPlace>Vercelli</pubPlace>
+        <date>2018</date>
+        <availability status="free">
+          <p>Available under licence from the publishers.</p>
+          <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+        </availability>
+        <idno>DLT000491</idno>
+      </publicationStmt>
+      <notesStmt>
+        <note type="opera" xml:lang="it">
+          <p>Edizione di riferimento:</p>
+          <p>Theodori Prisciani<hi rend="italic"> Euporiston libri III, cum physicorum fragmento et additamentis pseudo-Theodoreis, </hi>editi a Valentino Rose; accedunt Vindiciani Afri <hi rend="italic">quae feruntur reliquiae </hi>Lipsiae 1894, pp. 403-423 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</p>
+          <p>Scheda in allestimento</p>
+        </note>
+        <note type="opera" xml:lang="en">
+          <p>Reference edition:</p>
+          <p>Theodori Prisciani<hi rend="italic"> Euporiston libri III, cum physicorum fragmento et additamentis pseudo-Theodoreis, </hi>editi a Valentino Rose; accedunt Vindiciani Afri <hi rend="italic">quae feruntur reliquiae </hi>Lipsiae 1894, pp. 403-423 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</p>
+          <p>Work in progress</p>
+        </note>
+      </notesStmt>
+      <sourceDesc>
+        <bibl type="FLAT" subtype="_" xml:id="BIB9MAKPR4BJRM4ZQTC">Theodori Prisciani Euporiston libri III, cum physicorum fragmento et additamentis pseudo-Theodoreis, editi a Valentino Rose; accedunt Vindiciani Afri quae feruntur reliquiae Lipsiae 1894, pp. 403-423 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</bibl>
+        <bibl xml:id="BIB002111" type="ED" subtype="_">
+          <title>Theodori Prisciani Euporiston libri III, cum physicorum fragmento et additamentis pseudo-Theodoreis. Accedunt Vindiciani Afri quae feruntur reliquiae</title>
+          <author>Rose, V.</author>
+          <publisher>In aedibus B. G. Teubneri</publisher>
+          <pubPlace>Lipsiae</pubPlace>
+          <date>0</date>
+          <series/>
+          <biblScope unit="page" from="0" to="0"> </biblScope>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+        <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>
+          <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+        </p>
+        <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+        <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+        <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+        <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+        <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>: grassetto, corsivo, spaziatura espansa.</p>
+        <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni: <![CDATA[<del>testo</del>]]> si visualizza [testo] <lb/> integrazioni: <![CDATA[<supplied>testo</supplied> si visualizza <testo>]]><lb/> <hi rend="italic">loci desperati</hi>: <![CDATA[ <unclear>testo</unclear> o <unclear/> testo]]> si visualizzano †testo† e †testo<lb/> lacuna materiale: <![CDATA[<gap/>]]> si visualizza [...]<lb/> lacuna integrata dagli editori: <![CDATA[<supplied><gap/></supplied> si visualizza <...>]]></p>
+        <p>Sono stati marcati i termini in lingua greca <![CDATA[<foreign xml:lang="grc">αβγ</foreign>]]></p>
+        <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref></p>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="TAXSFXLAHBAB8NBLU">
+          <category xml:id="CAT000024">
+            <catDesc xml:lang="it">Medicina</catDesc>
+            <catDesc xml:lang="en">Medicine</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="la">Latino</language>
+      </langUsage>
+      <creation>
+        <date from="-1" to="-1"/>
+        <rs type="city"/>
+      </creation>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <head>DE SIMPLICI MEDICINA</head>
+        <p>Incipit liber</p>
+        <p>de virtutibus pigmentorum vel herbarum aromaticarum.</p>
+        <div type="cap" n="1" xml:id="CIDWCH26PA26Z5MKQTC">
+          <p><hi rend="expanded">Aloe</hi> virtutem habet calidam, et confortat et siccat stomachum, curat vulnera, praecipue naturae, facit et ad tumores narium vel oris vel oculorum.</p>
+        </div>
+        <div type="cap" n="2" xml:id="CIDPVQH9HRWLH8KY42G">
+          <p><hi rend="expanded">Absinthium</hi> calidum quidem est mediocriter, siccum vero est vehementer. Et sucus eius multo calidior est quam herba. Confortat stomachum et fel rubeum, per ventrem et per urinam deducit, venas quoque epatis purgat, <hi rend="expanded">et est maximum adiutorium ad constrictionem epatis</hi>.</p>
+        </div>
+        <div type="cap" n="3" xml:id="CIDKXAGAI05TZR0TSPD">
+          <p><hi rend="expanded">Atriplices</hi> umidae sunt quidem nimis et frigidae mediocriter. Stypticen quoque virtutem <supplied>nullam</supplied> habet, et est aquosa, quemadmodum malva. Facit ad tumores, si quis eas tunsas veluti cataplasma imposuerit. Semen ipsarum ad auriginem facit, <hi rend="expanded">si quis coclearium triti in calida aqua dederit</hi>.</p>
+        </div>
+        <div type="cap" n="4" xml:id="CIDUDUBBPKCIF6BQBF">
+          <p><hi rend="expanded">Afronitrum</hi> diaforeticum est, et prurigines exsiccat et curat.</p>
+        </div>
+        <div type="cap" n="5" xml:id="CIDQHLUBONKQTVNGV1">
+          <p><hi rend="expanded">Auripigmentum</hi> calidum est et ustulat, sicut res ipsa declarat. Quoniam si quis calore facto diutissime dimiserit, comburitur.</p>
+        </div>
+        <div type="cap" n="6" xml:id="CIDZIQDE6GMTGYNN68">
+          <p><hi rend="expanded">Artemisia</hi> virtutem habet calidam et siccam nimium, et lapides renum purgat, si quis apozema ipsarum acceperit in potione.</p>
+        </div>
+        <div type="cap" n="7" xml:id="CIDXIEX8BJ4AJPEEMM">
+          <p><hi rend="expanded">Aqua</hi> virtutem habet frigidam et umectam. Denique febricitantibus adiutorium optimum est, si tempore competenti biberint.</p>
+        </div>
+        <div type="cap" n="8" xml:id="CIDHNYWGK0FKMEYZ3G">
+          <p><hi rend="expanded">Acetum</hi> virtutem habet compositam, et frigidum est et calidum, et magis obtinet frigidior virtus quam calidior.</p>
+        </div>
+        <div type="cap" n="9" xml:id="CIDG1OB4YF0XFRN1K0F">
+          <p><hi rend="expanded">Apium</hi> virtutem habet calidam in tantum ut et urinam et menstrua provocet. Et ventositatem curat, sicut et semen ipsius.</p>
+        </div>
+        <div type="cap" n="10" xml:id="CIDZIFPFGYCTWETNULX">
+          <p><hi rend="expanded">Asarum</hi> virtutem habet calidam, plus quam acorum. Constrictiones epatis et renum solvit et per urinam purgat.</p>
+        </div>
+        <div type="cap" n="11" xml:id="CIDTVYMB3XBB9CZFBYY">
+          <p><hi rend="expanded">Amygdala amara</hi> calida sunt parum, et extergunt umores spissos et viscidos epatis et pulmonum. Et specialiter epatis constrictiones solvunt et curant. Faciunt etiam et ad splenem et intestinum et ad renes. Nam et arboris tota virtus ipsius <supplied>eadem</supplied> est. Denique radices ipsius si quis coxerit et faciem linierit, lentigines et livores tollit. <hi rend="expanded">Amygdala</hi> vero <hi rend="expanded">dulcia</hi> minoris virtutis sunt.</p>
+        </div>
+        <div type="cap" n="12" xml:id="CIDWBVOSXEYUMMNX7B">
+          <p><hi rend="expanded">Anetum</hi> virtutem calidam habet et sicciorem. Et si quis hanc coxerit aut infuderit in oleo et unxerit, umores frigidos et crudos maturat atque dispergit.</p>
+        </div>
+        <div type="cap" n="13" xml:id="CIDA3SRCTT7WXDRP4PQ">
+          <p><hi rend="expanded">Abrotonum</hi> virtutis calidae et siccae est. Et lumbricos occidit, <hi rend="expanded">menstrua provocat</hi>. Similis quoque absinthio est hoc quoque solum nocet quia stomacho adversatur.</p>
+        </div>
+        <div type="cap" n="14" xml:id="CIDQG73GMOXTMVUTPQF">
+          <p><hi rend="expanded">Agaricum</hi> virtutis est mediae temperationis. Est enim radix et nascitur super radices et dispergit umores vel spissitudinem praecordiorum. Denique ad auriginem facit quae ex constrictione.</p>
+        </div>
+        <div type="cap" n="15" xml:id="CIDK182QXEV1UNHCGCV">
+          <p><hi rend="expanded">Alium</hi> calefacit et siccat, <hi rend="expanded">urinam provocat, ventrem mollit et flegma deducit</hi>.</p>
+        </div>
+        <div type="cap" n="16" xml:id="CIDR2AD8NGP961BIU">
+          <p><hi rend="expanded">Acorum</hi> virtutis calidae est, et provocat urinas, et splenis duritias curat, <hi rend="expanded">si quis scripula tria cum oxymeli biberit</hi>.</p>
+        </div>
+        <div type="cap" n="17" xml:id="CIDMSMW9FMIHLFUTDJZ">
+          <p><hi rend="expanded">Andrachne</hi> virtutis frigidae est. Denique <hi rend="expanded">facit ad ignem sacrum</hi>.</p>
+        </div>
+        <div type="cap" n="18" xml:id="CIDZNLFFYRQPTRQHDWZ">
+          <p><hi rend="expanded">Anesum</hi> virtutem habet calidam, urinas provocat et ventositatem curat.</p>
+        </div>
+        <div type="cap" n="19" xml:id="CIDFRHKQYHILCPUVZG6">
+          <p><hi rend="expanded">Asfodelus</hi> virtutem calidiorem habet, et si quis eam triverit, pulveres eius faciunt ad tineas capitis.</p>
+        </div>
+        <div type="cap" n="20" xml:id="CIDH7QFEBGVLBHWXIWJ">
+          <p><hi rend="expanded">Balsamum</hi> calefacit et siccat. Denique ad duritias splenis et epatis facit.</p>
+        </div>
+        <div type="cap" n="21" xml:id="CID2P26BHXCT7UEMMQE">
+          <p><hi rend="expanded">Balaustia</hi> flores sunt quidem mali granati agrestis, quales sunt mali granati domestici flores qui appellantur cytini. Virtutem habent frigidam et siccam, faciunt ad femoris substrictionem, faciunt ad dysentericos, si ventrem deforis curaveris.</p>
+        </div>
+        <div type="cap" n="22" xml:id="CID2NVA0P36TMMX">
+          <p><hi rend="expanded">Bulbus</hi> in comedendo frigidus est, et facit umorem spissum et viscidum. Nam et indigestus est et ventositatem facit. Hoc solum, ad usum veneris, prodest. Si quis vero deforas uti voluerit, et extergit et siccat.</p>
+        </div>
+        <div type="cap" n="23" xml:id="CID5CPORCPMKY2GSM1Y">
+          <p><hi rend="expanded">Blitum</hi> virtutem habet frigidam et umectam. Denique <hi rend="expanded">et ad tertianas facit optime si comestum fuerit</hi>.</p>
+        </div>
+        <div type="cap" n="24" xml:id="CIDCZCAYRMVXTO5PZ">
+          <p><hi rend="expanded">Bryon</hi>, quod appellant sphagnum, invenitur aut in robore aut in populis albis. Et mediam virtutem habet, et magis siccat quam calefacit.</p>
+        </div>
+        <div type="cap" n="25" xml:id="CIDBELFVPDPDQQAY4XU">
+          <p><hi rend="expanded">Bdellium</hi> virtutem calidam habet et malacticam. Strumam gutturis curat et digestionem ventositatis, et dolorem lateris sedat.</p>
+        </div>
+        <div type="cap" n="26" xml:id="CIDFK72REIKNKUYZXPE">
+          <p><hi rend="expanded">Butyrum</hi> calidam virtutem habet, et dispergit umores aurium vel inguinum, oris. Denique infantibus dentientibus utile est, si frequenter gingivas leviter adfricaveris.</p>
+        </div>
+        <div type="cap" n="27" xml:id="CID2AH07EPAREBCASA">
+          <p><hi rend="expanded">Calamintha</hi> virtutem habet calidam et siccam nimium. Et si quis cocta aqua biberit, calefacit et sudores provocat. Idcirco facit et ad frigorum typum, si quis herbam in oleo coxerit et unxerit.</p>
+        </div>
+        <div type="cap" n="28" xml:id="CIDBPXQF2SGYSTITLGH">
+          <p><hi rend="expanded">Cannabis</hi>. Semen eius siccat et ventositatem dispergit in tantum ut si satis comestum fuerit, veneris usum exsiccet.</p>
+        </div>
+        <div type="cap" n="29" xml:id="CIDD5P7KE1KGI2EVZ">
+          <p><hi rend="expanded">Capparis</hi> virtutem habet calidam et acriorem, et facit specialiter ad duritiam splenis, si quis cum aceto aut melle apozema biberit, aut extrinsecus aliis medicamentis commixtis spleni imposuerit. Curat et dolores dentium, si in aceto cocta fuerit, et acetum ipsum in ore tenuerit.</p>
+        </div>
+        <div type="cap" n="30" xml:id="CIDNPXLFDBCBO0LBQY5">
+          <p><hi rend="expanded">Cardamomum</hi> nimium virtutis calidae est, in tantum ut si quis pulveres eius disperserit <gap/> denique facit ad ischiadicos linitum. Habet et amaritudinem quandam, per quam lumbricos occidit. Facit ad scabias extergendas, si cum aceto tritum fuerit.</p>
+        </div>
+        <div type="cap" n="31" xml:id="CIDSYRDZSKWDJ4LKQL">
+          <p><hi rend="expanded">Castoreum</hi> calefacit et siccat et fortiter extenuat. Et est necessarium valde quibus ex abundantia umorum spasmus fit. Facit et ad tremulos vel ad omnes passiones nervorum sive cerebri mirabiliter.</p>
+        </div>
+        <div type="cap" n="32" xml:id="CIDNTAL3WIX1TQ406N">
+          <p><hi rend="expanded">Centauriae</hi> maioris radices acriorem et calidam virtutem habent, et provocant menstrua et abortiones deponunt. Facit et ad eos qui sanguinem expuunt, si sex scripula aut in aqua aut in vino acceperint, id est febricitantes in aqua, alii in vino.</p>
+        </div>
+        <div type="cap" n="33" xml:id="CIDPWAF7DYR5BRF7OD">
+          <p><hi rend="expanded">Cera</hi> virtutis mediocris est et neque calefacit neque infrigidat neque umectat, sed adiungitur adiutoriis quae extrinsecus imponuntur.</p>
+        </div>
+        <div type="cap" n="34" xml:id="CIDGA4BUO12FEFX8432">
+          <p><hi rend="expanded">Cucurbita</hi> virtutem habet frigidam et umectam. Denique facit rasura ipsius ad tumorem aurium qui ex fervore nascitur, mixta cum oleo roseo. Facit et ad nimias febres, <hi rend="expanded">si per anum in ipsis sucis et oleo infusa</hi> et praecordiis aut thoraci <hi rend="expanded">imposita fuerit</hi>.</p>
+        </div>
+        <div type="cap" n="35" xml:id="CIDZXBD48JWZL0AJHO">
+          <p><hi rend="expanded">Casia</hi> calefacit ac siccat nimium, et tenuem et acriorem virtutem habet. Idcirco praecidit et dispergit corporis umorem, provocat et menstrua.</p>
+        </div>
+        <div type="cap" n="36" xml:id="CIDEOWGD82BBQFKGMKZ">
+          <p><hi rend="expanded">Coriandrum</hi> virtutis tepidae et magis umectae est. Facit et ad fervores.</p>
+        </div>
+        <div type="cap" n="37" xml:id="CIDYKNB8PLJC7PM6V2K">
+          <p><hi rend="expanded">Cicer</hi> lac et semen generat, provocat et menstrua. Cicer nigrum provocat urinas et renes purgat.</p>
+        </div>
+        <div type="cap" n="38" xml:id="CIDHBONCPBN7WGYMSYX">
+          <p><hi rend="expanded">Costus</hi> virtutem calidam et acriorem habet, ideo et comburit. Omnia medicamenta quae fiunt aut ad <supplied>ischiadicos aut ad</supplied> paralyticos costum accipiunt. Provocat urinas et menstrua, et dolores lateris curat.</p>
+        </div>
+        <div type="cap" n="39" xml:id="CID7CYYOHSJ1ERUDJ81">
+          <p><hi rend="expanded">Caryophyllum</hi> nimium virtutis calidae et acris est.</p>
+        </div>
+        <div type="cap" n="40" xml:id="CIDVJOWMFGP31CEQYAT">
+          <p><hi rend="expanded">Crocum</hi> habet virtutem calidam, unde et virtutem habet maturandi. Est ex aliqua parte stypticum.</p>
+        </div>
+        <div type="cap" n="41" xml:id="CIDKB4NFCBYDWTOGEJE">
+          <p><hi rend="expanded">Cepae</hi> calefaciunt vehementer. Vnde et haemorroides solvit, et si cum aceto trita fuerit, lentigines de facie tollit, si inlinieris et sol steterit. Facit et <supplied>ad</supplied> tineas capitis, <supplied>si</supplied> quis fricaverit loca ipsa.</p>
+        </div>
+        <div type="cap" n="42" xml:id="CIDC0TX5ZN9QRSRRHFC">
+          <p><hi rend="expanded">Caules</hi> siccae virtutis sunt, et si combusti tursi eorum fuerint, nimium siccant, quoniam prope ustulant. Idcirco commiscentur caulibus adipes porcini, et faciunt ad pleuriticos, diaforeticum adiutorium.</p>
+        </div>
+        <div type="cap" n="43" xml:id="CIDP76ITKSIINQVQ8SW">
+          <p><hi rend="expanded">Cymini</hi> semen virtutis calidae est vehementer, et ventositatem minime facit, et urinam provocat.</p>
+        </div>
+        <div type="cap" n="44" xml:id="CIDQYNWUBFF6BZNJ9PA">
+          <p><hi rend="expanded">Cyperum</hi> radices <supplied>maxime</supplied> necessarias habet. Calefaciunt et siccant. Faciunt ad umecta vulnera et cicatrices difficiles iuvant, quoniam virtutis stypticae sunt. Et ad renum lapides faciunt, vulnera quoque <supplied>oris</supplied> curant.</p>
+        </div>
+        <div type="cap" n="45" xml:id="CIDNDT1CVPYBRZIYFY1">
+          <p><hi rend="expanded">Daucus</hi>, qui nuncupatur pastinaca, virtutem calidam habet <supplied>et</supplied> extenuat. Radix vero eius ventositatem facit et ad venerem provocat. Semen itaque ipsius, id est domestici, idem facit quod radix, agrestis vero omnino et ventositatem sanat et urinam provocat et menstrua.</p>
+        </div>
+        <div type="cap" n="46" xml:id="CIDY4EUIWZ9JNWNMR1L">
+          <p><hi rend="expanded">Dictamnum</hi> calidum est et extenuat umores veluti puleium.</p>
+        </div>
+        <div type="cap" n="47" xml:id="CIDM60UJSU5YFVXTM1Z">
+          <p><hi rend="expanded">Difryges</hi> mixtae virtutis est id est calidae et frigidae. Est enim et stypticum et acre. Idcirco et difficillimis et malignis vulneribus est medicamen optimum.</p>
+        </div>
+        <div type="cap" n="48" xml:id="CID88RZHCMLFTOI5WJC">
+          <p><hi rend="expanded">Dactuli</hi> calidae virtutis sunt, et impositi triti stomachum confortant qui cibum reiciet.</p>
+        </div>
+        <div type="cap" n="49" xml:id="CIDFD5II35GFUPLUINM">
+          <p><hi rend="expanded">Elebori</hi> habent virtutem calidam, et extergunt umores, et faciunt ad lentigines et scabias et impetigines. Niger eleborus syringa extenuat, et ad dentium <supplied>dolores</supplied> facit coctus in aceto, ita ut ipsum acetum in ore teneat. <hi rend="expanded">Eleborus vero niger umorem nigrum deponit per ventrem, albus per vomitum purgat ipsum umorem melancholicum</hi>.</p>
+        </div>
+        <div type="cap" n="50" xml:id="CIDF6DS7QQYBHJG0CO">
+          <p><hi rend="expanded">Erpyllus</hi> in tantum calidae virtutis est ut et menstrua et urinam provocet.</p>
+        </div>
+        <div type="cap" n="51" xml:id="CIDE5DAF1DZ9COKCR31">
+          <p><hi rend="expanded">Eupatorium</hi> herba extenuat et dispergit umores, urinas quoque provocat sine calore et epatis constrictiones purgat. Et est stypticum et viscera confirmat.</p>
+        </div>
+        <div type="cap" n="52" xml:id="CIDCO9VZHY54VOP4TCW">
+          <p><hi rend="expanded">Euforbium</hi> causticum est et umores extenuat.</p>
+        </div>
+        <div type="cap" n="53" xml:id="CIDUPL0LFF2ZED7UXG">
+          <p><hi rend="expanded">Epithymum</hi> virtutem calidam et siccam habet nimis, <hi rend="expanded">et si quis cum aqua coxerit et dederit potionem, melancholicum umorem deducit, aut si pulvere facto scripula tria dederit in calida aqua</hi>.</p>
+        </div>
+        <div type="cap" n="54" xml:id="CIDENW9VKDPQUFSDXNY">
+          <p><hi rend="expanded">Eruca</hi> virtutis siccae et diaforeticae est. Et quam maxime utendum est foliis et floribus eius. Facit ad faucium tumores et dentium dolores.</p>
+        </div>
+        <div type="cap" n="55" xml:id="CID1ZCECUACPAIGXQKQ">
+          <p><hi rend="expanded">Folium</hi> calidam virtutem habet, quemadmodum spica nardi.</p>
+        </div>
+        <div type="cap" n="56" xml:id="CIDODKB0HBR22MEPPE1">
+          <p><hi rend="expanded">Fu</hi> calidam virtutem habet, quemadmodum spica nardi. Et radix ipsius odorabilis est.</p>
+        </div>
+        <div type="cap" n="57" xml:id="CIDUXC1F3YCCA6WZXII">
+          <p><hi rend="expanded">Flommus</hi> herba virtutis siccae et austeris. Idcirco fluxum ventris constringit, et aqua ipsius cocta ad dentium dolorem facit.</p>
+        </div>
+        <div type="cap" n="58" xml:id="CIDYYRLFCQYWFEMKQL">
+          <p><hi rend="expanded">Ferulae</hi> semen extenuat umores, medulla vero ipsius viridis virtutem stipticam habet, et facit ad eos qui sanguinem expuunt aut fluxum ventris patiuntur.</p>
+        </div>
+        <div type="cap" n="59" xml:id="CIDCS5U0QMCVWSKXMOS">
+          <p><hi rend="expanded">Ficus</hi> virtutem habet mediocriter calidam et ventrem <supplied>purgat</supplied>. <hi rend="expanded">Sicca ficus</hi> id est carica calidiorem et diaforeticam habet virtutem.</p>
+        </div>
+        <div type="cap" n="60" xml:id="CIDBWHMAMD86MMUX7B">
+          <p><supplied>Glycyriza virtutem</supplied> tepidiorem habet, et oris et arteriae asperitates temperat vel sitim compescit.</p>
+        </div>
+        <div type="cap" n="61" xml:id="CIDKKHRP8KSPXP8ZMGX">
+          <p><hi rend="expanded">Glycyside</hi> paeonia nuncupatur virtutem habet siccam et umores extergit. Et magis sicca est et. ad extergendos umores utilis, quam ut calida, facit ad menstrua provocanda, si quis in modum magnitudinis amygdali cum mulsa dederit potui. Purgat quoque et epatis constrictiones et renum. Et ventris fluxum retinet, si coctum in vino austeri biberit. Dicitur etiam, si alligata collo fuerit, <supplied>quod</supplied> infantibus epilempticis remedium praebeat.</p>
+        </div>
+        <div type="cap" n="62" xml:id="CIDBJDLKB5AOIQY4SB3">
+          <p><hi rend="expanded">Glaucium</hi> virtutem habet frigidam et stypticam, et curat ignem sacrum.</p>
+        </div>
+        <div type="cap" n="63" xml:id="CID8RTTQVGZAZ4GAMEN">
+          <p><hi rend="expanded">Gypsus</hi> virtutis siccae est, terrae adfi<supplied>nis</supplied>. Denique facit ad sanguinem narium constringendum. Vstulata plus siccat.</p>
+        </div>
+        <div type="cap" n="64" xml:id="CIDKFUB3S1JPRDETSIS">
+          <p><hi rend="expanded">Gingidium</hi> virtutem habet amaram et stypticam, est et calidum et frigidum. Et siccat magis et est stomacho aptum, quoniam stypticum, caloris vero parum habet.</p>
+        </div>
+        <div type="cap" n="65" xml:id="CIDTLPBLTZTGPNGYZ2">
+          <p><hi rend="expanded">Galla</hi> virtutem frigidam et siccam habet. Vnde <hi rend="expanded">et fervores faucium curat</hi>.</p>
+        </div>
+        <div type="cap" n="66" xml:id="CIDCAMYPJSGRQHXSSK">
+          <p><hi rend="expanded">Graminis</hi> radix mediocriter sicca est et frigida. Vnde et plagas recentiores consolidat, si tunsa imposita fuerit velut cataplasma. Ignem sacrum vehementer infrigidat. Apozema quoque ipsius renes purgat, si quis biberit.</p>
+        </div>
+        <div type="cap" n="67" xml:id="CIDJ94UZU7LJA4QRCQ">
+          <p><hi rend="expanded">Hedysaron</hi> quod appellatur pelecinus. Huius fruticis semen colorem quidem rubeum habet, ex utraque parte vero acutum est quemadmodum bipennes, quos Graeci peleces appellant. Amarum quoque est et stypticum. Nam ad bibendum stomacho aptum est, et viscerum constrictiones solvit.</p>
+        </div>
+        <div type="cap" n="68" xml:id="CIDZODYLBSQNV7RYBA">
+          <p><hi rend="expanded">Herba senecio</hi> virtutem mixtam habet, et frigidam simul et mediocriter umores dispergit. <hi rend="expanded">Et facit ad indignationes nervorum, si quis eam cum axungia veteri imposuerit</hi>.</p>
+        </div>
+        <div type="cap" n="69" xml:id="CIDRIHQ8MITLQHXRIPA">
+          <p><hi rend="expanded">Hippuris</hi> virtutem habet stypticam cum amaritudine. Idcirco siccat umores asperitudine nimia, vulnera etiam recentia et maxima cataplasmate facto consolidat, etiam si nervi incisi fuerint. Et ramicellos curat, et sanguinem iactantes, nec non et fluxum muliebrem rubeum continet, et dysentericis remedium est. Si cocta in vino austeri fuerit in potione data, fluxum ventris continet.</p>
+        </div>
+        <div type="cap" n="70" xml:id="CIDSLX4FTIVEZUKFNH">
+          <p><hi rend="expanded">Isatis</hi> qua tinctores utuntur, virtutem nimium siccam habet. Et vulnera consolidat et fluxum sanguinis constringit.</p>
+        </div>
+        <div type="cap" n="71" xml:id="CIDYPVACSC3OJCBODN">
+          <p><hi rend="expanded">Hordeum</hi> virtutem habet siccam et frigidam. Plus vero polenta sicciorem habet.</p>
+        </div>
+        <div type="cap" n="72" xml:id="CIDGZ3HWYFFQV37SLWO">
+          <p><hi rend="expanded">Herba siniaca</hi> virtutem habet frigidam.</p>
+        </div>
+        <div type="cap" n="73" xml:id="CIDBMEEUNEFMNN6QDC">
+          <p><hi rend="expanded">Iris</hi> virtutem habet calidam mediocriter et temperatam ex austeri et dulci. Est tamen siccae virtutis, et curat vulnera, et constrictionem pectoris solvit et curat.</p>
+        </div>
+        <div type="cap" n="74" xml:id="CIDTAGRTWQDTCV3UYC1">
+          <p><hi rend="expanded">Ibiscos</hi> id est althaea, quae est malva agrestis, virtutem habet malacticam et diaforeticam. Denique et <hi rend="expanded">duritias mollit, si etiam tunsam cum axungia imposueris</hi>.</p>
+        </div>
+        <div type="cap" n="75" xml:id="CID6ZI9JQOYIKGTMX">
+          <p><hi rend="expanded">Isopyrum</hi> id est fasiolum semen virtutem habet mixtam, etenim amaram et austerem. Denique spissos umores spargit vel resecat, praecordia quoque purgat, facit et ad sanguinem iactantes.</p>
+        </div>
+        <div type="cap" n="76" xml:id="CIDF1EO0YXMC0QRXC">
+          <p><hi rend="expanded">Herba iu</hi> virtutem habet frigidam et umectam. Deinde folia ipsius contusa tumores qui ex fervore nascuntur consolantur, id est aut singula imposita aut certe commixta cum polenta.</p>
+        </div>
+        <div type="cap" n="77" xml:id="CID7KOBPLTHVHVR3NXY">
+          <p><hi rend="expanded">Idaeae</hi> herbae radix virtutem habet stypticam nimium, et fluxum sanguinis ventrisque fluxum et dysentericos et profluvium mulierum curat, si aut in potu dederis aut cataplasmate facto imposueris.</p>
+        </div>
+        <div type="cap" n="78" xml:id="CIDDMBWZDABHM9R4UB">
+          <p><hi rend="expanded">Ladanum</hi> virtutem habet calidam et temperatam, et <hi rend="expanded">mollit tumores et furunculos commixtum cum cera, quemadmodum aliis medicamentis commixtum facit</hi>.</p>
+        </div>
+        <div type="cap" n="79" xml:id="CIDHTUYOWJL3FYJB8R">
+          <p><hi rend="expanded">Lapathum</hi> virtutis mediocriter calidae est, et dispergit umores. Semen eius stypticum est, et facit ad fluxum ventris vel ad dysentericos.</p>
+        </div>
+        <div type="cap" n="80" xml:id="CIDYL3TQOJEEO0QUUVT">
+          <p><hi rend="expanded">Lapis haematites</hi> virtutem habet frigidam et stypticam, facit ad conficienda collyria trachomatica. Ipse quoque tritus in mortario diligentius facit ad eos qui sanguinem per orem mittunt, si datus fuerit in potione, omnia quoque vulnera exsiccat. Facit ad oculorum dolorem, si fricatus in cote infusus oculis fuerit. — <hi rend="expanded">Lapides qui in scorpionis marini cauda inveniuntur virtutem habent extergendi, denique lapides vesicae minutatim confringunt</hi>.</p>
+        </div>
+        <div type="cap" n="81" xml:id="CIDVRU1RTK6KBTKITK">
+          <p><hi rend="expanded">Lini</hi> semen virtutem mediocriter calidam habet, et est umectum. <hi rend="expanded">Vnde et tumores consolatur</hi>.</p>
+        </div>
+        <div type="cap" n="82" xml:id="CIDNKAESD68UCBHDPWG">
+          <p><hi rend="expanded">Lycium</hi> virtutem habet siccam et acidam et stypticam. Facit ad dysentericos et tumores ani, facit et ad subtritiones femorum vel paronychia.</p>
+        </div>
+        <div type="cap" n="83" xml:id="CIDN5I7AC3GWOSVKAVM">
+          <p><hi rend="expanded">Mastice</hi> composita est ex contrariis virtutibus, et constringit et mollit. Facit ad stomachi et ventris et epatis vel omnium intestinorum tumorem. Calefacit enim et siccat nimium. <hi rend="expanded">Solvit et ventrem, si quis scripulum mastices collatum cum calida aqua biberit</hi>.</p>
+        </div>
+        <div type="cap" n="84" xml:id="CIDKREF2MUZGKBWPSQP">
+          <p><hi rend="expanded">Melanthium</hi>, quod appellatur git, virtutis est calidae et siccae, et spissitudinem umorum extenuat, denique catarrum calefactum ligatum in linteamine exsiccat. Tritum quoque si quis biberit, ventositate caret. Lumbricos sive in potione datum sive deforis impositum, id est tritum, occidit. Lepras etiam et clavulos pedum et verrucas curat. Menstrua quoque provocat.</p>
+        </div>
+        <div type="cap" n="85" xml:id="CID10XSRAE1IAQHPJB">
+          <p><hi rend="expanded">Mel</hi> calefacit et siccat nimium. Habet etiam acritudinem, nam vulnera sordida purgat.</p>
+        </div>
+        <div type="cap" n="86" xml:id="CID7LHHFFEA95EYWV7U">
+          <p><hi rend="expanded">Melilotum</hi> virtutis est mixtae. Et maturat umores et dispergit. Et plus calidae virtutis est quam frigidae. Ad oculorum indignationem aqna ipsa cocta utimur.</p>
+        </div>
+        <div type="cap" n="87" xml:id="CIDEE0GWK9CP4ZCROA">
+          <p><hi rend="expanded">Meconi</hi> nomen est papaver. Frigidam virtutem habet, et semen eius somniferum est. Agreste papaver plus quam domesticum infrigidat.</p>
+        </div>
+        <div type="cap" n="88" xml:id="CIDV05YUM9BVEP4SUAE">
+          <p><hi rend="expanded">Mora</hi> natura habent mediocrem calorem et ventrem relaxant. Inmatura vero virtutis frigidae et siccae sunt. Vnde et suci ipsorum tumores faucium curant. <hi rend="expanded">Si quis quoque mora ipsa siccaverit et pulverem fecerit, et dederit unum coclearium dysentericis, magnum remedium est</hi>.</p>
+        </div>
+        <div type="cap" n="89" xml:id="CIDMWZBKNVYTVHORY">
+          <p><hi rend="expanded">Murta</hi> ex contrariis virtutibus composita est, et obtinet frigidior virtus quam calidior. Habet quendam tenuem calorem. Vnde et nimium siccat umores. Compescit diversis modis habita <hi rend="expanded">nimios quoque sudores ipsius constringit</hi>.</p>
+        </div>
+        <div type="cap" n="90" xml:id="CIDKYQBKNBWUCXLHNX">
+          <p><hi rend="expanded">Medulla</hi> virtutem habet mediocriter malaxantem tumores et duritias membrorum. Idcirco meliorem medullam cervinam iudicavimus, exinde vitulinas. Hircorum vero et taurorum acriores et sicciores sunt. <hi rend="expanded">Denique hircinis medullis ad dysentericos utimur cum sucis oryzae</hi>.</p>
+        </div>
+        <div type="cap" n="91" xml:id="CIDFOYF7NYJE4E2WAH">
+          <p><hi rend="expanded">Meon</hi> calidam et siccam virtutem habet. Vnde et urinam provocat et menstrua.</p>
+        </div>
+        <div type="cap" n="92" xml:id="CIDEAVJHJKXWEJH5JX">
+          <p><hi rend="expanded">Marathrum</hi>, quod appellatur feniculum, virtutem calidam et siccam habet mediocriter. Vnde et lac generat et menstrua provocat et urinas. <hi rend="expanded">Radices vero ipsius si quis coxerit et deinde fomentaverit, acumen oculorum reddet</hi>.</p>
+        </div>
+        <div type="cap" n="93" xml:id="CIDAO1MWRBSZQATU5J9">
+          <p><hi rend="expanded">Nitrum</hi> virtutem habet siccam et umores dispergit.</p>
+        </div>
+        <div type="cap" n="94" xml:id="CIDBOBRTVU6QZUWENJ">
+          <p><hi rend="expanded">Narcissi</hi> herbae radix virtutem habet siccam in tantum ut vulnera maiora recentia consolidet et tenontum praecii siones.</p>
+        </div>
+        <div type="cap" n="95" xml:id="CID3MHXLPKBRTA66PQF">
+          <p><hi rend="expanded">Nymfaeae</hi> herbae radix vel semen virtutem habet siccam ut minime urat. Continet etiam ventris fluxus et insomn<supplied>i</supplied>ari minime permittit. Iuvat et dysentericos. Nymfaea vero herba quae radicem albam habuerit, virtutis fortioris est, et facit ad profluvium mulieris, si <supplied>quis</supplied> radicem coxerit in vino nigro austeri et dederit potionem. Facit hoc etiam nigra similiter radix ad dysentericos data.</p>
+        </div>
+        <div type="cap" n="96" xml:id="CIDKFIBFSZF9CAJOXWE">
+          <p><hi rend="expanded">Nucleus</hi> virtutis mediocriter calidae est. Et si quis exinde frequenter acceperit, ventositatem patitur. Generat etiam semen et ad venerem provocat, et si quis perseveraverit edendo, umores pessimos facit.</p>
+        </div>
+        <div type="cap" n="97" xml:id="CIDVUV4SQSOO8PN6UA">
+          <p><hi rend="expanded">Nuces</hi> virtutem habent calidam et mediocrem, velut oleum dulce. Cortex vero earum viridis habet virtutem siccam et stypticam nimium. Et sucus eius ad tumores faucium et ad putredines facit.</p>
+        </div>
+        <div type="cap" n="98" xml:id="CIDCS2BEAKGU9TK42VL">
+          <p><hi rend="expanded">Nasturcium</hi> virtutem habet calidam et acrem, et ventositatem solvit et <hi rend="expanded">urinas provocat et lumbricos occidit, <supplied>si</supplied> et contusum super umbilicum posuerit</hi>.</p>
+        </div>
+        <div type="cap" n="99" xml:id="CIDYSDZRDVGYEAZBXQX">
+          <p><hi rend="expanded">Origanum</hi> virtutem calidam et siccam habet, et spissos umores attenuat et praecidit. <hi rend="expanded">Denique facit ad catarrum et dolorem lateris, si quis cum oxymeli coctum dederit</hi>. Tragoriganum vero habet quandam partem stypticam.</p>
+        </div>
+        <div type="cap" n="100" xml:id="CIDJIRXXTCTNSFNM9TQ">
+          <p><hi rend="expanded">Oleum</hi> dulce mediocriter calidum est. Hispanum vero quod ex viride vel inmatura oliva colligitur frigidum est.</p>
+        </div>
+        <div type="cap" n="101" xml:id="CIDCJFQH71OCXI3RDKG">
+          <p><hi rend="expanded">Oryza</hi> habet stypticam virtutem, denique et ventrem constringit.</p>
+        </div>
+        <div type="cap" n="102" xml:id="CIDIGGDRDRAU19NM">
+          <p><hi rend="expanded">Orchis</hi>, quae etiam serapias nuncupatur, virtutis siccae est. Hortatur ad venerem, si quis eam dederit cum vino bibendam. Tumores quoque exsiccat, si cataplasmata fuerit. Sordes etiam vulneris purgat. Facit et ad ignem sacrum, constringit et ventrem.</p>
+        </div>
+        <div type="cap" n="103" xml:id="CIDMTDYOTYPHXCSGRGF">
+          <p><hi rend="expanded">Opopanax</hi> virtutem calidam et siccam <supplied>habet et</supplied> malaxat duritias totius corporis et constrictiones <hi rend="expanded">nervi</hi> calefacit et spargit et siccat.</p>
+        </div>
+        <div type="cap" n="104" xml:id="CIDYAWT6MRGBOOWXGPU">
+          <p><hi rend="expanded">Oleastrum</hi> virtutem habet calidissimam, semen vero ipsius calidioris virtutis est. <hi rend="expanded">Renum lapides <supplied>in</supplied>arenam confractos deducit</hi>.</p>
+        </div>
+        <div type="cap" n="105" xml:id="CIDOBO44UO2OA6FJNN">
+          <p><hi rend="expanded">Opus cyrenaicus</hi> omnium calidior et tenuis est, unde et tumores spargit. Nec non et <supplied>alii</supplied> nimium calidi sunt et ventositatem faciunt, id est medicus et syriacus.</p>
+        </div>
+        <div type="cap" n="106" xml:id="CIDIYBV2Y2RA3YQPIUK">
+          <p><hi rend="expanded">Ostreae</hi> testa sive conchylii seu coclea, omnia combusta virtutis sunt nimiae praecipue si quis ostreae testam combusserit et pulverem fecerit, facit ad fistulas vel ad altitudinem vulneris. Omnium vero testarum pulveres dentes nitidiores faciunt, et gingivas consolidant, <hi rend="expanded">tollunt etiam cruditiones ventris post partum mulierum</hi>.</p>
+        </div>
+        <div type="cap" n="107" xml:id="CIDOVDKGYRD9BMYF2P">
+          <p><hi rend="expanded">Petroselinum</hi> virtutem habet calidam et siccam. Nimie etiam acre et amarum <supplied>est</supplied>, menstrua quoque et urinas provocat. Et renes purgat et ventositates solvit.</p>
+        </div>
+        <div type="cap" n="108" xml:id="CIDSYRILVNPVXXNLG">
+          <p><hi rend="expanded">Pix sicca</hi> quidem calefacit nimium et siccat. Liquida vero extenuat, denique facit ad suspirium <supplied>et</supplied> ad eos qui pus eiectant, si quis ex cocliari cum melle mixtum et despumatum velut electarium dederit. Vngues quoque leprosos cum ceroto mixta purgat, impetigines curat et tumores indigestos praecordiorum durat, si cum cataplasmate commixta fuerit. Fortiorem ergo liquida virtutem habet.</p>
+        </div>
+        <div type="cap" n="109" xml:id="CIDFPADOLUP54OI98XD">
+          <p><hi rend="expanded">Pomfolyx</hi> si lota fuerit sicciorem virtutem habet et ad omnia maligna vulnera. Et sine acritudine siccat, et aptum maxime medicamen cancromaticis.</p>
+        </div>
+        <div type="cap" n="110" xml:id="CIDXNUPRAZFRTSQKDL">
+          <p><hi rend="expanded">Piper longum</hi> quod primo nascitur sicut nuclei flores, est virtutis umectioris ad comparationem. Piper vero album acerbum est et habet virtutem calidam acriorem et austeriorem nigro pipere. <hi rend="expanded">Stomaclium confortat</hi>. Nigrum vero piper siccum. Et tamen nigrum et album virtutis calidae et siccae nimium sunt.</p>
+        </div>
+        <div type="cap" n="111" xml:id="CID5NLFEOZBDXCT5ER">
+          <p><hi rend="expanded">Prasium</hi> herba calida et sicca est nimium. Epatis et splenis constrictiones solvit, pectus quoque et pulmones purgat, menstrua etiam provocat, et per nares aurigines purgat, et ad diuturnos dolores aurium facit.</p>
+        </div>
+        <div type="cap" n="112" xml:id="CIDU4EER2ATIIXVMCO">
+          <p><hi rend="expanded">Pyrethri</hi> radix causticam virtutem habet. Denique dentium dolores qui per frigorem eveniunt sanat, <hi rend="expanded">si quis eam coxerit in vino et dederit in ore tenendam</hi>. Facit et ad frigora, si quis eam coxerit in oleo et ante accessionem fricaverit. Facit etiam et ad stuporem et paralysin membrorum.</p>
+        </div>
+        <div type="cap" n="113" xml:id="CIDEVOREXP2XT0BOE">
+          <p><hi rend="expanded">Propolis</hi> calefacit et spargit et extenuat. Facit etiam et ad tumores et duritias, tam sola quam etiam cum aliis commixta. Sed specialiter facit ad furunculos, si tunsa imposita fuerit.</p>
+        </div>
+        <div type="cap" n="114" xml:id="CID7RNQGPMPYL2FESAA">
+          <p><hi rend="expanded">Quercus</hi><del>quae</del> appellatur graece drys. Omnes partes huius arboris virtutem stypticam habent, plus vero membranum quod subtus cortice et infra glandem stypticum nimium creditur esse. Facit ad profluvium mulierum, ad eos qui sanguinem dant et ad dysentericos et ad ventris fluxum. Folia vero arboris faciunt ad vulnera recentia, si tunsa cataplasmaveris.</p>
+        </div>
+        <div type="cap" n="115" xml:id="CIDVESESTECOO3LSXYK">
+          <p><hi rend="expanded">Radix</hi> id est rafanus calidam et siccam virtutem habet nimium. Semen quoque eius fortius ipsa radice est. Radix etiam umores dispergit et urinas provocat et livores de facie tollit, si tunsa cataplasmata fuerit.</p>
+        </div>
+        <div type="cap" n="116" xml:id="CIDQTFBQ3UZR49DOAV">
+          <p><hi rend="expanded">Reum ponticum</hi> mixtae virtutis est et habet in se quendam tenuem frigorem et calorem, et extenuat spissos umores. Facit etiam ad anhelitum, tollit quoque et livores, et cum aceto tritum impetigines curat. Facit et ad eos qui sanguinem iactant, fluxum ventris patiuntur aut dysenteriam. <hi rend="expanded">Si quis pulveris fecerit in potionem scripula tria cum vino austeri, etiam et ad epar facit</hi>.</p>
+        </div>
+        <div type="cap" n="117" xml:id="CIDBJOEGQUQ2R2M7WS">
+          <p><hi rend="expanded">Rosa</hi> mixtae virtutis est et constat ex aquosa et mediocriter calida. Habet etiam stypticam et amaram.</p>
+        </div>
+        <div type="cap" n="118" xml:id="CID9UBL7VDLVLCSO7WE">
+          <p><hi rend="expanded">Resinae</hi> onmes virtutem habent calidam et siccam et diaforeticam quandam plus aliae aliae vero minus. Et anteponitur onmibus scinina, quae appellatur <hi rend="expanded">mastice</hi>, quoniam paucissimae stypticae virtutis est, unde et ad stomachi et ad ventris et ad epatis defectiones et tumores adiutorium optimum est, et leniter siccat, quoniam virtutis acrioris minime est. <hi rend="expanded">Terebinthina</hi> tenuiorem virtutem aliis habet et melius spargit et vaporat mastice. Idcirco et scabias curat et de profundo ad se trahit.</p>
+        </div>
+        <div type="cap" n="119" xml:id="CIDCIWSCOYHPBERIVUQ">
+          <p><hi rend="expanded">Storax</hi> calefacit et mollit et maturat. Idcirco et tussim et catarrum et pituitam et raucos curat et menstrua provocat, si quis triti in potionem cum vino dederit <hi rend="expanded">scripula tria</hi>.</p>
+        </div>
+        <div type="cap" n="120" xml:id="CIDVTERC2R1ZRGCWFF">
+          <p><hi rend="expanded">Schoenuanthus</hi> virtutem habet mediocriter <supplied>calidam et stypticam</supplied>, et provocat urinas, et menstrua facit. Etiam ad tumores stomachi ventris et epatis.</p>
+        </div>
+        <div type="cap" n="121" xml:id="CID4RLVOIUHTDKLNMST">
+          <p><hi rend="expanded">Scilla</hi> virtutem habet calidam, et incidit spissos umores. Idcirco melius est eam assare aut coquere et ita uti, quoniam acritudo eius nimia est.</p>
+        </div>
+        <div type="cap" n="122" xml:id="CIDLV4Y3RELFD8UYEBO">
+          <p><hi rend="expanded">Smyrna</hi>, quae appellatur murra, calida et sicca nimium est. Et plagas capitis pulvis ipsius consolidat et lumbricos interficit, <hi rend="expanded">si quis scripulum</hi> in potionem dederit.</p>
+        </div>
+        <div type="cap" n="123" xml:id="CIDMM2XUUY9BPYX7WOD">
+          <p><hi rend="expanded">Stear</hi>, id est adipes diversi. Adipes virtutem porcini habent calidam et umectam, sicut et oleum. Faciunt ad omnes tumores, si cum cataplasmatis commixti fuerint. Adipes hircini sicciorem virtutem habent quam porcini, unde morsus intestini qui ex acritudine umorum vel dysentericos cum clysterio curamus, et solacium praebetur doloribus. Adipes anserini tenuiorem virtutem habent. Denique causas coli cum clysterio curamus vel oleo anetino. Similis virtutis sunt et adipes gallinacii. Taurini adipes calidiorem virtutem habent et sicciorem. Sed adipes leonini, ut taurini, calidiores. Et siccescunt et plus calefaciunt et spargunt et extenuant leonini adipes quam adipes omnium quadrupedum. Vrsini vero calidam virtutem et tenuem habent et tineas curant. Omnes itaque adipes quantum inveteraverint, tantum calidiores fiunt <supplied>magis</supplied> et extenuant et siccant umores.</p>
+        </div>
+        <div type="cap" n="124" xml:id="CID2TBFEORVBAQY8Z64">
+          <p><hi rend="expanded">Smyrnium</hi>, id est semen holusatri, calidum et siccum et umidum, et urinas et menstrua provocat.</p>
+        </div>
+        <div type="cap" n="125" xml:id="CIDS9FANFD2XAF6EOCP">
+          <p><hi rend="expanded">Tithymali</hi> omnes virtutem calidam et acriorem habent, et fortior est primo liquor eorum, secundo fructus et folia, tertio radices. Vnde coctae in aceto ad dentium dolores faciunt, praecipue ad comestiores eorum. Liquor vero ipsorum capillos vellit, et si frequenter unxeris, capilli ipsi arescunt et pereunt. Tollunt etiam verrucas, curant impetiginem.</p>
+        </div>
+        <div type="cap" n="126" xml:id="CIDVMCOTOETLY66P3LV">
+          <p><hi rend="expanded">Titanos</hi>, quae appellatur calx viva, vehementer comburit, extincta vero fideliter urit sed parum.</p>
+        </div>
+        <div type="cap" n="127" xml:id="CIDWIWFJQFPL18IUPJJ">
+          <p><hi rend="expanded">Tragacanthus</hi> similis in virtute cummi est. Et similiter lenius aegritudines umorum exsiccat. Ad renes.</p>
+        </div>
+        <div type="cap" n="128" xml:id="CIDVKDXOGSBWBTX4MJJ">
+          <p><supplied><hi rend="expanded">Terebinthus</hi><gap/></supplied> nam et cortex et fructus virtutem stypticam habent, sed et calefaciunt et siccant. Et nimium virides si fuerint, minus calefaciunt et siccant. Et si siccae fuerint, et urinas provocant et splenem curant.</p>
+        </div>
+        <div type="cap" n="129" xml:id="CIDZWJW20LPZDMS5YW">
+          <p><hi rend="expanded">Tribolus</hi> virtutem habet frigidam. Et agrestis habet siccam et stypticam virtutem, alter autem umectus est. Et facit agrestis ad lapides renum, si coctus in aqua datus fuerit.</p>
+        </div>
+        <div type="cap" n="130" xml:id="CIDLNH6YNTHS1HPDUEF">
+          <p><hi rend="expanded">Vva passa</hi> virtutem calidam et stypticam habet, et maturat umores corruptos et stomachum confortat. Denique et ad potiones stomachi et epatis commiscetur, et est adiutorium optimum.</p>
+        </div>
+        <div type="cap" n="131" xml:id="CIDT64WPCYQJDVOA1KQ">
+          <p><hi rend="expanded">Venta</hi> virtutem stypticam et frigidam habet. Idcirco et fluxum ventris continet.</p>
+        </div>
+        <div type="cap" n="132" xml:id="CIDN4RRWIHKOYGNWND">
+          <p><hi rend="expanded">Viscus</hi> virtutem habet calidam et trahit de profundo umores, non solum tenues sed etiam spissos, et solvit et spargit. Continuo itaque minime calefacit, sed tardius.</p>
+        </div>
+        <div type="cap" n="(133)" xml:id="CIDJ6OPARLPNCAPS3XR">
+          <p>Folia vero ipsius <hi rend="expanded">Violae</hi> virtutem habent frigidam et umectam. Idcirco faciunt et singula et cum polentis commixta ad tumores ex fervore nascentes. Faciunt et admixta <gap/> fervorem et oculorum.</p>
+        </div>
+        <div type="cap" n="134" xml:id="CIDMUGSCJ8QICY2N1UI">
+          <p><hi rend="expanded">Xanthium</hi> herba, quae et fasganon nuncupatur, id est gladiolus. Fructus eius calidus est et umores dispergit.</p>
+        </div>
+        <div type="cap" n="135" xml:id="CIDMK4BYLJZJFOT5CXR">
+          <p><hi rend="expanded">Xyris</hi> herba, quae ab aliis appellatur iris, virtutis calidae est et extenuat umores spissos et evaporat et siccat.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

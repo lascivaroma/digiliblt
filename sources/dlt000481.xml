@@ -1,0 +1,790 @@
+<?xml-model href="../TEI-P5/tei_all.rng" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Synonima Ciceronis (in Charisio)</title>
+        <respStmt xml:id="RESIMW6CG0RFEDCH8FY">
+          <resp>transcodifica di base da rtf a xml-tei</resp>
+          <name>piero colombo - step srl</name>
+        </respStmt>
+        <respStmt xml:id="RESIEOG2WXI50QAX37R">
+          <resp>Testo </resp>
+          <name>Marinone, GL-CD</name>
+        </respStmt>
+        <respStmt xml:id="RESLVQIU25NK7Z5GLDD">
+          <resp>Controllo marcatura XML-TEI</resp>
+          <name>Beatrice Bersani</name>
+        </respStmt>
+        <author xml:id="AUT000000">
+          <persName type="usualname">Anonymus</persName>
+          <persName type="fullname">Anonymus</persName>
+          <date from="-0001" to="-0002"/>
+          <note type="bio" xml:lang="it">Autore anonimo</note>
+          <note type="bio" xml:lang="en">Anonymous author</note>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>digilibLT</publisher>
+        <pubPlace>Vercelli</pubPlace>
+        <date>2020</date>
+        <availability status="free">
+          <p>Available under licence from the publishers.</p>
+          <licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+        </availability>
+        <idno>DLT000481</idno>
+      </publicationStmt>
+      <notesStmt>
+        <note type="opera" xml:lang="it">
+          <p>Edizione di riferimento:</p>
+          <p>Flauii Sosipatri Charisii, <hi rend="italic">Artis grammaticae libri V</hi>, ed. Carolus Barwick addenda et corrigenda collegit et adiecit F. Kühnert, editio Stereotypa editionis correctioris (MCMLXIV), Stutgardiae - Lipsiae 1997, 412-449.</p>
+          <p>Scheda in allestimento</p>
+        </note>
+        <note type="opera" xml:lang="en">
+          <p>Reference edition:</p>
+          <p>Flauii Sosipatri Charisii, <hi rend="italic">Artis grammaticae libri V</hi>, ed. Carolus Barwick addenda et corrigenda collegit et adiecit F. Kühnert, editio Stereotypa editionis correctioris (MCMLXIV), Stutgardiae - Lipsiae 1997, 412-449.</p>
+          <p>Work in progress</p>
+        </note>
+      </notesStmt>
+      <sourceDesc>
+        <bibl type="FLAT" subtype="_" xml:id="BIBBH277VUOLUAFK7U">Flauii Sosipatri Charisii, Artis grammaticae libri V, ed. Carolus Barwick addenda et corrigenda collegit et adiecit F. Kühnert, editio Stereotypa editionis correctioris (MCMLXIV), Stutgardiae - Lipsiae 1997, pp. 412-449.</bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc xmlns="http://www.tei-c.org/ns/1.0">
+      <projectDesc>
+        <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+        <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>
+          <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT</hi>
+        </p>
+        <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni.</p>
+        <p>I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima correttezza di trascrizione</p>
+        <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la distinzione u/v minuscole.</p>
+        <p>Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+        <p>Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi> : grassetto, corsivo, spaziatura espansa.</p>
+        <p>Sono stati normalizzati e marcati nel modo seguente i diacritici. <lb/> espunzioni: <![CDATA[<del>testo</del>]]> si visualizza [testo] <lb/> integrazioni: <![CDATA[<supplied>testo</supplied> si visualizza <testo>]]> <lb/> <hi rend="italic">loci desperati</hi> : <![CDATA[ <unclear>testo</unclear> o <unclear/> testo]]> si visualizzano †testo† e †testo <lb/> lacuna materiale: <![CDATA[<gap/>]]> si visualizza [...] <lb/> lacuna integrata dagli editori: <![CDATA[<supplied><gap/></supplied> si visualizza <...>]]></p>
+        <p>Sono stati marcati i termini in lingua greca <![CDATA[<foreign xml:lang="grc">αβγ</foreign>]]></p>
+        <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref></p>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="TAX5ZYJYM51RMIAEBX6">
+          <category xml:id="CAT000020">
+            <catDesc xml:lang="it">Grammatica</catDesc>
+            <catDesc xml:lang="en">Grammar</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="la">Latino</language>
+      </langUsage>
+      <creation>
+        <date from="-1" to="-1"/>
+        <rs type="city"/>
+      </creation>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <head>Synonima Ciceronis</head>
+      <div type="section" xml:id="SID04ZK0SUBEBPJ1IT6">
+        <head>de idiomatibus elocutionibus differentiis synonimis</head>
+        <p>
+          <hi rend="bold"> synonyma Ciceronis ordine litterarum conposita</hi>
+        </p>
+        <p>amor. ardor. aestus. alacritas. cupido. desiderium.</p>
+        <p>amicitia. societas. commercium. hospitium. pax. foedus. ius iurandum. fides. religio. indutiae. leges. condiciones. pactiones. exceptiones. conuentiones. transactiones.</p>
+        <p>amor. adfectus. affectio. caritas. pietas.</p>
+        <p>ab exordio. ab initio. a primordio. ab origine. a principio. ab infantia. ab incunabulis. a rudimentis. ab adulescentia. a prima aetate. ab ineunte aetate.</p>
+        <p>acutus. astutus. uersutus. callidus. uafer. ueterator. capitalis. maleuolus. insidiosus. malitiosus.</p>
+        <milestone unit="page" n="p. 413 Barwick" xml:id="MIDISFLWPW6QUKPJXPF"/>
+        <p>agilis. sagax. sollers. uegetus. citus. uelox. celer. doctus. peritus. experiens. expertus. instructus.</p>
+        <p>asper. atrox. acer. amarus. ardens. acerbus. uehemens. dirus. grauis. concitatus.</p>
+        <p>amens. demens. delirans. insanus. uesanus.</p>
+        <p>audacia. temeritas. confidentia. constantia. improbitas. nequitia. desperatio.</p>
+        <p>aduersatur. repugnat. controuersat. refragatur. reluctatur. resistit. renititur. impedit. causatur.</p>
+        <p>amat. diligit. osculatur. amplectitur. amplexatur. magnificat. carum habet. suauiatur. basiat.</p>
+        <p>arbiter. iudex. medius. intercessor. gratiae conciliator. auctor concordiae. sanctor amicitiae.</p>
+        <p>administrat. tuetur. curat. rem gerit.</p>
+        <p>arbitror. existimo. puto. credo. opinor. autumo. sentio. reor. iudico. in animo statuo, pono. coniector. conicio. intellego. constituo. suspicor. animo conspicio. auguror. ut mea fert opinio.</p>
+        <p>ad rem publicam accessit; ad honores; ad tribunatus petendos; ad magistratus accipiendos; ad consulatus.</p>
+        <p>amicus. sodalis. aequalis. contubernalis.</p>
+        <p>adfinis. propincus. cognatus. parens. proximus. consubrinus. consanguineus. congentilis. coniunctus genere. necessarius. cliens. domesticus. familiaris. adsecula.</p>
+        <p>aequum erat. aptum, rectum fuerat. par fuerat. conuenerat. decuerat. oportuerat. fas erat. necesse erat.</p>
+        <p>ambiguum. anceps. dubium. incertum. extremum. nouissimum. periculum. discrimen.</p>
+        <p>auxilium. praesidium. subsidium. adiumentum. solacium. adminiculum. fomentum. oblectamentum. lenamentum. opitulatio. suffragium. adiutorium.</p>
+        <p>appellat. nominat. uocat. nuncupat. perhibet. memorat.</p>
+        <p>auspicium. omen. augurium.</p>
+        <p>ante alia. super alia. praeter cetera. praeter alia.</p>
+        <milestone unit="page" n="p. 414 Barwick" xml:id="MIDM4PBENSLEH30L0U"/>
+        <p>adprime. unice. singulariter. magne. maxime. praecipue. eximie. decore. magnifice. egregie. summe. sublimiter. excellenter.</p>
+        <p>angitur. taedet. maeret.</p>
+        <p>amarus. acerbus. austerus. seuerus. grauis. molestus. odiosus. inuisus. putidus.</p>
+        <p>amplius. maius. uberius. crebrius. copiosius.</p>
+        <p>adfatim. abundanter. satis. aucte.</p>
+        <p>adstruit. amplificat. exaggerat. adnectit. adsoluit. adcumulat. adiungit. propagat. maiorat.</p>
+        <p>auidus. cupidus. rapax. auarus. sordidus. alieni appetens. insatiabilis. inexsaturabilis.</p>
+        <p>abiit. excessit. euasit. erupit. aufugit. effugit.</p>
+        <p>ademit. abstulit. amputauit. eripuit. detraxit. diminuit. extorsit. exegit. excussit. concussit.</p>
+        <p>animaduertit. attendit. notat. designat. obseruat. intuetur. considerat. adhibet animum. curam adhibet.</p>
+        <p>acceptum. comprobatum. gratum. suaue. iucundum. dulce.</p>
+        <p>amicitia. necessitudo. adfinitas. proximitas. cognatio. consanguinitas. propinquitas.</p>
+        <p>admonet. hortatur. monet. accendit. instigat. stimulat. urguet. inuitat. impellit. incitat. lacessit. inmittit.</p>
+        <p>ad tempus. ad diem. ad constitutum. ad praestitutiones. ad conductiones.</p>
+        <p>adrogans. <del>adrogans</del>. superbus. insolens. tumidus. inflatus. uanus. inanis. ignauus. futilis.</p>
+        <p>adulescens. ineunte aetate. iuuenis. in adulescentia. florens aetate.</p>
+        <p>aditus. accessus. ingressus. ingressio. introitus. uestibulum. limen.</p>
+        <p>aula. antrum. atrium.</p>
+        <p>aspernatur. despicit. dedignatur. inridet. inludit.</p>
+        <p>adfirmat. contendit. adseuerat. perstat. permanet. perseuerat.</p>
+        <milestone unit="page" n="p. 415 Barwick" xml:id="MIDOTTUCXIWR3IXAJ0S"/>
+        <p>aptus. idoneus. utilis. conueniens. congruens. habilis. opportunus. consentaneus. conducibilis.</p>
+        <p>adflixit. eruit. euertit. prostrauit. perculit. mactauit. abiecit. elisit. oppressit. obruit.</p>
+        <p>aduersis rebus; contrariis; amissis; adflictis; effusis; attritis; perditis; insumptis; depensis; exhaustis; ultimis; nouissimis; postremis; extremis; infimis.</p>
+        <p>arma. bella. tumultus ciuilis. motus ciuilis. seditio. coitio. dissensio. strepitus. rabies. furor. insania. dementia. amentia. discordia.</p>
+        <p>arma fert. bellum mouet. bellum gerit; indicit; infert. pugnat. denuntiat. in armis est. proeliatur. ferro decernit. armis decertat. aciem cingit.</p>
+        <p>arcet. uetat. cohibet. prohibet. inhibet. abstinet. submouet.</p>
+        <p>apte. rite. commode. recte. probe. pro re. pro tempore. pro ordine. pro persona. pro capite. consequenter. pro causa. disposite. opportune. pro salute.</p>
+        <p>arma. tela. insignia. ornamenta militaria. spolia. manubiae. exuuiae. praedae opimae. rapinae. uictoriae. tropaea. triumphi.</p>
+        <p>amnis. fluuius. flumen. riuus. torrens. undae. fontes. putei. lymphae. nymphae. stagna. paludes. uada. litora.</p>
+        <p>arcessere. accire. accersere. euocare. ciere. admouere.</p>
+        <p>adesse. praesto esse. praestolari.</p>
+        <p>ambit. cingit. circumit. circumuenit. continet. includit. amplectitur.</p>
+        <p>ad momenta. ad incepta. ad conatus. ad impetus. ad consilia. ad commenta. ad euentus. ad casus. ad fatalia. ad fortuita.</p>
+        <p>ambitus honoris. togae candidae. petitio. blandities. gratificatio. comitia. suffragia. fauor. adsensus. ambitio. circumuentio. popularitas. adfabilitas.</p>
+        <p>aculeus et eculeus. stimulus. poena. supplicium. ultio. uindicta. animaduersio.</p>
+        <milestone unit="page" n="p. 416 Barwick" xml:id="MIDS4I6CTAWTPZDLE1"/>
+        <p>aperit. recludit. reserat. pandit. patefacit.</p>
+        <p>a *</p>
+        <p>abnegat. infitiatur. infitias it. abnuit. rennuit. contradicit. retractat. detrectat. reclamat. adoperit.</p>
+        <p>adipisci. consequi. percipere.</p>
+        <p>adoperit. vallat. integit. oppandit. obumbrat. vertit. obvolvit.</p>
+        <p>accessio. lucrum. augmentum. adiectio. compendium.</p>
+        <p>abditum. obscurum. occultum. latens. reconditum. inumbratum. absconsum. abstrusum. caecum. inuolutum. opertum. obtectum.</p>
+        <p>adulatur. blanditur. adsentatur. opitulatur. adseruit. ancillatur. famulatur. subseruit.</p>
+        <p>accidit. euenit. emersit. actum est. conti<del>n</del>git. factum est. gestum est.</p>
+        <p>aperta. clara. lucida. manifesta. inlustrata. liquentia. plana. euidentia. perspicua. patefacta. apparentia. diuulgata.</p>
+        <p>ardor. cura. studium. cupiditas. instantia. assiduitas. labor. industria.</p>
+        <p>ad manum posita; in uicino; ante oculos; in prospectu; in proximo; in propinquo.</p>
+        <p>adire. subire. expedire. efficere. extricare. explicare. perficere. perducere ad finem.</p>
+        <p>adoriri. adsequi. adgredi. conari. audere. adspirare.</p>
+        <p>adcelerat. adpropinquat. maturat. adproperat.</p>
+        <p>altercatur. litigat. iurgat. uerba facit. turbat. tumultuatur. disceptat. rixatur. insectatur. conpellit.</p>
+        <p>bene. optime. recte. benigne. laute. belle. eximio. unice. singulariter. ex optato. ex sententia. ex uoluntate. prospere. secunde. feliciter.</p>
+        <p>belua. fera. iumentum. asinus. <supplied>sus</supplied> luteus; lutulentus; plumbeus. uecors bestia.</p>
+        <milestone unit="page" n="p. 417 Barwick" xml:id="MIDN0RVIMVJ3MDMKUC"/>
+        <p>bonis <supplied>rebus</supplied>; laetis; secundis; commodis; rectis; faustis; felicibus; prosperis; bene cedentibus.</p>
+        <p>bonus. candidus. dexter. simplex. ingenuus.</p>
+        <p>bellum ciuile; intestinum; domesticum.</p>
+        <p>coacti. subacti. deuicti. domiti.</p>
+        <p>consentaneum. conueniens. congruens. coniunctum. conducibile.</p>
+        <p>conpositum. conuentum. conlatum. contextum. conexum. congregatum. constipatum. coaceruatum. subditum. coniunctum. adhaerens.</p>
+        <p>consumit. conficit. peragit. perficit. transigit.</p>
+        <p>corium. tergus. tergum. pellis. tegumen.</p>
+        <p>continuatio. pertinacia. perseuerantia. labor. fortitudo. firmitas. pectus. obdurus animus; constans; confirmatus.</p>
+        <p>curiosus. diligens. circumspectus. intentus. uigilans. siccus. sobrius. sollicitus. attonitus.</p>
+        <p>cunctari. dubitare. moras nectere. tergiuersari. cauillari. retractare. deflectere. protrahere. causari.</p>
+        <p>captat. adfectat. adtemptat. adpetit. aucupatur.</p>
+        <p>conari. experiri. temptare. periculum facere.</p>
+        <p>coercet. sentit. cohibet. continet animo. inhibet. ducit. frenat. ambit. conpescit. supprimit.</p>
+        <p>credibile. probabile. uerisimile.</p>
+        <p>corruptor. famosus. adulter. obscenus. impudicus. incestus. uitiosus. probrosus. perditus.</p>
+        <p>concupit. adpetit. adiecit oculos. oculos adfecit. aduertit animum causae.</p>
+        <p>conicio. intellego. inflammo.</p>
+        <p>contaminatus. corruptus. inquinatus. pollutus. stupratus. uitiatus. effeminatus. foedosus. foedatus. dehonestatus.</p>
+        <p>caterua. turba. globus. grex. multitudo. manus. latrocinium. numerus. factio. conuentus. frequentia. ala. cuneus. falanx.</p>
+        <milestone unit="page" n="p. 418 Barwick" xml:id="MID5PYYTBADU9LRVV0F"/>
+        <p>consors. compar. socius. particeps. collega. similis.</p>
+        <p>certus sum. memini. recordor. cognoui. conperi. didici. accepi. persensi.</p>
+        <p>comis. facilis. suauis. acceptus. dulcis. remissus. lautus. indulgens. communis. humanus. iucundus. gratus. lepidus. affabilis.</p>
+        <p>cognoui. perspexi. comperi. exquisiui. exploraui. inuestigaui.</p>
+        <p>consumit. dissipat. dilapidat rem. lacerat rem. profundit. prodigit. perdit. haurit. deuorat.</p>
+        <p>conponit. contrahit. conlocat. colligit. conglutinat. comparat. consociat. copulat. congerit. congregat.</p>
+        <p>conectit. coaceruat. constipat * coaedificat. coniungit. coagulat. construit. constringit. conuincit. coagmentat. conquirit. congregat. condensat. constipat. conspissat.</p>
+        <p>commonet. praecipit. praedicit. denuntiat.</p>
+        <p>cautus. cordatus. sapiens. prudens. ingeniosus.</p>
+        <p>confestim. continuo. ilico. ilicet. actutum. mox. quam primum. protinus. in continenti. subito. repente. extemplo. e uestigio. ex inprouiso.</p>
+        <p>cessit. manus dedit. traditus est. obsessus est. destitit. finem fecit. superatus est. uictus est. certamen reliquit. abiecit arma. succubuit. sub iugum missus.</p>
+        <p>calcatus. spretus. contemptus. abiectus. depressus animo. fastidio habitus. posthabitus.</p>
+        <p>confusus. obscurus. indiscretus. inconditus. inconpositus. indigestus.</p>
+        <p>contemplatur. aspicit. conspicit. conspicatur. considerat. intuetur. cernit. uidet. oculis subicit.</p>
+        <p>campus. contio. comitia. honores. dignitates. suffragia. tabellae. decreta.</p>
+        <p>cognita. inuenta. conperta. explorata. exquisita. indagata. inuestigata.</p>
+        <milestone unit="page" n="p. 419 Barwick" xml:id="MIDZWR8I2EMDG4YKEE9"/>
+        <p>conburitur. concrematur. igni infertur. rogo imponitur. effertur. funeratur. humatur. sepelitur. in fossa ponitur. funeratur. exequias it. iusta facit. funus producit.</p>
+        <p>cineres. ossa. reliquiae. manes. inferi. animae. umbrae. laruae. simulacra.</p>
+        <p>culmen. cacumen. uertex. fastigium.</p>
+        <p>corruptum. uitiatum. pollutum. attaminatum. uiolatum. profanatum. inquinatum. foedatum. deturpatum. dehonestatum.</p>
+        <p>conlaudat. extollit. comprobat. fert laudibus. magnificat.</p>
+        <p>caenum. limus. uorago. Charybdis. profundum.</p>
+        <p>cognoscere. perspicere. speculari. indagare. eruere. in medium protrahere.</p>
+        <p>commissum. creditum. in manu traditum.</p>
+        <p>confessus. conuictus. damnatus. iudicatus. reus. detentus. punitus. supplicio adflictus. relegatus. deportatus. deuinctus.</p>
+        <p>cessare. silere. desinere. quiescere. cauere. declinare. uitare. supterfugere. cunctari. causari. tergiuersari. cauillari.</p>
+        <p>collatio. conparatio. certatio. certamen. contentio. animositas. coetus. impetus. inruptio.</p>
+        <p>cultus. uestitus. habitus.</p>
+        <p>comes. satelles. intimus. minister. cliens. domesticus. adiutor. famulus. adiunctus. additus. adsumptus. adhibitus. cotidianus conuiua. conuictor. contubernalis.</p>
+        <p>cunctatur. haesitat. dubitat. trepidat. titubat. uacillat. nutat. aestuat. fluctuat. incertus est. suspensus est. pendet.</p>
+        <p>caligo. nubes. nebula. sublustrum. obscuritas.</p>
+        <p>conticere. obire. occumbere. uim uitae suae adferre. uitam finire. de se ipso statuere. supplicium capere. poenas exigere.</p>
+        <milestone unit="page" n="p. 420 Barwick" xml:id="MIDG1EZHPIT71NICGG"/>
+        <p>consulit. quaerit. inquirit. percontatur. sciscitatur. interrogat.</p>
+        <p>cogitat. communicat. deliberat. confert consilium. requirit sententiam; refert. censet. statuit. suadet. monet. hortatur. consilium dat.</p>
+        <p>criminatur. obicit. arguit. incusat. instimulat. incitat. lacessit. expostulat.</p>
+        <p>commemorat. testatur. narrat. diuulgat. castigat. obiurgat. corripit. emendat. corrigit. monet. docet. praedicat. praecanit. silentio indicat. loquitur. uetat. denuntiat.</p>
+        <p>contemplatus. percontatus. examinatus. rimatus. scrutatus.</p>
+        <p>causa. controuersia. lis. quaestio. contentio.</p>
+        <p>cognitio. iudicium. disceptatio.</p>
+        <p>clausulae. muri. claustra. obices. obseriae. obscriptiae. oppositio. obstrusio.</p>
+        <p>direptum. dispulsum. disiectum. dimotum. diductum. dispersum. disseptum. discretum. disclusum. diuisum. diuulsum. distructum. disturbatum. separatum. secretum. abstractum.</p>
+        <p>diues. locuples. copiosus. opulentus. abundans. affluens.</p>
+        <p>dissimile. dispar. differens. diuersum. discrepans. dissonum. discors. discretum. alienum. uarium. abhorrens. disiunctum. inaequale.</p>
+        <p>dux. auctor. princeps. suasor. impulsor. hortator. concitator. turbator. instinctor. insimulator. uultuosus. turbulentus. tumultuosus. inquietus. rerum nouarum cupidus. conspirans. inimicus otii uel otio. hostis bonorum. quietis uel quieti aduersarius.</p>
+        <p>doctores. praeceptores. magistri.</p>
+        <p>destinat. designat. contendit.</p>
+        <milestone unit="page" n="p. 421 Barwick" xml:id="MIDQNTEBMLMBBGAJL95"/>
+        <p>dissimulat. auertitur. aspernatur. indormit. fastidit. neglegit. spernit. despicit. contempnit.</p>
+        <p>ductus aquae; iter; cursus.</p>
+        <p>dubium. pendens. incertum. anceps. ambiguum. litigiosum. controuersiosum.</p>
+        <p>doctus. litteratus. studiosus. eruditus. peritus.</p>
+        <p>desipit. delirat. alienatur. aliena loquitur.</p>
+        <p>donat. honorat. munerat. praemio adficit. prosequitur dictis.</p>
+        <p>delet. exscindit. solo aequat. prosternit. ad planum deducit. in potestatem redigit.</p>
+        <p>dicto audiens. auscultans. obtemperans. obsequens. morem gerens. imperio parens. iussioni satis faciens.</p>
+        <p>deforme. informe. foedum. indecens. tetrum. indecorum. turpe. horrens. flagitiosum. incultum. incomptum. inhonestum. enorme. inaequale. pudens. erubescens. monstrum. portentum. prodigium. ostentum.</p>
+        <p>depugnat. debellat.</p>
+        <p>durat. permanet. perseuerat. perstat. tolerat. expugnat. excindit. cupit. prosternit. diruit. ad solum deducit.</p>
+        <p>docimentum. exemplar. exemplum.</p>
+        <p>demeretur. promeretur. obligat. benefacit. operam dat. init gratiam. conciliat fidem amico. custodit. delectat. iuuat.</p>
+        <p>dissimile. discors. uarium. discretum.</p>
+        <p>dudum. iam dudum. pridem. olim. nuper. aliquando. quondam.</p>
+        <p>dissipat. discindit. dispertit. diffidit. dispersit. disrupit. diuellit. discingit. discerpit. definit. diuidit. determinat. distribuit. modum inponit. partitur. separat. rapit. sedat. dirimit. distinguit. conpescit. disiungit. cohibet. secernit. segregat. seiungit.</p>
+        <p>damnum. detrimentum. iactura. deminutio.</p>
+        <p>discludit. excludit. disturbat. dissicit. diuerberat. diffidit. desperat. despondet. deficit.</p>
+        <milestone unit="page" n="p. 422 Barwick" xml:id="MIDUPXJLP12CVAJQJNT"/>
+        <p>difficilis. morosus. fastidiosus. querulus. suspicax. suspitiosus.</p>
+        <p>dedunt se. arma tradunt. signis cedunt. succumbunt.</p>
+        <p>dignitas. honos * magnitudo. fastigium. splendor. nitor. fulgor. claritas. gloria. decus. laus. honestas. columen. fama. opinio. celebritas. nomen.</p>
+        <p>domi. in urbe. in patria. in ciuitate. in moenibus. apud sedes. apud Lares.</p>
+        <p>dat. donat. tribuit. concedit. largitur. gratificatur. impertit. accommodat.</p>
+        <p>desinunt. deserunt. desistunt. deficiunt. desciscunt. derelinquunt.</p>
+        <p>defendit. diluit. purgat. confirmat.</p>
+        <p>dissoluit. infirmat.</p>
+        <p>durum. rigidum. resistens. renitens. repugnans.</p>
+        <p>deuertit. declinat. deuitat. deflectit. deriuat.</p>
+        <p>domus. sedes. Penates. aedes. sacra. arae. penetralia. foci. Lares. di Penates. di patrii. tectum. limen. parietes domestici. gens. genus. locus. familia. origo. stirps. cunae. cunabula. soboles. proles. progenies. propago.</p>
+        <p>dilucida. euidentia. obuiam occurrentia. clara. perspicua. in promptu posita. manifesta.</p>
+        <p>delet. prosternit. fundit * *.</p>
+        <p>dolenter. aegre. acerbe. indigne. moleste. grauiter. iniquo animo.</p>
+        <p>docet. exponit. instruit. demonstrat. probat. indicat. declarat. aperit. ostendit. palam facit. patefacit. colligit. enodat. expedit. explicat. extricat. exsequitur. ad purum redigit; ad limpidum; ad liquidum.</p>
+        <p>disertus. eloquens. facundus. praestans.</p>
+        <p>diuinitus. caelitus.</p>
+        <p>dixit. promulgauit. prouulgauit. exposuit. resoluit. rettulit. narrauit. indicauit. prodidit. elocutus est. effatus est. orsus est. disseruit. disputauit. uerba fecit. recitauit.<milestone unit="page" n="p. 423 Barwick" xml:id="MIDBPH8IB9KM7KA17UP"/> contionatus est. sermonem habuit. orationem habuit. declamauit. perorauit.</p>
+        <p>deuersus. prauus. peruersus. enormis. proteruus.</p>
+        <p>defendit. tuetur.</p>
+        <p>domuit. contudit. fregit. coercuit. conpressit. conpescuit. cohibuit. subegit. sub iugum misit. sub legem misit. sub dicionem reddidit. sub ius redegit. in potestatem deduxit; in condicionem. leges posuit. condiciones dedit. imperium donauit.</p>
+        <p>delicatum. tenerum. lautum. molle. fluxum.</p>
+        <p>diuine. praeclare. egregie. excellenter. magne. magnifice. honorifice * honestissime * o. insigniter. nobiliter. supra laudem. supra admirationem.</p>
+        <p>edit. est. comedit. uorat. deuorat. mandit. potat. ebibit. abligurrit. depascitur.</p>
+        <p>expedit. utile est. conducit. adiuuat. prodest. pro re est. remedio est. in rem facit.</p>
+        <p>excusat. extenuat. deprecatur. ueniam petit.</p>
+        <p>effrenatus. inmodicus. inpotens. insolens. uiolentus. inmoderatus. petulans. procax. temerarius. inconsultus. praeceps. profligatus. profusus. perditus. prodigus. sumptuosus.</p>
+        <p>euertit. spoliauit. nudauit. exuit. priuauit. eripuit. abstulit. orbauit. desolauit. uiduauit.</p>
+        <p>euenit. accidit. contigit. fors tulit. factum est. forte accidit.</p>
+        <p>emit. coemit. mercatur. parat. conparat. commercatur. nundinatur. negotiatur. adipiscitur. consequitur. cupit. sectatur. adpetit. adfectat. desiderat. concupiscit.</p>
+        <p>egreditur. exit. proficiscitur. pergit. contendit. iter contendit. iter facit. meat. propositum derigit.</p>
+        <p>exul. extorrens. exterminatus. relegatus. deportatus.</p>
+        <p>edicit. denuntiat. praecipit. praedicit. iubet. imperat.</p>
+        <milestone unit="page" n="p. 424 Barwick" xml:id="MIDJZHOOT9ZXCVQXG5N"/>
+        <p>excindit. euertit. amouet. excludit. euellit. eximit. extrahit. sollicitat. prosternit. diuidit. deuertit. eruit. funditus eruit. radicitus eripuit.</p>
+        <p>errauit. secus fecit. temere fecit. ignare fecit. perperam fecit. falsus fecit. lapsus fecit. peccauit. deliquit. secus commisit.</p>
+        <p>ephemerides. rationes. diurni. tabulae. codices. libri.</p>
+        <p>eximia. rara. unica. singularia.</p>
+        <p>egens. egestuosus. nudus. inops. pauper. mendicus. nullius patriae. sine substantia.</p>
+        <p>exturbat. excutit. expellit. amouet. extrahit. detrahit.</p>
+        <p>formosa. eximia. decora. pulchra. optima. egregia. speciosa. honesta. antecellentia. praestantia.</p>
+        <p>ferox. asper. durus. toruus. inmitis. acer. acerbus. inmanis. impius. inhumanus. inclemens. ferus. efferatus. saeuus. siluester. indomitus. taeter. horrendus. barbarus. trux. truculentus. inplacabilis. inexorabilis.</p>
+        <p>flexum. curuum. pandum. prauum. peruersum. sinuosum. amputatum. decurtatum. praecisum.</p>
+        <p>facies. species. os. figura oris. typus. fucus. liniamenta. aspectus. uultus.</p>
+        <p>forte. fortuna. exactio. debili casu. fortuitu. euentu. exitu. fatali momento.</p>
+        <p>fidens. confisus. elatus. fiducia actus. praesumens. exultans. animis plenus. spe captus. uoto adductus.</p>
+        <p>frenus. frenum.</p>
+        <p>ferae. bestiae. quadrupedes. animalia. mutae. beluae. armenta. greges. ouilia. pecudes. pecora.</p>
+        <p>flatus. aura. uentus. spiritus.</p>
+        <p>faenus. usura.</p>
+        <p>fauces. angustiae. firmamentum. robor. uires. uastitas.</p>
+        <p>fel. bilis. uirus. uenenum. aconita.</p>
+        <p>foris. ostium. fores. ostia. ianuae. ualuae. fenestrae. <milestone unit="page" n="p. 425 Barwick" xml:id="MIDLYEK1PJ0WOMMHZJE"/> aula. limen. cardines. aditus. antrum. atrium. introitus. uestibulum. caulae. saepes. septa.</p>
+        <p>fugitat. occultat se. potestatem sui non facit. delitescit. latebris continetur.</p>
+        <p>fingit. simulat. mentitur. testem facit. comminiscitur. dolum struit.</p>
+        <p>fontes. putei. lacus. latices. stagna. paludes. scatebrae. cisternae.</p>
+        <p>fornix. spumex. lupanar. speleum. spelunca. specus. specula. spetillum <del>spetillum</del>. cautex. saxa. Charybdis. latebra.</p>
+        <p>ferrum. ferramenta. telum. spatha. mucro. ensis. gladius. pugio. sica. lancea. sparus. uerutum. uerum. hasta. contus. uenabulu<supplied>m</supplied>.</p>
+        <p>fortis. audens. robustus. ualidus. uiriosus. audax. constans. temerarius.</p>
+        <p>fortitudo. grauitas. magnitudo. firmitas. ualetudo. robur. uis animi. uirtus. constantia. lacerti. uires. nerui.</p>
+        <p>firmum. stabile. fidele. certum. ratum.</p>
+        <p>fixum. inmobile. inmutabile. inretractabile.</p>
+        <p>fors. fortuna. genius. fatum. sors. genesis. euentus.</p>
+        <p>ferrum. ferramentum. mucro. acinaces. spatha. hemispatha. <supplied>h</supplied>emisicum. fuscina. tridens. pomplia. telum. iaculum. gaesum. pilum.</p>
+        <p>forma. facies. effigies. os. fucus. liniamenta. imago. exemplar. status.</p>
+        <p>facinus. flagitium. maleficium. scelus. nefas. piaculum.</p>
+        <p>fruges. triticum. frumenta. copiae. annona. utensilia. res frumentaria.</p>
+        <p>fastidit. grauatur. repellit. despicit. aspernatur. contempnit. respuit. reicit. recusat. repudiat. refutat.</p>
+        <p>fundus. praedium. rus. ager. suburbanum. uilla. uicus. pagus. conciliabulum.</p>
+        <milestone unit="page" n="p. 426 Barwick" xml:id="MIDQ2FMMI5RQFIVIZN"/>
+        <p>frustra. incassum. nequaquam. inane. superuacuo. sine causa.</p>
+        <p>frustum carnis. crustum. panificium. pars. portio.</p>
+        <p>fert. suffert. patitur. perfert. sustinet. sinit. tolerat. durat. permanet. perseuerat.</p>
+        <p>fletus. conploratus. lacrimae. lamentatio. maeror. tristitia. gemitus. planctus. singultus. ululatus. heiulatus.</p>
+        <p>fallit. inlicit. decipit. frustratur. deludit. ludificat.</p>
+        <p>fallacia. mendacia. inlecebrae. fraudes. astutiae. doli. neces. insidiae.</p>
+        <p>furiosus. insanus. timens. demens.</p>
+        <p>fragores caeli. tonitrua. fulgura. fulmina. coruscatio.</p>
+        <p>facultas. copia. potestas. condicio. occasio. tempus. locus. opportunitas.</p>
+        <p>feruet. flagrat. ardet. uritur. aestuat.</p>
+        <p>fallax. pellax. mendax. fictor. simulator. commentator.</p>
+        <p>frequenter. saepe. saepius. saepissime. saepenumero. crebro. subinde. identidem. continenter. adsidue. spisse.</p>
+        <p>gaudium. laetitia. hilaritas. uoluptas animi; corporis. lusus. gestus. iocus. risus. lasciuia. exultatio. triumphus.</p>
+        <p>gracilis. exilis. tenuis. macer. exiguus.</p>
+        <p>grande. amplum. magnum. abruptum. immane. uastum. barbarum.</p>
+        <p>gradu. ordine. officio. fastigio. honore. potestate.</p>
+        <p>grassator. accusator. raptor. praedo * bellum agit. proelium gerit.</p>
+        <p>* tatur. def * ex * alget. friget. riget. tremit. stupet.</p>
+        <p>gignit. generat * procreat. gliscit. crescit. alit. nutrit. educit. imbuit.</p>
+        <p>gens. proles. soboles. propago. progenies.</p>
+        <p>gratus. suauis. iucundus.</p>
+        <p>gratia. uoluptas. delectatio.</p>
+        <milestone unit="page" n="p. 427 Barwick" xml:id="MIDLO6IAZNSBDPITSRB"/>
+        <p>honor. honos. nobilitas. dignitas. nomen. splendor. auctoritas. honestas. amplitudo. claritas. claritudo. magnitudo. maiestas.</p>
+        <p>humilis. ignobilis. ignotus. obscurus. sordidus. genere abiectus. contempti nominis.</p>
+        <p>honores. dignitates.</p>
+        <p>humus. terra. tellus. solum. regio. territorium.</p>
+        <p>haurit. sorbet. uorat. deuorat.</p>
+        <p>herba. pabulum. germen. gramen. cespes. faenum. pastio. muscus.</p>
+        <p>homicida. latro. parricida. percussor. sicarius. gladiator. gladiarius. sanguinarius.</p>
+        <p>historiae. annales. libri. commentarii. litterae. scrinia. ueterum commentaria. digestorum scripta.</p>
+        <p>haruspices. harioli. sortilegi. fanatici. augures. coniectores. Chaldaei. mathematici. futurarum rerum praescii.</p>
+        <p>humile. depressum. iacen<supplied>s</supplied>. inglorium.</p>
+        <p>horrenda. timenda. uerenda. cauenda. metuenda. uitanda.</p>
+        <p>inuictus. insuperabilis. inecsuperabilis.</p>
+        <p>in discrimine. in periculo. in ancipiti. in dubio. in incerto.</p>
+        <p>ingens. inmanis. inmodicus. abruptus. nimius. infinitus. profundus.</p>
+        <p>innotuit. increbruit. inueterauit. inualuit.</p>
+        <p>incendit. inflammauit. inarsit.</p>
+        <p>in conuiuio. <del>exta. hostia. uictimae</del> inter epulas. inter cibos. in uino. inter pocula. inter cenam.</p>
+        <p>ineptus. insulsus. absurdus. abhorrens.</p>
+        <p>incidit. incurrit. inruit. inpegit. inhaesit. prolapsus est. praecipitauit.</p>
+        <p>insidiae. doli. fraudes. inlecebrae. plagae. retia. casses. cassiunculi. captio. decipula. laquei. indago. inuestigatio.</p>
+        <milestone unit="page" n="p. 428 Barwick" xml:id="MIDOQZ08QHGVKQQMVX"/>
+        <p>inuadunt. instant. urguent. premunt. adoriuntur. adnituntur. adgrediuntur. inuehuntur. impetum faciunt. inferunt se. inpressionem faciunt. perurguent. incumbunt. inmergunt se in arma.</p>
+        <p>incontrarius. inualidus. insufficiens. inpotens. inbecillus.</p>
+        <p>ignoscit. concedit. condonat. ueniam dat. indulget. poenam remittit. liberat metu. gratiam facit.</p>
+        <p>inermis. nudus. destitutus. desertus. inops animi. egens auxilii. egens luxu.</p>
+        <p>intermissio. interuallum. intercapedo. spatium dierum.</p>
+        <p>inuehitur. increpat. incusat. queritur. expostulat. exorat. exposcit. flagitat. repetit. reposcit.</p>
+        <p>inuehi. incursare. increpare. lacessere. maledicere. criminari. contumeliam facere. conuiciari. conuicia ingerere. opprobrium inducere. uitium adscribere. culpam addere. probra iactare. insultare. existimationi detrahere. de fama secus dicere.</p>
+        <p>insectat. exprobrat. conuicia dicit. conuiciatur. probra obicit. criminatur. crimen obiectat. in uitam dicit. in mores dicit. detrahit famae. obtrectat laudi. maledictis prouocat. contumeliis lacessit. iurgiis instigat.</p>
+        <p>incertus. dubius. haesitans. suspensus. fluctuans. stupens.</p>
+        <p>in dubium abducens. in discrimen; in periculum; in anceps; in ambiguum; ad infimum; in praeceps; in incertum deuocans.</p>
+        <p>inuisa. infensa. infesta. inplacata. inquieta. suspecta. infida. inpacata. intuta. hostilia. formidulosa. metuenda. inhospita.</p>
+        <p>insipiens. uanus. uecors. fatuus. socors.</p>
+        <p>incultum. desertum. desolatum. destitutum.</p>
+        <p>infame. criminosum. suspectum. famosum. suspitiosum. inuidiosum.</p>
+        <p>in conspectu. sub oculis. in ore. coram testibus.</p>
+        <milestone unit="page" n="p. 429 Barwick" xml:id="MIDRJRF4QOLG6T2PIQ5"/>
+        <p>in collem deducti. conuocati. congregati in campo.</p>
+        <p>iterum. rursus. denuo. demum. de integro. secundo loco. deinceps. dehinc. deinde. protinus. post. postea. postremo.</p>
+        <p>inopia. fames. egestas. inedia. penuria. paupertas.</p>
+        <p>imminet. instat. inpendet. supra caput est.</p>
+        <p>iners. ignauus. inimicus. infestus. contrarius. aduersarius.</p>
+        <p>inuidia. liuor. obtrectatio. detractatio. maliuolentia. aemulatio.</p>
+        <p>inserit se. interponit. infulcit. inmergit. inmittit. inmiscet. addit. conciliat. adiungit. offert. insinuat. intimat. applicat.</p>
+        <p>inuentus. repertus. inuestigatus. indagatus.</p>
+        <p>iurgatur. litigatur. altercatur. disceptatur. rixatur. uerberator. compellator.</p>
+        <p>insecutor. persecutor. peremptor. perditor.</p>
+        <p>iudicat. decernit. statuit. interloquitur. pronuntiat. fert sententiam.</p>
+        <p>internuntius. interpres. medius. sequester. arbiter. intercessor. pacificator. auctor concordiae.</p>
+        <p>inruere. incumbere. pergere. tendere.</p>
+        <p>in primis. in prima acie. inter primos. inter priores. inter prima signa.</p>
+        <p>in conspectu. in ore. in uultu. sub oculis.</p>
+        <p>inpulsor. <supplied>con</supplied>citator. hortator. turbator. seditiosus. inquietus. tumultuosus. turbulentus. malus ciuis. perniciosus. inimicus bonorum. nocens. hostis bonorum. sons. noxius.</p>
+        <p>instaurat. innouat. renouat. sufficit. substituit. supparat. iterat. repetit. redintegrat. ex integro facit.</p>
+        <p>imitatur. depingit. adsimulat. adumbrat. exprimit. reddit. repraesentat. ueritati concertat.</p>
+        <p>insitum. innatum. ingenitum. insimulatum. <milestone unit="page" n="p. 430 Barwick" xml:id="MIDJAUM0WJEGGGH0PFT"/> ingeneratum. natiuum. naturale. infucatum. infixum. coniunctum. haerens. inmobile.</p>
+        <p>ingenium. natura. mores. specimen. indoles animi.</p>
+        <p>inmane. atrox. acerbum. indignum. graue. saeuum. audax. infelix. miserandum. horribile. nefandum. inane. ineuitabile. dolendum. silendum. reticendum. cruentum. luctuosum. calamitosum. flebile. triste. lugubre. maestum. funestum. lacrimosum. periculosum. exitiosum. pestiferum. perniciosum. ominosum.</p>
+        <p>interest mea. refert mea. ad me attinet. pertinet ad me. mea res agitur.</p>
+        <p>inclinat. propendit. procurrit. instat. captat. inhiat. adsectat. inminet. petit. aucupatur. factum ostentat. uentilat. prae se fert. gloriatur.</p>
+        <p>iracundia. indignatio. cogitatio animi, item accensio.</p>
+        <p>insidiae. doli. fraus. astutia. calliditas. captio. tergiuersatio.</p>
+        <p>inconditi. inconpositi. inornati. incompti. indispositi. inordinati. turbati. permixti. dispersi. indigesti.</p>
+        <p>infixus. inhaerens. inmobilis.</p>
+        <p>infitiatur. abnuit. negat. renuit. resistit. contradicit.</p>
+        <p>inductio. infestatio. inuolstatio. petelae. artificium. praestigiae. fuci. fallaciae. inlecebrae. ciuiles orationes.</p>
+        <p>inique. iniuste. indigne. iniuriose. inpotenter. uafre. libidinose. inaequaliter.</p>
+        <p>inconueniens. instans. incongruum.</p>
+        <p>insidiari. dolum praetendere. seducere. decipere. subigere iudicio. in potestatem redigere. inducere. inplicare. incestare. inretire. conuenire. fallere. circumscribere. obrepere. decipere. in fraudem inducere.</p>
+        <p>in contemptu habet. despicit. spernit. fastidit. contempnit. pro nihilo habet.</p>
+        <p>inquirit. cognoscit. speculatur. rimatur. eruit. in medium protrahit.</p>
+        <milestone unit="page" n="p. 431 Barwick" xml:id="MIDVQJCPV6EKKW0MLF"/>
+        <p>increuit. inualuit. insoleuit. inoleuit. adoleuit. corroborauit.</p>
+        <p>infulae. tenuiae. uittae. diademata. taeniae.</p>
+        <p>imperium. regnum. honos. potestas. dominatus. dominatio. potentia.</p>
+        <p>in loco oportuno. in tempore. ad certum. ad libram.</p>
+        <p>inuicem. in ordinem. communiter. uicissim. pariter. pari modo. pari ope. pari iunctu. pari placito. pari consensu.</p>
+        <p>inpudicus. incestus. spurcus. infamis. inmundus.</p>
+        <p>interficit. interimit. confodit. conficit. perimit. occidit. necat. obtruncat. iugulat. adfligit. exanimat. immolat. litat. mactat. uictimat. sacrificat. adolet.</p>
+        <p>inpudens. inuerecundus. inmodestus. improbus. inreuerens. inhonestus.</p>
+        <p>industrius. laboriosus. adsiduus. instans. frequens. efficax. experiens. docilis. perseuerans.</p>
+        <p>impiger. agilis. uelox. nauus. uegetus. sollers. celer. pernix. citus. festinans. properans.</p>
+        <p>inprudens. indoctus. rudis. ignarus. incomptus. incultus. horridus. sordidus. abiectus. despectus. taeter.</p>
+        <p>ignauus. socors. uecors. tardus. cessator. piger. segnis. lentus. deses. stultus. desidiosus.</p>
+        <p>indigens. inops. sterilis. infecundus. infructuosus.</p>
+        <p>ius. priuilegium. pontificium. prorostuum.</p>
+        <p>inconstans. uarius. diuersus. deliberator. cunctator. mutabilis.</p>
+        <p>iurgia. lites. maledicta. probra. conuicia. iniuriae. contumeliae. altercationes. simultates. dissensiones. contentiones. disceptiones. amaritudo linguae. acerbitas.</p>
+        <p>incompti. inornati. neglecti.</p>
+        <p>interit. obit. occidit. perit. exspirauit. extinctus est. decessit. occubuit. <del>extinctus est</del> defunctus est. rebus humanis excessit. uita excessit. e uita decessit. priuatus <supplied>est</supplied> luce. animam reddidit.</p>
+        <milestone unit="page" n="p. 432 Barwick" xml:id="MIDVJYI4B3DLDQIZUY"/>
+        <p>in uobis est. in uestris est. in uestra dicione. in uestra est potestate positum. in uestro arbitrio. in uestro iudicio. in uestro nutu. in uestra uoluntate.</p>
+        <p>incolumis. sanus. integer. intactus. inlibatus. inuiolatus. inuiolabilis.</p>
+        <p>ira resedit. restincta est. refrixit. consenuit. elanguit. exspirauit. desedit. placata est. mitigata est. sopita est. abolita est. deleta est.</p>
+        <p>ignarus. inscius. inprudens. expers.</p>
+        <p>in serum. in uesperum. in occasum solis. adueniente nocte. primis tenebris. luce deficiente. uesperi. incedente sole; decedente.</p>
+        <p><supplied>lepos</supplied>. hilaritas. urbanitas. facetiae. comitas. festiuitas. affabilitas. uenustas. elegantia.</p>
+        <p>loquax. uerbosus. garrulus. solutus. odiosus. inmodicus. molestus. iniucundus. ingratus. grauis. onerosus.</p>
+        <p>luxuriosus. prodigus. ganeo. profusus. sumptuosus. nepos. erogator. helluo. uorax. gurges. uorago. Charybdis. barathrum. laberi * abliguriens.</p>
+        <p>lenis. placidus. mansuetus. mitis. quietus. misericors. pacatus. affabilis. demens. tranquillus. maturus. moderatus. tractabilis. grauis. sedatus.</p>
+        <p>laxamentum. requies. respiramentum. spatium. interuallum. intermissio. intercapedo.</p>
+        <p>largus. liberalis. prolixus. indulgens. donator. beniuolus. beneficus. munificus. benignus.</p>
+        <p>large. largiter. copiose. cumulate. ualde. satis. abunde. super. nimium. adfatim. uberrime. abundanter.</p>
+        <p>lumen. ornamentum. columen. culmen. decus. fastigium. gloria. laus. claritas. claritudo. praesidium.</p>
+        <p>licet. licitum est. lubet. liberum est. tutum est. integrum est. datur. tribuitur. praestatur. conceditur. remittitur. inpune est. sine fraude est.</p>
+        <milestone unit="page" n="p. 433 Barwick" xml:id="MID1GOKMWQ1NTPYR8WO"/>
+        <p>lucrum. compendium. emolumentum. accessio. incrementum. collabum. usura. faenus. fructus. merces. reditus. uectigal. quaestus.</p>
+        <p>liberalium litterarum siue artium honestarum; ingenuarum; nobilium</p>
+        <p>* patrium. generosum.</p>
+        <p>lasciuus. procax. hilaris. petulans.</p>
+        <p>leges. pactiones. accessiones.</p>
+        <p>leue. tenue. subtile. parum. modicum. inualidum. exiguum. inbecillum. infirmum.</p>
+        <p>labat. titubat. uacillat. haesitat. trepidat. nutat. in ancipiti est. aestuat. dubitat. incertus est. captatur. fluctuatur.</p>
+        <p>lacessere. insectari. prouocare. inritare. exagitare. labefactare. conuellere. concutere. subuertere. eruere. eicere. abigere. remouere. loco pellere.</p>
+        <p>locat. munit. uallat. circumdat. succumbit.</p>
+        <p>librat. uibrat telum. telum crispat. intendit arcum.</p>
+        <p>lis. rixa. iurgium. certamen. dimicatio. simultas. insectatio. disceptatio. dissensio. contentio. controuersia.</p>
+        <p>lues. tabes. labes. exitium. calamitas. clades. pestis. pestilentia. pernicies.</p>
+        <p>magnus. robustus. uastus. procerus. longus. altus.</p>
+        <p>munera. onera. munia. curae. officia. seruitia.</p>
+        <p>munera. dona. honores. praemia. fructus. faenora. emolumenta. usurae. mercedes. pensitationes. tributa. pecunia. pretia. largitiones.</p>
+        <p>molle. delicatum. tenerum. lepidum. amoenum. fluxum. solutum. lautum.</p>
+        <p>munitionem. munimenta. oppida. castella. muri. arces. moenia. editi colles.</p>
+        <p>morari. cunctari. impedire. decipere. frustrari. calumniari. cauillari. causari. tergiuersari. eludere.</p>
+        <milestone unit="page" n="p. 434 Barwick" xml:id="MIDZO0ETDBT6AY2YMI"/>
+        <p>morte. obitu. interitu. die supremo; ultimo; nouissimo. die fatali. ad filum; ad cardinem; ad finem uitae.</p>
+        <p>maturat. praesentat. accelerat.</p>
+        <p>minuit. demit. adimit. delibat. mutilat. profanat. decutit. decerpit. decurtat. decidit. detrahit. derogat.</p>
+        <p>monimenta publica. annales. historiae. libri ueteres. scrinia antiqua.</p>
+        <p>mutuo. uicibus. inuicem. uicissim. alternis.</p>
+        <p>mane. primo mane. matutino. lucis ortu. diluculo. albescente die. sub aurora. ante lucem.</p>
+        <p>maior natu. senior. grandis natu. magno natu. longaeuus. grandaeuus. anilis aetatis. annosus. grauis aetate. confectus aetate. exactae aetatis. decursae aetatis. effetae aetatis; senilis.</p>
+        <p>maiores. senes. patres. genitores. antiqui. prisci. ueteres.</p>
+        <p>mare. aequor. salum. pontus. pelagus. profundum. litus. uadum. aestus. gurges. unda.</p>
+        <p>male accipit. angit. torquet. cruciat. urget. premit. urit. pungit. stimulat. sollicitat. uerberat. caedit. flagellat.</p>
+        <p>maeror. luctus. maestitia animi. gemitus. sollicitudo. aegritudo. tristitia. angor. anxietas. cura. confusio mentis.</p>
+        <p>maledicus. insectator. contumeliosus. calumniosus. conuiciator. iniuriosus. inreuerens. inuerecundus. inpudicus.</p>
+        <p>miseriae. aerumnae. clades. calamitates. infelicitates. infortunium. casus aduersi. casus contrarii.</p>
+        <p>mercede. pretio. auctoramento. praemio. honore. largitione. munere. aere. dono. nummis. pecunia.</p>
+        <p>mulcet. lenit. placat. mitigat. temperat. exorat.</p>
+        <p>maxime. praecipue. egregie. eximie. summe. prime. unice. singulariter. super alia. praeter alia.</p>
+        <p>maledicus. existimator. detrectator. liuidus. inuidus. obtrectator. inuisor. inrisor.</p>
+        <p>mordet. uellit. laniat. rodit. uellicat. carpit. laedit. lacerat. nocet. uexat.</p>
+        <milestone unit="page" n="p. 435 Barwick" xml:id="MIDYXSSEFWCJJ5EWD"/>
+        <p>mersae. depressae. obrutae. pessum datae. haustae naufragio; adflictae.</p>
+        <p>mos. natura. ingenium. institutum. propositum.</p>
+        <p>mens. sensus. animus. ratio. consilium. sententia. iudicium. uoluntas. placitum. examen. tractatus. perpensio.</p>
+        <p>multat. quassat. caedit. tundit. battit. pulsat. uerberat. ferit. percutit.</p>
+        <p>malignitas. liuor. inuidia. aemulatio. obtrectatio. riualitas.</p>
+        <p>mediocris. medius. temperatus. mollis. lenis. suauis. iucundus. gratus. acceptus.</p>
+        <p>nominatim. proprie. priuatim. singillatim. uiritim. specialiter. personaliter. unicuique.</p>
+        <p>nouissimus. ultimus. extremus. postremus. supremus.</p>
+        <p>nimirum. profecto. scilicet. plane. sane. uere. certe. utique. uidelicet. procul dubio.</p>
+        <p>nihil pensi habens; nihil sancti. nihil reputans. nihil magni faciens. pro nihilo omnia ducens. deos et numina contemnens. diuina humanaque spernens.</p>
+        <p>nocet. laedit. obest. malo est. detrimento est. obstat. officit.</p>
+        <p>nobilis. magnae famae. nominis antiqui. opinionis uetustae. laudis priscae.</p>
+        <p>nititur. obnititur. luctatur. laborat. dat operam. incumbit. studet. instat. id agit. urguet. artat. cogit. conpellit. gestat. aestuat. satis agit. suadet. sudat.</p>
+        <p>nuntiat. fert. ait. narrat. adportat.</p>
+        <p>nocens. sons. noxius. impius. maleficus. sceleratus. immanis. facinorosus. flagitiosus. infandus. exsecratus.</p>
+        <p>nutat. labat. uacillat. titubat. labefacit. labitur. labefactat. in ancipiti est.</p>
+        <p>nemo. nullus. <supplied>n</supplied>ullus quisquam.</p>
+        <p>opes. praemia * aerarium. facultates. bona. <milestone unit="page" n="p. 436 Barwick" xml:id="MIDU2HI2DAS9WWELU"/> fortunae. census. substantiae. patrimonium. res. peculium. calendarium. res priuata. res familiaris. res domestica.</p>
+        <p>obuius fit. occurit. ad tempus <supplied>est</supplied>; ad diem; ad constitutum.</p>
+        <p>opperitur. exspectat. permanet. sustinet.</p>
+        <p>obstans. obpositum. officiens. obsistens. inpedimentum. obiectum.</p>
+        <p>omnes mortales. omnes homines; gentes; populi; ciuitates.</p>
+        <p>operae. reditus. faenus. quaestus. uectigalia. fructus. usurae. mercedes.</p>
+        <p>obnoxius. obstrictus. obligatus. deditus. deuotus. dicatus.</p>
+        <p>omitto. praetereo. reticeo. sileo. silesco. supersedeo. dissimulo.</p>
+        <p>obprobrium. dedecus. uitium. turpitudo. macula. labes. nota. foramen.</p>
+        <p>obesus. pinguis. crassus. plenus. distentus. refertus. saginatus. corpulentus.</p>
+        <p>opacum. amoenum. delicatum. frondosum. nemorosum. contectum. consitum. coopertum.</p>
+        <p>obturbat. obloquitur. obstrepit. oblatrat. obmurmurat.</p>
+        <p>orbatus. priuatus. nudatus. spoliatus. exutus. euolutus. euersus. naufragus.</p>
+        <p>omni ope. omni ui; uirtute; modo; arte; cura; ratione; consilio; uigilantia.</p>
+        <p>officia. obsequia. merita. gratiae. beneficia. bona. munera. uirtutes. praemia. laudes. tituli. res gestae. facta fortia. gratiae * nobiles.</p>
+        <p>o * necati. occisi *</p>
+        <milestone unit="page" n="p. 437 Barwick" xml:id="MIDKXI6PU5D0XRGIIIB"/>
+        <p>obtrectator. aemulator. inuidus. malignus. putidus. plumbeus. auidus. rubigo. rubiginosus. obluctans. obstinatus. pertinax. difficilis. durus. rigidus. praefractus. inmobilis. inreuocabilis.</p>
+        <p>obiurgat. inflat. iniuriat. inputat. suscenset. culpat. adscribit. uitio dat.</p>
+        <p>orator. auctor. tutor. defensor. causidicus. aduocatus. patronus. uir praestans.</p>
+        <p>obsequens. oboediens. auscultans. dicto audiens. morem gerens. morigerus.</p>
+        <p>ortus. oriundus. editus. progenitus. natus. procreatus. orsus.</p>
+        <p>stamen. filum. ora. lineamenta. exemplaria. effigies. imagines. uultus.</p>
+        <p>oblitterat. obsoletat. exterminat. debilitat. delet. liturat. mutilat. imminuit.</p>
+        <p>operosum. inaccessum. arduum. insuperabile. difficile. excelsum. altum. laboriosum.</p>
+        <p>oppositum. officiens. obsistens. obstans. obnitens. obnixum. inimicum. infensum. infestum. inpediens. resistens. retinens. reluctans. repugnans. aduersum. aemulum. contrarium. rennuens.</p>
+        <p>officium. actus. procuratio. administratio.</p>
+        <p>orat. obsecrat. rogat. petit. poscit. deprecatur.</p>
+        <p>otiose. tarde. sensim. sine festinatione. cautim. pedetemptim. lente. commode. leuiter.</p>
+        <p>petulans. proteruus. procax. peruicax. insolens. insectator. inuidiosus. uiolentus. maledicus. contumeliosus. conuiciator.</p>
+        <p>passim. indiscrete. uulgo. promiscue. confuse.</p>
+        <p>pone. retro. post. a tergo. a dorso.</p>
+        <p>petit. poscit. postulat. exigit.</p>
+        <p>prima. prisca. uetera. antiqua. olitana. uetusta.</p>
+        <p>partim. particulatim. membratim. articulatim. <milestone unit="page" n="p. 438 Barwick" xml:id="MIDY8KZULTMD3EZOEHR"/> generatim. gradatim. paulatim. minutatim. pedetemtim. per numeros. per partes.</p>
+        <p>pronus. facilis. promptus. procliuis. animatus. expeditus. paratus. uoluntarius.</p>
+        <p>prolixus. profluens. praestans. abundans. copiosus. largus. liberalis. opulentus. indulgens.</p>
+        <p>politus. comptus. limatus. tersus. mundatus. elegans. lautus. lotus</p>
+        <p>praebet. exhibet. suggerit. sumministrat. suppeditat.</p>
+        <p>prope. procul. propter. iuxta. circa. circum. comminus. procul. longe. eminus. ex interuallo. e diuerso.</p>
+        <p>proditum. traditum. prouulgatum. factum. usitatum. inueteratum.</p>
+        <p>pudor. rubor. uerecundia. probitas. modestia. continentia.</p>
+        <p>propterea. idcirco. eo. ideo. ex hoc ipso. ob eam rem. quapropter. hac de re.</p>
+        <p>prolatat. protrahit. prorogat. procrastinat. differt.</p>
+        <p>praeceps. praecupidus. praerapidus. praecox. pernix. praematurus. feruidus. imminens. instantissimus. incumbens.</p>
+        <p>poena. supplicium. ultio. uindicta. damnum. animaduersio.</p>
+        <p>primo. initio. iam pridem. principio. exordio. primordio. ab origine.</p>
+        <p>prorsum. omnino. ex tota. neutiquam. numquam. umquam.</p>
+        <p>postea. posterius. postremum. nouissimum. tum demum. tum denique. tum deinceps.</p>
+        <p>promitto. polliceor. spondeo. confirmo. fidem do. fidem meam interpono.</p>
+        <p>pugna. certamen. dimicatio. proelium. contentio. conplosio. concursio. commisio. collisio.</p>
+        <p>profitetur. praedicat. iactat. ostentat. gloriatur. testatur. commentat.</p>
+        <milestone unit="page" n="p. 439 Barwick" xml:id="MIDXJHBM0N4ETMK2Y"/>
+        <p>prae se fert. enarrat. diuulgat. diffamat</p>
+        <p>protinus. quatenus.</p>
+        <p>possidet. tenet. cupit. utitur. fruitur. potitur. dominatur.</p>
+        <p>potiora. maiora. ampliora. necessaria. utiliora. tutiora. fideliora. salubriora. certiora. prouidentiora.</p>
+        <p>pulsi ex regno. fusi. caesi. fugati. eiecti. indagati.</p>
+        <p>praetendunt. obtendunt. obducunt. opponunt. obiciunt.</p>
+        <p>praeuenit. praeit. antecipit. praeuertitur. antecedit. praecurrit. exstat.</p>
+        <p>praestat. melius est. antecellit. eminet. emicat. elucet. enitet. praefulget. praenitet.</p>
+        <p>parta. parata. quaesita. ante collecta.</p>
+        <p>postera. secunda. sequens.</p>
+        <p>pepercit. temperauit. consuluit. abstinuit. conseruauit. moderatus est. saluti fuit; incolumitati.</p>
+        <p>potentia. potentatus. dominatio. regnum. imperium. amplitudo. maiestas.</p>
+        <p>prominet. prospicit. urguet. inclinat. despectat. procumbit. propendet.</p>
+        <p>pandit. aperit. ostendit. patefacit. extendit. recludit. diducit. reserat.</p>
+        <p>probrum. uitium. flagitium. dedecus. turpitudo. macula. labes. ignominia. nota. dehonestamentum.</p>
+        <p>protegit. tuetur. defendit. custodit. administrat. curat. optat. exercet. sacrat.</p>
+        <p>perlustrat. peragrat. perambulat. percurrit. peruagatur.</p>
+        <p>pulsauit. uerberauit. percussit. cecidit. manus attulit. pugillauit. insignit uirgis.</p>
+        <p>pallidus. liuidus. exsanguis. adflictus morbo. semianimis. semiuiuus. seminecatus.</p>
+        <p>peregrinus. aduena. alienigena. extraneus. inserticius. hospes. ignotus. incognitus.</p>
+        <milestone unit="page" n="p. 440 Barwick" xml:id="MIDGJWPSYEWOXKT4JT"/>
+        <p>pristina. uetusta. antiqua. prisca. memoriae tradita.</p>
+        <p>prodita. insinuata. prouulgata.</p>
+        <p>peruicit. exsuperauit. perculit. possedit. obtinuit. effecit. expediuit. expleuit. persummauit. consummauit. peremit. extruxit.</p>
+        <p>prona. facilia. procliuia. expedita. plana. deuexa. <del>dilaniata. dilacerata</del></p>
+        <p>protrahit. diuellit. conscindit. dilacerat. dilaniat. distrahit. discerpit. diripit. disrumpit. discernit. dispergit. disiungit. disterminat.</p>
+        <p>pudor. rubor. uerecundia. modestia. mansuetudo. probitas. pudicitia. sanctitas. sanctimonia.</p>
+        <p>propugnaculum. uindicium. defensio. tutelae. praesidium. subsidium. custodia. tutamen. refugium. suffugium.</p>
+        <p>profanat. reddit exta.</p>
+        <p>pro tribunali. de summo loco; de superiore.</p>
+        <p>pestis. pernicies. populatio. praedatio. interitus. finis. exitus.</p>
+        <p>prauus. distortus. deformis. infamis. foedus. turpis. enormis. inhonestus. insignis. indecorus. inuenustus.</p>
+        <p>praedia. agri. rura. possessiones.</p>
+        <p>pauor animi. trepidatio linguae. haesitatio mentis. mutatio corporis. inconstantia. horror. timor. metus. formido.</p>
+        <p>parcus. frugi. abstinens. paruo contentus. suo contentus. alieni comtemptor.</p>
+        <p>peccatum. culpa. crimen. uitia. error.</p>
+        <p>promitto. polliceor. recipero. spondeo. confirmo. fidem meam interpono.</p>
+        <p>percussit. uibrauit. iaculatus est. ammentauit. telum contorsit. hastam uibrauit. ferrum direxit.</p>
+        <p>pollutum. foedatum. deturpatum. inquinatum. commaculatum. dehonestatum.</p>
+        <milestone unit="page" n="p. 441 Barwick" xml:id="MIDU94RS4SPBX4DXNXB"/>
+        <p>propere. praepropere. mature. cito. ocius. celerius. ocissime. uelocius. uelociter. nauiter. raptim. cursim. agiliter. properanter. festinanter. strictim. summatim. breuiter. compe<supplied>n</supplied>dio. sensim. caute. leuiter. subtiliter. circumspecte. consideranter. paulatim. minutatim. particulatim. pedetemtim. statim. mox atque ilico. in continenti.</p>
+        <p>quousque. usquequo. quousque tandem. quamdiu. quem ad finem. quorsus. quam in partem. quantum pertinet.</p>
+        <p>quare. cur. quid ita.</p>
+        <p>quapropter. quam ob rem. quocirca. itaque.</p>
+        <p>quoniam. quo nunc. quia. quatenus. quod. quando.</p>
+        <p>quasi uero.</p>
+        <p>repente. ex inprouiso. de inprouiso. subito. inopinato.</p>
+        <p>reiecti. confusi. exturbati. dissipati. dispersi. indigesti. permixti. perturbati.</p>
+        <p>relatio. conspiratio. consensio. coniuratio. coitio. coortio. conuentus. concursus. concilium. coetus. circuitus.</p>
+        <p>refertus. pinguis. obesus. crassus. fartus. saginatus.</p>
+        <p>resecare. exacerbare. exulcerare.</p>
+        <p>reputat. reminiscitur. recogitat. resipiscit. recipit animum. redit ad mentem. reuertit ad sanitatem; regreditur.</p>
+        <p>reprehendit. inprobat. uituperat. obicit. obtrectat. arguit. uitio dat. criminatur. incusat. insimulat. inuehitur.</p>
+        <p>repugnat. reclamat. resistit. renititur. reluctatur. refragatur. detinet. deprehendit. manum inicit.</p>
+        <p>refellit. refutat. redarguit. reuincit.</p>
+        <p>redit. remeat. reuertit. reuertitur. regreditur. recedit. pedem refert.</p>
+        <milestone unit="page" n="p. 442 Barwick" xml:id="MIDCSAMLBDPKA1H8Z1"/>
+        <p>risus. rictus. cachinnus. inrisio.</p>
+        <p>restagnat. redundat. refluit. reuoluitur. recidit. responsat. reciprocat. referuescit. recrudat. repudiat.</p>
+        <p>rogare. quaerere. orare. petere. precari. poscere ueniam. obsecrare. supplicare. implorare. inuocare.</p>
+        <p>recusat. respuit. rennuit.</p>
+        <p>resonat. resultat. remurmurat. respondet.</p>
+        <p>reuenit. subsedit. siluit. remansit. resedit. superauit. residuum erat. reliquum fuit; superamentum; superfluum.</p>
+        <p>res ciuilis. ius. lex. res militaris. res castrensis. res bellica. res hostilis. res tumultuaria. res marina. res nautica. res naualis. naualia. commeatus.</p>
+        <p>ratis. nauis. classis. carina. nauigium pelagium; amnicum.</p>
+        <p>res publica. urbs. patria. ciuitas. moenia. populus. Quirites. plebs. tribus. curia. senatus.</p>
+        <p>rupes. petra. saxa. scopuli. scrupuli. cautes.</p>
+        <p>rem diuinam facit. numina propitiatur. deos placat. consulit exta.</p>
+        <p>res diuinae. religiones. sacra. sacrificia. exta. caerimoniae. puluinaria. hostiae. uictimae.</p>
+        <p>recessus. secessus. cortina. Capitolium. adyta. delubra. templa. aedes. fana. tecta deorum.</p>
+        <p>rudentes. restes. lineae. funes. tomices. halciae.</p>
+        <p>statio. ergasterium. officina. pila. taberna. fornax. fornacula. caminum. fornus. clybanum.</p>
+        <p>sustinet. sustentat. agit. regit. agitat. officio fungitur. uice fungitur. munere fungit. patribus fungit. procurat. praesidet. subigit. coercet. cohibet. continet. conpescit. infrenat. inhibet. regit. supprimit. domat.</p>
+        <p>summus uir. paratus. doctus. perfectus. eruditus. instructus. splendidus. clarus. notus. generosus. inlustris. insignis. nobilis. elegans. lectus. nitidus. cautus. <milestone unit="page" n="p. 443 Barwick" xml:id="MIDQ016VSGBPSZRQ5XP"/> ornatus. probatus. honestus. honoratus. spectatus. probatus. celeber. memorabilis. peruagatus fama. peruagatae opinionis.</p>
+        <p>scio. noui. memini. memor sum. gnarus sum. certus sum. teneo. intellego. retineo. recordo. respicio. perspicio. uideo. specto. cerno. tueor. animaduerto. non me fugit. non me fallit. non me praeterit. non sum inscius. non sum ignarus.</p>
+        <p>sedet animo. persuasum est mihi. liquet mihi. palam est mihi. dubium mihi non est. certum scio. certum habeo. pro certo habeo.</p>
+        <p>signa. argumenta. indicia. testes. notae. uestigia. coniecturae. suspiciones.</p>
+        <p>stipes. truncus.</p>
+        <p>stips. strena.</p>
+        <p>segnis. remissus. languidus. aeger. aegrotus. inbecillus. tabidus. pallidus. liuidus. securus. neglegens. indiligens. incautus. socors. nactor. incultus. inconsideratus. inprouidus. incognitus. stultus. stolidus. stupens. fatuus. morosus. insipiens. excors. hebes. obtusus.</p>
+        <p>subtilis. distinctus. pressus. elegans. comis. adstrictus. breuis. concinnus. affabilis. uenustus. simplex. ingenuus. apertus. bonus. candidus. albus. lucidus. dexter. generosus. patricius.</p>
+        <p>saluus. sospes. incolomis. integer. inuiolatus. intactus. incorruptus.</p>
+        <p>simile. par. idem. geminum. duplex. instar. exemplar.</p>
+        <p>senatus. curia. patres. ordo amplissimus. summum consilium.</p>
+        <p>spem attulit; iniecit; fecit; ostendit; dedit; praebuit. inicit metum. incussit formidinem.</p>
+        <p>scaeuus. sinister. ferus. ferox. crudelis. inportunus. carnifex. trux. atrox. asper. acerbus. inmisericors. inmanis. impius. inmitis. inhumanus. inplacabilis. inexorabilis. barbarus. truculentus. siluester. agrestis. saxeus.</p>
+        <milestone unit="page" n="p. 444 Barwick" xml:id="MID9E0G6MUMBNLDWOAO"/>
+        <p>subornat. submittit. subponit. comparat. instruit. impellit. instigat. substituit. sufficit. subdit. subicit. subrogat. subsortitur.</p>
+        <p>sternunt. ruunt. cadunt. nutant.</p>
+        <p>sepultus. humatus. conditus. funeratus. supremo honore adfectus.</p>
+        <p>sordes. squalor. inluuies. tabes. pallor. macies.</p>
+        <p>solitudo. uastitas.</p>
+        <p>sacer. sanctus. inlibatus. inaccessus.</p>
+        <p>subripuit. subtraxit. conpilauit. furatus est. intercepit. interuertit.</p>
+        <p>sui arbitrii. sui iuris. sui domini. suae potestatis.</p>
+        <p>salutat. oblectat. inlicit. hortatur. prouocat. sollicitat. suadet. persuadet. inducit. implicat. inretitat. inescat. inretit. circumscribit. circumuenit. praemiis corrumpit.</p>
+        <p>subito. statim. extemplo. ilico. mox. repente. confestim. continenti. ex continenti. ex inprouiso. ex inopinato. ex insperato. praeter exspectationem.</p>
+        <p>simultas. inimicitia. offensio. dissensio. lis. ira. iurgium. mala gratia. discordia.</p>
+        <p>siccus. sobrius. stemulis. abstemus. abstemius.</p>
+        <p>sordet. absordet. obsolescit. abhorret. displicet.</p>
+        <p>sterilis. infecundus. aridus. siccus. squalidus. infrugis. sine fruge.</p>
+        <p>solacium. oblectamentum. requies. inquamentum. thalamus. cubiculum. specus. speculum. latebrae. cubile. conclaue. antrum. secretum. solitudo. abditus locus.</p>
+        <p>selesses. seditio. turbatio. secessus. tumultus.</p>
+        <p>sparum. tinctor. scutum. clipeum. parma. cetra.</p>
+        <p>saeculum. aetas. tempus. spatium. lustrum. sempiternum. aeternum. perpetuum. per omne aeuum.</p>
+        <p>sceptrum. diadema. stemma. uitta.</p>
+        <p>societas. amicitia. pax. foedus. concordia. indutiae.</p>
+        <milestone unit="page" n="p. 445 Barwick" xml:id="MIDINZOZTHGWGDA1KSA"/>
+        <p>sic fertur. sic habetur; dicitur; creditur; uidetur; ducitur; putatur; existimatur.</p>
+        <p>struxit. munit. fabricauit. molitus est. machinatus est. commentus est. excogitauit. inuenit. repperit.</p>
+        <p>sudum. purum. lucidum. nudum. clarum. liquidum. limpidum.</p>
+        <p>somno pressus. somno deditus. somno grauatus. somno altiore conpressus; densiore; grauiore.</p>
+        <p>sellulani. opifices. artifices. redemptores. institores. scrutarii. grytarii. mangones. copones. dardanarii.</p>
+        <p>sinus. secessus. locus abditus.</p>
+        <p>splendet. micat. fulget. coruscat.</p>
+        <p>stupet. alget. tepet. friget. marcet. torpet. sensu caret. obticuit. obduruit. obriguit. obstrepuit. obstipuit. obmutuit.</p>
+        <p>stuprat. corrumpit. uitiat. uiolat. deuirginat.</p>
+        <p>suauis quies. uigiliae. excubiae. stationes. insomnium. inquietudo. pernoctatio.</p>
+        <p>sedare. mulcere. mitigare. placare.</p>
+        <p>scitus. uenustus. urbanus. facetus. dicax. lepidus. decens. festus. bellus. comis. gratus. laetus. elegans.</p>
+        <p>subitaneo. repentino. tumultuario.</p>
+        <p>statura. proceritas. dignitas corporis. species. amplitudo.</p>
+        <p>supplex. summissus. humilis. abiectus. deiectus. pauidus. tremulus. informis.</p>
+        <p>sordidum. obsoletum. oblitteratum. eluuium.</p>
+        <p>spernitur. in contemptu habetur. pro nihilo ducitur.</p>
+        <p>separat. selegit. secernit. seponit. segregat. <del>secernit</del> seiungit.</p>
+        <p>si libet. si uidetur. si placet. si uacat. si commodum est. si fert animus. si fert uoluntas.</p>
+        <p>sublime. elatum. editum. altum. excelsum. eminens.</p>
+        <p>sancte. caste. pure. pudice. religiose. uerecunde.</p>
+        <p>stat sententia. sedet animo. persuasum est.</p>
+        <milestone unit="page" n="p. 446 Barwick" xml:id="MIDD1A0SRXPNWCLRWO"/>
+        <p>sauciatus. confossus. contrucidatus. fractus. debilitatus. uulneratus. confectus.</p>
+        <p>tamquam. ceu. perinde. proinde. ac si. ac uelut.</p>
+        <p>transfugiunt. transeunt. deducunt. decedunt. tradunt.</p>
+        <p>tum. hinc. illinc. interdum. modo. nunc.</p>
+        <p>tum demum. tum deinde. tum denique.</p>
+        <p>temporis uigore; statu; habitu.</p>
+        <p>tranquillum. placidum. quietum. lene. mite. serenum.</p>
+        <p>temulentus. uinolentus. ebrius. umore deuictus.</p>
+        <p>templa. delubra. fana. arae. foci. altaria.</p>
+        <p>turpis. foedus. inhonestus. flagitiosus. deformatus. informis.</p>
+        <p>turba. turbatio. tumultus.</p>
+        <p>timidus. <del>tepidus</del> stupidus. trepidus. pauidus. metu territus. formidulosus.</p>
+        <p>tenebo. retinebo. uincam. palmam feram. superabo.</p>
+        <p>timorem intulit. iniecit formidinem. incussit metum. inmisit pauorem.</p>
+        <p>terga dant. terga uertunt. cedunt. fugantur. funduntur. inclinant se. pedem referunt.</p>
+        <p>temptare. experisci. experiri. periculum facere.</p>
+        <p>tulit praemium. cepit fructum; honorem. adfectus est honore. ornatus; donatus honore. conlaudatus opere. pretium consecutus.</p>
+        <p>transit. transcendit. egreditur. transuehitur. transfertur. transportatur.</p>
+        <p>tribuit. dat. largitur. concedit. gratificatur. communicat. impertit. diuidit.</p>
+        <p>timide. caute. timenter. diffidenter. sensim. consideranter. circumspecte. subtiliter.</p>
+        <p>toga. praetexta. sella curulis. iurisdictio. uirgae. secures. fasces. lictores. apparitores. paritores.</p>
+        <p>tolerabiliter. studiose. libenter. enixe. eximie. sedulo. obsequenter. impense. cupide. ex animo. summa uoluntate. prona uoluntate.</p>
+        <milestone unit="page" n="p. 447 Barwick" xml:id="MIDCP2JA0XVXEZF7DHL"/>
+        <p>tribunal. pro rostra. solium. concilium. potestas. imperium. regnum. dictatura. consulatus. proconsulatus. praetura. censura.</p>
+        <p>tentoria. tabernae. casae. caniuae.</p>
+        <p>teter. sordidus. difficilis. dirus. durus. tenax. malignus. inliberalis. angusti animi; humilis; minuti. spurcus. inmundus. pollutus. inquinatus.</p>
+        <p>tractabile. pronum. procliue. facile. expeditum.</p>
+        <p>tumulus. monumentum. memoria. Mausoleum. sarcofagum.</p>
+        <p>tractatus. rumores. aurae. sermones. famae. opiniones.</p>
+        <p>tyrannus. rex. regnator. imperiosus.</p>
+        <p>uescitur. pascitur. depascitur. pabulatur. alitur.</p>
+        <p>uulgare. populare. plausibile. plebeium.</p>
+        <p>uastare. populare. deripere. praedari.</p>
+        <p>uendibile. adpetibile. uile.</p>
+        <p>uenti. procellae. tempestas. hiems. uis caelestis. uis marina. uis belli.</p>
+        <p>uastitas. strues. strages. congeries. agger. moles. aceruus. cumulus.</p>
+        <p>ueretur. timet. metuit. formidat. horret. pauet. extimescit.</p>
+        <p>uolucer. praeceps. praeueniens. praeuertens. praecedens. anteuolans.</p>
+        <p>uolumen. liber. tomus.</p>
+        <p>ut res est. ut apparet. ut audiui. ut accepi. ut cognoui. ut sensi. ut didici. ut comperi. ut intellexi. ut certior factus sum. ut resciui.</p>
+        <p>ueri simile. credibile. possibile.</p>
+        <p>uanus. uecors. inanis <del>sibi</del>. gloriosus. uentosus. popularis. ambitiosus. famigeratus.</p>
+        <p>ut apparet. ut ostenditur. ut palam est. ut declaratur. ut satis liquet.</p>
+        <p>uociferat. quiritat. procurrit. clamat. clamitat. proclamitat. testificatur. suppetias orat. inplorat auxilium.</p>
+        <milestone unit="page" n="p. 448 Barwick" xml:id="MIDPKNYZK987DIMELS"/>
+        <p>ualde. oppido. nimio.</p>
+        <p>uades. praedes. receptores. fideiussores. sponsores. expromisores. satisdatores. mandatores. pollicitatores praesentiae.</p>
+        <p>ut res tulit. ut res suasit. ut res exegit. ut res postulauit. ut res poposcit. ut res duxit. ut res desiderauit. ut conuenit. ut expediuit. ut oportuit. ut aequum fuit. ut par fuit. ut decuit. ut rectum erat.</p>
+        <p>uiriliter. fortiter. potenter. constanter. audacter. iuueniliter.</p>
+        <p>uehementius. cupidius. acrius. ardentius. instantius. flagrantius. pertinacius. impensius. uiolentius. inmoderatius. peculiariter.</p>
+        <p>uox magna; plena; grauis; solida; clara; candida; pura; liquida; lucida.</p>
+        <p>uallat. firmat. munit. praecipit. circumdat. cingit.</p>
+        <p>ualde dulcis; suauis; modulatus; moderatus.</p>
+        <p>uesci. edere. esse. cibari. cibum capere.</p>
+        <p>uinulentus. temulentus. ebriosus. potulentus.</p>
+        <p>uel bibere. potare. sauire. epulari. conuiuari. satiari. satur fieri. saturari. expleri. repleri. pulmento referciri.</p>
+        <p>uigilans. siccus. sobrius. abstemius.</p>
+        <p>ualetudo. uitium. morbus. aegritudo corporis. languor. infirmitas. inbecillitas. offensio. lues. pestis.</p>
+        <p>ueneratur. adorat. precatur. orat. optat. obsecrat. supplicat. inuocat. pacem poscit.</p>
+        <p>uentilata. audita. scita. renuntiata. relata. comperta. explorata.</p>
+        <p>usu digna. uidenda. adpetenda. aspicienda. adfectanda. sectanda. admiranda.</p>
+        <p>uexat. laedit. lacerat. laniat. quassat. caedit. mulcat. uerberat. adfligit. conculcat. adflictat. frangit. dissoluit. disturbat. dispergit. diuellit. discruciat. dilaniat.</p>
+        <p>uallat. locat. condit. constituit. fundamenta iacit. auget. propagat. amplificat. extendit. dilatat.</p>
+        <milestone unit="page" n="p. 449 Barwick" xml:id="MIDHZYE2AKRCTOKCRUK"/>
+        <p>uellit. uellicat. lacessit. corripit. detrahit. uituperat. denotat. laniat. lacerat. uncinat.</p>
+        <p>uertices. iuga. culmina. cacumina. fastigia.</p>
+        <p>uerbera. ungulae. ignes. eculei. fidiculae. tormenta. poenae. quaestiones.</p>
+        <p>ui. manu. necessitate. imperio. ministerio.</p>
+        <p>uellicat. uiolat. insultat. perturbat.</p>
+        <p>uelocitas. pernicitas. celeritas. leuitas. facilitas. agilitas.</p>
+        <p>uis corporis. uires.</p>
+        <p>ualidus. neruosus. lacertosus. robustus. uastus. magnificus. grandis. excelsus. editus. altus. procerus. sublimis. eminens.</p>
+        <p>uinculum. catena. carcer. neruus. custodia.</p>
+        <p>uoluntas. mens. sensus. animus. consilium. iudicium. arbitrium. sententia. propositum. dispositio. ordinatio. conprehensio.</p>
+        <p>uaria. dubia. diuersa. incerta. fortuita. casualia. momentaria.</p>
+        <p>uicini. accolae. proximi. adfines. consobrini. propinqui. parentes. finitimi.</p>
+        <p>umbrae. animae. manes. ossa. inferiae. sepulchra. cineres.</p>
+        <p>ulcisci. persequi. uindicare. poenas exigere. punire. damnare. poena adfligere. multare.</p>
+        <p>usitatum. solitum. adsuetum. cotidianum. crebrum. adsiduum. uulgare. frequens. familiare.</p>
+        <p>uitiauit. adulterauit. attaminauit. uiolauit. contaminauit. corrupit. stuprauit.</p>
+        <p>ueru. ensis. gladius. spatha. sica. mucro. hasta. lancea. uacilla.</p>
+      </div>
+    </body>
+  </text>
+</TEI>
