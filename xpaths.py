@@ -16,13 +16,13 @@ def compute_xpath(element):
     for p in path[::-1]:
         if p is not None:
             _path.append("tei:"+p.tag.replace("{http://www.tei-c.org/ns/1.0}", ""))
-            if p.get("n") is not None and p.get("type") is not None:
+            if p.get("n") is not None and (p.get("type") is not None or p.tag.endswith("}div")):
                 _path[-1] = _path[-1]+"[@n='$"+str(cnt_n)+"']"
                 cnt_n += 1
     return "/".join(_path)
 
 
-files = glob("sources/*/*.xml")
+files = sorted(glob("sources/dlt*.xml"))
 
 data = ["\t".join(["Filename"] + ["Xpath"]*3)]
 for file in files:
@@ -34,6 +34,7 @@ for file in files:
         raise E
 
     divs = xml.xpath("//*[@type and @n]", namespaces=XPATH_NAMESPACES)
+    divs += xml.xpath("//tei:div[@n and not(@type)]", namespaces=XPATH_NAMESPACES)
     divs += xml.xpath("//tei:p[@n]", namespaces=XPATH_NAMESPACES)
 
     if len(divs) == 0:
