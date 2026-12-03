@@ -62,8 +62,9 @@
 
   <!-- loose text directly inside a <div> that also holds blocks: wrap each run in <p> -->
   <xsl:variable name="blocks" select="('head','p','div','lg','l','sp','ab','list','figure','argument','opener','closer','salute','trailer','bibl','listPerson')"/>
-  <xsl:template match="text//div[node()[self::text()[normalize-space()]] and *[local-name() = $blocks]]">
+  <xsl:template match="text//div[node()[self::text()[normalize-space()]] and *[local-name() = $blocks]]" priority="2">
     <div>
+      <xsl:call-template name="top-div-type"/>
       <xsl:apply-templates select="@*"/>
       <xsl:for-each-group select="node()" group-adjacent="boolean(self::*[local-name() = $blocks])">
         <xsl:choose>
@@ -76,6 +77,22 @@
       </xsl:for-each-group>
     </div>
   </xsl:template>
+
+  <!-- a top-level div of the body needs @type: one anonymous wrapper = the edition, several = text parts -->
+  <xsl:template name="top-div-type">
+    <xsl:if test="parent::body and not(@type)">
+      <xsl:attribute name="type" select="if (count(../div) = 1 and not(@n)) then 'edition' else 'textpart'"/>
+    </xsl:if>
+  </xsl:template>
+  <xsl:template match="text/body/div[not(@type)]" priority="1">
+    <div>
+      <xsl:call-template name="top-div-type"/>
+      <xsl:apply-templates select="@* | node()"/>
+    </div>
+  </xsl:template>
+
+  <!-- @subtype is only allowed with @type: the subtype becomes the type -->
+  <xsl:template match="@subtype[not(../@type)]"><xsl:attribute name="type" select="."/></xsl:template>
 
   <xsl:template match="figure/graphic">
     <p><ref type="image" target="{@url}"/></p>
