@@ -32,8 +32,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
          <projectDesc>
@@ -80,7 +80,7 @@
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0132.stoa003.digilibLT-lat1">
          <div type="cap" n="1">
             <head>I De raphano</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Raphano calidam inesse uirtutem omnium medicorum opinione compertum est; 
           <milestone unit="par" n="2"/> sed et nobis intellegere licet de usu ipsius. 
           <milestone unit="par" n="3"/> Cur enim mixta cum cibis ceteris sola de stomacho ructus eiciat, nisi quia prima concoquitur?
@@ -95,7 +95,7 @@
          </div>
          <div type="cap" n="2">
             <head>II De apio</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Apii quoque calida uis tradita est quam de indicio licet colligas. 
           <milestone unit="par" n="2"/> Nulla enim alia res fortius uel urinae difficultates resoluit uel feminarum menstruis imperat. 
           <milestone unit="par" n="3"/> Vnde mirari necesse est quod a quibusdam imperitis indifferenter adiuncta aquae calidae febricitantibus detur, quando res calida calorato malo addita magis accendat ardorem, nisi uel strictura stomachi uel praeclusa praecordia relaxanda sunt, ut priore in loco causa ponatur unde etiam ipsa febris exoritur. 
@@ -111,7 +111,7 @@
          </div>
          <div type="cap" n="3">
             <head>III De ruta</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Rutam ualde hominibus salutarem testantur tot antidota medicorum qui de eius nomine gloriantur.
           <milestone unit="par" n="2"/> E quibus unum non inutile exponam repertum in Aegyptia Iouis ciuitate, Diospoli, atque inde adhuc Diospoliticum dictum diapeganon. 
           <milestone unit="par" n="3"/> Stomachum excitat; digestionem accommodat; aluum mollit; bilem extenuat; uitia pectoris, lateris, iecoris ac renum mitigat.
@@ -132,7 +132,7 @@
          </div>
          <div type="cap" n="4">
             <head>IIII De coriandro</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Non dubitanter coriandro refrigeratrix potestas datur, non tamen simplex, ut prudentissime Galeno uidetur, sed cui quaedam portio austeritatis inmixta sit, inde quod quaedam ex eo uitia curantur quae numquam omnino sanaret, si sola uirtute frigida niteretur. 
           <milestone unit="par" n="2"/> Cum melle et uua passa tritum et impositum omnes tumores collectionesque compescit.
           <milestone unit="par" n="3"/> Praecipue tamen isto genere medicaminis doloribus testium subuenitur. 
@@ -146,7 +146,7 @@
          </div>
          <div type="cap" n="5">
             <head>V De malua</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Maluam molliendi dissoluendique naturam esse sortitam Graeco uocabulo licet credas. 
           <milestone unit="par" n="2"/> Nam <foreign xml:lang="grc">ἀπὸ τοῦ μαλάσσειν</foreign> malaches nomen accepit. 
           <milestone unit="par" n="3"/> Interaneis itemque uesicae prosunt in cibo sumptae.
@@ -164,7 +164,7 @@
          </div>
          <div type="cap" n="6">
             <head>VI De cucurbita</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Veteres medici de cucurbita ita senserunt ut eam aquam dicerent coagulatam. 
           <milestone unit="par" n="2"/> Galenus humidae putat uirtutis et frigidae. 
           <milestone unit="par" n="3"/> Idque ex eo probat quod in cibo sumpta stomachum relaxat, bibendi desideria non excitat. 
@@ -184,7 +184,7 @@
          </div>
          <div type="cap" n="7">
             <head>VII De atriplice</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Atriplex humidae atque frigidae substantiae holus est; amplius tamen ex humido possidet. 
           <milestone unit="par" n="2"/>Et est illi, sicut maluae, facilis sucus ad lapsum.
           <milestone unit="par" n="3"/>Inde in cibo sumptus indubitate uentrem resoluit.
@@ -198,7 +198,7 @@
          </div>
          <div type="cap" n="8">
             <head>VIII De lapatio</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Lapatium calidae et austerae uirtutis est et ideo in cibo sumptum uentrem reprimit, stomachum confirmat, ructus excitat, confundit urinam. 
           <milestone unit="par" n="2"/>Cum fimo gallinaceo tunsum paniculas rumpit. 
           <milestone unit="par" n="3"/>Semen ex aqua uel uino potum dysentericis subuenit. 
@@ -209,7 +209,7 @@
          </div>
          <div type="cap" n="9">
             <head>VIIII De blito</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Quibusdam bliti natura iners et sine acrimonia uisa est. 
           <milestone unit="par" n="2"/>Ventrem usque ad choleram plerumque conturbat.
           <milestone unit="par" n="3"/>Hippocrates praecepit ad sistenda nimia menstrua feminarum in cibo dandum. 
@@ -220,7 +220,7 @@
          </div>
          <div type="cap" n="10">
             <head>X De beta</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> 
                <gap/> iecore laborantibus et spleneticis cum sinapi utilissime esui datur. 
           <milestone unit="par" n="2"/>Ignes sacros et quae adusta sunt cum alumine inlita restinguit.
@@ -230,7 +230,7 @@
          </div>
          <div type="cap" n="11">
             <head>XI De lactuca</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> 
                <gap/> est autem illis natura frigida, non tamen noxii frigoris, ceterum nec usui esse potuissent; 
           <milestone unit="par" n="2"/>uerum medium temperatumque sortitae rigorem praestant, aestatis ardores releuant, fastidio languidos ad cibum prouocant, sanguinem adquirunt. 
@@ -245,7 +245,7 @@
          </div>
          <div type="cap" n="12">
             <head>XII De intibo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Satiuis intibis styptica, ut medici aiunt, et austera natura est. 
           <milestone unit="par" n="2"/>Ideo et stomacho accommodata sunt et uentrem restringunt cocta maxime et cum aceto data. 
           <milestone unit="par" n="3"/>Et thoracis ardores et oculorum epiforas et podagras cum polenta optime leniunt. 
@@ -259,7 +259,7 @@
          </div>
          <div type="cap" n="13">
             <head>XIII De nasturcio</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Natura nasturcio caustica est et tamen usum uenerium uidetur inhibere eadem fortasse ratione qua etiam ruta nimia ui caloris semen genitale consumit. 
           <milestone unit="par" n="2"/>Fermento mixtum et appositum furunculos itemque carbunculos prouocata suppuratione disrumpit. 
           <milestone unit="par" n="3"/>Sucus inlitus capillis fluentibus prodest. 
@@ -279,7 +279,7 @@
          </div>
          <div type="cap" n="14">
             <head>XIIII De eruca</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Calidae quidem non tamen nimium austerae ignitaeque uirtutis est eruca. 
           <milestone unit="par" n="2"/>Inde uenerem maxime stimulat in cibo sumpta et digestiones adiuuat et urinam mouet.
           <milestone unit="par" n="3"/>Lactucae quoque optime in cibo iungitur ut rigori par feruor admixtus temperamentum salubre componat. 
@@ -294,7 +294,7 @@
          </div>
          <div type="cap" n="15">
             <head>XV De pepone</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Melonis usus est quidem gratior, uerum difficile concoquitur propter naturalem rigorem. 
           <milestone unit="par" n="2"/>Et ideo nonnulli cum aceto sumunt, puleium ei et cepas admiscent, quo nocitura uis frigoris temperetur. 
           <milestone unit="par" n="3"/>Pepo in cibo leuior. 
@@ -308,7 +308,7 @@
          </div>
          <div type="cap" n="16">
             <head>XVI De cucumere</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Cucumis et ipse naturae frigidae reperitur, uentrem resoluit, stomacho accommodatus est, quibus anima linquitur odore succurrit. 
           <milestone unit="par" n="2"/>Folia eius ex uino trita uulneribus medentur quae caninus morsus impresserit. 
           <milestone unit="par" n="3"/>Semen ex dulci uino datum uesicae laboranti facilem praestat urinam. 
@@ -317,7 +317,7 @@
          </div>
          <div type="cap" n="17">
             <head>XVII De carduo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Carduo natura mordax et subaustera est. 
           <milestone unit="par" n="2"/>Ideo sucus eius alopecias ex capite depellit; 
           <milestone unit="par" n="3"/>stomachum iacentem, si non auidius sumatur, erigit et recomponit.  
@@ -334,7 +334,7 @@
          </div>
          <div type="cap" n="18">
             <head>XVIII De allio</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Magna uis allio, et ideo ex eo est maxima utilitas.
           <milestone unit="par" n="2"/>Omnibus quippe perniciosis hominum malis uehementer resistit. 
           <milestone unit="par" n="3"/>Serpentes et scorpiones, itemque alias latentes bestias odore solo fugat;
@@ -360,7 +360,7 @@
          </div>
          <div type="cap" n="19">
             <head>XVIIII De papauere</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Capita eius et folia decocta meconion faciunt, medicamentum contra ea corporis uitia quae medio rigore sunt sananda.  
           <milestone unit="par" n="2"/>Sucus cum rosacio mixtus dolorem aurium mitigat.
           <milestone unit="par" n="3"/>Folia decocta et cum rosacio trita morbis articularibus optime inlinuntur.
@@ -373,7 +373,7 @@
          </div>
          <div type="cap" n="20">
             <head>XX De satureia</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Satureiae calida uis et prope ignita est. 
           <milestone unit="par" n="2"/>Vnde illi et nomen inditum credunt quod pronos faciat in uenerem.
           <milestone unit="par" n="3"/>Ideo et grauidae prohibentur eam in cibo sumere. 
@@ -386,7 +386,7 @@
          </div>
          <div type="cap" n="21">
             <head>XXI De porro</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Porro capitato ad multa corporis uitia Hippocrates usus est. 
           <milestone unit="par" n="2"/>Sucum eius sanguinem reicientibus etiam solum bibendum dedit, quamuis ceteri cum galla uel turis farina dandum censuissent.
           <milestone unit="par" n="3"/>Vuluas contractas eodem suco resoluit.
@@ -413,7 +413,7 @@
          </div>
          <div type="cap" n="22">
             <head>XXII De ocimo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>De uirtute ocimi penes medicos opinio incerta est. 
           <milestone unit="par" n="2"/>Nam qui auctore Chrysippo criminantur haec eius uitia percensent, quod sit stomacho inutile, quod oculos hebetet, quod insaniam faciat, iecori obsistat et ideo capram genus hoc herbae numquam omnino contingere. 
           <milestone unit="par" n="3"/>Addunt praeterea, si tritum lapide contegatur, scorpiones gigni; 
@@ -426,7 +426,7 @@
          </div>
          <div type="cap" n="23">
             <head>XXIII De nepeta</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Nepetam Graeci calamintham uocauerunt, nostri uulgo nepetam dicunt. 
         <milestone unit="par" n="2"/>Magnae uirtutis et uehemens in calore est. 
         <milestone unit="par" n="3"/>Vnde etiam nobilissimis antidotis meruit ascribi, e quibus unum quod hodieque diacalaminthes a medicis praedicatur publicandum putaui: 
@@ -438,7 +438,7 @@
          </div>
          <div type="cap" n="24">
             <head>XXIIII De menta</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>De menta quoque quae potuimus adnotare subiecimus. 
           <milestone unit="par" n="2"/>Labentem animum odoris efficacia recreat. 
           <milestone unit="par" n="3"/>Stomacho nihil concupiscenti fastidium detrahit.
@@ -451,7 +451,7 @@
          </div>
          <div type="cap" n="25">
             <head>XXV De feniculo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Calidam uim feniculo insitam non tamen simplicem sed cui etiam austeritas mixta sit gustus ostendit, et multa praeterea per quae uel soluendi uel extenuandi uel etiam siccandi exprimit potestatem. 
           <milestone unit="par" n="2"/>Traditum in libris et serpentes annuam senectutem feniculi gustatione deponere et oculorum caliginem suco eius excludere.
           <milestone unit="par" n="3"/>Vnde intellegi datum est easdem uirtutes et corporibus humanis utiles esse, sicuti postea experimenta docuerunt. 
@@ -471,7 +471,7 @@
          </div>
          <div type="cap" n="26">
             <head>XXVI De holisatro</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Scorpionum ictibus et morsui canis semen eius ex uino datum occurrit. 
           <milestone unit="par" n="2"/>In mulso decoctum atque potum difficultatibus urinae medetur.
           <milestone unit="par" n="3"/>Tormenta uentris et ceteras intestinorum querelas eodem modo sanat.
@@ -482,7 +482,7 @@
          </div>
          <div type="cap" n="27">
             <head>XXVII De cepa</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>De uirtute ceparum inter medicos nonnulla diuersitas est:  
           <milestone unit="par" n="2"/>Dioscorides putat ex cibo earum sitim accendi, inflationes fieri, caput praegrauari. 
           <milestone unit="par" n="3"/>Galenus existimat his demum qui felliti uideantur esse contrarias, ceterum flegmate laborantibus etiam utiles asseuerat. 
@@ -507,7 +507,7 @@
          </div>
          <div type="cap" n="28">
             <head>XXVIII De anetho</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Anetho etsi calida uis traditur, non est tamen plurimum feruens nec austera, uerum habet aliquam in se etiam molliendi potestatem, si Graecis auctoribus credimus, etiam nutriendi: 
           <milestone unit="par" n="2"/>nullum denique athletarum cibum sine anetho esse patiuntur. 
           <milestone unit="par" n="3"/>Aegrotantibus prodest cum ex oleo tepefactum cerebro infunditur.
@@ -525,7 +525,7 @@
          </div>
          <div type="cap" n="29">
             <head>XXVIIII De sinapi</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Pythagoras, inter ea quae propter uirtutem et efficaciam laudat, primum sinapi locum assignat. 
           <milestone unit="par" n="2"/>Cuius naturam medici uolunt esse thermanticam, hoc est caloratam, leptynticam, quae quod inuenit extenuet, epispasticam, quae quod comprehendit adducat.
           <milestone unit="par" n="3"/>Merito ergo sucus eius in quo omnis uirtus est constituta tantis tamque numerosis corporum uitiis praestat auxilium: 
@@ -550,7 +550,7 @@
          </div>
          <div type="cap" n="30">
             <head>XXX De cauliculo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Cato tradit populum Romanum sexcentis fere annis medicina brassicae usum.  
           <milestone unit="par" n="2"/>Nondum enim in urbem commeauerant medici, qui in artem redegerunt quemadmodum magno sanitas constaret et peregrina pigmenta secum attulerunt ut illis imponerent pretia quae uellent.
           <milestone unit="par" n="3"/>Ceterum militares uiri gloriosas cicatrices gratuito holere curabant, eodem horto usi ad salutem dum illos pascit et sanat.
@@ -591,7 +591,7 @@
          </div>
          <div type="cap" n="31">
             <head>XXXI De asparago</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Asparago inest et caloris aliquantum sed illi etiam styptici uigoris temperatura miscetur.  
           <milestone unit="par" n="2"/>Inde stomacho laborantibus cibus utilior. 
           <milestone unit="par" n="3"/>Transit in antidoti uicem si cum cymino, oleo, sale ieiunis offeratur.
@@ -606,7 +606,7 @@
          </div>
          <div type="cap" n="32">
             <head>XXXII De armoracia</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Calida est armoraciae uirtus et ideo in cibo sumpta copiosam effundit urinam. 
           <milestone unit="par" n="2"/>Incitat etiam menstrua feminarum.
           <milestone unit="par" n="3"/>Stomacho utilis ex aceto data.
@@ -619,7 +619,7 @@
          </div>
          <div type="cap" n="33">
             <head>XXXIII De pastinaca</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Pastinacae uis omnis in radice et in semine constituta est. 
           <milestone unit="par" n="2"/>Aqua mulsa in qua radix decocta est potui data iocineris et lienis querelas, lumborum et renum uitia compescit.
           <milestone unit="par" n="3"/>Dysentericis etiam uetustis utilis radix in lacte decocta.
@@ -635,7 +635,7 @@
          </div>
          <div type="cap" n="34">
             <head>XXXIIII De napo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Non unam eandemque uirtutem in omnibus napis experta medicina est. 
           <milestone unit="par" n="2"/>Hoc enim quod angulosis foliorum caulibus ad anethi similitudinem floret, uesicae laboranti, itemque cessantibus menstruis feminarum decoctum ex aqua mulsa utile existimant.
           <milestone unit="par" n="3"/>Per quae non dubie ostenditur calidam possidere uirtutem.
@@ -646,7 +646,7 @@
          </div>
          <div type="cap" n="35">
             <head>XXXV De rapo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Rapa Democritus tamquam contraria corpori damnat. 
           <milestone unit="par" n="2"/>Putat enim ex his inflationes stomachi excitari.
           <milestone unit="par" n="3"/>Contra Diocles itemque Dionysius etiam necessaria existimant propter eas uirtutes quae subiectae sunt:
@@ -663,7 +663,7 @@
          </div>
          <div type="cap" n="36">
             <head>XXXVI De thymo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Thymum inter haec recte ponitur quae uirtutem calidam simul austeramque sortita sunt.  
           <milestone unit="par" n="2"/>In cibo sumptum caliginem discutit, lumbricos interimit, urinam impellit, menstrua feminis prouocat, uteri reliquias uuluae inhaerentes uel ipsos partus emortuos extrahit.
           <milestone unit="par" n="3"/>Tritum cum melle et ad modum ligulae datum in cibo flegmata soluit.
@@ -673,7 +673,7 @@
          </div>
          <div type="cap" n="37">
             <head>XXXVII De origano</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Origano Graeci tria nomina posuerunt: 
           <milestone unit="par" n="2"/>ex quibus unum tragoriganum, aliud heraclium, tertium onitem uocauerunt.
           <milestone unit="par" n="3"/>Sed illa maioris uirtutis atque efficaciae sentiuntur in ratione medicinae, hoc satiuum cuius nos meminimus aliquanto infirmius illis scilicet comparatum.
@@ -685,7 +685,7 @@
          </div>
          <div type="cap" n="38">
             <head>XXXVIII De cerefolio</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Cerefolio ignea uis et acerrima est. 
           <milestone unit="par" n="2"/>Potest cum melle canceratis mederi, lateris dolores haustum ex uino mitigare.
           <milestone unit="par" n="3"/>Quidam illud oleo incoctum acopis ad soluendam iniuriam frigoris miscuerunt.
@@ -696,7 +696,7 @@
          </div>
          <div type="cap" n="39">
             <head>XXXVIIII De serpyllo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Serpyllum calidum simul et nobis utile medicinae usus ostendit. 
           <milestone unit="par" n="2"/>Capitis dolores coctum ex aceto et cum rosacio tempori ac fronti inlitum mitigat.
           <milestone unit="par" n="3"/>Serpentes et omnia animalia uenenata adusti nidor repellit. 
@@ -715,7 +715,7 @@
          </div>
          <div type="cap" n="40">
             <head>XL De piro</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Pirorum naturam Dioscorides stypticam credidit et ideo contrita imposita impetus omnes incurrentis humoris auertere eaque ratione compescere etiam quae de tumore sublata sunt. 
           <milestone unit="par" n="2"/>Recentibus certe admota uulneribus sistere sanguinem profluentem, perducere uulnus ad cicatricem.
           <milestone unit="par" n="3"/>Galenus non unam in piris sed ex pluribus mixtam putat esse uirtutem.  
@@ -736,7 +736,7 @@
          </div>
          <div type="cap" n="41">
             <head>XLI De malo granato</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>De punici arbore quod uim stypticam obtinet omnes fere medici una opinione consentiunt.    
           <milestone unit="par" n="2"/>Verum in ipso genere pomorum dissonans uirtus et quadrifariam diuisa secernitur.
           <milestone unit="par" n="3"/>Nam dulcia continent aliquid et caloris et inde inflationes stomacho mouent nec tuto febricitantibus dari possunt.
@@ -774,7 +774,7 @@
          </div>
          <div type="cap" n="42">
             <head>XLII De malo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Dioscorides quod ad aestiua mala pertineat ita sensit ut ea crederet flegma nutrire, fellis ardores excitare, inflationes mouere, neruosis partibus minime conuenire. 
           <milestone unit="par" n="2"/>Galenus non omnia reicienda pronuntiat sed quae aut aquati saporis aut asperi aut acidi aut prope uanitate dulcis occurrunt.
           <milestone unit="par" n="3"/>In his tantum esse uitia quae frustra omnibus adiudicantur. 
@@ -800,7 +800,7 @@
          </div>
          <div type="cap" n="43">
             <head>XLIII De cydonio</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Cydonea plurimi medici eustomacha crediderunt. 
           <milestone unit="par" n="2"/>Ceterum styptica comprimere urinam magis quam ciere consuerunt. 
           <milestone unit="par" n="3"/>Cruda austeriora sunt. 
@@ -825,7 +825,7 @@
          </div>
          <div type="cap" n="44">
             <head>XLIIII De persico</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Persicorum cibus est quidem stomacho inutilis eo quod cito sucus eius inacescat et caro aeque in digestione uitietur, uerum minime grauis, dum non diutius in intestinis moratur et ad ima semper exitu celeriore festinat. 
           <milestone unit="par" n="2"/>Praecoqua tamen et armenia leuiora sunt. 
           <milestone unit="par" n="3"/>Minus in his offendit quod supra in maioribus persicis adnotauimus.
@@ -842,7 +842,7 @@
          </div>
          <div type="cap" n="45">
             <head>XLV De citrio</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Non una eademque uirtus in omnibus citrii partibus continetur. 
           <milestone unit="par" n="2"/>Nam semini acidam potestatem ac per hoc stypticam inesse manifestum est; denique praegnantibus fastidio laborantibus esui datum stomachum a nausia uindicat.
           <milestone unit="par" n="3"/>Tritum et in potione uini datum lieni medetur, querelis iecoris occurrit, aqua tritum et inspersum humidis uulneribus adhibetur.
@@ -859,7 +859,7 @@
          </div>
          <div type="cap" n="46">
             <head>XLVI De pruno</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Pruni recens pomum uentrem resoluit, stomacho contrarium iudicatur sed omne hoc incommodum celeri digestione finitur. 
           <milestone unit="par" n="2"/>Sicca non tantum molestiae praebent. 
           <milestone unit="par" n="3"/>Dioscorides sicca cocta aluum restringere existimat.
@@ -876,7 +876,7 @@
          </div>
          <div type="cap" n="47">
             <head>XLVII De mespilo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Mespili arborem Dioscorides contentus agrestem nominasse praeteriit, hoc tantum asseuerans quod poma eius et folia uirtute non discrepent. 
           <milestone unit="par" n="2"/>Sed et ceteri diligentius qui et uocabulum eius aliud addiderunt.
           <milestone unit="par" n="3"/>Nam apud quosdam tricoccum nominari ex tribus granis quae ad seminis subolem retinet intus inclusa. 
@@ -888,7 +888,7 @@
          </div>
          <div type="cap" n="48">
             <head>XLVIII De zizypho</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Zizypha modicum cibum corpori praestant. 
           <milestone unit="par" n="2"/>Licet illis saporis non nulla gratia lenocinetur, habent tamen plurima incommoda: 
           <milestone unit="par" n="3"/>aegre concoquuntur, sitim accendunt, praegrauant stomachum, difficillimum reddunt uentris officium.
@@ -900,7 +900,7 @@
          </div>
          <div type="cap" n="49">
             <head>XLVIIII De fico</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Ficorum natura calidissima est sed quod ad poma pertinet nimium recentibus austeritas inest et ideo tales stomachum inflant et intestina perturbant, modice quidem, nam statim per aluum defluit omnis iniuria. 
           <milestone unit="par" n="2"/>Quae igitur maturiores sumptae sunt prope innocuae creduntur et corpus sic sicuti siccae saginant. 
           <milestone unit="par" n="3"/>Antea denique athletae ficis alebantur priusquam eos Pythagoras exercitator ad carnis usum, qui fortior cibus est, transtulisset.
@@ -920,7 +920,7 @@
          </div>
          <div type="cap" n="50">
             <head>L De sorbo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Plurimis medicis placet sorba pro medicamento magis quam pro cibo esse sumenda. 
           <milestone unit="par" n="2"/>Et quidem alba adhuc et semicruda delecta uehementius solutioni uentris obsistunt, stomachum praegrauant, uerum tamen matura siccata subleuant stomachum, fastidium pellunt, uulnera interaneis innata deleniunt. 
           <milestone unit="par" n="3"/>Quidam sicca sorba in farinam tunsa soluerunt et pro polenta cum uino spleneticis et iecore laborantibus maximeque pulmonis molestiam sentientibus obtulerunt. 
@@ -929,7 +929,7 @@
          </div>
          <div type="cap" n="51">
             <head>LI De siliqua</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Siliquae recentes stomachum auertunt, aluum resoluunt, eaedem siccatae in contrarium compescunt. 
           <milestone unit="par" n="2"/>Cibus earum ad urinam proficit commouendam. 
           <milestone unit="par" n="3"/>Traditur ad stomachi dolorem non leue praesidium, si ternae in sextario aquae ad dimidium decoquantur isque sucus per dies quinque continuos hauriatur.
@@ -938,7 +938,7 @@
          </div>
          <div type="cap" n="52">
             <head>LII De cerasio</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Cerasi uiride pomum uentrem humectat et prouocat, aridum siccat et detinet. 
           <milestone unit="par" n="2"/>Stomacho uiride contrarium, siccum perquam utile accipitur.
           <milestone unit="par" n="3"/>Hoc quidam existimant et urinam mouere.
@@ -957,7 +957,7 @@
          </div>
          <div type="cap" n="53">
             <head>LIII De amygdalo</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Amygdalum recens, ut multis uidetur, stomachum onerat. 
           <milestone unit="par" n="2"/>Dioscorides etiam prodesse stomacho arbitratur, si cum folliculo suo nucleus deuoretur.
           <milestone unit="par" n="3"/>Caput praegrauat, caliginem nutrit, cupiditatem ueneriae uoluptatis accendit.
@@ -980,7 +980,7 @@
          </div>
          <div type="cap" n="54">
             <head>LIIII De abellana</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Abellanae in cibo sumptae dolorem capiti incutiunt, stomachum inflatione distendunt, corpori sane pinguedinem conferunt. 
           <milestone unit="par" n="2"/>Siccae si in uaso fictili torreantur, distillationibus mitigandis utilissime offeruntur. 
           <milestone unit="par" n="3"/>Tritae ex aqua mulsa potaeque etiam uetustissimae tussis molestiam sedant.
@@ -992,7 +992,7 @@
          </div>
          <div type="cap" n="55">
             <head>LV De pistacio</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Pistaciorum uirtus austera et styptica et prope aromatis gratis iuncta colligitur. 
           <milestone unit="par" n="2"/>Ideoque etiam stomacho accommodata creduntur. 
           <milestone unit="par" n="3"/>Maxime tamen constat et thoracis, item pulmonis et iecoris uitia purgari.
@@ -1001,7 +1001,7 @@
          </div>
          <div type="cap" n="56">
             <head>LVI De castanea</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Castaneae ex omnibus fortissimum quidem cibum corpori praestant sed qui difficile concoquatur. 
           <milestone unit="par" n="2"/>Coctae in carbonibus uel in fictili sicco uaso assatae et cum melle ieiunis datae tussientibus prosunt.
           <milestone unit="par" n="3"/>Aqua in qua cum suo cortice decoquuntur coeliacis, dysentericis, sanguinem excreantibus bibenda haud inutiliter propinatur.
@@ -1010,7 +1010,7 @@
          </div>
          <div type="cap" n="57">
             <head>LVII De nuce</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Nux uiridis utpote adhuc aquatioris humoris styptica et frigida uirtute censetur. 
           <milestone unit="par" n="2"/> Potest denique et stomacho aliquid uigoris adquirere et uentrem cum garo sumpta mollire.
           <milestone unit="par" n="3"/>Nuces siccae duae cum caricis duabus et uiginti rutae foliis addito salis grano simul conteruntur.
@@ -1023,7 +1023,7 @@
          </div>
          <div type="cap" n="58">
             <head>LVIII De pinea</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Fortissimus ex nucleis cibus est et humores optimos gignit et sitim sedat et stomachi acrimoniam temperat. 
           <milestone unit="par" n="2"/>Purgat urinam.
            <milestone unit="par" n="3"/>Praestat antidoti uicem cum laseris uncia I, nitri uncia I, cymini uncia I, palmularum uncia I: 
@@ -1036,7 +1036,7 @@
          </div>
          <div type="cap" n="59">
             <head>LVIIII De myxis</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Id namque manifeste stypticae uirtutis apparet et frigidae quamuis plurimum illis de rigore siccitas decoquat. 
           <milestone unit="par" n="2"/>Verum et ardores febricitantium extinguit ore compressum et sitim mitigat et in cibo sumpta stomachum erigunt, solutioni uentris obsistunt.
           <milestone unit="par" n="3"/>Trita et cum polline imposita collectiones suppurare non patiuntur.
@@ -1045,7 +1045,7 @@
          </div>
          <div type="cap" n="60">
             <head>LX De spomelidibus</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Hoc pomum Dioscorides frigidissimum affirmat atque ideo et laborem digestionis incutere. 
           <milestone unit="par" n="2"/>Stypticum tamen et stomacho accommodatum plerique dixerunt. 
           <milestone unit="par" n="3"/>Arboris eius natura cum malis congruit, aliquanto quidem infirmior, sed ut diximus propemodum potest causis similibus assumpta medicari.

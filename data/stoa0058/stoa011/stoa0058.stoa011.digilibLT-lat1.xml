@@ -32,8 +32,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
       <refsDecl n="page">
@@ -85,7 +85,7 @@
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0058.stoa011.digilibLT-lat1">
          <div type="lib" n="1">
             <head>LIBER PRIMVS</head>
-            <p>
+            <p n="1">
                <pb n="1173B" type="Migne"/> Omnis ratio disserendi, quam logicen Peripatetici
      veteres appellavere, in duas distribuitur partes, unam inveniendi, alteram iudicandi. Et ea
      quidem pars quae iudicium purgat atque instruit, ab illis analytice vocata, a nobis potest
@@ -382,7 +382,7 @@
 
          <div type="lib" n="2">
             <head>LIBER SECVNDVS</head>
-            <p>
+            <p n="1">
                <pb n="1181Da" type="Migne"/> Omnia quidem quae superioris serie voluminis expedita
      sunt, minus quibusdam forsitan eruditis supervacanea quodammodo et quasi dependentia
      videbuntur. Nam cum de differentiis topicis librorum <pb n="1182Da" type="Migne"/>
@@ -813,7 +813,7 @@
 
          <div type="lib" n="3">
             <head>LIBER TERTIVS</head>
-            <p>
+            <p n="1">
                <pb n="1195Ba" type="Migne"/> Quod locorum differentias multipliciter varieque
      tractamus, nihil mirum diligentibus ingeniis videri debet, cum manifestum sit, unamquamque rem
      multis saepe differentiis, atque in varias divisionis figuras posse partiri. Nam quia singulas
@@ -1013,10 +1013,10 @@
      clausam esse monstremus, in quibus omnibus et exemplorum et intelligentiae superius expeditae
      praesens debet esse memoria. Disponamus igitur omnem Themistii divisionem, et post hanc
      subiiciatur Tulliana partitio, ut ea quae dicenda sunt apertius oculis subiecta clarescant.</p>
-            <p>
+            <p n="2">
                <hi rend="bold">THEMISTII DIVISIO.</hi>
             </p>
-            <p>
+            <p n="3">
                <hi rend="bold">In ipso.</hi>
                <lb/> 1. A substantia.<lb/> 2. A definitione.<lb/> 3. A
      descriptione.<lb/> 4. A nominis interpretatione.<lb/> 5. A consequentibus.<lb/> 6. A toto vel
@@ -1029,7 +1029,7 @@
      privationem et habitum, vel per affirmationem et negationem.<lb/> 6. A proportione.<lb/> 7. A transumptione.<lb/>
                <hi rend="bold">Medii.</hi>
                <lb/> A casibus.<lb/> A coniugatis.<lb/> A divisione.</p>
-            <p>
+            <p n="4">
                <hi rend="bold">M. TVLLII DIVISIO.</hi>
                <lb/>
                <hi rend="bold">Ab ipso.</hi>
@@ -1040,7 +1040,7 @@
      minorum.<lb/> Vel parium.<lb/>
                <hi rend="bold">Extrinsecus.</hi>
                <lb/> Ab auctoritate</p>
-            <p>
+            <p n="5">
                <pb n="1203A" type="Migne"/> Quibus ita descriptis, nunc quemadmodum Marci Tullii
      divisio Themistii partitioni conveniat explicemus. Locum igitur quem Cicero dixit a toto, a
      substantia Themistius esse proposuit. Vterque enim in diffinitione consistit, sive illa
@@ -1077,7 +1077,7 @@
      communis, qui est extrinsecus collocatus, quem Cicero, sicut Themistius, a rei iudicio esse
      proposuit. Et M. Tullii quidem divisio superiorem Themistii partitionem tali <pb n="1204C" type="Migne"/> modo potuerit includere, quod licet in subiecta descriptione
      prospicere:</p>
-            <p>
+            <p n="6">
                <hi rend="bold">Tulliana divisio</hi> - Themistii divisio.<lb/>
                <hi rend="bold">A toto.</hi> - A substantia.<lb/>
                <hi rend="bold">A partium enumeratione.</hi> - A divisione.<lb/>
@@ -1098,7 +1098,7 @@
                <hi rend="bold">A comparatione minorum.</hi> - A minore.<lb/>
                <hi rend="bold">A comparatione parium.</hi> - A similibus.<lb/>
                <hi rend="bold">Ab auctoritate.</hi> - A rei iudicio.</p>
-            <p>
+            <p n="7">
                <pb n="1203D" type="Migne"/> Omnis quidem M. Tullii partitio locorum in Themistii
      divisione superioris descriptionis formula videtur conclusa. Nunc Themistii divisio ad M.
      Tullii divisionem reducenda est. Cuius quidem multa pars Ciceronis convenit, sicut prior etiam
@@ -1131,7 +1131,7 @@
      similitudo proportio est. Transumptio vero siquidem ad maiora sit, locus a maiorum comparatione
      est; sin vero ad minora, locus est a minorum comparatione; quod si ad paria, locus est a parium
      comparatione. Atque in his omnibus reducendis, tale satis est descriptionis exemplum.</p>
-            <p>
+            <p n="8">
                <hi rend="bold">Themistii 'Ab usibus'</hi>:<lb/> Si ipse usus aliquid efficit: Ciceronis 'Ab
      efficientibus'.<lb/> Si ipse usus efficitur: Ciceronis 'Ab effectis'.<lb/>
                <hi rend="bold">Themistii 'Ab effectibus'</hi>:<lb/> Si effectus aliquid efficit: Ciceronis 'Ab
@@ -1141,7 +1141,7 @@
                <hi rend="bold">Themistii 'A transumptione'</hi>:<lb/> Si sit ad maius: Ciceronis 'A
      comparatione maiorum'.<lb/> Si sit ad minus: Ciceronis 'A comparatione minorum'.<lb/> Si sit ad
      par: Ciceronis 'A comparatione parium'.</p>
-            <p>
+            <p n="9">
                <pb n="1205Ba" type="Migne"/> Ac de dialecticis quidem locis, quantum propositi
      operis ratio postulat explicuimus. Nunc vero de rhetoricis dicendum videtur quid sint, vel quid
      a <pb n="1206Ba" type="Migne"/> dialecticis discrepare videantur, ad cuius plenam
@@ -1150,7 +1150,7 @@
 
          <div type="lib" n="4">
             <head>LIBER QVARTVS</head>
-            <p>
+            <p n="1">
                <pb n="1205C" type="Migne"/> Si quis operis titulum diligens examinator inspiciat,
      cum de Topicis differentiis conscribamus, non id a nobis tantum exspectare debebit, ut locorum
      inter se dialecticorum, vel etiam rhetoricorum differentias demus, verum id multo magis ut

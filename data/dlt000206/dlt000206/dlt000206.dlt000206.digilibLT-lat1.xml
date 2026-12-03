@@ -38,10 +38,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, V. Artium Scriptores minores. Cledonius Pompeius Iulianus etc., ex recensione H. Keilii, Hildesheim 1961, 325,25-326,23</bibl>
+            <bibl type="edition">Grammatici Latini, V. Artium Scriptores minores. Cledonius Pompeius Iulianus etc., ex recensione H. Keilii, Hildesheim 1961, 325,25-326,23</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/p" use="@n" unit="paragraph" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -83,7 +86,7 @@
    </teiHeader>
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000206.dlt000206.digilibLT-lat1">
-         <p>
+         <p n="1">
             <milestone unit="row"
                        n="riga25p.325vol.VKeil"
                       /> Sed Valerius ait consuetudinem antiquitatis etiam fuisse, ut paene <milestone unit="page" n="p.326vol.VKeil"/> alios sermones tunc dicat fuisse aliosque nunc. sed per fisicam similitudinem attulit dicens, postera, inquit, aetas mundi ut disciplinam pristini saeculi ita et sermones fastidire coepit et nova parturire verba, quae iuvenum ritu ipsa modo florent et vigent. qui etiam Horatium dixisse ait ut silvae flores pronos mutantur in annos et prima cadunt, ita verborum vetus interit aetas, et nova iuvenum ritu florent modo nata vigentque et rel(iqua) *** De editione secunda. incipit editio secunda Donati grammatici de partibus orationis. scripsit enim artem duplicem, id est octo partes, quas minores vocant artes, a quibus secunda haec est editio. sed notandum est, quibus personis primam, quibusque scripsit secundam, et interrogandum, quot et quibus causis artes minores scripsit. hoc est personis puerorum et causis tribus. prima, ut scirent, quibus modis esset ars; secunda, ut discerent interrogare, ut est: partes orationis quot sunt?; tertia causa, uti nossent solvere interrogata, ut est: octo et rel(iqua). in prima ad docendos pueros interrogationi satisfacit et solutioni; in secunda autem editione personas perfectas docet scientiam latinitatis. sed nos nunc dicere convenit, quibus modis sit interrogatio, id est tribus, quasi discere volens vel docere an quaestionis promendae gratia. sed in artibus minoribus quasi docere volens interrogat Donatus, cuius auctoritatem ostendit Pompeius dicendo: alii, inquit, scripserunt artem, sed illos non putes intellegere, nisi a Donato sumpserint principium, ut est Probus et Caesar et alii, sed a Donato sumpserunt principium. de partibus artis satis in prologo promsi.</p>

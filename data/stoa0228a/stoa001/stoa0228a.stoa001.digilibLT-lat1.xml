@@ -39,8 +39,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
       <refsDecl n="page">
@@ -89,16 +89,16 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0228a.stoa001.digilibLT-lat1">
          <head>Phocas de nomine et uerbo</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>praefatio (et epilogus)</head>
-            <p> ars mea multorum es, quos saecula prisca tulerunt, / sed noua te breuitas asserit esse meam.
+            <p n="1"> ars mea multorum es, quos saecula prisca tulerunt, / sed noua te breuitas asserit esse meam.
      / omnia cum ueterum sint explorata libellis, / multa loqui breuiter sit nouitatis opus. / te
      relegat iuuenis, quem garrula pagina terret, / aut siquem paucis seria nosse iuuat; / te
      longinqua petens comitem sibi ferre uiator / ne dubitet: paruo pondere multa uehis; / te siquis
      scripsisse uolet, non ulla queretur / damna nec ingrati triste laboris onus. / es quod quisque
      petat; numquam censura diserti / hoc contemnet opus, si modo liuor abest. </p>
             <milestone unit="page" n="p.30F.Casaceli,Napoli1974"/>
-            <p> credo non nullos hoc meum miraturos opusculum, quod in tanta doctissimorum copia, qui uarie
+            <p n="2"> credo non nullos hoc meum miraturos opusculum, quod in tanta doctissimorum copia, qui uarie
      diligenterque emendati sermonis praecepta tradiderunt, ego potissimum ausus sim temerario ac
      paene sacrilego conatu libellum de arte comminisci; de quo prius excusandum puto, quam de
      titulo operis disseram, cum sciam plurimos quidem regulas artium digessisse quibus ad
@@ -117,7 +117,7 @@
      percontantium temptamenta consultum esse desidero. in hoc namque nostrae professionis summa
      uersatur, ut in aliorum scientia tui periculum facias, nec si ipse scias, sed si alios
      docueris, eruditus esse uidearis. </p>
-            <p> nominum igitur regulas et uerborum in unum congessi, quoniam hae fere principatum in
+            <p n="3"> nominum igitur regulas et uerborum in unum congessi, quoniam hae fere principatum in
      partibus orationis obtinent multumque difficultatis habent, et super ceteris abunde dictum a
      summis auctoribus aestimo. quo in opere nihil mihi sumam, nec a me noui quicquam <milestone unit="page" n="p.31F.Casaceli,Napoli1974"/> repertum adfirmabo. multa namque ex multorum
      libris decerpta concinna breuitate conclusi, ut nec ieiuna parum instruat compensatio, nec
@@ -126,9 +126,9 @@
      tamen industria tua uel petulantiae nostrae crimen excusabis, uel laudis siquid merebimur,
      ampliabis. </p>
          </div>
-         <div type="section">
+         <div n="2" type="section">
             <head>de uerbo</head>
-            <p> adgressus sum igitur nominum regulas breuiter explanare et scrupulosam difficilemque
+            <p n="1"> adgressus sum igitur nominum regulas breuiter explanare et scrupulosam difficilemque
      materiam adulescentibus peruiam facere. quoniam omnis ambiguitas in genere nominis et
      declinatione consistit, primum Latina a Graecis discreui, ne confusione uarietatis turbetur
      memoria, deinde monosyllaba congesta praeposui, quae diuersi quidem sunt generis, tertii autem
@@ -144,15 +144,15 @@
      far ius rus <del>et aes similiter</del>; communis generis bos dux sus fur grus; omnis generis
      haec duo sola, par trux. </p>
             <milestone unit="page" n="p.32F.Casaceli,Napoli1974"/>
-            <p> expositis monosyllabis, quae cuiuscumque sunt generis, de ceteris quotlibet syllabarum
+            <p n="2"> expositis monosyllabis, quae cuiuscumque sunt generis, de ceteris quotlibet syllabarum
      nominibus disseremus, quae his clausulis terminantur, quattuor uocalibus praeter i, sex
      semiuocalibus praeter f, et una muta t. de quibus ex ordine regulas subiectas notauimus,
      exceptis illis uidelicet, quae minime declinantur, fas nefas nihili nugas gummi frugi sinapi
      pedum nequam: ex his neutri sunt generis fas nefas gummi sinapi pedum, alia omnis. </p>
-            <p>
+            <p n="3">
                <hi rend="bold"> de genere et declinatione nominum</hi>
             </p>
-            <p> a terminata masculina sunt propria, ut Sylla Seneca Catilina Cotta Tucca Agrippa Pansa.
+            <p n="4"> a terminata masculina sunt propria, ut Sylla Seneca Catilina Cotta Tucca Agrippa Pansa.
      pauca sunt appellatiua masculini generis, hic lanista, hic damma, hic talpa, hic popa, hic
      nauta, hic poeta, hic collega, hic scurra, hic lixa, hic assecla, hic scriba, hic perfuga, hic
      transfuga, hic homicida, hic parricida, quae alii communis esse generis dicunt, et illa quae a
@@ -162,10 +162,10 @@
      hic et haec <del>pedisequa</del> aduena conuena auriga conuiua uerna; et omnia primae sunt
      declinationis. barbara neutri generis duo lecta sunt apud Sallustium nomina fluminum, hoc
      Muluccha, hoc Turia. </p>
-            <p> e finita neutri generis sunt omnia et tertiae declinationis, ut hoc sedile sedilis, monile
+            <p n="5"> e finita neutri generis sunt omnia et tertiae declinationis, ut hoc sedile sedilis, monile
      monilis, <del>rete retis</del> mare maris. </p>
             <milestone unit="page" n="p.33F.Casaceli,Napoli1974"/>
-            <p> o littera terminata tertiae sunt declinationis omnia, sed diuersi generis. nam quae in o
+            <p n="6"> o littera terminata tertiae sunt declinationis omnia, sed diuersi generis. nam quae in o
      puram desinunt e uocali praeposita, masculini generis sunt, ut hic ganeo aleo labeo, quae
      nominatiuum et uocatiuum solum habent; quae i ante o habent, aut propria masculina sunt, ut
      Curio Scipio, aut corpus quidem significantia generis masculini sunt, ut hic stellio lanio
@@ -180,7 +180,7 @@
      solae sunt consonantes, g et d, quibus praecedentibus o litteram nomina generis sunt feminini,
      ut haec imago, fuligo caligo origo propago aerugo hirundo harundo magnitudo altitudo testudo
      formido similitudo fortitudo, quae o in i conuertunt in obliquis casibus. </p>
-            <p> excipiuntur in utraque generis masculini haec, hic ligo, hic mango, hic praedo, hic cudo,
+            <p n="7"> excipiuntur in utraque generis masculini haec, hic ligo, hic mango, hic praedo, hic cudo,
      hic spado, quae o producunt, et hic cardo, hic ordo, quae superiorem formulam sequuntur. sunt
      et quattuor tantum modo quae neutralia esse possunt, quorum pars dimidia declinationem patitur,
      ut duo et ambo; pondo autem et octo monoptota sunt et tantum pluraliter efferuntur, ut haec
@@ -188,25 +188,25 @@
       sciamus, sed in libram referri. duo enim et tria pondo et deinceps obseruamus. id quoque
       obseruabimus, ut, quotiens de neutro loquamur, correpte dicamus duo milia <foreign xml:lang="grc">παρὰ τὸ δύο</foreign>. in accentu enim longo duo homines et ambo homines, duae
       mulieres et ambae mulieres dicuntur</del>.</p>
-            <p> duo autem et ambo etsi correpta esse uideantur, tamen in accusatiuo dupliciter efferuntur:
+            <p n="8"> duo autem et ambo etsi correpta esse uideantur, tamen in accusatiuo dupliciter efferuntur:
      namque hos duos et hos duo, item ambos et ambo apud auctores inuenimus, et sunt communis
      generis hi et haec duo hae duae et ambo et ambae, horum duorum et amborum harum duarum et
      ambarum, duobus et ambobus duabus et ambabus, duos et ambos duas et ambas, duo et ambo, duobus
      et ambobus duabus et ambabus. </p>
-            <p> u littera terminata sine controuersia neutri generis sunt et quartae declinationis, aptota
+            <p n="9"> u littera terminata sine controuersia neutri generis sunt et quartae declinationis, aptota
      in singulari numero, in plurali declinantur. et sunt perpauca quae pluralem numerum admittunt
      genu cornu ueru specu tonitru; cetera semper singularia, ut hoc seru gelu pecu testu. dicimus
      tamen et haec testa et hoc pecus. al syllaba finita neutri sunt generis et tertiae
      declinationis, <milestone unit="page" n="p.35F.Casaceli,Napoli1974"/> ut hoc animal
      animalis, hoc uectigal, hoc tribunal, hoc lupercal. </p>
-            <p> unum est masculini generis monosyllabum, hic sal salis, et barbara propria, ut hic Hannibal
+            <p n="10"> unum est masculini generis monosyllabum, hic sal salis, et barbara propria, ut hic Hannibal
      Hasdrubal Adherbal Hiemsal. il syllaba terminata masculini sunt generis, hic pugil pugilis
      mugil mugilis: sed Iuuenalis hic mugilis nominatiuum dixit; unum communis, hic et haec uigil;
      unum feminini, haec Tanaquil: et omnia exemplo tertiae declinationis inflectuntur. ol unum
      inuenitur masculini generis, ut hic sol. ul syllaba finita duo sunt masculini generis, hic
      consul, hic praesul, unum communis, hic et haec exul, ut Lucanus <quote type="poetry">«exul
       adhuc iacet umbra ducis»</quote>, et sunt tertiae declinationis, consulis exulis praesulis. </p>
-            <p> um syllaba terminata generis sunt neutri et secundi ordinis, ut hoc telum teli, caelum
+            <p n="11"> um syllaba terminata generis sunt neutri et secundi ordinis, ut hoc telum teli, caelum
      caeli, bellum belli, regnum regni, fatum fati. in hac extremitate nulla sibi locum ambiguitas
      uindicat. en syllaba finita i uocali praeposita duo tantum modo generis masculini sunt, hic
      rien rienis, hic lien lienis, quae in obliquis casibus e litteram productam seruant, et septem
@@ -215,12 +215,12 @@
      generis procul dubio et tertiae declinationis similiter, ut hoc carmen carminis, nomen nominis,
      limen liminis certamen numen omen crimen examen gluten glutinis et his similia. </p>
             <milestone unit="page" n="p.36F.Casaceli,Napoli1974"/>
-            <p> ar syllaba terminata generis sunt neutri omnia, ut hoc lucar, hoc torcular, hoc puluinar,
+            <p n="12"> ar syllaba terminata generis sunt neutri omnia, ut hoc lucar, hoc torcular, hoc puluinar,
      hoc laquear, hoc lacunar, praeter unum proprium generis masculini, hic Caesar. haec quoque
      tertiae declinationis formulam secuntur, sed neutra in obliquis casibus a productam habent;
      notatur iubar, quod solum a correptam habet, ut Virgilius <quote type="poetry">«iubare
       exorto»</quote>. </p>
-            <p> er syllaba finita exceptis duobus feminini generis, haec mater et haec mulier, et neutris
+            <p n="13"> er syllaba finita exceptis duobus feminini generis, haec mater et haec mulier, et neutris
      his hoc uber, hoc tuber, hoc suber, hoc papauer, hoc cadauer, hoc laser, hoc siler, hoc iter,
      hoc cicer, hoc siser, quae omnia tertiae sunt declinationis, cetera masculini sunt generis,
      alia secundae, alia tertiae declinationis. masculina igitur in er syllabam desinentia, si
@@ -237,11 +237,11 @@
      culter cultri, raster rastri, <milestone unit="page" n="p.37F.Casaceli,Napoli1974"/> fiber
      fibri. unum inuenitur communis generis, quod iuxta rationem communium tertii est ordinis, hic
      et haec pauper pauperis; quidam adiciunt hic et haec uber uberis. </p>
-            <p> ir syllaba terminatum unum est monosyllabum generis masculini secundae declinationis, hic
+            <p n="14"> ir syllaba terminatum unum est monosyllabum generis masculini secundae declinationis, hic
      uir huius uiri, et siqua ex illo componuntur, ut hic semiuir duumuir triumuir septemuir
      decemuir leuir, quae eiusdem sunt declinationis. unum praeterea neutri generis repertum est et
      monosyllabis insertum, hoc ir indeclinabile. </p>
-            <p> or syllaba finita masculini sunt generis et tertiae declinationis, ut hic odor odoris, amor
+            <p n="15"> or syllaba finita masculini sunt generis et tertiae declinationis, ut hic odor odoris, amor
      amoris, liquor liquoris, exceptis tribus, quae sexus in femininum genus defendit, eiusdem tamen
      declinationis, haec uxor, haec soror, haec arbor, et neutris his, hoc ador, hoc marmor, hoc
      aequor; quidam hoc ebor, hoc robor et hoc femor rationabiliter adnumerant. unum est communis
@@ -253,17 +253,17 @@
      tertiae scilicet, et omnia comparatiui sunt gradus, hic et haec melior melioris, doctior
      doctioris. </p>
             <milestone unit="page" n="p.38F.Casaceli,Napoli1974"/>
-            <p> ur syllaba finita generis masculini haec sunt, hic fur, hic satur. sed fur quidem iuxta
+            <p n="16"> ur syllaba finita generis masculini haec sunt, hic fur, hic satur. sed fur quidem iuxta
      rationem monosyllaborum tertiae est declinationis, quod alii communis generis esse dixerunt,
      satur autem secundae, quoniam femininum satura facit; praeterea hic turtur, hic uultur generis
      masculini et epicoeni declinationis tertiae. cetera neutri sunt generis eiusdem declinationis,
      ut hoc guttur, hoc sulphur, hoc fulgur, hoc murmur, hoc iecur iecinoris uel iecoris. unum
      communis est generis, hic et haec augur auguris. </p>
-            <p> as syllaba terminata feminini sunt generis et tertiae declinationis, ut haec dignitas pietas
+            <p n="17"> as syllaba terminata feminini sunt generis et tertiae declinationis, ut haec dignitas pietas
      facultas ciuitas potestas, a littera in omni casu producta. pauca inueniuntur masculini generis
      partim propria, partim a propriis ciuitatum nominibus translata, ut hic Larinas Larinatis, hic
      Maecenas Maecenatis, hic Arpinas Arpinatis, hic Capenas Capenatis. </p>
-            <p> es syllaba quattuor modis nomina terminantur, id est in es productam praeposita consonante,
+            <p n="18"> es syllaba quattuor modis nomina terminantur, id est in es productam praeposita consonante,
      in es correptam similiter praeeunte qualibet consonante, in es puram productam i uocali
      praeposita, in eandem puram correptam. nomina igitur quae in es productam desinunt consonante
      praeposita generis sunt feminini tertiae declinationis et totidem syllabis in genitiuo et
@@ -283,16 +283,16 @@
      segetis et teges tegetis, communis uero, accidentibus licet, hic et haec teres, hic et haec
      praepes, hic et haec diues, hic et haec hebes comes sospes superstes, et omnia genitiuum in tis
      syllabam mittunt. </p>
-            <p> notantur haec sola, quae in dis, non in tis faciunt genitiuum, hic et haec praeses
+            <p n="19"> notantur haec sola, quae in dis, non in tis faciunt genitiuum, hic et haec praeses
      praesidis, reses residis, deses desidis, obses obsidis. </p>
-            <p> quae in es productam et puram desinunt, feminini sunt generis declinationis quintae, ut haec
+            <p n="20"> quae in es productam et puram desinunt, feminini sunt generis declinationis quintae, ut haec
      facies faciei, acies aciei, effigies effigiei, excepto uno incerti generis, quod nunc
      masculinum nunc femininum est, ut hic uel haec dies diei, et quod ex eo figuratur masculini
      generis, hic meridies meridiei. unum praeterea notatur eadem clausula finitum generis feminini
      tertiae declinationis, haec quies quietis. quae in es correptam i praecedente uocali desinunt,
      duo sunt masculini generis, hic aries, hic paries; unum <milestone unit="page" n="p.40F.Casaceli,Napoli1974"/> feminini, haec abies; et tertiae sunt declinationis:
      faciunt enim genitiuum arietis parietis abietis. </p>
-            <p> is syllaba finita praepositis n et c consonantibus masculini sunt generis, hic panis, hic
+            <p n="21"> is syllaba finita praepositis n et c consonantibus masculini sunt generis, hic panis, hic
      funis, hic finis, hic amnis, hic ignis, hic clunis, hic piscis, hic fascis; unum feminini est
      generis, haec bipennis; unum communis, hic et haec canis; omnia tamen tertiae sunt
      declinationis. et illa generis sunt masculini, quae in genitiuo una syllaba adcrescunt, ut hic
@@ -313,12 +313,12 @@
      postis, hic anguis, hic unguis, hic collis, hic follis, hic corbis, hic mensis, hic uectis, hic
      torquis, hic torris, hic axis, hic orbis. praeter haec et quae superius notauimus omnia aut
      feminini sunt generis aut communis. nam super declinatione nulla est ambiguitas. </p>
-            <p> os finita monosyllaba tria sunt generis masculini, hic mos, hic flos, hic ros; duo feminini,
+            <p n="22"> os finita monosyllaba tria sunt generis masculini, hic mos, hic flos, hic ros; duo feminini,
      haec cos, haec dos; unum neutri, hoc os oris: quidam et hoc os ossis adiciunt. et omnia
      secundum definitam superius regulam monosyllaborum tertiae sunt declinationis. disyllaba tria,
      quorum sunt duo masculini generis, unum communis, eiusdem declinationis, hic lepos leporis, hic
      nepos nepotis, hic et haec custos custodis; similiter hic et haec sacerdos sacerdotis. </p>
-            <p> us syllaba terminata nomina masculini sunt generis aut feminini aut neutri; tantum unum est
+            <p n="23"> us syllaba terminata nomina masculini sunt generis aut feminini aut neutri; tantum unum est
      omnis tertiae declinationis, hic et haec et hoc uetus ueteris. sed masculini generis nomina aut
      secundae sunt declinationis aut quartae exceptis duobus, quae sunt tertiae, hic Ligus Liguris
      lepus leporis. sed illa masculina secundae declinationis accipiunt formulam, quae aut propria
@@ -342,7 +342,7 @@
      masculini, hic arcus huius arcus, hic acus gradus fastus caestus aestus portus lacus uultus
      sinus currus cultus luxus penus sexus senatus astus rictus ritus fetus situs. </p>
             <milestone unit="page" n="p.43F.Casaceli,Napoli1974"/>
-            <p> feminini generis eadem extremitate finita secundae declinationis sunt tria tantum, haec
+            <p n="24"> feminini generis eadem extremitate finita secundae declinationis sunt tria tantum, haec
      colus coli, haec aluus alui, haec humus humi; et omnia nomina arborum quae in eandem syllabam
      desinunt, haec pirus piri, haec prunus pruni, haec pinus pini, haec fagus fagi, haec taxus
      taxi, haec fraxinus fraxini, haec ulmus ulmi, haec alnus alni; tertiae pauca, haec tantum:
@@ -355,11 +355,11 @@
      correpta us syllaba, hoc uulgus uulgi, hoc uirus uiri, hoc pelagus pelagi. alia omnia masculini
      generis sunt et declinantur exemplo secundae declinationis aut quartae iuxta definitas superius
      regulas. </p>
-            <p> ax syllaba terminata unum masculini generis proprium, hic Aiax, unum feminini, haec fornax;
+            <p n="25"> ax syllaba terminata unum masculini generis proprium, hic Aiax, unum feminini, haec fornax;
      alia omnia sunt accidentia et trium generum, ut hic et haec et hoc audax rapax fallax loquax
      pertinax minax procax contumax peruicax; et omnia ad instar tertii ordinis declinantur et a in
      obliquis casibus productam habent. </p>
-            <p> ex syllaba finita masculini sunt generis tertiae declinationis, ut hic uertex uerticis, hic
+            <p n="26"> ex syllaba finita masculini sunt generis tertiae declinationis, ut hic uertex uerticis, hic
      culex culicis, hic pollex pollicis, hic codex codicis, hic cortex corticis, hic murex muricis;
      feminini <milestone unit="page" n="p.44F.Casaceli,Napoli1974"/> generis haec sola, haec
      silex, ut Virgilius <quote type="poetry">«ah silice in nuda»</quote>. haec ilex ilicis haec
@@ -385,25 +385,25 @@
      generis, definiuimus <del>feminina monosyllaba lux nux crux</del>. quidam communis generis hac
      syllaba finitum asserunt hic et haec coniux, qui nominatiuum sine n littera proferri uolunt
      quod in genitiuo et aliis casibus eadem littera non seruatur. </p>
-            <p> t littera muta unum nomen terminatur generis neutri, hoc caput capitis, et quae ex eo
+            <p n="27"> t littera muta unum nomen terminatur generis neutri, hoc caput capitis, et quae ex eo
      componuntur, sinciput sincipitis, occiput occipitis: Persius <quote type="poetry">«et fissa
       fumosum sinciput aure»</quote>. </p>
-            <p> quae in duas desinunt consonantes exceptis, ut saepius dictum est, monosyllabis, si sint
+            <p n="28"> quae in duas desinunt consonantes exceptis, ut saepius dictum est, monosyllabis, si sint
      accidentia, trium generum sunt et tertii ordinis remota ambiguitate declinationis, ut hic et
      haec et hoc ingens ingentis, hic et haec et hoc caelebs caelibis, hic et haec et hoc inops
      inopis, hic et haec et hoc sollers sollertis, hic haec et hoc concors concordis, hic et haec et
      hoc potens potentis. </p>
-            <p> pauca sunt masculini generis propria, hic Mauors Mauortis, hic Arruns Arruntis; pauca
+            <p n="29"> pauca sunt masculini generis propria, hic Mauors Mauortis, hic Arruns Arruntis; pauca
      appellatiua, quorum alia masculini sunt generis, alia feminini, hic adeps adipis, haec cohors
      cohortis, haec hiemps hiemis et similia. </p>
-            <p> expositis Latinorum nominum regulis Graecorum quoque tractanda est declinatio, quoniam
+            <p n="30"> expositis Latinorum nominum regulis Graecorum quoque tractanda est declinatio, quoniam
      plerumque his utimur in sermone, ac maxime propriis, quae in usum Latinae linguae admissa
       <milestone unit="page" n="p.46F.Casaceli,Napoli1974"/> sunt, ut etiam certis definienda
      sint regulis. memineris autem omnia Graeca nomina propria uel appellatiua aut primae
      declinationis esse aut secundae aut tertiae, generis masculini feminini neutri tantum; sed
      primae quidem et secundae declinationis masculina et feminina reperiuntur, tertiae autem
      masculina feminina neutra. </p>
-            <p> quaecumque nomina as uel es syllabis terminantur, si apud Graecos genitiuum in <foreign xml:lang="grc">ου</foreign> mittunt, apud nos primae sunt declinationis, ut hic Aeneas Aeneae,
+            <p n="31"> quaecumque nomina as uel es syllabis terminantur, si apud Graecos genitiuum in <foreign xml:lang="grc">ου</foreign> mittunt, apud nos primae sunt declinationis, ut hic Aeneas Aeneae,
      Lysias Lysiae, Amyntas Amyntae, Damoetas Damoetae, Orestes Orestae, Pylades Pyladae, omnia
      masculini generis. item illa quae flexa s littera adempta faciunt apud illos genitiuum,
      similiter apud nos eiusdem sunt declinationis, ut Antas Antae, Menas Menae, et accusatiuum
@@ -415,7 +415,7 @@
       <milestone unit="page" n="p.47F.Casaceli,Napoli1974"/> Andromache Andromacha, aut
      secundum Graecam declinationem inflectuntur integro nominatiuo casu, ut haec Libye Libyes: sic
      Lucanus <quote type="poetry">«finibus extremis Libyes ubi feruida tellus»</quote>. </p>
-            <p> secundae declinationis Graeca masculina uel feminina, quae <foreign xml:lang="grc">οσ</foreign> syllaba terminantur, o littera in u mutata apud Latinos secundi ordinis
+            <p n="32"> secundae declinationis Graeca masculina uel feminina, quae <foreign xml:lang="grc">οσ</foreign> syllaba terminantur, o littera in u mutata apud Latinos secundi ordinis
      declinationem secuntur, ut hic Homerus Homeri, Hyginus Hygini, haec Tyrus Tyri, Berytus Beryti,
      Cyprus Cypri, Pontus Ponti. item quae apud illos in <foreign xml:lang="grc">ευς</foreign>
      syllabam desinunt sunt autem masculina propria, eiusdem declinationis, ut hic Peleus Pelei,
@@ -430,11 +430,11 @@
       Τεῦκρος</foreign> Teucer Teucri, <foreign xml:lang="grc"> Ἀντίπατρος</foreign> Antipater
      Antipatri. excipiuntur quaedam in grus et drus et trus syllabas desinentia, quae nominatiuum in
      er non mutant, nihil tamen a declinatione dissentiunt, ut Andrus congrus Petrus. </p>
-            <p> in or nomina masculina propria desinunt et tertiae sunt declinationis, ut Hector Hectoris,
+            <p n="33"> in or nomina masculina propria desinunt et tertiae sunt declinationis, ut Hector Hectoris,
      Nestor Nestoris, Mentor Mentoris. </p>
-            <p> in his omnibus o in omni casu corripitur. </p>
+            <p n="34"> in his omnibus o in omni casu corripitur. </p>
             <milestone unit="page" n="p.48F.Casaceli,Napoli1974"/>
-            <p> in as masculini generis desinentia, si apud illos genitiuum in <foreign xml:lang="grc">ος</foreign> mittunt, nos tertiae declinationi applicamus, ut<foreign xml:lang="grc"> Θόας
+            <p n="35"> in as masculini generis desinentia, si apud illos genitiuum in <foreign xml:lang="grc">ος</foreign> mittunt, nos tertiae declinationi applicamus, ut<foreign xml:lang="grc"> Θόας
       Θόαντος</foreign>, nos Thoas Thoantis, <foreign xml:lang="grc">Ἀκάμας Ἀκάμαντος</foreign>
      Acamas Acamantis, Atlas Atlantis, Mimas Mimantis, Gigas Gigantis. et feminina similiter eadem
      syllaba terminata tertiae sunt declinationis, ut Pallas Palladis, Thyas Thyadis, orchas
@@ -452,12 +452,12 @@
      declinationis, ut hic Melampus Melampodis, Oedipus Oedipodis. in ys propria masculini generis
      tertiae declinationis sunt ut hic Capys Capyis Panthys Panthyis. </p>
             <milestone unit="page" n="p.49F.Casaceli,Napoli1974"/>
-            <p> o littera finita propria sunt generis feminini, quae translata in Latinam linguam nihilo
+            <p n="36"> o littera finita propria sunt generis feminini, quae translata in Latinam linguam nihilo
      minus Graecam declinationem obtinent, ut Dido Manto Erato Ino Calypso Themisto. declinantur
      enim hoc modo, haec Dido, huius Didus, huic Dido, hanc Dido, o Dido, ab hac Dido. errant enim
      qui Didonis aut Mantonis genitiuum dicunt, cum et uocis asperitas et ueterum auctoritas eius
      modi declinationem repudiant. </p>
-            <p> in on masculini generis propria desinunt, quae genetiuum aut in <foreign xml:lang="grc">ος</foreign> aut in <foreign xml:lang="grc">τος</foreign> mittunt apud Graecos: ea nos
+            <p n="37"> in on masculini generis propria desinunt, quae genetiuum aut in <foreign xml:lang="grc">ος</foreign> aut in <foreign xml:lang="grc">τος</foreign> mittunt apud Graecos: ea nos
      tertiae declinationis esse asserimus ut Sinon Sinonis, Damon Damonis (haec interdum apud
      Latinos demutata nouissima n littera proferuntur), Laocoon Laocoontis, Hippocoontis. et quae
       in<foreign xml:lang="grc"> ος </foreign> genitiuum mittunt, paenultima syllaba o productam
@@ -469,16 +469,16 @@
      paeanas. unum etiam genitiuum singularem propter differentiam in os iuxta Graecam declinationem
      mittit, hic Pan Panos, ut Virgilius <quote type="poetry">«Panos de more Lycaei»</quote>. in in
      masculini generis exeunt eiusdem declinationis, ut hic delphin delphinis, Telchin Telchinis. </p>
-            <p> accusatiuum utriusque numeri delphina delphinas Telchina <milestone unit="page" n="p.50F.Casaceli,Napoli1974"/> Telchinas, sicut Graeci, proferemus. in os productam
+            <p n="38"> accusatiuum utriusque numeri delphina delphinas Telchina <milestone unit="page" n="p.50F.Casaceli,Napoli1974"/> Telchinas, sicut Graeci, proferemus. in os productam
      generis desinunt masculini tertii ordinis, ut Minos Minois, heros herois, Tros Trois. </p>
-            <p> a finita Graeca neutri sunt generis omnia. de declinatione nulla est ambiguitas: nam eiusdem
+            <p n="39"> a finita Graeca neutri sunt generis omnia. de declinatione nulla est ambiguitas: nam eiusdem
      sunt ordinis, ut poema poematis, toreuma toreumatis, emblema emblematis; quae quamuis tertiae
      sint declinationis, datiuum et ablatiuum pluralem non in bus, sed in is mittunt, ratione
      nominum secundae declinationis: nam his poematis et emblematis dicendum est. </p>
-            <p> in ax uel in ix masculini generis nomina desinunt et genitiuum is syllaba finiunt, ut thorax
+            <p n="40"> in ax uel in ix masculini generis nomina desinunt et genitiuum is syllaba finiunt, ut thorax
      thoracis, corax coracis, Phoenix Phoenicis. et quae in duas desinunt consonantes, tertiae
      declinationi similiter applicantur, ut hic Cyclops Cyclopis, chalybs chalybis. </p>
-            <p> uniuersa nomina Graeca, cuiuscumque sint generis, genitiuum apud illos in has syllabas
+            <p n="41"> uniuersa nomina Graeca, cuiuscumque sint generis, genitiuum apud illos in has syllabas
      mittunt, in <foreign xml:lang="grc">ης</foreign> ut<foreign xml:lang="grc"> Κίρκη
       Κίρκης</foreign>, in<foreign xml:lang="grc"> ας</foreign>, ut<foreign xml:lang="grc"> Θαίδρα
       Θαίδρας</foreign>, in <foreign xml:lang="grc">ου</foreign>, ut<foreign xml:lang="grc"> Αἰνείας
@@ -492,20 +492,20 @@
      mittunt a nominatiuo <foreign xml:lang="grc">ας</foreign> uel<foreign xml:lang="grc">
       ες</foreign> syllabis terminato uenientia, simili modo primae sunt declinationis, ut Antas
      Antae, Aeneas Aeneae, Orestes Orestae. </p>
-            <p> quae in<foreign xml:lang="grc"> ου</foreign> syllabam exeunt in genitiuo a nominatiuo
+            <p n="42"> quae in<foreign xml:lang="grc"> ου</foreign> syllabam exeunt in genitiuo a nominatiuo
       <foreign xml:lang="grc">ος </foreign> terminato uenientia, secundae sunt declinationis, ut
      Homerus Homeri, <milestone unit="page" n="p.51F.Casaceli,Napoli1974"/> Menander Menandri.
      item quae in <foreign xml:lang="grc">ως</foreign> exeunt, secundae sunt, ut Tydeus Tydei,
      Peleus Pelei. quae in <foreign xml:lang="grc">ους</foreign> uel in <foreign xml:lang="grc">ος</foreign> syllabas genitiuum singularem mittunt omnia tertiae sunt declinationis remoto
      dubitationis errore, ut Demosthenes Demosthenis, Paris Paridis, Mimas Mimantis, Pallas
      Palladis, Thais Thaidis, poema poematis. </p>
-            <p> quoniam genera et declinationes tam Latinorum nominum quam Graecorum dilucide breuiterque
+            <p n="43"> quoniam genera et declinationes tam Latinorum nominum quam Graecorum dilucide breuiterque
      explanauimus, de ceteris quae praepositis regularum legibus refragantur disseremus, ut discussa
      penitus ignorationis caligine inoffensa luce scientiae mentes adulescentium inlustrentur. sunt
      quaedam nomina in utroque numero non eiusdem generis; alia non eiusdem declinationis; alia non
      in utroque numero declinantur; alia certis casibus deficiunt. de his dicemus, et primum de
      illis quae generibus discrepant. </p>
-            <p> in singulari numero generis masculini, in plurali neutri: hic locus haec loca (dicimus tamen
+            <p n="44"> in singulari numero generis masculini, in plurali neutri: hic locus haec loca (dicimus tamen
      et hi loci), hic iocus haec ioca (et hi ioci), hic Maenalus haec Maenala, hic Tartarus haec
      Tartara, hic Gargarus haec Gargara, hic carbasus haec carbasa, hic Ismarus haec Ismara, hic
      sibilus haec sibila. in singulari numero generis feminini, in plurali neutri: haec Pergamus
@@ -519,14 +519,14 @@
      freni, ut Lucanus <quote type="poetry">«frenosque momordit»</quote>: dicimus tamen et haec
      frena; hoc filum hi fili, <quote type="poetry">«traxerunt torti magica uertigine fili»</quote>;
      et haec fila dicuntur; hoc Argus hi Argi, hoc caelum hi caeli. </p>
-            <p> in plurali numero mutant declinationem haec. hoc iugerum in singulari numero secundae
+            <p n="45"> in plurali numero mutant declinationem haec. hoc iugerum in singulari numero secundae
      declinationis est, in plurali tertiae: nam genitiuum horum iugerum, datiuum et ablatiuum his et
      ab his iugeribus facit; et uas, quod tertiae est in singulari numero, in plurali secundae: nam
      genitiuum horum uasorum, datiuum et ablatiuum his et ab his uasis dicimus. pauca sunt primae
      declinationis nomina quae contra regulam datiuum et ablatiuum numeri pluralis in bus syllabam
      mittunt discernendae ambiguitatis <del>sexus</del> causa: his et ab his deabus filiabus mulabus
      equabus libertabus, quae a iuris peritis usurpata sunt. </p>
-            <p> haec sunt quae in utroque numero non admittunt declinationem, quorum alia singulariter, alia
+            <p n="46"> haec sunt quae in utroque numero non admittunt declinationem, quorum alia singulariter, alia
      pluraliter tantum declinantur. deorum propria nomina, elementorum, heroum, fluminum, montium,
      singulariter dumtaxat declinantur; item urbium, nisi <milestone unit="page" n="p.53F.Casaceli,Napoli1974"/> quae natura pluraliter efferuntur, ut Athenae Thebae
      Cumae Mycenae Antemnae Grauiscae Crustumeri Cosae Arpi Puteoli Ostia; item metallica, quae
@@ -554,7 +554,7 @@
      neutri: arma moenia castra liba magalia crepundia bona exta spolia serta praesepia pascua
      sponsalia altaria praecordia mappalia cunabula; item festorum dierum nomina, ut Saturnalia
      Neptunalia Bacchanalia. </p>
-            <p> certis casibus deficiunt haec: satias, quod praeter nominatiuum singularem nullum casum
+            <p n="47"> certis casibus deficiunt haec: satias, quod praeter nominatiuum singularem nullum casum
      admittit; hanc dicionem ab hac dicione: hoc quoque nomen casibus utriusque numeri deficit
      praeter accusatiuum et ablatiuum singularem; laterem latere: similiter accusatiuum et ablatiuum
      singularem lectio usurpauit; sponte et tabo ablatiuum singularem habent tantum; dicam et dicas:
@@ -565,16 +565,16 @@
      hanc opem ab hac ope, <milestone unit="page" n="p.55F.Casaceli,Napoli1974"/> et hanc uicem
      ab hac uice. alia ablatiuum tantum habent in singulari numero, ut ab hac fruge, ab hac obice,
      ab hac prece, ab hoc uiscere: haec quoque in plurali numero declinantur. </p>
-            <p> pauca sunt quae, cum in singulari numero non deficiant, in plurali tres tantum casus habent,
+            <p n="48"> pauca sunt quae, cum in singulari numero non deficiant, in plurali tres tantum casus habent,
      de quibus paulo superius diximus, haec iura, haec rura, haec aera, haec maria. </p>
-            <p> uniuersa nomina primae secundae quartae declinationis totidem syllabis in genitiuo quot in
+            <p n="49"> uniuersa nomina primae secundae quartae declinationis totidem syllabis in genitiuo quot in
      nominatiuo proferuntur, praeter unum uir et quae ex eo componuntur <del>et his quae in er
       syllabam desinunt</del>. tertiae aut pares habent syllabas in obliquis casibus aut unam
      adsumunt. quintae procul dubio plus una syllaba proferri solent. pauca inueniuntur tertiae
      declinationis quae in genitiuo duabus syllabis crescunt: iter itineris, anceps ancipitis,
      biceps bicipitis, triceps tricipitis, praeceps praecipitis, iecor iecinoris: sed et iecoris
      lectum est; supellex supellectilis. </p>
-            <p> omnium nominum, cuiuscumque sint declinationis, uocatiuus singularis similis est nominatiuo
+            <p n="50"> omnium nominum, cuiuscumque sint declinationis, uocatiuus singularis similis est nominatiuo
      eiusdem numeri, neque hoc in dubium uenit, exceptis nominibus secundae declinationis, quorum
      uocatiuus diuersis modis exprimitur. propria igitur nomina quae in nominatiuo casu singulari us
      syllaba terminantur i uocali praeposita uocatiuum adempta nouissima syllaba faciunt, ut hic
@@ -590,7 +590,7 @@
      est; lucus o lucus. quae a ueteribus propter asperitatem uocis minime usitata sunt, adeo ut
      rara huius modi declinationis reperiantur exempla: haec myrtus o myrte Virgilius declinauit,
       <quote type="poetry">«et tu proxima myrte»</quote>. </p>
-            <p> tertiae quoque declinationis nominum ablatiuus casus singularis duobus modis proferri solet,
+            <p n="51"> tertiae quoque declinationis nominum ablatiuus casus singularis duobus modis proferri solet,
      aut in e aut in i. sed illa in i exeunt, quae communis sunt generis et in nominatiuo is syllaba
      terminantur, ut hic et haec suauis ab hoc et ab hac suaui, hic et haec grauis ab hoc et ab hac
      graui; item neutra quae in nominatiuo e uel l uel r litteris terminantur, ut hoc sedile ab hoc
@@ -607,12 +607,12 @@
      solent efferre. cetera omnia tertiae declinationis nomina ablatiuum singularem in e mittunt.
     </p>
          </div>
-         <div type="section">
+         <div n="3" type="section">
             <head>de uerbo</head>
-            <p>
+            <p n="1">
                <hi rend="bold"> de uerbo</hi>
             </p>
-            <p> quoniam, ut opinor, de nomine conuenienter tractatum est, nunc de uerbo, sicut praefatio
+            <p n="2"> quoniam, ut opinor, de nomine conuenienter tractatum est, nunc de uerbo, sicut praefatio
      pollicetur, disseremus, cuius omnis ambiguitas in discernenda coniugatione et cognoscendo
      praeterito perfecto uersatur. de his nos pro ingenii uiribus diligenter docebimus; nam cetera
      multorum expositio declarauit. igitur coniugationes sunt tres, ut alii quattuor, quas in
@@ -629,13 +629,13 @@
      amittere; aut communia similia deponentibus et passiuis, sed agentis et patientis formam
      amplectuntur. unde constat uniuersa uerba duobus modis declinari: nam neutra et supina
      actiuorum, deponentia et communia passiuorum regulam secuntur. </p>
-            <p> sunt praeterea neutropassiua, quae in praeterito perfecto et plusquamperfecto passiui
+            <p n="3"> sunt praeterea neutropassiua, quae in praeterito perfecto et plusquamperfecto passiui
      declinationem habent, in aliis neutri, et sunt haec sola, secundae quidem coniugationis audeo
      gaudeo soleo; tertiae autem fido et fio, et siqua ex his componuntur: praeter haec nulla sunt
      huius modi declinationis uerba. sunt alia passiuoneutra, superioribus contraria, haec sola,
      comperior mereor deuertor: nam in praeterito comperi merui deuerti, sicut actiua uel neutra,
      proferuntur. </p>
-            <p> uniuersa uerba primae coniugationis, quae in secunda persona as syllaba terminantur, actiua
+            <p n="4"> uniuersa uerba primae coniugationis, quae in secunda persona as syllaba terminantur, actiua
      siue neutra, praeteritum perfectum in aui syllabas mittunt, ut amo amaui, aro araui, armo
      armaui, narro narraui, canto cantaui, nauigo nauigaui, paro paraui, seruo seruaui, exceptis
      nouem, quae in ui mittunt praeteritum, ut seco secui, domo domui, frico fricui, ueto uetui,
@@ -645,7 +645,7 @@
      sto steti, <milestone unit="page" n="p.59F.Casaceli,Napoli1974"/> do dedi, lauo laui, iuuo
      iuui. sed duo posteriora quidam superioribus applicant errantes: nam illa in praeterito una
      syllaba crescunt, haec totidem quot in praesenti proferuntur. </p>
-            <p> secunda coniugatio, quam non tantum secunda persona, sed etiam prima facile declarat,
+            <p n="5"> secunda coniugatio, quam non tantum secunda persona, sed etiam prima facile declarat,
      quoniam omnia uerba quae eo syllabis in prima persona finiuntur, secundae sunt coniugationis
      exceptis duobus tertiae coniugationis productae, eo is queo quis et siqua ex his composita
      figurantur, et tribus primae, creo creas, meo meas, beo beas, praeteritum perfectum in has
@@ -666,7 +666,7 @@
      moueo moui, caueo caui, uoueo uoui, et quae ex his componuntur. quaedam, quamquam in praesenti
      non sunt similia superioribus, praeteritum tamen in ui mittunt producta paenultima syllaba, neo
      neui, fleo fleui, cieo ciui, impleo impleui, compleo compleui, expleo expleui, deleo deleui. </p>
-            <p> non multum ab his discrepare uidentur etiam haec quorum prima syllaba in praeterito ex
+            <p n="6"> non multum ab his discrepare uidentur etiam haec quorum prima syllaba in praeterito ex
      correpta cadit in productam, sedeo sedi, uideo uidi. contra omnium regulam est prandeo prandi.
      quaedam sunt in secunda coniugatione quorum praeteritum perfectum iteratur per primam syllabam,
      haec sola: pendeo pependi, spondeo spopondi, tondeo totondi, mordeo momordi, quae adsumptis
@@ -684,7 +684,7 @@
      tremui, gemo gemui, fremo fremui, pono posui, strepo strepui, rapio rapui, compesco compescui,
      necto nexui, sterto stertui, pecto pexui, texo texui, senesco senui, gigno genui, et siqua ex
      his componuntur. </p>
-            <p> ui syllaba terminantur in praeterito haec sola: sperno spreui, sterno straui, cerno creui,
+            <p n="7"> ui syllaba terminantur in praeterito haec sola: sperno spreui, sterno straui, cerno creui,
      sero seui, tero triui, pasco paui, quaero quaesiui, lino leui, quiesco quieui, cupio cupiui,
      consuesco consueui, peto petiui, sapio sapiui. in i praeposita consonante in praeterito
      desinunt, quae in praesenti do syllaba terminantur praecedente n littera, ut scando scandi,
@@ -722,7 +722,7 @@
      refelli, compello compuli, concido concidi. sed ex his duo sola praepositionibus adnexis in suo
      statu manent, disco et posco: dedidici etenim et depoposci faciunt praeteritum; cano autem
      neutram regulam sequitur: concinui et succinui dicimus. </p>
-            <p> composita sunt in eadem coniugatione quae nouissimam syllabam geminant in praeterito, illa
+            <p n="8"> composita sunt in eadem coniugatione quae nouissimam syllabam geminant in praeterito, illa
      uidelicet quae a do uerbo primae coniugationis componuntur, condo condidi, reddo reddidi, perdo
      perdidi, trado tradidi, subdo subdidi, prodo prodidi, addo addidi, abdo abdidi. similiter
      proferuntur credo credidi, uendo uendidi. quarta coniugatio uel tertia producta, quam
@@ -738,7 +738,7 @@
                   <gap/>
                </supplied>
      aperio aperui, cuius compositum dissentit, reperio repperi. </p>
-            <p> in has fere syllabas omnia uerba, quae trina coniugationum norma complectitur, in praeterito
+            <p n="9"> in has fere syllabas omnia uerba, quae trina coniugationum norma complectitur, in praeterito
      desinunt. sed nequid ambiguitatis subesse possit lectoribus, non dissimulabimus de illis
      dicere, quae rationi refragantur. sunt enim uerba quae personis deficiunt et impersonalia
      dicuntur, alia modis, alia temporibus, alia coniugationibus, alia participiis. de his
@@ -757,7 +757,7 @@
      infinitiui, nec non etiam gerundi uel participialibus et participiis utriusque temporis
      deficiunt. </p>
             <milestone unit="page" n="p.65F.Casaceli,Napoli1974"/>
-            <p> defectiua in modis sunt haec: quaeso, quod primam personam habet indicatiui modi dumtaxat,
+            <p n="10"> defectiua in modis sunt haec: quaeso, quod primam personam habet indicatiui modi dumtaxat,
      licet quaesere lectum sit apud Sallustium et Tullium; ouat, infit: haec quoque tertiam personam
      habent solam, sed ouat participium facit praesentis temporis, ouans, cum in declinatione uerbi
      deficiat. similiter ausim et duim. inquam in prima persona contra morem omnium profertur et
@@ -765,9 +765,9 @@
      nam inque apud Terentium lectum est; aio praesens et praeteritum imperfectum tantum habet. faxo
      futurum tempus tantum uel, ut alii, promissiuum modum ostendit. salue saluete imperatiui modi
      secunda persona in utroque numero lecta est, et infiniti modi tempus praesens, saluere. </p>
-            <p> cedo et aue similiter imperatiui modi secundam personam habent numeri singularis: cedo etiam
+            <p n="11"> cedo et aue similiter imperatiui modi secundam personam habent numeri singularis: cedo etiam
      numero plurali lectum est apud Plautum, cette. </p>
-            <p> in coniugationibus et praeterito deficiunt haec: fero fers praeteritum facit tuli, sum es
+            <p n="12"> in coniugationibus et praeterito deficiunt haec: fero fers praeteritum facit tuli, sum es
      fui, ferio feris percussi, tollo tollis sustuli facit, edo es edi: hoc infinitiui modi praesens
      tempus non in re syllabam, sed in se contra morem omnium mittit: esse enim dicendum est; uolo
      uis uolui: hoc quoque incertae est coniugationis et in futuro imperatiui et infinitiui modi
@@ -775,7 +775,7 @@
      participialibus, quae supina alii dicunt; meto messem feci: nam aliter proferri non potest;
      polleo sisto, similiter et glisco furio et quatio nullum habent praeteritum. memineris tamen
      inchoatiuae formae uerba in praeterito perfecto deficere. </p>
-            <p> participiis carent uerba alia praesentis temporis, alia futuri, alia utriusque. in praesenti
+            <p n="13"> participiis carent uerba alia praesentis temporis, alia futuri, alia utriusque. in praesenti
      itaque deficit sum et quae ex eo adiectis praepositionibus componuntur praeter duo, absens et
      praesens, quae a uerbis absum et praesum ueniunt. et eo uerbum in participio nominatiui casus
      numeri singularis deficit, in ceteris recte declinatur: composita quaedam etiam nominatiuum
@@ -793,7 +793,7 @@
      carent <supplied>sunt</supplied> impersonalia omnia, de quibus superius docuimus, et defectiua,
      illa uidelicet quae ordine declinari non possunt, ut aio quaeso inquam faxo salue aue cedo et
      possum; similiter et soleo. </p>
-            <p> sunt uerba, quae in prima persona confusa habentur, quorum significationem secunda persona
+            <p n="14"> sunt uerba, quae in prima persona confusa habentur, quorum significationem secunda persona
      coniugationis discernit: dico dicas correpta priore syllaba, dico dicis producta; fundo fundas,
      fundo fundis; uolo uolas, uolo uis; appello appellas, appello appellis; compello compellas,
      compello compellis; mando mandas, mando mandis. sunt alia quae ex diuersa forma praesentis
@@ -805,10 +805,10 @@
      his, odi, duo participia facit praeteriti temporis figurae compositae, exosus et perosus. sunt
      alia quae in omni declinatione secundae sunt coniugationis et in infinitiuo quasi tertiae
      correptae proferuntur: fulgeo infinitiuum fulgere facit, ferueo feruere, obsideo obsidere. </p>
-            <p> lectum est et strido, quod est tertiae; alii ut secundae proferunt, ac maxime Lucanus huius
+            <p n="15"> lectum est et strido, quod est tertiae; alii ut secundae proferunt, ac maxime Lucanus huius
      modi declinationem usurpauit. </p>
             <milestone unit="page" n="p.68F.Casaceli,Napoli1974"/>
-            <p> uerba tam passiua quam deponentia nec non etiam communia, cuiuscumque sunt coniugationis,
+            <p n="16"> uerba tam passiua quam deponentia nec non etiam communia, cuiuscumque sunt coniugationis,
      praeteritum perfectum in has syllabas mittunt, in tus, in ctus, in sus, in xus, adiuncto in
      omnibus sum uerbo, ut amor amatus sum, doceor doctus sum, patior passus sum, nitor nixus sum.
      notantur pauca quae in praeterito deficiunt, passiua quidem haec: feror ferior tollor,
@@ -829,7 +829,7 @@
      sto pugno eo <milestone unit="page" n="p.69F.Casaceli,Napoli1974"/> studeo; his etiam
      Graecorum iactantiam, siquam de copia sermonis exercent, refutamus, quod haec proprie nequeunt
      explanare. </p>
-            <p> similiter nocetur et suadetur et datur proferimus, quae in actiua specie datiuo casui
+            <p n="17"> similiter nocetur et suadetur et datur proferimus, quae in actiua specie datiuo casui
      iunguntur. sunt quae in participiis deficiunt, ut fruor medeor et reor, quae de praeterito
      tantum habent participium, in praesenti et futuro deficiunt. item nascor futuri temporis
      participio caret. impersonalia, sicut in actiua declinatione, participia nulla habent, nisi

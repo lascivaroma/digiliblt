@@ -33,8 +33,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
       <refsDecl n="page">
@@ -87,7 +87,7 @@
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0058.stoa016.digilibLT-lat1">
          <div type="lib" n="1">
             <head>LIBER PRIMVS.</head>
-            <p>
+            <p n="1">
                <pb n="793A" type="Migne"/> Multa Graeci veteres posteris suis in consultissimis
      reliquere tractatibus, in quibus priusquam ad res densa caligantes obscuritate venirent, quasi
      quadam intelligentiae luctatione praeludunt: hinc per introductionem est facilior
@@ -599,7 +599,7 @@
          </div>
          <div type="lib" n="2">
             <head>LIBER SECVNDVS.</head>
-            <p>
+            <p n="1">
                <pb n="809" type="Migne"/>Superioris series voluminis quod ad Categoricorum Syllogismorum propositiones attinebat
       explicuit. Nunc autem, quantum introductionis patitur temperamentum, de ipsa Categoricorum
       Syllogismorum ratione tractabitur; et quoniam omnium compositorum firmitudo vel vitium, aut in
@@ -756,13 +756,13 @@
       fuerit A terminus in omni B, et B terminus in aliquo C particulariter, erit A terminus in
       aliquo C particulariter, ut sit:<lb/> Omne bonum virtus est.<lb/> Quoddam iustum bonum
       est.<lb/> Quoddam igitur iustum virtus est.</p>
-            <p>Quartus modus primae figurae est talis, quoties ex universali negatione et particulari
+            <p n="2">Quartus modus primae figurae est talis, quoties ex universali negatione et particulari
       affirmatione particularis negativa colligitur. Nam si A terminus de nullo B termino
       praedicetur, B vero terminus de quodam C termino praedicetur, A terminus de quodam C termino
       non praedicabitur, quod monstrat <pb n="814C" type="Migne"/> subiecta descriptio.
       Nam sunt huiusmodi propositiones:<lb/> Nullum bonum malum est.<lb/> Quoddam iustum bonum
       est.<lb/> Quoddam igitur iustum malum non est.</p>
-            <p>Hos ergo quatuor in prima figura modos in Analyticis suis Aristoteles posuit. Caeteros vero
+            <p n="3">Hos ergo quatuor in prima figura modos in Analyticis suis Aristoteles posuit. Caeteros vero
       quinque modos Theophrastus et Eudemus addiderunt, quibus Porphyrius, gravissimae vir
       auctoritatis, visus est consensis e, qui sunt huiusmodi. Nam quoniam particularis affirmativa
       sibi ipsi convertitur, quisquis ostenderit in conclusione A terminum de quodam C termino
@@ -795,7 +795,7 @@
       universalibus affirmativis. Eius vero forma talis est, A terminus in omni B, B terminus in
       omni C, igitur C terminus in quodam A, ut est:<lb/> Omne iustum bonum est.<lb/> Omnis virtus
       iusta est.<lb/> Quoddam bonum iustus est.</p>
-            <p>Per conversionem refractionemque dicitur, quoniam quod universaliter colligebatur conversum,
+            <p n="4">Per conversionem refractionemque dicitur, quoniam quod universaliter colligebatur conversum,
       particulariter collectum est. Sextus modus est primae figurae qui fit ex universali negativa
       et universali affirmativa <pb n="815D" type="Migne"/> universalem conclusionem per
       conversionem colligens. Nam si A terminus in nullo B fuerit, B vero terminus in omni C termino
@@ -803,7 +803,7 @@
       universalis negativa convertitur, dicimus quoniam C terminus in nullo A termino est, ut sit
       hoc modo:<lb/> Nullum bonum malum est,<lb/> Omne iustum bonum est, posset colligi:<lb/> Nullum
       iustum malum est; sed ex his per conversionem colligimus:<lb/> Nullum malum iustum est.</p>
-            <p>Septimus modus primae figurae est, qui ex universali affirmativa et particulari affirmativa
+            <p n="5">Septimus modus primae figurae est, qui ex universali affirmativa et particulari affirmativa
       per conversionem <pb n="816A" type="Migne"/> particularem colligit affirmativam. Si
       enim fuerit A terminus in omni B, et B terminus de quodam C termino praedicetur, potest A
       terminus de quodam C termino praedicari. Sed quoniam particularis affirmatio sibi ipsi
@@ -821,7 +821,7 @@
       ut sit sic: omne bonum iustum est, nullum malum bonum est, non posset colligi, quoniam nullum
       malum iustum est, sed convertitur sic:<lb/> Nullum bonum malum est.<lb/> Quoddam iustum bonum
       est.<lb/> Quoddam igitur iustum malum non est.</p>
-            <p>Nonus modus primae figurae est, qui ex particulari <pb n="816C" type="Migne"/>
+            <p n="6">Nonus modus primae figurae est, qui ex particulari <pb n="816C" type="Migne"/>
       affirmativa et universali negativa particularem colligit negativam per conversionem. Si enim A
       terminus de quodam B termino, B vero terminus de nullo C termino praedicetur, non potest
       quidem dici quoniam A terminus de quodam C termino non praedicabitur. Cur autem non possit,
@@ -829,7 +829,7 @@
       quoniam C terminus de nullo B termino praedicatur, et B terminus de quodam A praedicatur; C
       igitur terminus de quodam A non praedicabitur ut sit sic:<lb/> Quoddam bonum iustum est.<lb/>
       Nullum malum bonum est.<lb/> Quoddam igitur iustum malum non est.</p>
-            <p>Expeditis, igitur novem primae figurae modis ad secundae <pb n="816D" type="Migne"/> figurae quatuor modos veniamus. Illud tantum constet, quod quemadmodum in
+            <p n="7">Expeditis, igitur novem primae figurae modis ad secundae <pb n="816D" type="Migne"/> figurae quatuor modos veniamus. Illud tantum constet, quod quemadmodum in
       prima figura per novem supradictos modos et affirmatio universalis, et negatio universalis, et
       affirmatio particularis, et negatio particularis, in conclusione colligitur, in secunda figura
       affirmativam neque generalem neque particularem posse colligi, sed tantum vel particulariter,
@@ -839,7 +839,7 @@
       termino praedicabitur. Sit enim A bonum, sit B malum, C iustum. Si quis igitur sic dicat:<lb/>
                <pb n="817A" type="Migne"/> Nullum malum bonum est.<lb/> Omne iustum bonum est,
       concludit:<lb/> Nullum iustum malum est.</p>
-            <p>Liquet igitur maiorem extremitatem de minore in conclusione praedicari. Sed omnes secundae
+            <p n="8">Liquet igitur maiorem extremitatem de minore in conclusione praedicari. Sed omnes secundae
       figurae syllogismi quamvis veri sint, verum tamen ex seipsis non probatur, sed ex primae
       figurae modis implentur. Namque si A terminus de nullo B termino praedicetur, et in omni C
       termino sit, nondum probatum est quoniam omnino B terminus de nullo C termino praedicetur. Sed
@@ -859,7 +859,7 @@
       fuerit, et de nullo C termino praedicetur, B terminus de nullo C termino praedicabitur. Sit
       enim A bonum, B iustum, C malum. Si quis igitur sic dicat:<lb/> Omne iustum bonum est,<lb/>
       Nullum malum bonum est,<lb/> concludit: Nullum igitur malum iustum est.</p>
-            <p>Sed haec complexio coniunctioque propositionum duplicem conversionem habet. Ostenditur enim
+            <p n="9">Sed haec complexio coniunctioque propositionum duplicem conversionem habet. Ostenditur enim
       de secundo primae figurae modo sic. Nam si A terminus in omni B termino est, et de nullo C
       termino praedicatur, hic universalis negativa convertitur. Erit igitur <pb n="817D" type="Migne"/> ut C terminus de nullo A termino praedicetur. Quod si ita est, erit huiusmodi
       syllogismus: C terminus de nullo A termino praedicatur, A terminus in omni B termino est, C
@@ -873,7 +873,7 @@
       praedicabitur. Sit enim A bonum, B malum, C iustum. Si quis igitur sic dicat:<lb/> Nullum
       malum bonum est.<lb/> Quoddam iustum bonum est, concludat necesse est:<lb/> Quoddam iustum
       malum non est.</p>
-            <p>Hic quoque syllogismus per conversionem hoc modo probatur. Nam si A terminus de nullo B
+            <p n="10">Hic quoque syllogismus per conversionem hoc modo probatur. Nam si A terminus de nullo B
       termino praedicatur, et B terminus de nullo A termino praedicabitur. Sed A terminus de
        <pb n="818B" type="Migne"/> quodam C termino praedicatur. Redit igitur primae
       figurae modus quartus, qui est ex universali negatione et particulari affirmatione,
@@ -884,7 +884,7 @@
       termino non praedicetur, B terminus de quodam C termino non praedicabitur. Sit enim A bonum, B
       iustum, C malum. Si quis igitur dicat:<lb/> Omne iustum bonum est.<lb/> Quoddam malum bonum
       non est, concludit:<lb/> Quoddam igitur malum iustum non est.</p>
-            <p>Haec vero complexio atque ordo propositionum per conversionem non potest approbari.
+            <p n="11">Haec vero complexio atque ordo propositionum per conversionem non potest approbari.
       Generalis enim affirmativa sibi ipsi converti non potest. Monstratur igitur iste syllogismus
       ex prima figura non per conversionem, sed per impossibilitatem, quoniam si <pb n="818C" type="Migne"/> particularis conclusio negativa in hoc syllogismo non
       concluditur, aliquod inconveniens impossibileque contingit. Sed haec impossibilitas per primam
@@ -912,10 +912,10 @@
       Sit enim A iustum, B virtus, C bonum. Si quis enim sic dicat:<lb/>
                <pb n="819B" type="Migne"/> Omne bonum iustum est.<lb/> Omne bonum virtus est, fit
       conclusio:<lb/> Quaedam virtus iusta est.</p>
-            <p>Mutant alii terminos, et volunt facere secundum modum, ut sit A virtus, B iustum, C bonum,
+            <p n="12">Mutant alii terminos, et volunt facere secundum modum, ut sit A virtus, B iustum, C bonum,
       ut sit talis syllogismus:<lb/> Omne bonum virtus est,<lb/> Omne bonum iustum est, et
       concludatur:<lb/> Quoddam iustum virtus est.</p>
-            <p>Sed hunc Aristoteles a superiore non dividit, et hos duos unum modum putat, et idcirco nos
+            <p n="13">Sed hunc Aristoteles a superiore non dividit, et hos duos unum modum putat, et idcirco nos
       septem tertiae figurae esse diximus modos dubitantes; sed magis Aristoteles sequendus est,
       atque ideo alium modum dicamus esse qui possit integre videri secundus. Secundus vero modus
       tertiae figurae est, quoties <pb n="819C" type="Migne"/> ex universali negatione et
@@ -927,7 +927,7 @@
       non praedicari. Sit enim A malum B iustum, C bonum. Si quis sic dicat:<lb/> Nullum bonum malum
       est,<lb/> Omne bonum iustum est, concludat necesse est:<lb/> Quoddam igitur iustum malum non
       est.</p>
-            <p>Ex quo considerandum est maiorem extremitatem <pb n="819D" type="Migne"/> in
+            <p n="14">Ex quo considerandum est maiorem extremitatem <pb n="819D" type="Migne"/> in
       conclusione praedicari. Tertius modus tertiae figurae est, quoties ex particulari et
       universali affirmativa particularis affirmatio concluditur. Si enim A terminus de quodam C, et
       B terminus de omni C termino praedicetur, concluditur A terminum de quodam B termino
@@ -940,7 +940,7 @@
       alia conclusionis. Sit enim A iustum, B virtus, C bonum. Si quis igitur sic dicat:<lb/>
       Quoddam bonum iustum est.<lb/> Omne bonum virtus est, concludat necesse est:<lb/> Quaedam
       virtus iusta est.</p>
-            <p>Quartus modus tertiae figurae est quoties universali affirmatione et particulari
+            <p n="15">Quartus modus tertiae figurae est quoties universali affirmatione et particulari
       affirmatione affirmatio particularis colligitur. Nam si A terminus de omni C termino
       praedicetur, B vero terminus in quodam C termino sit, concluditur A terminum de quodam B
       termino praedicari per conversionem. Si enim B terminus de quodam C termino praedicetur, et C
@@ -951,7 +951,7 @@
       Igitur B terminus in quodam B. Sit A virtus, B iustum, C bonum. Si quis igitur sic dicat:<lb/>
       Omne bonum virtus est,<lb/> Quoddam bonum iustum est, concludet quoniam:<lb/> Quoddam iustum
       virtus est.</p>
-            <p>Quintus modus tertiae figurae est quoties ex particulari negatione et universali
+            <p n="16">Quintus modus tertiae figurae est quoties ex particulari negatione et universali
       affirmatione particularis colligitur negativa. Sed hic modus per conversionem probari non
       potest, sed per impossibilitatem, sicut <pb n="820C" type="Migne"/> quartus
       secundae figurae probatus est modus. Si enim A terminus de quodam C termino non praedicetur, B
@@ -964,7 +964,7 @@
       praedicetur. Sit enim A, malum, B iustum, C bonum. Si quis igitur sic dicat:<lb/>
                <pb n="820D" type="Migne"/> Quoddam bonum malum non est,<lb/> Omne bonum iustum
       est, concludat necesse est:<lb/> Quoddam igitur iustum malum non est.</p>
-            <p>Sextus modus tertiae figurae est quoties ex universali negativa et particulari affirmativa
+            <p n="17">Sextus modus tertiae figurae est quoties ex universali negativa et particulari affirmativa
       particularis negatio colligitur per conversionem. Nam si A terminus in nullo C termino sit, B
       vero terminus de quodam C termino praedicetur, fit conclusio A terminum de quodam B termino
       non praedicari. Nam si A terminus de nullo C termino praedicatur, B vero terminus de quodam C
@@ -974,7 +974,7 @@
       terminus de quodam B termino non praedicetur. Sit A malum, B iustum, C bonum. Si quis igitur
       dicat:<lb/> Nullum bonum malum est,<lb/> Quoddam bonum iustum est, concludit:<lb/> Quoddam
       iustum malum non est.</p>
-            <p>His igitur expeditis, quid ipse syllogismus sit diffiniendum est. Diffinitur autem sic:
+            <p n="18">His igitur expeditis, quid ipse syllogismus sit diffiniendum est. Diffinitur autem sic:
       syllogismus est oratio in qua positis quibusdam atque concessis, aliud quiddam quam sint ea
       quae posita et concessa sunt, necessario contingit per ipsa quae concessa sunt. Orationem
       diximus esse syllogismum idcirco quoniam omnis diffinitio a generali trahitur, genus autem
@@ -1022,8 +1022,8 @@
       igitur harum propositionum ad rem pertinet quod concludere cupiebat. Expedita igitur
       syllogismi diffinitione, ad priorum modorum naturam resolutionemque veniamus, et prius omnes
       in ordinem disponantur.</p>
-            <p>PRIMAE FIGVRAE MODI.</p>
-            <p>PRIMVS: Omne iustum bonum est. Omnis virtus iusta est. Omnis igitur virtus bona est.<lb/>
+            <p n="19">PRIMAE FIGVRAE MODI.</p>
+            <p n="20">PRIMVS: Omne iustum bonum est. Omnis virtus iusta est. Omnis igitur virtus bona est.<lb/>
       SECVNDVS: Nullum bonum malum est. Omne iustum bonum est. Nullum igitur iustum malum est.<lb/>
       TERTIVS: Omne bonum virtus est. Quoddam iustum bonum est. Quoddam igitur iustum virtus
       est.<lb/> QVARTVS: Nullum bonum malum est. Quoddam iustum bonum est. Quoddam igitur iustum
@@ -1033,14 +1033,14 @@
       igitur virtus iusta est.<lb/> OCTAVVS: Omne bonum iustum est. Nullum malum bonum est. Quoddam
       igitur iustum malum non est.<lb/> NONVS: Quoddam bonum iustum est. Nullum malum bonum est.
       Quoddam igitur iustum malum non est.</p>
-            <p>SECVNDAE FIGVRAE MODI.</p>
-            <p>PRIMVS: Nullum malum bonum est. Omne iustum bonum est. Nullum igitur iustum malum est.<lb/>
+            <p n="21">SECVNDAE FIGVRAE MODI.</p>
+            <p n="22">PRIMVS: Nullum malum bonum est. Omne iustum bonum est. Nullum igitur iustum malum est.<lb/>
       SECVNDVS: Omne iustum bonum est. Nullum malum bonum est. Nullum igitur malum iustum est.<lb/>
       TERTIVS: Nullum malum bonum est. Quoddam iustum bonum est. Quoddam igitur iustum malum non
       est.<lb/> QVARTVS: Omne iustum bonum est. Quoddam malum bonum non est. Quoddam igitur malum
       iustum non est.</p>
-            <p>TERTIAE FIGVRAE MODI.</p>
-            <p>PRIMVS: Omne bonum iustum est. Omne bonum virtus est. Quaedam igitur virtus iusta est.<lb/>
+            <p n="23">TERTIAE FIGVRAE MODI.</p>
+            <p n="24">PRIMVS: Omne bonum iustum est. Omne bonum virtus est. Quaedam igitur virtus iusta est.<lb/>
       SECVNDVS: Omne bonum virtus est. Omne bonum iustum est. Quoddam igitur iustum virtus est.<lb/>
       TERTIVS: Nullum bonum malum est. Omne bonum iustum est. Quoddam igitur iustum malum non
       est.<lb/> QVARTVS: Quoddam bonum iustum est. Omne bonum virtus est. Quaedam igitur virtus
@@ -1048,7 +1048,7 @@
       iustum virtus est.<lb/> SEXTVS: Quoddam bonum malum non est. Omne bonum iustum est. Quoddam
       igitur iustum malum non est.<lb/> SEPTIMVS: Nullum bonum malum est. Quoddam bonum iustum est.
       Quoddam igitur iustum malum non est.</p>
-            <p>
+            <p n="25">
                <pb n="823A" type="Migne"/>Hi sunt igitur omnes trium figurarum modi quorum primae figurae quatuor primae
      indemonstrabiles nominantur et directi, id est sine aliqua conversione monstrati;
      indemonstrabiles autem quoniam non per alios demonstrantur, et perfecti dicuntur, quoniam per
@@ -1063,21 +1063,21 @@
      efficit syllogismum, quod in subiecta declaratur descriptione:<lb/> Omne iustum bonum est,
      eadem: Omne iustum bonum est.<lb/> Omnis virtus iusta est, eadem: Omnis virtus iusta est.<lb/>
      Omnis virtus bona est, versa: Quoddam bonum virtus est.</p>
-            <p>
+            <p n="26">
                <pb n="823B" type="Migne"/> Sextus vero primae figurae modus de secundo primae figurae modo capit principium. Manentibus
      enim duabus prioribus propositionibus secundi modi, universali <pb n="824B" type="Migne"/> conclusione universaliter conversa, sextus nascitur syllogismus, ut subiecta
      docet descriptio:<lb/>
                <pb n="823Ba" type="Migne"/> Nullum bonum malum est, eadem: Nullum bonum malum
      est.<lb/> Omne iustum bonum est, eadem: Omne iustum bonum est.<lb/> Nullum iustum malum est,
      versa: Nullum malum iustum est.</p>
-            <p>
+            <p n="27">
                <pb n="823Bb" type="Migne"/> Septimus modus primae figurae de tertio primae figurae
      nascitur modo. Manentibus enim binis propositionibus <pb n="824Ba" type="Migne"/>
      prioribus, particulari affirmativa in conclusione conversa, septimi modi collocatio procreatur.<lb/>
                <pb n="823Bc" type="Migne"/> Omne bonum virtus est, eadem: Omne bonum virtus
      est.<lb/> Quoddam iustum bonum est, eadem: Quoddam iustum bonum est.<lb/> Quoddam iustum virtus
      est, vertitur: Quaedam virtus iusta est.</p>
-            <p>Octavus vero et nonus primae figurae modus in quartum primae figurae modum resolvuntur, non
+            <p n="28">Octavus vero et nonus primae figurae modus in quartum primae figurae modum resolvuntur, non
      etiam initium sumunt. Octavus resolvitur in quartum hoc modo: prima enim quarti in secundam
      octavi universaliter <pb n="824Bb" type="Migne"/> conversa, et prima propositione
      octavi nodi particulariter in secundam quarti modi conversa, eadem conclusio colligitur, id est
@@ -1085,36 +1085,36 @@
      bonum est, particularis affirmatio.<lb/> Vniversaliter conversa, Omne bonum iustum est.<lb/>
      Vniversaliter conversa, Nullum malum bonum est.<lb/> Quoddam iustum malum non est, eadem
      conclusio:<lb/> Quoddam iustum malum non est.</p>
-            <p>
+            <p n="29">
                <pb n="825A" type="Migne"/> Nonus vero modus in quartum modum resolvitur sic, prima quarti in secundam noni propositionem
      universaliter convertatur, et secunda quarti particulariter <pb n="826A" type="Migne"/> in primam noni, et eadem conclusio maneat negatio particularis.<lb/> Nullum
      bonum malum est, universalis negativa.<lb/> Quoddam iustum bonum est, particularis
      affirmativa.<lb/> Particulariter conversa, Quoddam bonum iustum est.<lb/> Vniversaliter
      conversa, Nullum malum bonum est.<lb/> Quoddam iustum malum non est, eadem conclusio:<lb/>
      Quoddam iustum malum non est.</p>
-            <p>
+            <p n="30">
                <pb n="825Aa" type="Migne"/> Resolutis igitur quinque primae figurae modis in quatuor superioribus, secundae figurae
      quatuor modos in prioris figurae modos quatuor resolvamus, quorum tres per conversionem
      probantur. Quartus vero <pb n="825B" type="Migne"/> per solam impossibilitatem. At
      vero primus et secundae figurae secundus modus in secundum prioris figurae modum resolvuntur,
      et resolvitur primus sic. Conversa enim prima universali negatione universaliter, et manente
      secunda universali affirmatione, eadem conclusio utrorumque nascitur.</p>
-            <p>PRIMVS SECVNDAE.</p>
-            <p>Nullum bonum malum est, conversa: Nullum malum bonum est.<lb/> Omne iustum bonum est, eadem:
+            <p n="31">PRIMVS SECVNDAE.</p>
+            <p n="32">Nullum bonum malum est, conversa: Nullum malum bonum est.<lb/> Omne iustum bonum est, eadem:
       Omne iustum bonum est.<lb/> Nullum iustum malum est, eadem: Nullum iustum malum est.</p>
-            <p>
+            <p n="33">
                <pb n="825Ba" type="Migne"/> Secundae figurae secundus modus in primae figurae secundum modum resolvitur sic: conversa
       secunda propositione, et secunda prima manente, universaliter fit conversa conclusio.<lb/>
       Nullum bonum malum est, conversa: Nullum malum bonum est.<lb/> Omne iustum bonum est, manet:
       Omne iustum bonum est.<lb/> Nullum iustum malum est, conversa: Nullum malum iustum est.</p>
-            <p>
+            <p n="34">
                <pb n="825Bb" type="Migne"/> Tertius vero secundae figurae modus, de quarto primae figurae procreatur. Vt enim
       universalis negatio in primam propositionem universaliter convertatur, et secundae
       propositiones maneant, idem syllogismi terminus propositioque colligitur hoc modo:<lb/> Nullum
       bonum malum est, conversa: Nullum malum bonum est.<lb/> Quoddam iustum bonum est, similis:
       Quoddam iustum bonum est.<lb/> Quoddam iustum malum non est, eadem: Quoddam iustum malum non
       est.</p>
-            <p>
+            <p n="35">
                <pb n="825C" type="Migne"/> Quartus modus secundae figurae quoniam iam primo, cum factus est per conversionem, in
       superioris primae figurae modum retorqueri non poterat, sed per impossibile demonstratum est,
       hic quoque per impossibile ad superiores reducitur modos, et quoniam omnes secundae figurae
@@ -1137,7 +1137,7 @@
       primos quatuor resolvuntur.<lb/> Omne bonum virtus est, eadem: Omne bonum virtus est.<lb/>
       Quoddam iustum virtus non est, eadem: Omne iustum bonum est.<lb/> Quoddam igitur iustum bonum
       non est, eadem: Omne igitur iustum virtus est.</p>
-            <p>
+            <p n="36">
                <pb n="825D" type="Migne"/> Tertius secundae figurae modus secundo primae figurae modo sic resolvitur: si quis duas
       primas tertii modi concesserit, particularem quoque negationem concludet, quae est, quoddam
       igitur iustum bonum non est. Nam si haec falsa est, vera erit contraiacens, quae est, omne
@@ -1149,7 +1149,7 @@
       concessae: Nullum bonum malum est.<lb/> Quoddam iustum malum est, contraiac.: Omne iustum
       bonum est.<lb/> Quoddam igitur iustum bonum non est, permut. contraiac.: Nullum ergo iustum
       malum est.</p>
-            <p>
+            <p n="37">
                <pb n="827A" type="Migne"/> Secundus secundae figurae in tertio primae figurae modo sic resolvitur: si quis duas
       secundae figurae propositiones concesserit, conclusionem quoque concedit, quae est, igitur
       iustum bonum est. Nam si haec falsa est, erit vera contraiacens ei particularis affirmatio,
@@ -1159,7 +1159,7 @@
       potest.<lb/> Omne bonum virtus est, concessae: Omne bonum virtus est.<lb/> Nullum iustum
       virtus est, contraiacen.: Quoddam iustum virtus est.<lb/> Nullum iustum bonum est, permut.
       contraiacen.: Quoddam iustum bonum est.</p>
-            <p>
+            <p n="38">
                <pb n="827Aa" type="Migne"/> Primus item secundae figurae in quartum primae figurae sic resolvitur: qui concedit duas
       primi modi propositiones, concedat necesse est et conclusionem. Nam si illa falsa est, erit
       vera contraiacens ei particularis affirmativa quae est, quiddam iustum bonum est. Sed idem
@@ -1170,7 +1170,7 @@
       bonum malum est, similes: Nullum bonum malum est.<lb/> Omne iustum malum est, contraiacen.:
       Quoddam igitur iust. malum non est.<lb/> Nullum iustum bonum est, permut. contraiacen.:
       Quoddam iustum bonum est.</p>
-            <p>
+            <p n="39">
                <pb n="827B" type="Migne"/> Sequitur ut tertiae figurae modos ad primos quatuor
      reducamus, quorum quinque per conversionem et per impossibilitatem ad primos quatuor
      resolvuntur, unus vero solus, id est quintus, per solam impossibilitatem in priora resolvitur.
@@ -1180,37 +1180,37 @@
      eadem conclusio colligitur, id est affirmatio particularis.<lb/> Omne bonum iustum est, manet:
      Omne bonum iustum est.<lb/> Quaedam virtus bona est, conversa: Omne bonum virtus est.<lb/>
      Quaedam virtus iusta est, manet: Quaedam virtus iusta est.</p>
-            <p>
+            <p n="40">
                <pb n="827C" type="Migne"/> Vel certe sic, quia superius talem syllogismum diximus terminis commutatis, quem Aristoteles
      dissimilem non putat.<lb/> Omne bonum virtus est, similes: Omne bonum virtus est.<lb/> Quoddam
      iustum bonum est, conversa: Omne bonum iustum est.<lb/> Quoddam iustum virtus est, manet:
      Quoddam iustum virtus est.</p>
-            <p>
+            <p n="41">
                <pb n="827Ca" type="Migne"/> Secundus modus tertiae figurae in quartum modum primae figurae hoc modo resolvitur. Si enim
      primae propositiones secundi tertiae figurae modi, et quarti modi primae figurae maneant,
      quarti vero modi primae figurae secunda propositio universaliter convertatur, et secunda sit
      propositio secundi modi tertiae figurae, eadem conclusio procreatur.<lb/> Nullum bonum malum
      est, manet: Nullum bonum malum est.<lb/> Quoddam iustum bonum est, versa universaliter: Omne
      bonum iustum est.<lb/> Quoddam iustum malum non est, manet: Quidam iustum malum non est.</p>
-            <p>
+            <p n="42">
                <pb n="827Cb" type="Migne"/> Tertius modus tertiae figurae in tertium modum primae figurae resolvitur. Si enim propositio
      prima tertii primae figurae modi, et secunda propositio tertii modi tertiae figurae maneat, et
      secunda propositio tertii modi primae figurae particularis particulariter convertatur, et sit
      prima tertii modi tertiae figurae, conversa particulariter conclusio nascitur.<lb/> Omne bonum
      virtus est, Omne bonum virtus est.<lb/> Quoddam iustum bonum est, Quoddam bonum iustum
      est.<lb/> Quoddam iustum virtus est, versa partic.: Quaedam virtus iusta est.</p>
-            <p>
+            <p n="43">
                <pb n="827D" type="Migne"/> Quartus modus tertiae figurae in tertium modum primae figurae resolvitur: si enim utrorumque
      primae maneant propositiones, et secundae particulares particulariter convertantur, eaedem
      conclusiones nascuntur.<lb/> Omne bonum virtus est, manet: Omne bonum virtus est.<lb/> Quoddam
      iustum bonum est, vertitur: Quoddam bonum iustum est.<lb/> Quoddam iustum virtus est, manet:
      Quoddam iustum virtus est.</p>
-            <p>Reliquus sextus syllogismus tertiae figurae de primae figurae quarto modo procreatur;
+            <p n="44">Reliquus sextus syllogismus tertiae figurae de primae figurae quarto modo procreatur;
      manentibus enim primis eorum propositionibus, atque secundis particulariter immutatis
      particulis, in utroque manebit conclusio.<lb/> Nullum bonum malum est, eadem: Nullum bonum
      malum est.<lb/> Quoddam iustum bonum est, mutata: Quoddam bonum iustum est.<lb/> Quoddam iustum
      malum non est, manet: Quoddam iustum malum non est.</p>
-            <p>
+            <p n="45">
                <pb n="829A" type="Migne"/> Quintus autem qui restat, sicut ante per impossibile probatur, ita etiam nunc per
      impossibilitatem resolvitur. Sed quemadmodum unus fuerit resolutus, eodem ordine omnes
      resolvendi sunt. Resolvitur autem sextus tertiae figurae modus in tertium primae figurae modum.
@@ -1229,7 +1229,7 @@
      posse descriptio declarat.<lb/> Nullum bonum malum est, contraiacen.: Quoddam bonum malum
      est.<lb/> Quoddam bonum iustum est, concessae: Quoddam bonum iustum est.<lb/> Quoddam iustum
      malum non est, permut. contraiac.: Omne iustum malum est.</p>
-            <p>
+            <p n="46">
                <pb n="829Ba" type="Migne"/> Hoc modo omnes caeteri modi tertiae figurae in primos modos primae figurae referuntur, quod
      subiecta descriptio declarat, in qua prior quintus, qui per conversionem resolvi non potuit,
      per impossibilitatem resolutus est.<lb/> Quoddam bonum malum non est, contraiacen.: Omne bonum
@@ -1240,7 +1240,7 @@
      iustum virtus est.<lb/> Quoddam bonum iustum est, contraiacen.: Nullum bonum iustum est.<lb/>
      Omne bonum virtus est, concessae in utrisque.: Omne bonum virtus est.<lb/> Quaedam virtus iust.
      est, permut. contraiac.: Nulla virtus iusta est.</p>
-            <p>
+            <p n="47">
                <pb n="829C" type="Migne"/> In resolutione modi secundi tertiae figurae in primum modum primae figurae, haec
      impossibilitas evenit, quod duas contrarias uno tempore concedit, quod fieri nequit. Nunquam
      enim duae contrariae uno tempore simul verae invenientur.<lb/> Nullum bonum malum est,
@@ -1250,14 +1250,14 @@
      iustum est, contrariae: Nullum bonum iustum est.<lb/> Omne bonum virtus est, concessae in
      utrisque. Omne bonum virtus est.<lb/> Quaedam virtus iusta est permut. contraiac.: Nulla virtus
      iusta est.</p>
-            <p>
+            <p n="48">
                <pb n="829Ca" type="Migne"/> Nec nos illud turbet, quod in quibusdam contraria propositio et conclusio invenitur, in
      quibusdam vero contraiacens. Namque aequaliter peccavit tam qui utrasque contrarias
      concesserit, quam si utrasque contraiacentes. Nam quo modo contraiacentes uno tempore verae
      esse non possunt unquam, sic etiam contrariae.<lb/> Omne bonum virtus est, contrariae. Nullum
      bonum virtus est.<lb/> Omne bonum iustum est, concessae in utrisque. Omne bonum iustum
      est.<lb/> Quoddam iustum virtus est, permut contraiac.: Nullum iustum virtus est.</p>
-            <p>
+            <p n="49">
                <pb n="829D" type="Migne"/> Haec de Categoricorum Syllogismorum introductione, Aristotelem plurimum sequens, et aliqua de
      Theophrasto et Porphyrio mutuatus, quantum parcitas introducendi permisit, expressi. Si qua
      vero desint in Analyticis nostris calcatius exprimemus. Nunc vero quantum ad solam

@@ -32,8 +32,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
          <projectDesc>
@@ -87,25 +87,25 @@
 
 
          <div type="pr" n="pr">
-            <p>Hactenus Aquila Romanus ex Alexandro Numenio: exinde ab eo praeteritas, aliis quidem
+            <p n="1">Hactenus Aquila Romanus ex Alexandro Numenio: exinde ab eo praeteritas, aliis quidem
      proditas, subtexuimus.</p>
          </div>
 
          <div type="cap" n="1">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Εἰρωνεία</foreign> elocutiuncula Sallustiana commodissime exprimitur,
      cum aliud in pectore reclusum, aliud in lingua promptum habemus, et sententia enuntiationis in
      contrarium verbis accipitur, ut apud Vergilium:</p>
             <l>
                <hi rend="expanded">Scilicet is superis labor est</hi>.</l>
-            <p>Apud Tullium pro Ligario: <hi rend="expanded">Novum crimen, Gai Caesar</hi>, et cetera.</p>
-            <p>In Clodium et Curionem: <hi rend="expanded">Tu vero festivus, tu elegans, tu solus urbanus,
+            <p n="2">Apud Tullium pro Ligario: <hi rend="expanded">Novum crimen, Gai Caesar</hi>, et cetera.</p>
+            <p n="3">In Clodium et Curionem: <hi rend="expanded">Tu vero festivus, tu elegans, tu solus urbanus,
       quem decet muliebris ornatus</hi>, et cetera. Ironiae autem species sex, chleuasmos sive
      epicertomesis, charientismos sive scomma, asteismos, diasyrmos, exuthenismos, sarcasmos.</p>
          </div>
 
          <div type="cap" n="2">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Χλευασμός</foreign> sive <foreign xml:lang="grc">ἐπικερτόμησις</foreign>. Haec figura risum excitat et severe proposita vafre excutit, eludens
      personarum aut rerum comparatione, ut apud Vergilium:</p>
             <lg>
@@ -115,13 +115,13 @@
                <l>
                   <hi rend="expanded">Argue, tu, Drance</hi>.</l>
             </lg>
-            <p>Apud Ciceronem: <hi rend="expanded">Quasi vero ego de facie tua, catamite, dixerim</hi>. Vel
+            <p n="2">Apud Ciceronem: <hi rend="expanded">Quasi vero ego de facie tua, catamite, dixerim</hi>. Vel
      alias: <hi rend="expanded">Potuistine contumeliosius facere, si tibi hoc Parmeno alioqui ac non
       ipse Parmeno nuntiasset</hi>.</p>
          </div>
 
          <div type="cap" n="3">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Χαριεντισμός</foreign> sive <foreign xml:lang="grc">σκῶμμα</foreign>.
      Hac figura fit <hi rend="expanded">festiva dictio</hi>, cum amoenitate mordax, ut apud
      Ciceronem: <hi rend="expanded">Infirmo corpore atque aegro, colore, ut ipsi iudicare potestis,
@@ -130,7 +130,7 @@
          </div>
 
          <div type="cap" n="4">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀστεϊσμός</foreign>, <hi rend="expanded">urbana dictio</hi>. Hac
      figura fit excitatis aliis ingenua festivitas, ut apud Ciceronem: <hi rend="expanded">Respicite, respicite, iudices, hominum fortunas, respicite Fabricii senectutem. Cum hoc
       ‘respicite’ ornandae orationis causa saepe dixisset, respexit ipse. At Fabricius a subselliis
@@ -140,7 +140,7 @@
          </div>
 
          <div type="cap" n="5">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Διασυρμός</foreign>. Haec figura fit, cum rem aliquam aut personam
      elevamus, ut apud Tullium: <hi rend="expanded">Est adhuc, quod admirari vos video, non Verres,
       sed Quintus Mutius</hi>. Et in eodem: <hi rend="expanded">Sed repente, tanquam epoto Circaeo,
@@ -150,7 +150,7 @@
          </div>
 
          <div type="cap" n="6">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἐξουθενισμός</foreign>. Figura haec fit, cum rem aliquam extenuamus
      et contemtam facimus, ut apud Horatium in Lucilium:</p>
             <lg>
@@ -160,7 +160,7 @@
                <l>
                   <hi rend="expanded">Miscuit</hi>.</l>
             </lg>
-            <p>Apud Tullium pro Caecina: <hi rend="expanded">Eieci ego te armatis hominibus, non deieci, ut
+            <p n="2">Apud Tullium pro Caecina: <hi rend="expanded">Eieci ego te armatis hominibus, non deieci, ut
       tantum facinus non in aequitate iuris, sed in una litera latuisse videatur</hi>. Item in
      Philippicarum secunda: <hi rend="expanded">Nam quod quaerebas, quo modo redissem: primum luce,
       non tenebris, deinde cum calceis et toga, nullis caligis nec lacerna</hi>. Cato apud
@@ -169,19 +169,19 @@
          </div>
 
          <div type="cap" n="7">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Σαρκασμός</foreign>. Haec figura quibusdam videtur eadem, quae
      chleuasmos, sed a peritissimis propria significatione descripta est. Peculiariter enim foediora
      ea significamus, non tamen sine dicacitate concinna, ut apud Vergilium:</p>
             <l>
                <hi rend="expanded">Novimus et qui te transversa tuentibus hircis</hi>.</l>
-            <p>Apud Ciceronem: <hi rend="expanded">Sexte noster, quoniam etiam iura ligurris</hi>. Et pro
+            <p n="2">Apud Ciceronem: <hi rend="expanded">Sexte noster, quoniam etiam iura ligurris</hi>. Et pro
      Caelio: <hi rend="expanded">Quod facerem vehementius, nisi mihi intercederent inimicitiae cum
       istius mulieris viro, fratre volui dicere: semper hic erro</hi>.</p>
          </div>
 
          <div type="cap" n="8">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀπόφασις</foreign> sive <foreign xml:lang="grc">Αἰτιολογία</foreign>,
      venustum schema, ubi quasi alio interrogante nobis ipsis respondemus et rationem reddimus.
      Cicero pro Tullio: <hi rend="expanded">Si qui furem occiderit, iniuria occiderit. Quam ob rem?
@@ -193,13 +193,13 @@
             <l>
                <hi rend="expanded">An mihi cantando victu non redderet ille?</hi>
             </l>
-            <p>Testis interrogatus in reum, <hi rend="expanded">an fustibus vapulasset</hi>: <hi rend="expanded"> ‘et innocens,’</hi> inquit. Aut cum dicitur, <hi rend="expanded">quaero an
+            <p n="2">Testis interrogatus in reum, <hi rend="expanded">an fustibus vapulasset</hi>: <hi rend="expanded"> ‘et innocens,’</hi> inquit. Aut cum dicitur, <hi rend="expanded">quaero an
       occideris hominem?</hi> et respondetur <hi rend="expanded"> ‘latronem’</hi>, ut confessionem
      praecurrat defensio. </p>
          </div>
 
          <div type="cap" n="9">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀπορία</foreign>, eadem est et <foreign xml:lang="grc">διαπόρησις</foreign>, addubitatio quaedam, cum simulamus quaerere nos, unde incipiendum, <hi rend="italic">ubi desinendum</hi>, quid potissimum dicendum an omnino dicendum, cumque
      artificialiter simulamus nos ibi res invenire, non paratos venisse. Cicero in Verrem: <hi rend="expanded">Quem? Quemnam? Recte admones: Polyclitum esse dicebant</hi>. Et de domo sua
      apud pontifices: <hi rend="expanded">Tibi literas ille misit? Quas? <supplied>Quas</supplied>
@@ -208,7 +208,7 @@
          </div>
 
          <div type="cap" n="10">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀνακοίνωσις</foreign>
                <hi rend="expanded">communicatio</hi> est, cum aut ipsos adversarios consulimus aut cum
      iudicibus deliberamus. Cicero in divinatioue: <hi rend="expanded">De te, Caecili — iam me
@@ -230,12 +230,12 @@
          </div>
 
          <div type="cap" n="11">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀγανάκτησις</foreign>, <hi rend="expanded">indignatio</hi>, quae fit
       maxime pronuntiatione. Ennius in Iphigenia:</p>
             <l>
                <hi rend="expanded">Menelaus me obiurgat: id meis rebus regimen restat</hi>.</l>
-            <p>Vergilius:</p>
+            <p n="2">Vergilius:</p>
             <lg>
                <l>
                   <hi rend="expanded">Cantando tu illum? Aut umquam tibi fistula cera</hi>
@@ -244,11 +244,11 @@
                   <hi rend="expanded">Iuncta fuit?</hi>
                </l>
             </lg>
-            <p>Cicero pro Sulla: <hi rend="expanded">Fero ego te, Torquate, iam dudum fero</hi>.</p>
+            <p n="3">Cicero pro Sulla: <hi rend="expanded">Fero ego te, Torquate, iam dudum fero</hi>.</p>
          </div>
 
          <div type="cap" n="12">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀποδίωξις</foreign>, <hi rend="expanded">reiectio</hi> vel
       reprobatio quarundam rerum, quasi in quaestionem non venire dignarum, neque oportuisse aut ab
       adversariis poni aut a nobis quaeri aut a iudice postulari. Quod schema mire facit
@@ -260,7 +260,7 @@
          </div>
 
          <div type="cap" n="13">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀποπλάνησις</foreign> est <del>aut</del> iudicis a re contraria
       nobis avocatio, quam cum desiderat aut ab adversario commonetur ut quaerat, nos obscurando et
       miscendo et promittendo quidem dicturos nos, sed suo loco, ad aliam rem avocamus, et rursum
@@ -275,7 +275,7 @@
          </div>
 
          <div type="cap" n="14">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀφορισμός</foreign> vel <foreign xml:lang="grc">διορισμός</foreign>,
       descriptio rerum per reprehensionem, quae exprimit et corrigit vim sententiae et potestatem.
       Quare potest videri species emendationis; nam quae temere dixeris, reprehendit. Tullius: <hi rend="expanded">Quamquam illa non poena, sed prohibitio sceleris fuit</hi>. Aut alias: <hi rend="expanded">Cives,</hi>
@@ -284,7 +284,7 @@
          </div>
 
          <div type="cap" n="15">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀρά</foreign>, <hi rend="expanded">execratio</hi>. Execratio
       oratoria apud Ciceronem: <hi rend="expanded">O scelus! o portentum in ultimas terras
        exportandum!</hi> Apud Vergilium:</p>
@@ -299,7 +299,7 @@
          </div>
 
          <div type="cap" n="16">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Δέησις</foreign>, <hi rend="expanded">obsecratio</hi> vel <hi rend="expanded">obtestatio</hi>, qua deos oramus aut homines. Cicero pro Deiotaro: <hi rend="expanded">Per dexteram istam tuam ego obtestor</hi>. Pro Roscio <foreign xml:lang="grc">μετὰ εἰρωνείας˙</foreign>
                <hi rend="expanded">Rogat oratque te, Chrysogone</hi>. Apud deos Vergilius:</p>
             <lg>
@@ -309,13 +309,13 @@
                <l>
                   <hi rend="expanded">Per ego has lacrimas dextramque tuam te</hi>.</l>
             </lg>
-            <p>Plautus:</p>
+            <p n="2">Plautus:</p>
             <l>
                <hi rend="expanded">Ita te obtestor per senectutem tuam</hi>.</l>
          </div>
 
          <div type="cap" n="17">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Διαβολή</foreign>, criminatio et quasi denuntiatio eorum, quae
       futura sunt. Cicero pro Milone: <hi rend="expanded">Erit ille atque inlucescet dies</hi> et
       cetera. Terentius:</p>
@@ -326,14 +326,14 @@
                <l>
                   <hi rend="expanded">Profugiet aliquo militatum</hi>.</l>
             </lg>
-            <p>Apud Vergilium:</p>
+            <p n="2">Apud Vergilium:</p>
             <l>
                <hi rend="expanded">Sed non ante datam cingetis moenibus urbem</hi>,</l>
-            <p>et cetera. </p>
+            <p n="3">et cetera. </p>
          </div>
 
          <div type="cap" n="18">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Διάνοια</foreign>. Haec figura fit proprie, cum proponitur non id
       quod fieri oportet, sed quod fit. Tullius: <hi rend="expanded">Dolabella autem, quem ad modum
        homines nobiles</hi>, usque <hi rend="expanded">iniuriam</hi>
@@ -344,13 +344,13 @@
          </div>
 
          <div type="cap" n="19">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἀποφώνημα</foreign>, <hi rend="expanded">sententia responsiva</hi>,
       ut apud Caecilium: <hi rend="expanded">Fac velis, perficies</hi>. Apud Tullium: <hi rend="expanded">Literarum radices amaras, fructus dulces</hi>.</p>
          </div>
 
          <div type="cap" n="20">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Διαλογισμός</foreign>. Haec fit ita, cum quis secum disputat et
       volutat, quid agat vel quid agendum putet. Apud Terentium: <hi rend="expanded">Quid igitur
        faciam?</hi> Vergilius:</p>
@@ -362,14 +362,14 @@
                   <hi rend="expanded">Experiar?</hi>
                </l>
             </lg>
-            <p>Cicero pro Cluentio: <hi rend="expanded">Dem iudicibus? Mihi igitur nihil quaeretur?</hi> In
+            <p n="2">Cicero pro Cluentio: <hi rend="expanded">Dem iudicibus? Mihi igitur nihil quaeretur?</hi> In
       Verrinarum libro I. <hi rend="expanded">Si pupillo redimitur, mihi praeda de manibus eripitur.
        Quod est igitur remedium? Quod?</hi>
             </p>
          </div>
 
          <div type="cap" n="21">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἐπίπληξις</foreign> sive <foreign xml:lang="grc">ἐπιτίμησις</foreign>. Fit haec figura, cum iurgamus aut coarguimus. Cicero in Catilinam: <hi rend="expanded">Patere tua consilia non sentis? Quem nostrum ignorare arbitraris?</hi>
       Terentius: <hi rend="expanded">Non ego te vidi manum?</hi> Vergilius:</p>
             <l>
@@ -378,14 +378,14 @@
          </div>
 
          <div type="cap" n="22">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ὁμοίωσις</foreign> est, cum per similitudinem res praesentantur.
       Cuius species sunt primae duae, <foreign xml:lang="grc">παράδειγμα</foreign> et <foreign xml:lang="grc">παραβολή</foreign>. Harum distantia est, quod paradigma facit vera exempla,
       parabole ficta ostendit. </p>
          </div>
 
          <div type="cap" n="23">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Παραδείγματος</foreign> quidem triformis est ratio. Nam exemplum aut
       personas tantum exhibet sine sermone, aut sermonem sine personis, aut simul utrumque. Personam
       sine sermone, ut Cicero in Catilinam: <hi rend="expanded">Neque enim potuisset aut ille
@@ -396,20 +396,20 @@
          </div>
 
          <div type="cap" n="24">
-            <p>Icon fit, cum perfectae formae similes conferuntur. Vergilius:</p>
+            <p n="1">Icon fit, cum perfectae formae similes conferuntur. Vergilius:</p>
             <l>
                <hi rend="expanded">Talis Amyclaei domitus Pollucis habenis</hi>.</l>
-            <p>Cicero de populo Romano: <hi rend="italic">ut</hi>
+            <p n="2">Cicero de populo Romano: <hi rend="italic">ut</hi>
                <hi rend="expanded">mare, quod sua natura tranquillum sit, ventorum vi agitari et conturbari
        solet: sic populus Romanus . . .</hi>
             </p>
          </div>
 
          <div type="cap" n="25">
-            <p>Homoeon. Haec figura fit, cum ex partibus aliqua similitudo colligitur, ut Vergilius:</p>
+            <p n="1">Homoeon. Haec figura fit, cum ex partibus aliqua similitudo colligitur, ut Vergilius:</p>
             <l>
                <hi rend="expanded">Sic oculos, sic ille manus, sic ora tenebat</hi>.</l>
-            <p>Etiam in actu fit homoeon, ut idem Vergilius:</p>
+            <p n="2">Etiam in actu fit homoeon, ut idem Vergilius:</p>
             <lg>
                <l>
                   <hi rend="expanded">Non aliter, quam si immissis ruat hostibus omnis</hi>
@@ -417,13 +417,13 @@
                <l>
                   <hi rend="expanded">Carthago aut antiqua Tyros</hi>.</l>
             </lg>
-            <p>Cicero in Verrinis: <hi rend="expanded">Subcinctam Scyllam lupis et canibus, cum pube tenus
+            <p n="3">Cicero in Verrinis: <hi rend="expanded">Subcinctam Scyllam lupis et canibus, cum pube tenus
        virgo sit, similem esse Verris et comitum illius, quibus quasi canibus succinctus
       sit</hi>.</p>
          </div>
 
          <div type="cap" n="26">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἐπαγωγή</foreign>. Fit haec ex rerum similium collatione vel
       argumentorum, salva tamen similitudine. Rerum, ut Vergilius:</p>
             <lg>
@@ -433,7 +433,7 @@
                <l>
                   <hi rend="expanded">Pressit humi nitens</hi>.</l>
             </lg>
-            <p>Et Cicero pro Roscio comparat occupationes Iovis optimi maximi Sullae rebus gestis propius.
+            <p n="2">Et Cicero pro Roscio comparat occupationes Iovis optimi maximi Sullae rebus gestis propius.
       Argumentorum autem, ut Lucilius:</p>
             <lg>
                <l>
@@ -448,33 +448,33 @@
          </div>
 
          <div type="cap" n="27">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἐπιτροπή</foreign>. Haec fit, cum figurate concedimus, quod velit
       quis faciat, ut Vergilius Aeneidos primo:</p>
             <l>
                <hi rend="expanded">Sequere Italiam ventis, pete regna per undas</hi>.</l>
-            <p>Et Cicero: <hi rend="expanded">Quid exspectas? Proficiscere: nimium iam diu te imperatorem
+            <p n="2">Et Cicero: <hi rend="expanded">Quid exspectas? Proficiscere: nimium iam diu te imperatorem
        tua illa Manliana castra desiderant</hi>.</p>
          </div>
 
          <div type="cap" n="28">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Εὐχαί</foreign>, <hi rend="expanded">precationes</hi>.
       Vergilius:</p>
             <l>
                <hi rend="expanded">Da nunc, Tybri pater, ferro, quod missile libro</hi>.</l>
-            <p>Cicero in Catilinam, cum invocat Iovem ad poenam coniuratorum atque ita concludit: <hi rend="expanded">Aeternis suppliciis vivos mortuosque mactabis</hi>.</p>
+            <p n="2">Cicero in Catilinam, cum invocat Iovem ad poenam coniuratorum atque ita concludit: <hi rend="expanded">Aeternis suppliciis vivos mortuosque mactabis</hi>.</p>
          </div>
 
          <div type="cap" n="29">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἐπιφώνημα</foreign>. Hac sententia in fine expositae rei cum affectu
       enuntiatur. Cicero in Verrinis: <hi rend="expanded">non vitam liberum, sed mortis celeritatem
        p recabantur</hi>.</p>
          </div>
 
          <div type="cap" n="30">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἐνθύμημα</foreign> fit, cum periodos orationis ex contrariis
       sententiis astringitur. Apud Lucilium:</p>
             <lg>
@@ -487,14 +487,14 @@
                   <hi rend="expanded">Ipse? et si scis q. b. e. scire hoc d. t.</hi>
                </l>
             </lg>
-            <p>Cicero in divinatione: <hi rend="expanded">Qui te neque velle sua causa, nec, si cupias,
+            <p n="2">Cicero in divinatione: <hi rend="expanded">Qui te neque velle sua causa, nec, si cupias,
        </hi>
                <hi rend="italic">posse arbitrantur</hi>
                <hi rend="expanded">r. i. id est, mea fuit his</hi>, et cetera. </p>
          </div>
 
          <div type="cap" n="31">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ἐπανάληψις</foreign>, repetitio sententiae propter aliam necessariam
       causam, non ut fit in figuris elocutionis. Sic apud Lucilium:</p>
             <lg>
@@ -508,12 +508,12 @@
                <l>
                   <hi rend="expanded">Concilio</hi>.</l>
             </lg>
-            <p>Cicero pro Rabirio: <hi rend="expanded">Libenter, si esset integrum, profiterer idem,
+            <p n="2">Cicero pro Rabirio: <hi rend="expanded">Libenter, si esset integrum, profiterer idem,
        Saturninum C. Rabiri manu interfectum. Nihil me iste clamor commovet</hi>, usque hoc, <hi rend="expanded">libenter, inquam, profiterer</hi>.</p>
          </div>
 
          <div type="cap" n="32">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Προϋπεργασία</foreign> vel <foreign xml:lang="grc">προπαρασκευή</foreign>, <hi rend="expanded">praemunitio</hi>, qua ante utimur, ut
       confirmetur id, quod subiecturi sumus. Vt si testem producturi sumus, ante
        <supplied>necesse</supplied> est ei fidem habendam esse doceamus. Quare velut generalis locus
@@ -525,7 +525,7 @@
          </div>
 
          <div type="cap" n="33">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Παρρησία</foreign>, oratio libera, quam Cornificius <hi rend="expanded">licentiam</hi> vocat. Cicero pro Ligario: <hi rend="expanded">Suscepto bello,
        Caesar, gesto etiam ex parte magna, nulla vi coactus</hi>, et cetera. Contra idem: <hi rend="expanded">Quid aliud egimus, Tubero, nisi ut, quod hic potest, nos possemus?</hi>
       Interdum adulanter inducitur. Sic adulatio est pro Rabirio perduellionis, libere cum ait: <hi rend="expanded">Quin continetis vocem vestram, indicem stultitiae, testem
@@ -534,7 +534,7 @@
          </div>
 
          <div type="cap" n="34">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Παράδοξον</foreign> sive <foreign xml:lang="grc">ὑπομονή</foreign>,
        <hi rend="expanded">sustentatio</hi> vel <hi rend="expanded">inopinatum</hi>. Hoc schema
       suspendit sensum, deinde subicit aliquid eo, contra exspectationem auditoris, sive maius sive
@@ -543,22 +543,22 @@
          </div>
 
          <div type="cap" n="35">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Προτροπή</foreign>
                <hi rend="expanded">adhortatio</hi> ad aliquam rem est <del>et palilogia</del>.</p>
-            <p>Vergilius:</p>
+            <p n="2">Vergilius:</p>
             <lg>
                <l>
                   <hi rend="expanded">Nunc, nunc insurgite remis</hi>,</l>
                <l>
                   <hi rend="expanded">Hortor vos, socii</hi>.</l>
             </lg>
-            <p>Cicero in Verrem II. actionis libro I: <hi rend="expanded">Vos, quod ad vestram famam
+            <p n="3">Cicero in Verrem II. actionis libro I: <hi rend="expanded">Vos, quod ad vestram famam
        senatusque consulta pertinet, iudices, prospicite atque consulite</hi>, et cetera. </p>
          </div>
 
          <div type="cap" n="36">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Παθοποιία</foreign>. Hac vel odium vel iracundia vel misericordia
       commovetur. Vergilius:</p>
             <lg>
@@ -568,14 +568,14 @@
                <l>
                   <hi rend="expanded">Miscetur</hi>.</l>
             </lg>
-            <p>Cicero pro Roscio: <hi rend="expanded">Nemo erat, qui non ardere illa omnia mallet quam
+            <p n="2">Cicero pro Roscio: <hi rend="expanded">Nemo erat, qui non ardere illa omnia mallet quam
        videre in Sex. Roscii bonis dominantem</hi>, et cetera. Apud eundem in Verrem: <hi rend="expanded">Clamor interea fit tota domo, pugna inter servos Rubri atque hospitis</hi>,
       et cetera. Alio loco: <hi rend="expanded">Caedere ianuam saxis, instare ferro, ligna et
        sarmenta circumdare ignemque subicere coeperunt</hi>.</p>
          </div>
 
          <div type="cap" n="37">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Σύγκρισις</foreign> sive <foreign xml:lang="grc">ἀντίθεσις</foreign>, comparatio rerum atque personarum inter se contrariarum, ut:</p>
             <lg>
                <l>
@@ -588,19 +588,19 @@
                   <hi rend="expanded">Tua reconcilietur uxor, mea necetur filia?</hi>
                </l>
             </lg>
-            <p>Cicero pro Murena: <hi rend="expanded">Vigilas tu de nocte, ut consultoribus tuis
+            <p n="2">Cicero pro Murena: <hi rend="expanded">Vigilas tu de nocte, ut consultoribus tuis
        respondeas: ille, ut mature, quo intendit, cum exercitu perveniat</hi>, et cetera. Item in
       Verrinis; <hi rend="expanded">Iste multo sceleratior et nequior quam ille Adrianus, aliquanto
        etiam felicior fuit</hi>, et cetera.</p>
          </div>
 
          <div type="cap" n="38">
-            <p>
+            <p n="1">
                <foreign xml:lang="grc">Ὑπερβολή</foreign> aliis tropus videtur: ceterum fit, cum excedit
       veritatem sententia. Apud Vergilium:</p>
             <l>
                <hi rend="expanded">Qui candore nives anteirent, cursibus auras</hi>.</l>
-            <p>Apud Tullium: <hi rend="expanded">Campus ipse me causam paene docuit Leontinus</hi>.</p>
+            <p n="2">Apud Tullium: <hi rend="expanded">Campus ipse me causam paene docuit Leontinus</hi>.</p>
          </div>
 
 

@@ -48,10 +48,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">L. Nosarti, Questioni metriche. GL VI, 620-625 K: Fragm. Bob. De versibus; GL VI, 81,3,3 ss. K.: Aphton., de metris lib. II, «AION» 14 (1992), 65-101 (88-95).</bibl>
+            <bibl type="edition">L. Nosarti, Questioni metriche. GL VI, 620-625 K: Fragm. Bob. De versibus; GL VI, 81,3,3 ss. K.: Aphton., de metris lib. II, «AION» 14 (1992), 65-101 (88-95).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -94,7 +97,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000205.dlt000205.digilibLT-lat1">
          <head>De uersibus</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de arte metrica</head>
             <p>
                <supplied>

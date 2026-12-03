@@ -40,10 +40,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">U. Schindel, Ein unedierter lateinischer Figurentraktat: karolingische Neuschöpfung oder antike Theorie?, «Philologus», 138, 2 (1994), pp. 335-348</bibl>
+            <bibl type="edition">U. Schindel, Ein unedierter lateinischer Figurentraktat: karolingische Neuschöpfung oder antike Theorie?, «Philologus», 138, 2 (1994), pp. 335-348</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/p" use="@n" unit="paragraph" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -86,7 +89,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000235.dlt000235.digilibLT-lat1">
          <head>DE SPECIEBUS LOCUTIONIS</head>
-         <p>Species locutionis quot? XVIIII. prosphthenxis, parecbasis, nuthetesis, euche, apeuche, horcos, cateuche, deesis, epicauchesis, oectos, odyrmos, apile, apegoria, gnome, prostaxis, onidismos, prognosis, topographia, epigramma. <lb/>
+         <p n="1">Species locutionis quot? XVIIII. prosphthenxis, parecbasis, nuthetesis, euche, apeuche, horcos, cateuche, deesis, epicauchesis, oectos, odyrmos, apile, apegoria, gnome, prostaxis, onidismos, prognosis, topographia, epigramma. <lb/>
             <milestone unit="par" n="1"/>PROSPHTHENXIS est allocutio, quae communem utilitatem habet, ut (Aen. 12, 565) <quote type="poetry">ne qua meis esto dictis mora</quote>
             <lb/>
             <milestone unit="par" n="2"/> PARECBASIS est, quotiens narratione proposita narratio altera subicitur conveniens superiori, ut (Aen. 3, 414)<quote type="poetry">vasta convulsa ruina</quote>. <lb/>

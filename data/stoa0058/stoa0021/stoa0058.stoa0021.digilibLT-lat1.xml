@@ -35,8 +35,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
          <projectDesc>
@@ -86,20 +86,20 @@
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0058.stoa0021.digilibLT-lat1">
          <div type="pr" n="pr">
             <head>LIBER ARISTOTELIS DE DECEM PRAEDICAMENTIS</head>
-            <p>[1] Aequivoca dicuntur quorum nomen solum commune est, secundum nomen vero substantiae ratio
+            <p n="1">[1] Aequivoca dicuntur quorum nomen solum commune est, secundum nomen vero substantiae ratio
      diversa, ut animal homo et quod pingitur. Horum enim solum nomen commune est, secundum nomen
      vero substantiae ratio diversa; si enim quis assignet quid est utrique eorum quo sint animalia,
      propriam assignabit utriusque rationem.</p>
-            <p>Vnivoca vero dicuntur quorum et nomen commune est et secundum nomen eadem substantiae ratio,
+            <p n="2">Vnivoca vero dicuntur quorum et nomen commune est et secundum nomen eadem substantiae ratio,
      ut animal homo atque bos. Communi enim nomine utrique animalia nuncupantur, et est ratio
      substantiae eadem; si quis enim assignet utriusque rationem, quid utrique sit quo sint
      animalia, eandem assignabit rationem.</p>
-            <p>Denominativa vero dicuntur quaecumque ab aliquo, solo differentia casu, secundum nomen habent
+            <p n="3">Denominativa vero dicuntur quaecumque ab aliquo, solo differentia casu, secundum nomen habent
      appellationem, ut a grammatica grammaticus et a fortitudine fortis.</p>
-            <p>[2] Eorum quae dicuntur alia quidem secundum complexionem dicuntur, alia vero sine
+            <p n="4">[2] Eorum quae dicuntur alia quidem secundum complexionem dicuntur, alia vero sine
      complexione. Et ea quae secundum complexionem dicuntur sunt ut homo currit, homo vincit; ea
      vero quae sine complexione, ut homo bos, currit, vincit.</p>
-            <p>Eorum quae sunt alia de subiecto quodam dicuntur, in subiecto vero nullo sunt, ut homo de
+            <p n="5">Eorum quae sunt alia de subiecto quodam dicuntur, in subiecto vero nullo sunt, ut homo de
      subiecto quidem dicitur aliquo homine, in subiecto vero nullo est; alia autem in subiecto
      quidem sunt, de subiecto vero nullo dicuntur (in subiecto autem esse dico quod, cum in aliquo
      sit non sicut quaedam pars, impossibile est esse sine eo in quo est), ut quaedam grammatica in
@@ -110,17 +110,17 @@
      nihil enim horum neque in subiecto est neque de subiecto dicitur. Simpliciter autem quae sunt
      individua et numero singularia nullo de subiecto dicuntur, in subiecto autem nihil ea prohibet
      esse; quaedam enim grammatica in subiecto est.</p>
-            <p>[3] Quando alterum de altero praedicatur ut de subiecto, quaecumque de eo quod praedicatur
+            <p n="6">[3] Quando alterum de altero praedicatur ut de subiecto, quaecumque de eo quod praedicatur
      dicuntur, omnia etiam de subiecto dicentur, ut homo de quodam homine praedicatur, animal vero
      de homine, ergo et de quodam homine animal praedicabitur; quidam enim homo et homo est et
      animal.</p>
-            <p>Diversorum generum et non subalternatim positorum diversae secundum speciem et differentiae
+            <p n="7">Diversorum generum et non subalternatim positorum diversae secundum speciem et differentiae
      sunt, ut animalis et scientiae; animalis quidem differentiae sunt ut gressibile et volatile et
      bipes, scientiae vero nulla harum est; neque enim scientia ab scientia differt in eo quod bipes
      est. Subalternorum vero generum nihil prohibet easdem esse differentias; superiora enim de
      subterioribus generibus praedicantur, quare quaecumque praedicati differentiae fuerint, eadem
      erunt etiam subiecti.</p>
-            <p>[4] Eorum quae secundum nullam complexionem dicuntur singulum aut substantiam significat aut
+            <p n="8">[4] Eorum quae secundum nullam complexionem dicuntur singulum aut substantiam significat aut
      quantitatem aut qualitatem aut ad aliquid aut ubi aut quando aut situm aut habitum aut facere
      aut pati. Est autem substantia quidem ut figuratim dicatur ut homo, equus; quantitas ut
      bicubitum, tricubitum; qualitas ut album; ad aliquid ut duplum, maius; ubi vero ut in Lycio;
@@ -132,7 +132,7 @@
      currit.</p>
          </div>
          <div type="cap" n="1">
-            <p>[5] DE SVBSTANTIA. Substantia autem est, quae proprie et principaliter et maxime dicitur,
+            <p n="1">[5] DE SVBSTANTIA. Substantia autem est, quae proprie et principaliter et maxime dicitur,
      quae neque de subiecto praedicatur neque in subiecto est, ut aliqui homo vel aliqui equus.
      Secundae autem substantiae dicuntur, in quibus speciebus illae quae principaliter substantiae
      dicuntur insunt, hae et harum specierum genera; ut aliquis homo in specie quidem est in homine,
@@ -154,7 +154,7 @@
      impossibile est aliquid esse ceterorum. Omnia enim alia aut de ipsis subiectis dicuntur aut in
      subiectis ipsis sunt; quare, si primae substantiae non sunt, impossibile est aliquid esse
      ceterorum.</p>
-            <p>Secundarum vero substantiarum magis est species substantia quam genus; propinquior enim est
+            <p n="2">Secundarum vero substantiarum magis est species substantia quam genus; propinquior enim est
      primae substantiae. Si enim quis primam substantiam quid sit assignet, evidentius et
      convenientius assignabit speciem proferens quam genus, ut de aliquo homine evidentius
      assignabit hominem proferens quam animal; illud enim magis est proprium alicuius hominis, hoc
@@ -168,7 +168,7 @@
      proferetur si quis de aliquo homine hominem reddat quam si de aliquo equo proferat equum.
      Similiter autem et in primis substantiis nihilo plus alia ab alia substantia est; nihil enim
      magis aliquis homo quam aliquis bos substantia est.</p>
-            <p>Recte autem post primas substantias solae omnium ceterorum species et genera dicuntur
+            <p n="3">Recte autem post primas substantias solae omnium ceterorum species et genera dicuntur
      secundae esse substantiae; eorum enim quae praedicantur primas substantias solae significant.
      Aliquem enim hominem si quis assignet quid sit, si speciem quam genus protulerit, convenienter
      proferet, et manifestum faciet hominem quam animal proferens; ceterorum vero quicquid
@@ -179,7 +179,7 @@
      species ad omnia reliqua sese habent; de istis enim omnibus cetera praedicantur: aliquem enim
      hominem dices grammaticum, ergo et hominem et animal grammaticum praedicabis; similiter autem
      et in aliis.</p>
-            <p>Commune est autem omni substantiae in subiecto non esse. Prima enim substantia nec de
+            <p n="4">Commune est autem omni substantiae in subiecto non esse. Prima enim substantia nec de
      subiecto dicitur nec in subiecto est; secundae vero substantiae sic quoque manifestum est
      quoniam non sunt in subiecto. Etenim homo de subiecto quidem aliquo homine dicitur, in subiecto
      vero nullo est; neque enim in aliquo homine homo est. Similiter autem et animal de subiecto
@@ -195,7 +195,7 @@
      conturbent substantiarum partes quae ita sunt in toto quasi in subiecto sint, ne forte cogamur
      dicere non eas esse substantias; non enim sic dicebantur esse ea quae sunt in subiecto ut quasi
      partes essent.</p>
-            <p>Inest autem substantiis et differentiis ab his omnia univoce praedicari. Omnia enim quae ab
+            <p n="5">Inest autem substantiis et differentiis ab his omnia univoce praedicari. Omnia enim quae ab
      his praedicamenta sunt aut de individuis praedicantur aut de speciebus. Et a prima quidem
      substantia nulla est praedicatio (de nullo enim subiecto dicitur), secundarum vero
      substantiarum species quidem de individuo praedicatur, genus autem et de specie et de
@@ -204,7 +204,7 @@
      (quaecumque enim de praedicato dicuntur, eadem et de subiecto dicentur); similiter autem et
      differentiarum rationem suscipiunt species et individua; univoca autem erant quorum et nomen
      commune est et ratio. Quare omnia a substantiis et differentiis univoce praedicantur.</p>
-            <p>Omnis autem substantia videtur hoc aliquid significare. Et in primis quidem substantiis
+            <p n="6">Omnis autem substantia videtur hoc aliquid significare. Et in primis quidem substantiis
      indubitabile et verum est quoniam hoc aliquid significat; individuum enim et unum numero est
      quod significatur. In secundis vero substantiis videtur quidem similiter ad appellationis
      figuram hoc aliquid significare, quando quid dixerit hominem vel animal; non tamen verum est,
@@ -214,13 +214,13 @@
      et species circa substantiam qualitatem determinant (qualem enim quandam substantiam
      significant). Plus autem genere quam specie determinatio fit: dicens enim animal plus
      complectitur quam hominem.</p>
-            <p>Inest autem substantiis et nihil illis esse contrarium. Primae enim substantiae quid erit
+            <p n="7">Inest autem substantiis et nihil illis esse contrarium. Primae enim substantiae quid erit
      contrarium? Vt alicui homini; nihil enim est contrarium; at vero nec homini nec animali nihil
      est contrarium. Non est autem hoc substantiae proprium, sed etiam multorum aliorum, ut
      quantitatis; bicubito enim nihil est contrarium, at vero nec decem nec alicui talium, nisi quis
      multa paucis dicat esse contraria vel magnum parvo; determinatorum vero nullum nulli est
      contrarium.</p>
-            <p>Videtur autem substantia non suscipere magis et minus; dico autem non quoniam substantia non
+            <p n="8">Videtur autem substantia non suscipere magis et minus; dico autem non quoniam substantia non
      est a substantia magis substantia (hoc enim dictum est quoniam est), sed quoniam unaquaeque
      substantia hoc ipsum quod est non dicitur magis et minus; ut, si est ipsa substantia homo, non
      erit magis et minus homo, nec ipse a se ipso nec ab altero. Neque enim est alter altero magis
@@ -229,7 +229,7 @@
      et calidum magis et minus dicitur; substantia vero non dicitur (neque homo magis dicitur nunc
      homo quam antea dicitur, nec ceterorum aliquid quae sunt substantia); quare non suscipiet
      substantia magis et minus.</p>
-            <p>Maxime autem proprium substantiae videtur esse quod, cum sit idem et unum numero,
+            <p n="9">Maxime autem proprium substantiae videtur esse quod, cum sit idem et unum numero,
      contrariorum susceptibile est. Et in aliis quidem nullis hoc quisquam habeat proferre quae non
      sunt substantiae, quod unum numero contrariorum erit susceptibile; ut color, quod est unum et
      idem numero, non erit album et nigrum, nec eadem actio et una numero erit mala et bona;
@@ -259,7 +259,7 @@
      numero, susceptibilem contrariorum esse. Et de substantia quidem haec dicta sint.</p>
          </div>
          <div type="cap" n="2">
-            <p>[6] DE QVANTITATE. Quantitatis aliud est continuum, aliud disgregatum atque discretum; et
+            <p n="1">[6] DE QVANTITATE. Quantitatis aliud est continuum, aliud disgregatum atque discretum; et
      aliud quidem ex habentibus positionem ad se invicem suis partibus constat, aliud vero ex non
      habentibus positionem. Est autem discreta quantitatis ut numerus et oratio, continua vero ut
      linea, superficies, corpus, praeter haec vero tempus et locus. Partium enim numeri nullus est
@@ -280,7 +280,7 @@
      coniunguntur; ergo et loci partes, quas tenent singulae partes corporis, ad eundem terminum
      coniunguntur ad quem et partes corporis iungebantur, quare continuum est et locus; ad unum enim
      communem terminum eius partes coniunguntur.</p>
-            <p>Amplius alia sunt quae ex habentibus ad se invicem positionem suis partibus constant; ut
+            <p n="2">Amplius alia sunt quae ex habentibus ad se invicem positionem suis partibus constant; ut
      linea quidem partes habent ad se invicem positionem (singulae enim iacent alicubi, et possis
      cognoscere et designare ubi singulae in superficie iaceant et ad quam ceterarum partium
      coniungantur); similiter autem et superficiei partes habent aliquam positionem (similiter enim
@@ -294,7 +294,7 @@
      similiter; nihil enim eius partium permanet, sed dictum est et non est ultra hoc sumere, quare
      non erit ulla positio eius partium cuius permanet nihil. Igitur alia ex habentibus ad se
      invicem partibus positionem constant, alia vero ex non habentibus positionem.</p>
-            <p>Proprie autem quantitates hae solae sunt quas diximus, alia vero omnia secundum accidens
+            <p n="3">Proprie autem quantitates hae solae sunt quas diximus, alia vero omnia secundum accidens
      sunt; ad haec enim aspicientes et alias dicimus quantitates, ut multum dicitur album eo quod
      superficies multa sit, et actio longa eo quod tempus multum et longum sit, et motus multus;
      neque enim horum singulum per se quantitas dicitur; ut, si quis assignet quanta sit actio,
@@ -302,7 +302,7 @@
      superficie definiet (quanta enim fuerit superficies, tantum esse album dicet); quare solae
      proprie et secundum se ipsae quantitates dicuntur quae dictae sunt, aliorum vero nihil per se,
      sed si forte, per accidens.</p>
-            <p>Quantitatibus vero nihil est contrarium (in his enim quae definita sunt manifestum est
+            <p n="4">Quantitatibus vero nihil est contrarium (in his enim quae definita sunt manifestum est
      quoniam nihil est contrarium, ut bicubito vel tricubito vel superficiei vel alicui talium -
      nihil enim est contrarium), nisi multa paucis dicat quis esse contraria vel magnum minori.
      Horum autem nihil est quantitas sed ad aliquid; nihil enim per se ipsum magnum dicitur vel
@@ -326,15 +326,15 @@
      idem simul est parvum et magnum, ipsum sibi erit contrarium; sed impossibile est ipsum sibi
      esse contrarium. Non est igitur magnum parvo contrarium nec multa paucis; quare si quis haec
      non relativa esse dicat, quantitas tamen nihil contrarium habebit.</p>
-            <p>Maxime autem circa locum esse videtur contrarietas quantitatis; sursum enim ei quod est
+            <p n="5">Maxime autem circa locum esse videtur contrarietas quantitatis; sursum enim ei quod est
      deorsum contrarium ponunt, regionem mediam deorsum dicentes propterea quod multa distantia est
      medietatis ad mundi terminos. Videntur autem et aliorum contrariorum definitionem ab his
      proferre; quae enim multum a se invicem distant in eodem genere contraria esse definiunt.</p>
-            <p>Non videtur autem quantitas suscipere magis et minus, ut bicubitum (neque enim est aliud alio
+            <p n="6">Non videtur autem quantitas suscipere magis et minus, ut bicubitum (neque enim est aliud alio
      magis bicubitum); neque in numero, ut ternarius quinario (nihil enim magis tria dicentur, nec
      tria potius quam tria); nec tempus aliud alio magis tempus dicitur; nec in his quae dicta sunt
      omnino aliquid magis et minus dicitur. Quare quantitas non suscipit magis et minus.</p>
-            <p>Proprium autem maxime quantitatis est quod aequale et inaequale dicitur. Singulum enim earum
+            <p n="7">Proprium autem maxime quantitatis est quod aequale et inaequale dicitur. Singulum enim earum
      quae dictae sunt quantitatum et aequale dicitur et inaequale, ut corpus aequale et inaequale,
      et numerus aequalis et inaequalis dicitur, et tempus aequale et inaequale; similiter autem et
      in aliis quae dicta sunt singulis aequale et inaequale dicitur. In ceteris vero quae
@@ -343,7 +343,7 @@
      multum sed simile. Quare quantitatis proprium est aequale et inaequale nominari.</p>
          </div>
          <div type="cap" n="3">
-            <p>[7] DE RELATIVIS VEL AD ALIQVID. Ad aliquid vero talia dicuntur quaecumque hoc ipsum quod
+            <p n="1">[7] DE RELATIVIS VEL AD ALIQVID. Ad aliquid vero talia dicuntur quaecumque hoc ipsum quod
      sunt aliorum dicuntur, vel quomodolibet aliter ad aliud, ut maius hoc ipsum quod est ad aliud
      dicitur (aliquo enim maius dicitur), et duplex ad aliud dicitur hoc ipsum quod est (alicuius
      enim duplex dicitur); similiter autem et quaecumque alia talia sunt. At vero sunt etiam et haec
@@ -356,14 +356,14 @@
      sessio positiones quaedam, positio vero ad aliquid est; iacere autem vel stare vel sedere ipsa
      quidem non sunt positiones, denominative vero ex his quae dictae sunt positionibus
      nominantur.</p>
-            <p>Inest autem et contrarietas in relatione, ut virtus malitiae contrarium est, cum sit utrumque
+            <p n="2">Inest autem et contrarietas in relatione, ut virtus malitiae contrarium est, cum sit utrumque
      ad aliquid, et scientia inscientiae. Non autem omnibus relativis inest contrarietas; duplici
      enim nihil est contrarium, neque vero triplici neque ulli talium. Videntur autem et magis et
      minus relativa suscipere; simile enim magis et minus dicitur, et inaequale magis et minus
      dicitur, cum utrumque sit relativum (simile enim alicui simile dicitur et inaequale alicui
      inaequale). Non autem omnia suscipiunt magis et minus; duplex enim non dicitur magis et minus
      duplex, nec aliquid talium.</p>
-            <p>Omnia autem relativa ad convertentia dicuntur, ut servus domini servus dicitur et dominus
+            <p n="3">Omnia autem relativa ad convertentia dicuntur, ut servus domini servus dicitur et dominus
      servi dominus, et duplum dimidii duplum et dimidium dupli dimidium, et maius minore maius et
      minus maiore minus; similiter autem et in aliis; sed casu aliquotiens differt secundum
      locutionem, ut scientia scibilis rei dicitur scientia et scibile scientia scibile, et sensus
@@ -401,7 +401,7 @@
      oportet assignare ad id quod convenienter dicitur; et sit nomen positum, facilis erit
      assignatio; si autem non sit, fortasse erit necessarium nomen fingere. Quod si ita reddantur,
      manifestum est quoniam omnia relativa conversim dicuntur.</p>
-            <p>Videtur autem ad aliquid simul esse natura. Et in aliis quidem pluribus verum est; simul enim
+            <p n="4">Videtur autem ad aliquid simul esse natura. Et in aliis quidem pluribus verum est; simul enim
      est duplum et dimidium, et cum sit dimidium duplum est, et cum sit servus dominus est;
      similiter autem his et alia. Simul autem haec auferunt sese invicem; si enim non sit duplum non
      est dimidium, et sit non dimidium duplum non est; similiter et in aliis quaecumque talia sunt.
@@ -421,7 +421,7 @@
      sensus quidem simul cum sensato fit (simul enim animal fit et sensus), sensibile vero ante est
      quam esset sensus (ignis enim et aqua et alia huiusmodi, ex quibus ipsum animal constat, ante
      sunt quam animal sit omnino vel sensus); quare prius quam sensus sensibile esse videbitur.</p>
-            <p>Habet autem dubitationem an ulla substantia ad aliquid dicatur, quemadmodum videtur, an hoc
+            <p n="5">Habet autem dubitationem an ulla substantia ad aliquid dicatur, quemadmodum videtur, an hoc
      quidem contingit secundum quasdam secundarum substantiarum. Nam in primis quidem substantiis
      verum est; nam neque totae neque partes ad aliquid dicuntur; nam aliquis homo non dicitur
      alicuius aliquis homo, neque aliquis bos alicuius aliquis bos. Similiter autem et partes;
@@ -457,7 +457,7 @@
      sint; dubitare autem de singulis non erit inutile.</p>
          </div>
          <div type="cap" n="4">
-            <p>[8] DE QVALI ET QVALITATE. Qualitatem vero dico secundum quam quales quidam dicimur. Est
+            <p n="1">[8] DE QVALI ET QVALITATE. Qualitatem vero dico secundum quam quales quidam dicimur. Est
      autem qualitas eorum quae multipliciter dicuntur. Et una quidem species qualitatis habitus
      affectio que dicantur. Differt autem habitus affectione quod permanentior et diuturnior est;
      tales vero sunt scientiae vel virtutes; scientia enim videtur esse permanentium et eorum quae
@@ -476,7 +476,7 @@
      etiam affectiones, affectiones vero non necessario habitus; qui enim retinent habitum et
      quodammodo affecti sunt ad ea vel peius vel melius; qui autem affecti sunt, non omnino retinent
      habitum.</p>
-            <p>Aliud vero genus qualitatis est secundum quod pugillatores vel cursores vel salubres vel
+            <p n="2">Aliud vero genus qualitatis est secundum quod pugillatores vel cursores vel salubres vel
      insalubres dicimus, et simpliciter quaecumque secundum potentiam naturalem vel impotentiam
      dicuntur. Non enim quoniam sunt affecti aliquo modo, unumquodque huiusmodi dicitur, sed quod
      habeant potentiam naturalem vel facere quid facile vel nihil pati; ut pugillatores vel cursores
@@ -485,7 +485,7 @@
      insalubres vero quod habeant impotentiam nihil patiendi. Similiter autem et durum et molle sese
      habent; durum enim dicitur quod habeat potentiam non citius secari, molle vero quod eiusdem
      ipsius habeat impotentiam.</p>
-            <p>Tertium vero genus qualitatis est passibiles qualitates et passiones. Sunt autem huiusmodi ut
+            <p n="3">Tertium vero genus qualitatis est passibiles qualitates et passiones. Sunt autem huiusmodi ut
      dulcedo vel amaritudo et omnia his cognata, amplius calor et frigus et albedo et nigredo. Et
      quoniam hae qualitates sunt, manifestum est; quaecumque enim ista susceperint qualia dicuntur
      secundum ea; ut mel, quoniam dulcedinem suscepit; dicitur dulce, et corpus album quod albedinem
@@ -520,7 +520,7 @@
      ut si quis contristatus iracundior est; non enim dicuntur iracundus qui in huiusmodi passione
      iracundior est, sed magis aliquid passus; quare passiones quidem huiusmodi dicuntur, qualitates
      vero minime.</p>
-            <p>Quartum vero genus qualitatis est forma et circa aliquid constans figura; ad haec quoque
+            <p n="4">Quartum vero genus qualitatis est forma et circa aliquid constans figura; ad haec quoque
      rectitudo vel curvitas, et si quid his simile est; secundum enim unumquodque eorum quale quid
      dicitur; quod enim est triangulum vel quadratum quale quid dicitur, et quod est rectum vel
      curvum. Et secundum figuram vero unumquodque quale dicitur. Rarum vero et spissum vel asperum
@@ -530,7 +530,7 @@
      et lene quidem quod in rectum sibi partes iaceant, asperum vero cum haec quidem pars superet,
      illa vero sit inferior. Et fortasse alii quoque appareant qualitatis modi, sed qui maxime
      dicuntur hi sunt.</p>
-            <p>Qualitates ergo sunt haec quae dicta sunt, qualia vero quae secundum haec denominative
+            <p n="5">Qualitates ergo sunt haec quae dicta sunt, qualia vero quae secundum haec denominative
      dicuntur, vel quomodolibet ab his. In pluribus quidem et paene in omnibus denominative
      dicuntur, ut ab albedine albus et a grammatica grammaticus et a iustitia iustus, similiter
      autem et in ceteris. In aliquibus vero propterea quod qualitatibus nomina non sunt posita
@@ -543,7 +543,7 @@
      dicitur, ut a virtute probus dicitur; hoc enim quod habet virtutem probus dicitur, sed non
      denominative a virtute; non est autem hoc in multis. Qualia ergo dicuntur quaecumque ex his
      quae dictae sunt qualitatibus denominative dicuntur vel quolibet alio ab ipsis modo.</p>
-            <p>Inest autem et contrarietas secundum qualitatem, ut iustitia iniustitiae contrarium est et
+            <p n="6">Inest autem et contrarietas secundum qualitatem, ut iustitia iniustitiae contrarium est et
      albedo nigredini et alia similiter; et secundum eas qualia quae dicuntur, ut iustum iniusto et
      album nigro. Non autem hoc in omnibus est; rubeo enim et pallido et huiusmodi coloribus nihil
      est contrarium cum qualitates sint. Amplius, si ex contrariis unum fuerit quale, et reliquum
@@ -552,7 +552,7 @@
      nullum enim aliud praedicamentum convenit iniustitiae, nec quantitas nec relatio nec ubi nec
      omnino aliquid huiusmodi, nisi sola qualitas; similiter autem et in aliis secundum qualitatem
      contrariis.</p>
-            <p>Suscipit autem qualitas magis et minus; album et enim magis et minus alterum altero dicitur,
+            <p n="7">Suscipit autem qualitas magis et minus; album et enim magis et minus alterum altero dicitur,
      et iustum alterum altero magis. Et idem ipsum sumit intentionem (album enim cum sit, contingit
      illud fieri albius); hoc autem in omnibus non est, sed in pluribus; dubitabit enim quis an
      iustitia magis esse iustitia dicatur; similiter autem et in aliis affectionibus. Quidam vero in
@@ -567,10 +567,10 @@
      enim ipsorum suscipit circuli rationem. Simpliciter autem, si utraque non suscipiunt propositi
      rationem, non dicitur alterum altero magis. Non igitur omnia qualia suscipiunt magis et
      minus.</p>
-            <p>Ex his ergo quae dicta sunt nihil est proprium qualitatis, simile autem et dissimile secundum
+            <p n="8">Ex his ergo quae dicta sunt nihil est proprium qualitatis, simile autem et dissimile secundum
      solas dicuntur qualitates; simile enim alterum alteri non est secundum aliud nisi secundum hoc
      quod quale est. Quare proprium erit qualitatis secundum eam simile et dissimile dici.</p>
-            <p>At vero non decet conturbari ne quis nos dicat de qualitate propositionem facientes multa de
+            <p n="9">At vero non decet conturbari ne quis nos dicat de qualitate propositionem facientes multa de
      relativis interposuisse; habitudines enim et affectiones eorum quae sunt ad aliquid esse
      diximus. Paene enim ea quae sunt in omnibus his generibus ad aliquid dicuntur, eorum vero quae
      sunt singulatim nihil; scientia enim, quae genus est, hoc ipsum quod est alterius dicitur
@@ -585,30 +585,30 @@
      annumerare.</p>
          </div>
          <div type="cap" n="5">
-            <p>[9] DE FACERE ET PATI. Suscipit autem et facere et pati contrarietatem et magis et minus;
+            <p n="1">[9] DE FACERE ET PATI. Suscipit autem et facere et pati contrarietatem et magis et minus;
      calefacere enim et frigidum facere contraria sunt, et calefieri et frigidum fieri, et delectari
      et contristari; quare suscipit contrarietatem facere et pati. Et magis autem et minus; est enim
      calefacere et magis et minus, et calefieri magis et minus, et contristari. Suscipiunt ergo et
      magis et minus facere et pati.</p>
-            <p>Ac de his quidem haec dicta sunt; dictum est autem et de situ in relativis, quoniam
+            <p n="2">Ac de his quidem haec dicta sunt; dictum est autem et de situ in relativis, quoniam
      denominative a positionibus dicitur. De reliquis vero, id est quando et ubi et habere,
      propterea quod manifesta sunt, nihil de his ultra dicitur quam quod in principio dictum est,
      quod habere significat calciatum esse vel armatum ubi vero in Lycio, vel alia quaecumque de his
      dicta sunt.</p>
-            <p>[10] Igitur de his generibus quae proposuimus sufficienter dictum est.</p>
+            <p n="3">[10] Igitur de his generibus quae proposuimus sufficienter dictum est.</p>
          </div>
          <div type="cap" n="6">
-            <p>DE OPPOSITIS. Quotiens solent opponi, dicendum est. Dicitur autem alterum alteri opponi
+            <p n="1">DE OPPOSITIS. Quotiens solent opponi, dicendum est. Dicitur autem alterum alteri opponi
      quadrupliciter, aut ut ad aliquid, aut ut contraria, aut ut habitus et privatio, aut ut
      affirmatio et negatio. Opponitur autem unumquodque istorum, ut si figuratim dicere, ut relativa
      ut duplum medio, ut contraria ut bonum malo, ut secundum privationem et habitum ut caecitas et
      visus, ut affirmatio et negatio ut sedet - non sedet.</p>
-            <p>Quaecumque igitur ut relativa opponuntur, ea ipsa quae sunt oppositorum dicuntur, aut
+            <p n="2">Quaecumque igitur ut relativa opponuntur, ea ipsa quae sunt oppositorum dicuntur, aut
      quomodolibet aliter ad ea; ut duplum medii, hoc ipsum quod est, dicitur duplum; et scientia
      scibilis rei scientia ut ad aliquid opponitur, et dicitur scientia, hoc ipsum quod est,
      scibilis; et scibile, hoc ipsum quod est, ad oppositum dicitur, scilicet scientiam (scibile
      enim aliqua scientia scibile dicitur).</p>
-            <p>Quaecumque ergo opponuntur ut ad aliquid, ea ipsa quae sunt oppositorum vel alio quolibet
+            <p n="3">Quaecumque ergo opponuntur ut ad aliquid, ea ipsa quae sunt oppositorum vel alio quolibet
      modo ad se invicem dicuntur; illa vero quae ut contraria, ipsa quidem quae sunt nullo modo ad
      invicem dicuntur, contraria vero sibi invicem dicuntur; neque enim bonum mali dicitur bonum,
      sed contrarium; nec album nigri album, sed contrarium. Quare differunt istae oppositiones
@@ -634,7 +634,7 @@
      quidem medietatibus posita sunt nomina, ut albi et nigri venetum et pallidum; in aliquibus vero
      non est nomine assignare medietatem, utriusque vero negatione definitur, ut nec bonum nec
      malum, nec iustum nec iniustum.</p>
-            <p>Privatio vero et habitus dicuntur quidem circa idem aliquid, ut visio et caecitas circa
+            <p n="4">Privatio vero et habitus dicuntur quidem circa idem aliquid, ut visio et caecitas circa
      oculum; universaliter autem dicere est in quo nascitur habitus fieri; circa hoc dicitur
      utrumque eorum. Privari vero tunc dicimus unumquodque habitus susceptibilium, quando in quo
      natum est inesse vel quando natum est habere nullo modo habet; edentulum enim dicimus non qui
@@ -657,7 +657,7 @@
      visus, sed privatio visus caecitas dicitur <gap/>. Amplius omnia quaecumque ad aliquid dicuntur
      conversim dicuntur, quare etiam caecitas, si esset eorum quae sunt ad aliquid, converteretur
      illud ad quod dicitur; sed non convertuntur, neque enim dicitur visus caecitatis.</p>
-            <p>Quoniam autem neque ut contraria opponuntur ea quae secundum privationem et habitum dicuntur,
+            <p n="5">Quoniam autem neque ut contraria opponuntur ea quae secundum privationem et habitum dicuntur,
      ex his manifestum est. Quorum enim contrariorum nihil est medium, necesse est, in quibus nata
      sunt fieri aut de quibus praedicari, alterum ipsorum inesse semper; horum enim nihil erat
      medium, quorum necesse erat alterum inesse eorum susceptibili, ut in aegritudine et sanitate et
@@ -677,7 +677,7 @@
      sed aliquibus, et his definite unum. Quare manifestum est quoniam secundum neutrum modum
      quemadmodum contraria opponuntur <del>ita sibi sunt</del> ea quae sunt secundum privationem et
      habitum opposita.</p>
-            <p>Amplius in contrariis, cum sit eorum susceptibile, potest fieri in alterna mutatio, nisi cui
+            <p n="6">Amplius in contrariis, cum sit eorum susceptibile, potest fieri in alterna mutatio, nisi cui
      naturaliter unum insit, ut igni calido esse; quod enim sanum est potest aegrescere, et album
      nigrum fieri, et frigidum calidum, et ex probo improbum et ex improbo probum fieri potest
      (improbus enim in meliorem consuetudinem sermonem que perductus vel parum sese dabit in melius;
@@ -689,7 +689,7 @@
      privationem fit permutatio, a privatione vero ad habitum impossibile est; neque enim factus
      aliquis caecus rursus vidit, nec calvus rursus crinitus factus est, nec edentulus dentes
      creavit.</p>
-            <p>Quaecumque vero ut affirmatio et negatio opponuntur, manifestum est quoniam secundum nullum
+            <p n="7">Quaecumque vero ut affirmatio et negatio opponuntur, manifestum est quoniam secundum nullum
      modum eorum qui dicti sunt opponuntur; in his enim solis necesse est hoc quidem esse verum
      illud vero falsum. Nam neque in contrariis necesse est semper alterum esse verum, alterum vero
      falsum, nec in relativis, neque in habitu et privatione; ut sanitas et aegritudo contraria
@@ -711,17 +711,17 @@
      est quoniam alterum eorum verum vel falsum est, cum non sit, similiter (namque aegrotum esse,
      cum non sit, falsum est, non aegrotare vero verum est). Quare in solis his erit semper alterum
      ipsorum verum esse vel falsum, quaecumque ut affirmatio et negatio opponuntur.</p>
-            <p>[11] Contrarium autem est bono quidem ex necessitate malum (hoc autem manifestum est ex
+            <p n="8">[11] Contrarium autem est bono quidem ex necessitate malum (hoc autem manifestum est ex
      unaquaque inductione, ut sanitati aegritudo et iustitiae iniustitia et fortitudini timiditas,
      similiter autem et in aliis), malo vero aliquotiens bonum contrarium est, aliquotiens malum
      (diminutioni enim, quae mala est, superfluitas quae et ipsa mala est contrarium est). In paucis
      autem hoc aliquis videbit, in pluribus autem semper malo bonum contrarium est.</p>
-            <p>Amplius in contrariis non est necesse, si alterum fuerit, et reliquum esse; sanis enim
+            <p n="9">Amplius in contrariis non est necesse, si alterum fuerit, et reliquum esse; sanis enim
      omnibus, sanitas quidem erit, aegritudo vero minime; similiter et albis omnibus albedo quidem
      erit, nigredo vero non erit. Amplius, si Socraten sanum esse et Socraten aegrotare contrarium
      est, et non contingit simul eidem utraque inesse, nunquam continget, cum alterum contrariorum
      sit, reliquum esse; nam cum sit sanum esse Socraten, non erit aegrotare Socraten.</p>
-            <p>Manifestum est autem quoniam circa idem vel specie vel genere nata sunt fieri contraria;
+            <p n="10">Manifestum est autem quoniam circa idem vel specie vel genere nata sunt fieri contraria;
      aegritudo namque et sanitas circa corpus animalis, albedo vero et nigredo simpliciter circa
      corpus, et iustitia et iniustitia in anima. Necesse est autem omnia contraria aut in eodem
      genere esse aut in contrariis generibus, vel ipsa esse genera; album quidem et nigrum in eodem
@@ -730,7 +730,7 @@
      ipsa sunt genera.</p>
          </div>
          <div type="cap" n="7">
-            <p>[12] DE PRIORE. Prius alterum altero dicitur quadrupliciter. Primo quidem et proprie secundum
+            <p n="1">[12] DE PRIORE. Prius alterum altero dicitur quadrupliciter. Primo quidem et proprie secundum
      tempus, secundum quod scilicet antiquius alterum altero et senius dicimus (eo enim quod plus
      est temporis longaevius et antiquius dicitur). Secundo quod non convertitur secundum
      subsistendi consequentiam, ut unus duobus prius est (cum enim duo sint, consequitur mox unum
@@ -743,7 +743,7 @@
      Amplius praeter haec omnia, quod melius et honorabilius est, prius natura esse videtur; solent
      autem plures honoratiores [magis] et quos ipsi maxime venerantur priores esse dicere; est autem
      hic modus paene alienissimus.</p>
-            <p>Atque hi quidem qui dicuntur modi prioris isti sunt. Videtur autem praeter eos qui dicti sunt
+            <p n="2">Atque hi quidem qui dicuntur modi prioris isti sunt. Videtur autem praeter eos qui dicti sunt
      alter esse priori modus; eorum enim quae convertuntur secundum essentiae consequentiam, quod
      alterius quomodolibet causa est digne prius natura dicitur. Quoniam autem sunt quaedam talia,
      manifestum est; nam esse hominem convertitur secundum subsistentiae consequentiam ad verum de
@@ -754,7 +754,7 @@
      quinque modos prius alterum altero dicitur.</p>
          </div>
          <div type="cap" n="8">
-            <p>[13] DE HIS QVAE SIMVL SVNT. Simul autem dicuntur simpliciter et proprie quorum generatio in
+            <p n="1">[13] DE HIS QVAE SIMVL SVNT. Simul autem dicuntur simpliciter et proprie quorum generatio in
      eodem tempore est; neutrum enim neutro prius est aut posterius; simul autem secundum tempus
      ista dicuntur. Naturaliter autem simul sunt quaecumque convertuntur quidem secundum subsistendi
      consequentiam, si nullo modo alterum alteri subsistendi causa sit, ut duplum et medium;
@@ -773,7 +773,7 @@
      sibi dividuntur; simpliciter autem simul sunt quorum generatio in eodem tempore est.</p>
          </div>
          <div type="cap" n="9">
-            <p>[14] DE MOTV. Motus vero sunt species sex: generatio, corruptio, crementum, diminutio,
+            <p n="1">[14] DE MOTV. Motus vero sunt species sex: generatio, corruptio, crementum, diminutio,
      commutatio, secundum locum translatio. Alii quidem motus manifestum est quoniam a se invicem
      diversi sunt; neque enim est generatio corruptio, nec crementum diminutio nec secundum locum
      translatio; similiter autem et ceterae. In commutatione vero est aliqua dubitatio, ne forte
@@ -786,7 +786,7 @@
      alterum motum mutatur; sed sunt quaedam quae crescunt et non commutantur, ut quadratum
      circumposito gnomone crevit quidem, sed commutatum non est; similiter autem et in aliis
      huiusmodi. Quare a se invicem motus isti diversi sunt.</p>
-            <p>Simpliciter autem motus quieti contrarius est; singulis vero motibus, generationi quidem
+            <p n="2">Simpliciter autem motus quieti contrarius est; singulis vero motibus, generationi quidem
      corruptio, diminutio vero cremento, secundum locum translationi secundum locum quies. Maxime
      autem videtur opponi in contrarium locum permutatio, ut de eo quod est deorsum ad id quod est
      sursum et de eo quod est sursum ad id quod est deorsum. Reliquo vero de his qui assignati sunt
@@ -799,7 +799,7 @@
      translatione.</p>
          </div>
          <div type="cap" n="10">
-            <p>[15] DE HABERE. Habere secundum plures modos dicitur: aut enim ut habitum vel affectionem vel
+            <p n="1">[15] DE HABERE. Habere secundum plures modos dicitur: aut enim ut habitum vel affectionem vel
      aliam aliquam qualitatem (dicimur enim scientiam habere et virtutem); aut ut quantitatem, ut
      quam quisque habet magnitudinem (dicitur enim bicubitam vel tricubitam habere magnitudinem);
      aut circa corpus vestitum aut tunicam; aut in parte (ut in manu anulum); aut partem (ut manum

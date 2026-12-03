@@ -41,8 +41,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
       <refsDecl n="page">
@@ -93,7 +93,7 @@
          <head>[Prisciani] <hi rend="italic">De accentibus</hi>
          </head>
          <div type="cap" n="1">
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>
                <milestone unit="row" n="riga2vol.IIIKeil"/> Littera est nota elementi quae cum scribitur
      et in uoce minima resonat nihil aliud quam nota ad informandum elementum esse reperitur. Sed
@@ -116,13 +116,13 @@
      praebente deo uitam latius tractemus. </p>
          </div>
          <div type="cap" n="2">
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Accentus namque est certa lex et regula ad eleuandam et
      deprimendam syllabam uniuscuiusque particulae orationis, qui fit ad similitudinem elementorum
      litterarum syllabarumque, qui etiam tripertito diuiditur, acuto graui <milestone unit="page" n="p.520vol.IIIKeil"/> circumflexo. Acutus namque accentus ideo inuentus est, eo quod
      acuat siue eleuet syllabam; grauis uero eo quod deprimat aut deponat; circumflexus quidem eo
      quod deprimat et acuat. </p>
-            <p>
+            <p n="2">
                <milestone unit="par" n="2"/> Sunt namque decem accentus quos ita huic operi dignum
      existimaui praenotare. Acutus accentus est uirgula a sinistra parte in partem dexteram ducta
      sursum: fit namque tali modo ′ ; grauis a summo in dexteram deprimitur ita ` ; circumflexus
@@ -138,13 +138,13 @@
      duo loca teneat, paenultimum et antepaenultimum, apud Graecos uero antepaenultimum, paenultimum
      et ultimum, circumflexus autem paenultimum tantum. Ponitur namque grauis in eadem dictione uel
      cum acuto uel cum circumflexo, sed tamen non in una syllaba. </p>
-            <p>
+            <p n="3">
                <milestone unit="par" n="3"/> Obseruatur namque accentus in integris dictionibus unus, ut
      ‛Romanus’ ‛Hispanus’, in compositis uero unus similiter, ut ‛malesanus’ ‛interealoci’, sed in
      interiectionibus et in peregrinis uerbis et in barbaris nominibus nulli certi sunt accentus,
      ideoque in potestate uniuscuiusque consistit ut, quomodo necessarium uiderit, sic in metro
      ponatur. </p>
-            <p>
+            <p n="4">
                <milestone unit="par" n="4"/> Tres siquidem res accentuum legem conturbant, distinguendi ratio,
      pronuntiandi ambiguitas atque necessitas. Sed qualiter haec fiant intimandum est. Ratio namque
      distinguendi legem accentuum saepe conturbat, dum si quis pronuntians dicat ‛poné’ et ‛ergó’,
@@ -160,7 +160,7 @@
      coniunctio ‛ítaque’ dicimus), ‛ueneruntne uiri ad nos?’, ‛carbonibusue lumbos assarunt’. </p>
          </div>
          <div type="cap" n="3">
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>
                <supplied>Mono</supplied> syllaba quae correptam uocalem habet acuto accentu pronuntiatur, ut
      ‛fax’ ‘pax’ ‘pix’ ‘nix’ ‘dux’ ‘nux’; quae etiam tali accentu pronuntianda est quamuis sit longa
@@ -179,7 +179,7 @@
      ultima si breuis sit et paenultimam naturaliter longam habuerit, ipsam paenultimam
      circumflectit, ut ‘Cethegus’ ‘perosus’. Ultima quoque si naturaliter longa fuerit paenultimam
      acuet, ut ‘Athenae’ ‘Mycenae’. </p>
-            <p>
+            <p n="2">
                <milestone unit="par" n="4"/> Ad hanc autem rem arsis et thesis necessariae sunt. Nam in
      unaquaque parte orationis arsis et thesis sunt non in ordine syllabarum, sed in pronuntiatione
      uelut in hac parte ‘natura’ ut quando dico «natu» eleuatur uox et est arsis intus, quando uero
@@ -190,14 +190,14 @@
             </p>
          </div>
          <div type="cap" n="4">
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Latina quidem nomina propria nominatiuum singularem a terminantia
      in paenultima syllaba accentum seruant, quamquam nonnulla uocalem ante uocalem habere
      uideantur, quae alia differentiae causa, alia solo usu producenda sunt, ut
      ‘Catili<del>n</del>a’ ‘Verania’ ‘Stephania’. Appellatiua uero eundem accentum obseruant a
      terminata, ut ‘poeta’ ‘regina’ ‘habena’ ‘fortuna’ ‘harena’ ‘carina’. <milestone unit="page" n="p.522vol.IIIKeil"/>
             </p>
-            <p> Composita uero eandem sibi pronuntiationem defendunt quam habent in simplicitate, ut
+            <p n="2"> Composita uero eandem sibi pronuntiationem defendunt quam habent in simplicitate, ut
      ‘concaua’ ‘transfuga’: «fu» enim in simplicitate breuis est, et ideo «tránsfuga», non
      «transfúga» dicimus. ‘Homicida’ quoque et ‘parricida’ ideo longam i in paenultimo habent, quia
       <supplied>a</supplied>e longam in i productam conuertunt. Composita a cano paenultimam
@@ -323,31 +323,31 @@
      ‘Terentianus’ ‘Capuanus’ ‘Beneuentanus’ ‘Hispanus’ ‘Placentinus’ ‘taurinus’ ‘leporinus’. Quae
      autem habent c inter i et us in paenultimo corripiuntur, ut ‘porticus’ ‘Gallicus’ ‘Italicus’
      ‘Alemannicus’ ‘Romanicus’; excipiuntur ea quae habent a, ut ‘Taurinacus’. </p>
-            <p>
+            <p n="3">
                <milestone unit="par" n="22"/> AX syllaba terminata omnia corripiuntur, ut ‘contumax’
      ‘pertinax’ ‘peruicax’, et in obliquis casibus producuntur, ut ‘contumacis’ ‘pertinacis’
      ‘peruicacis’. </p>
-            <p>
+            <p n="4">
                <milestone unit="par" n="23"/> EX syllaba terminata breuiantur, ut ‘artifex’ ‘aurifex’
      ‘murex’ ‘opifex’ <del>‘opificis’</del>; sed reperitur unum masculini generis, quod in obliquis
      casibus e productam seruat, ut hic ‘ueruex’ huius ‘ueruecis’, quod animal est. </p>
-            <p>
+            <p n="5">
                <milestone unit="par" n="24"/> IX syllaba finita producuntur, ut ‘bellatrix’ ‘uenatrix’;
      excipiuntur ‘meretrix’ <milestone unit="page" n="p.526vol.IIIKeil"/> ‘genitrix’. Sed omnia
      in obliquis casibus producuntur exceptis his, haec ‘salix salicis’, hic ‘calix calicis’. </p>
-            <p>
+            <p n="6">
                <milestone unit="par" n="25"/> OX syllaba finita breuiantur, ut ‘infelox’ ‘ueliuox’ ‘esox’
      ‘atrox’ ‘celox’, quod scapham navis significat, et in obliquis producuntur, ut ‘esocis’
      ‘ueliuocis’. </p>
-            <p>
+            <p n="7">
                <milestone unit="par" n="26"/> VX syllaba finita producuntur, ut ‘Pollux Pollucis’,
      ‘pullinurux’, ‘crurinurux’; excipitur ‘coniunx’, quod nomen sine n quidam proferri uolunt, quia
      in obliquis casibus n litteram amittit, ne uerbum putetur. </p>
-            <p>
+            <p n="8">
                <milestone unit="par" n="27"/> T littera terminata tam in obliquis casibus quam in nominatiuo
      breuiantur et neutri generis sunt, ut ‘sinciput’ ‘occiput’. Persius <quote type="poetry">«et
       fissa fumosum sinciput aure»</quote>. </p>
-            <p>
+            <p n="9">
                <milestone unit="par" n="28"/> Quae in duas consonantes desinunt, nisi sint positione longa, ut
      in compositione <del>antequam componuntur</del> in simplici figura productionem sibi seruant,
      ut ‘cedens intercedens’ et ‘clamans conclamans’. Cetera omnia breuiantur, ut ‘omnipotens’
@@ -356,7 +356,7 @@
      caelibis’, ‘inopis inopis’, ‘adeps adipis’, ‘hiems hiemis’. </p>
          </div>
          <div type="cap" n="5">
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Regulis accentuum nominis expositis tractandus est accentus qui
      in uerbis obseruatur, qui etiam certis diffiniendus est regulis. <lb/> Vniuersa enim uerba
      coniugationis primae quae in secunda persona as syllaba finiuntur, cum in trisyllabis vel
@@ -383,7 +383,7 @@
      productionem quam habent in simplicitate retinent in compositione; sed etiam praepositio quando
      componitur cum qualibet parte orationis qualis ipsa praepositio est talis remanet in
      compositione, ut ‘redimo’ ‘inhaereo’ ‘subuerto’. </p>
-            <p>
+            <p n="2">
                <milestone unit="par" n="2"/> Omnia uerba secundae coniugationis, quae es finiuntur in
      secunda syllaba praesentis temporis, in trisyllabis et tetrasyllabis uel etiam polysyllabis
      inueniuntur et omnia in paenultimo corripiuntur, ut ‘rubeo’ ‘habeo’ ‘misceo’ ‘langueo’ ‘iaceo’
@@ -393,7 +393,7 @@
      breuiantur, sic: ‘sedeo sedi sederam sedero’, ‘resideo resedi resederam resedero’, ‘caueo caui
      caueram cauero’ <del>‘lauo laui laueram lauero’</del>
             </p>
-            <p>
+            <p n="3">
                <milestone unit="par" n="3"/>Verba tertiae coniugationis, quae is syllaba finiuntur
       <supplied>in secunda persona</supplied> praesentis temporis, corripiuntur, nisi positione sint
      longa, excepto praeterito imperfecto <supplied>indicatiui modi</supplied>, ubi semper
@@ -412,7 +412,7 @@
      reddidi’, ‘resto restiti’. <lb/> Notandum namque est quod omnis dictio, quae in trisyllabis et
      in ceteris polysyllabis exit, antepaenultimam seu productam seu <milestone unit="page" n="p.528vol.IIIKeil"/> correptam licenter in metro profert poetica licentia <del>qua nos
       protegat omnipotens rex</del>. </p>
-            <p>
+            <p n="4">
                <milestone unit="par" n="4"/>Quartae coniugationis uerba, quae in i litteram productam desinunt
      in secunda persona praesentis temporis, in trisyllabis et in ceteris polisyllabis ueniunt et
      omnia paenultimam breuem habent, ut ‘audio’ ‘accio’ ‘mollio’ ‘sopio’. Excipiuntur ‘eo’ et
@@ -425,10 +425,10 @@
      accentibus tractatum est, nunc de consequentibus uideamus. </p>
          </div>
          <div type="cap" n="6">
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Participium namque illos accentus, quos nomen habet, in omni loco,
      ut diximus dum de his tractabamus, sequitur. </p>
-            <p>
+            <p n="2">
                <milestone unit="par" n="2"/>Pronomen uero eisdem regulis similiter utitur. Notandum est
      namque illa pronomina quae in ultimis accentum seruant, sicuti ‘huic’ et ‘nostras’ et
      ‘uestras’. Ideo haec apud modernos ita habentur, quia apud antiquissimos ‘huicce’ et
@@ -436,7 +436,7 @@
      paenultimo. Et non solum haec erant apud eos, uerum etiam multa alia quae differentiae causa
      uel solo usu dicebantur, ut ‘egomet feci’; ‘met’ namque adiectio syllabica est in ego ut in
      aliis ‘ne’ ‘ce’, ut ‘illiccine’ ‘huiusce’. </p>
-            <p>
+            <p n="3">
                <milestone unit="par" n="3"/> Aduerbia namque quae E terminantur breuiantur in paenultima, ut
      ‘hodie’ ‘sedule’: quae a nomine ueniunt producuntur, ut ‘Tulliane’ ‘Marciane’; si M,
      producuntur, ut ‘meatim’ ‘tuatim’; si I, breuiantur, ut ‘uesperi’; si O, causa differentiae in
@@ -445,12 +445,12 @@
      similiter, ut ‘edepol’; si C, in ultimo, ut ‘illíc’; si S, breuiantur, ut ‘funditus’. <lb/>
      Notandum est namque quod omnia aduerbia composita quae praepositionibus componuntur sub uno
      accentu pronuntianda sunt, ut ‘deínde’ ‘exínde’.</p>
-            <p>
+            <p n="4">
                <milestone unit="par" n="4"/> Hanc enim regulam omnis coniunctio sequitur in compositis et in
      simplicibus, ut ‘interea’ ‘etenim’. </p>
-            <p>
+            <p n="5">
                <milestone unit="par" n="5"/>Praepositio uero in fine semper accentum seruat, ut ‘apúd’ ‘anté’. </p>
-            <p>
+            <p n="6">
                <milestone unit="par" n="6"/>Interiectio uero nullam certam regulam seruat; tamen uel in fine
      uel in medio acuitur, ut ‘papae’ ‘euax’. <milestone unit="page" n="p.3vol.IIIKeil"/>
             </p>

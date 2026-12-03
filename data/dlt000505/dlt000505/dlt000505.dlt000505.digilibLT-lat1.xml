@@ -46,10 +46,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Libellus de regionibus Vrbis Romae, recensuit A. Nordh, Lundae 1949, 73-106. (coll. dextris).</bibl>
+            <bibl type="edition">Libellus de regionibus Vrbis Romae, recensuit A. Nordh, Lundae 1949, 73-106. (coll. dextris).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -86,7 +89,7 @@
    </teiHeader>
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000505.dlt000505.digilibLT-lat1">
-         <div>
+         <div n="1">
             <p>NOTITIA QVAE DICITVR.<lb/>
                <lb/> REGIO I PORTA CAPENA continet:<lb/> Aedem Honoris et Virtutis.<lb/> Camenas et lacum Promethei.<lb/> Balineum Torquati <hi rend="italic">et Vespasiani</hi>.<lb/> Thermas Seuerianas et Commodianas.<lb/> Aream Apollinis et Splenis <hi rend="italic">et Calles</hi>.<lb/> Vicum uitriarium.<lb/> Aream pannariam.<lb/> Mutatorium Caesaris.<lb/> Balineum <hi rend="italic">Bolani et</hi> Mamertini.<lb/> Aream carruces.<lb/> Balineum Abascanti <hi rend="italic">et Antiochiani</hi>.<lb/> Aedem Martis <hi rend="italic">et Mineruae et Tempestatis</hi>.<lb/> Flumen Almonis.<lb/> Arcum diui Veri <hi rend="italic">Parthici</hi> et <hi rend="italic">diui</hi> Traiani et Drusi.<lb/> Vici X.<lb/> Aediculae X.<lb/> Vicomagistri XLVIII.<lb/> Curatores II.<lb/> Insulae <num value="3000">III</num> CCL.<lb/> Domos CXX.<lb/> Horrea XVI.<lb/> Balinea LXXXVI.<lb/> Lacos LXXXVII.<lb/> Pistrina XX.<lb/> Continet pedes <num value="12000">XII</num> CCXVIIII semis.<lb/>
                <lb/> REGIO II CAELEOMONTIVM continet:<lb/> Templum Claudii.<lb/> Macellum magnum.<lb/> Luparios.<lb/> Antrum Cyclopis.<lb/> Cohortem V uigilum.<lb/> Castra peregrina.<lb/> Caput Africae.<lb/> Arborem sanctam.<lb/> Domum Filippi.<lb/> Victiliana.<lb/> Ludum matutinum <hi rend="italic">et Gallicum</hi>.<lb/> Spoliarium.<lb/> Saniarium.<lb/>

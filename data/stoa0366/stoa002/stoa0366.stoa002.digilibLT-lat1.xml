@@ -33,8 +33,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
          <projectDesc>
@@ -78,9 +78,9 @@
   </teiHeader>
   <text>
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0366.stoa002.digilibLT-lat1">
-         <div type="opus">
+         <div n="1" type="opus">
             <head>Alexandri Magni Macedonis epitoma rerum gestarum</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/>Magnus Alexander rex Macedoniae postquam omne imperium Asiae
           ad se redegisse credidit <unclear>neque id quod Dario vivo ostendere ausus
           esset</unclear>, postea patefecit voluntatem. <milestone unit="par" n="2"/>Deinde corporis
@@ -95,7 +95,7 @@
           admiratus exercitum per montes, qua proximum putavit, ad eum ducere intendit. Devenit ad
           Arios, ubi erat Ariobazanes, qui cum Besso Darium interfecerat. <supplied>Hic</supplied>
           adventum Alexandri pertimuit atque in Indiam profugit. </p>
-            <p>
+            <p n="2">
                <milestone unit="par" n="4"/>Deinde Alexander exercitum ad Euergetas, qui antea Arimaspi
           vocabantur, duxit. Ibi oppidum, qua in Indiam iter est, constituit et nomen Alexandriam
           imposuit. Deinde pervenit ad oppidum Paropanisadarum, quod est positum in <unclear>flumine
@@ -109,7 +109,7 @@
           ornamentaque regia ademerunt itaque ad Alexandrum profecti sunt. Hosque ubi repente
           advenientes Alexander Bessumque vinctum adduci conspexit, <del>et</del> ex ea re summa
           laetitia adfectus eos, qui adduxerunt, collaudatos donatosque dimisit.</p>
-            <p>
+            <p n="3">
                <milestone unit="par" n="7"/>Deinde iter <supplied>ad</supplied> Tanaim flumen facere
           coepit et quartum post diem ad Maracanda devenit, quod abest a flumine Tanai dierum
             <supplied>
@@ -125,7 +125,7 @@
           cuneatim confugisse in praefectura Bactrina eosque Spitamenen oppugnare. Haec ubi
           Alexander audivit, praeter consuetudinem indignissime tulit noctemque circa offensas
           pervigilavit in cogitando. </p>
-            <p>Itaque ante utilissimum visum est <del>et</del> quo coepisset perseverare, atque
+            <p n="4">Itaque ante utilissimum visum est <del>et</del> quo coepisset perseverare, atque
           postridie rates in flumine iubet apparari. Quod Macedones studiose regi parentes brevi
           tempore fecerunt; nam duo milia ratium secundum fluminis ripam destinatam appulerunt.
           Postea exercitum in ratis ascendere iussit signoque dato omnes universas solvere iussit.
@@ -141,7 +141,7 @@
           iussit, brevique tempore, postquam primi animo constanti impressionem fecerunt, omnes
           barbari se in fugam dederunt. Eos Macedones per noctem sequentes usque ad Liberi Patris
           columnam pervenisse dicuntur. Inde ad flumen Tanaim et castra reversionem fecerunt.</p>
-            <p>
+            <p n="5">
                <milestone unit="par" n="13"/>Dein triduo post ad Maracanda versus iter festinans facere
           intendit, ut Spitamenen inprudentem opprimeret. Quem ubi Spitamenes reverti audivit,
           Graios oppugnare destitit. Ille autem ad Maracanda profectus quarto die devenit.
@@ -169,12 +169,12 @@
           re timidus consultaret, quid ageret, multitudo hominum, quae ibi erat, Ariomazen
           interfecerunt. Deinde ipsi se dediderunt. Alexander autem eo interfecto reliquis
           ignovit.</p>
-            <p>
+            <p n="6">
                <milestone unit="par" n="19"/>Deinde diebus post paucis partem exercitus in Bactros
           Nautacen in hiberna praemisit; ipse cum reliquis Xeiniptam eiusdem rei causa concessit.
           Ibi cum Sisimithre, qui more barbaro e matre sua duos filios et tres filias produxerat,
           foedus fecit.</p>
-            <p>
+            <p n="7">
                <milestone unit="par" n="20"/>Deinde hieme exacta exercitum <supplied>ad</supplied> Dahas
           duxit. <unclear>quo Spitamenes ex eo loco</unclear> ob hanc causam non profugerat, quod
           uxorem quandam Bactrinam forma praecellenti, quam magnificabat, ibi habebat. Hanc in
@@ -192,7 +192,7 @@
           honoris habuit, ne existimaretur ob eius formae cupiditatem fecisse. Quod ubi factum Dahae
             <del>Spitamenen occisum</del> audierunt, Catanen et Dataphernen conprehensos ad
           Alexandrum adduxerunt. Ideo Alexander exercitum in oppidum ducere noluit.</p>
-            <p>
+            <p n="8">
                <milestone unit="par" n="24"/>Deinde Alexander ex eo loco profectus est. Cum iam tertium
           diem iter faceret, repente nocte caelo obducta nivis multitudo terram contexit; deinde
           undique vis ventorum cum turbinibus maximo cum caeli strepitu creberrimisque cum
@@ -209,7 +209,7 @@
           morte ad hominum XXX milia, iumentorum IV milia perierunt consumpti; praeterea multi, qui
           aut corporis dolore aut aliqua parte membrorum debilitati essent, in castra
           revertebantur.</p>
-            <p>
+            <p n="9">
                <milestone unit="par" n="28"/>Deinde iter coeptum ad Gazabes perseverare intendit. Hoc in
           itinere satrapes quidam Chorienes obviam venit. Cum eo amicitiam fecit. Isque cum
           Alexandrum hospitio apud se accepisset, in convivium filias suas virgines
@@ -225,7 +225,7 @@
           quoque ut ceteri faciant Macedones curabo." <milestone unit="par" n="31"/>His verbis
           amicos cohortabatur, et sibi quisque in convivio virginem matrimonio iunctam abduxit. Quod
           factum Oxyartes ceterique barbari magno opere gavisi sunt.</p>
-            <p>
+            <p n="10">
                <milestone unit="par" n="32"/>His rebus gestis Alexander in agrum
             <unclear>beionem</unclear> profectus est. <unclear>castra</unclear> praeterit et
             <unclear>oxurum</unclear> flumen transit. Deinde stadia XXX per loca sola exercitum
@@ -246,7 +246,7 @@
           imperavit. Deinde ad oppidum primum Indiae Silicem cum accederet, ex oppido armati
           exierunt. Hos effugatos intra portam redegit. Postea exercitum eorum consecutus est.
           Oppidum expugnavit puberesque omnes, ut metum iniceret, occidit. </p>
-            <p>Inde progressus ad oppidum praecinctum venit. Ibi obsidibus acceptis praesidium
+            <p n="11">Inde progressus ad oppidum praecinctum venit. Ibi obsidibus acceptis praesidium
           collocavit. <milestone unit="par" n="36"/>Ex eo protinus <supplied>progressus</supplied>
           CCXXX stadia per agrum Nysaeum pervenit ad oppidum Nysam inprudentibus Nysaeis. Oppidani
           ubi id senserunt, legatos ad eum maiores natu pacificatum miserunt; hisque placuit in
@@ -261,7 +261,7 @@
             salvos, potius inprobissimos abduc ducentos.</said> Id Alexandro ridiculum et verum
           visum est. — Deinde et Meron ascendit. Totus ager aqua abundabat et omnium generum arborum
           feracissimarum <del>et</del> ubertate erat repletus.</p>
-            <p>
+            <p n="12">
                <milestone unit="par" n="39"/>Inde profectus Cordiaeos montes transit. Ad satrapeam
           Assacanam devenit; deinde ad oppidum Mazaga accessit, in quo regnavit Assacenus, cuius
           post mortem mater Cleophis cum eius filio patrium imperium obtinebat. In quo regis frater
@@ -297,7 +297,7 @@
           fruges supplicii signa portantes. Tum Alexandro facies mulieris pulchra visa est. Erat
           enim statu ac dignitate ea, uti nobili loco orta atque imperio digna videretur. Deinde
           Alexander cum paucis in oppidum introiit ibique complures dies commoratus est. </p>
-            <p>
+            <p n="13">
                <milestone unit="par" n="46"/>Hinc profectus <unclear>bagasdaram</unclear> oppidum
           devenit, quod dicebatur Hercules expugnare non potuisse. Hunc ubi barbari conspexerunt, in
           montem Aornum confugerunt, cuius circuitus stadia <supplied>C, altitudo</supplied> XVII
@@ -311,7 +311,7 @@
                </supplied> versari paulatim scandens. Sed
           cum multi utrimque interissent, <supplied>in</supplied> locum summum ad planitiem
           penetravit et ita victoria potitus omnes interfici iussit.</p>
-            <p>
+            <p n="14">
                <milestone unit="par" n="48"/>Postquam haec transegit, XVI. die ad Indum flumen
           reversionem fecit. Inde naves aedificatas, ut imperaverat, magnumque commeatum ab
           Hephaestione compara<supplied>tum in</supplied>venit. <milestone unit="par" n="49"/>Vltra
@@ -321,7 +321,7 @@
             ali<supplied>um,</supplied> quem missurus esset. Id ubi Alexander audivit, animum eius
           ac sententiam singularem admiratus est. Mophis autem neque nomen mutare neque vestem
           regiam volebat sumere; itaque Alexandri adventum expectabat.</p>
-            <p>
+            <p n="15">
                <milestone unit="par" n="50"/>Deinde Alexander commeatu militibus dispertito exercitum in
           navis oneravit flumenque transportavit. Id ubi Mophis audivit, Alexandrum advenisse,
           libens cum exercitu ac elephantis profectus est. <milestone unit="par" n="51"/>Hunc ubi
@@ -344,7 +344,7 @@
                <supplied>Tum</supplied> Alexander eum interrogavit, num quis ei finitimus molestus esset.
           Ille respondit trans flumen esse duos reges; <supplied>eos</supplied> sibi bellum parare;
           Abisaren in montibus habitare, Porum autem in campo secundum flumen imperare.</p>
-            <p>
+            <p n="16">
                <milestone unit="par" n="54"/>Alexander autem pro eius bonitate animi ei gratiam restituit
           dixitque uti regnum paternum obtineret nomenque mutare iussit Taxilemque eum appellari.
           Tunc deinde ad fluminis ripam cum Taxile accessit viditque hostium copias in campis passim
@@ -352,12 +352,12 @@
           castris esset, invenit Porum LXXXV elephantos habere, quadrigas CCC, peditatum XXX milia
           ampliorem; ipsum Porum cubita V esse altum. <milestone unit="par" n="55"/>Ea cum Taxiles
           narrasset, ille studio incensus nihilominus, qua flumen transiret, cogitabat. </p>
-            <p>Non multis post diebus Abisares fratrem suum legatum ad Alexandrum de amicitia misit. Cum
+            <p n="17">Non multis post diebus Abisares fratrem suum legatum ad Alexandrum de amicitia misit. Cum
           hoc Alexander Nicoclen ad Abisaren, ad Porum Cleocharen legatos remisit, qui ab utrisque
           stipendium et obsides postularent; simul Poro iubet dici, ut ad fines sibi praesto sit.
             <milestone unit="par" n="56"/>Abisares legatum remittere noluit; Porus autem ubi
           audivit, ira commotus Cleocharen caesum plagis vulneravit. </p>
-            <p>Simul et epistulam conscriptam tradidit hoc exemplo: Rex Indorum Porus Alexandro dicit:
+            <p n="18">Simul et epistulam conscriptam tradidit hoc exemplo: Rex Indorum Porus Alexandro dicit:
           Quisquis es - nam te audio Macedonem esse - procul, opinor, abesse satius est et ad tuas
           miserias spectare, non alteri invidere. <milestone unit="par" n="57"/>Porus ad hoc tempus
           invictus dicitur. Darius me non commovet. Proinde, stulte, noli imperare. Sed infer modo
@@ -384,7 +384,7 @@
                   <gap/>
                </supplied> instaret, ne se hosti dedere
           cunctaretur, manus ambas alte vitam deprecans sustulit.</p>
-            <p>
+            <p n="19">
                <milestone unit="par" n="61"/>Ita fine facto elephantos atque iumenta exercitumque
           Alexandro tradidit, de se ipso ut animo regio consuleret obsecrare coepit. Alexander ita
           facturum pollicitus est fecitque, nam non modo ei suum regnum reddidit, sed et alias
@@ -394,7 +394,7 @@
           in quibus equus Alexandri nomine Bucephalus occisus est, quo equo omnibus proeliis semper
           vicerat. Igitur in eo loco oppidum eo cognomine condidit, quod nunc Bucephala nominatur.
           Post, ut solitus erat, mortuos sepeliri iussit suos atque hostium fortissimos.</p>
-            <p>
+            <p n="20">
                <milestone unit="par" n="63"/>Hac pugna Alexander cogitabat ad ultimos fines Indiae atque
           Oceanum penetrare, ut, cum inde redisset, ad mare Rubrum atque ad Atlanticum mare
             <del>ut</del> deveheretur. Eius rei causa multas naves aedificare iussit. Itaque XXXIII
@@ -422,7 +422,7 @@
           is rapidissimus esset omnium fluminum. His canes feminas solere noctu in silvis alligatas
           relinqui hasque ab ea bestia partim interfici, partim iniri et <del>quod inde natum
             esset</del> eum fetum canum multo acerrimum esse demonstravit. </p>
-            <p>
+            <p n="21">
                <milestone unit="par" n="68"/>Hinc progressus pervenit in regnum Phegei. Is quoque cum
           multis donis obviam venit. Deinde cum eo prodit ad flumen Hyphasin, qui fluit
             <supplied>apud</supplied> oppidum, quod dicitur <unclear>altusacra</unclear>,
@@ -443,7 +443,7 @@
           Taxilem in gratiam reduxit eosque inter se affinitate coniunxit. Deinde classe velis
           discoloribus passis flumine secundo devehi coepit. Vbi ad <unclear>eleumezen</unclear> cum
           classe venit, exercitum trans flumen exposuit.</p>
-            <p>
+            <p n="22">
                <milestone unit="par" n="71"/>Interim Indorum philosophi, qui in his regionibus
           habitabant, qui amiculo duplici contenti reliquo vestitu carebant, litteras Alexandro hoc
           exemplo miserunt: <milestone unit="par" n="72"/>Indorum philosophi Alexandro Macedoni.
@@ -468,7 +468,7 @@
           habemus antiquissimam. Noli igitur studere vim adhibere his, quibus invitis adimere nihil
           potes. Haec si contra tendes, iniustus atque alienus virtute videbere, quam viri boni
           colunt studiose.</p>
-            <p>
+            <p n="23">
                <milestone unit="par" n="75"/>His litteris commotus Alexander exercitum ad eas regiones
           ducere intendit, quo in loco hostium Oxydracarum ac Mallorum milia peditum consederunt C,
           equitum XX milia. Cum his paratus ut confligeret acie, ex Macedonibus quidam catapulta
@@ -487,7 +487,7 @@
           summis periculis versaretur, Macedones portis refractis regi subsidio cucurrerunt
           oppidanisque omnibus interfectis suos saucios in castra abstulerunt. <milestone unit="par" n="78"/>Sed ubi Alexandro melius factum est, rebus, quas voluerat, transactis Mallos
           atque Oxydracas, qui proelio superfuerant, regi suo dicto audientes iussit esse. </p>
-            <p>Tum philosophos, qui in oppido erant deprehensi numero X, hosce adortus sic est:
+            <p n="24">Tum philosophos, qui in oppido erant deprehensi numero X, hosce adortus sic est:
             <said>quandoquidem, Indi philosophi, vos hostes nobis esse declaravistis,
               <supplied>
                      <gap/>
@@ -501,45 +501,45 @@
           eorum principem eum <supplied>
                   <gap/>
                </supplied> interrogavit. </p>
-            <p> (I) Alexander dixit, utrum mortuorum an vivorum numerus esset maior. Indus respondit:
+            <p n="25"> (I) Alexander dixit, utrum mortuorum an vivorum numerus esset maior. Indus respondit:
             <said>vivorum. Nam</said>, inquit, <said>illis, qui nulli sunt, nullus numerus potest
             esse.</said>
             </p>
-            <p> (II) Alexander dixit, marinae an terrenae bestiae plures essent. Indus respondit:
+            <p n="26"> (II) Alexander dixit, marinae an terrenae bestiae plures essent. Indus respondit:
               <said>
                   <supplied>terrenae. Nam</supplied> in terra</said>, inquit, <said>ipsum mare
             continetur.</said>
             </p>
-            <p> (III) Alexander dixit: <said>quae bestiarum sapientissima est?</said> Indus respondit:
+            <p n="27"> (III) Alexander dixit: <said>quae bestiarum sapientissima est?</said> Indus respondit:
             <said>ea</said>, inquit <said>
                   <supplied>quam nemo</supplied> hominum quae sit
             novit.</said>
             </p>
-            <p>
+            <p n="28">
                <milestone unit="par" n="80"/>(IV) Alexander dixit: <said>quam ob causam Sambo regi
             consilium dedistis, ut mecum bellum gereret?</said> Indus respondit: <said>ut</said>,
           inquit, <said>aut honeste viveret aut honeste moreretur</said>.</p>
-            <p> (V) Alexander dixit: <said>utrum nox an dies prior natus?</said> Indus respondit uno die
+            <p n="29"> (V) Alexander dixit: <said>utrum nox an dies prior natus?</said> Indus respondit uno die
           prius noctem quam diem natam.</p>
-            <p> Deinde cum Alexander dubitaret, quid interrogaret, animadvertit Indus et ait:
+            <p n="30"> Deinde cum Alexander dubitaret, quid interrogaret, animadvertit Indus et ait:
             <said>dubitationem interrogandi dubitatio solet respondendi sequi</said>.</p>
-            <p>
+            <p n="31">
                <milestone unit="par" n="81"/>(VI) Alexander dixit: <said>quid homo debet facere, ut
             omnibus iocundus sit ?</said> Indus respondit: <said>si</said>, inquit, <said>cum
             potentissimus erit, dabit operam, ne acerbus esse videatur</said>.</p>
-            <p> (VII) Alexander dixit, quo pacto ipse homo deus posset existimari. Indus respondit:
+            <p n="32"> (VII) Alexander dixit, quo pacto ipse homo deus posset existimari. Indus respondit:
             <said>si</said>, inquit, <said>quod mortalium facere nemo potest, fecerit</said>.</p>
-            <p> (VIII) Alexander dixit, utrum plus mors an vita valeret. Indus respondit:
+            <p n="33"> (VIII) Alexander dixit, utrum plus mors an vita valeret. Indus respondit:
             <said>vita</said>, inquit, <said>ideo, quod vita ex nullis, ut sint, facit; mors autem
             ex his, qui sunt, ut nulli sint, efficit</said>.</p>
-            <p>
+            <p n="34">
                <milestone unit="par" n="82"/>(IX) Alexander dixit: <said>quandiu utile est homini
             vivere?</said> Indus respondit: <said>adeo</said>, inquit, <said>dum ipse intellegit
             sibi utiliorem mortem esse quam vitam</said>.</p>
-            <p> (X) Deinde Alexander, <del>cum nollet suo iudicio quemquam perire</del> reliquus qui
+            <p n="35"> (X) Deinde Alexander, <del>cum nollet suo iudicio quemquam perire</del> reliquus qui
           erat, eum interrogavit, quis eorum, qui dixerant, videretur deterrime respondisse. Simul
           interdixit, ne quid gratiae causa iudicaret.</p>
-            <p>
+            <p n="36">
                <milestone unit="par" n="83"/>Et ille, cum nollet suo iudicio quemquam perire, dixit alium
           alio deterius respondisse. Alexander dixit: <said>videlicet</said>, inquit, <said>omnes
             emoriamini et tu princeps, qui tam male iudicasti</said>. Indorum princeps:
@@ -558,7 +558,7 @@
                      <gap/>
                   </supplied> ne iniuria interficiamur, non nobis, sed tibi est
             praevidendum</said>.</p>
-            <p>
+            <p n="37">
                <milestone unit="par" n="84"/>Hos ubi Alexander audivit, sapientes esse existimans
           vestimenta dari ac missos fieri iussit. Deinde exercitum <del>in</del> naves iussit
           conscendere et signo dato solvere iussit <del>unde <supplied>ad</supplied> Atlanticum ac
@@ -567,7 +567,7 @@
           dextra fluminis <unclear>bigandar</unclear> inest; habitant in sinistra
             <unclear>mamalces</unclear>. Ab his commeatum et duces propter latitudinem fluminis
           sumpsit. </p>
-            <p>
+            <p n="38">
                <milestone unit="par" n="85"/>Deinde diebus aliquot post devenit in insulam desertam.
           Iussit requiri, si quem locorum possent non ignarum invenire. Vbi neminem inveniunt, deos
           conprecatus ex insula profectus est. Iamque stadia CCCC decucurrerunt, cum repente auram
@@ -576,7 +576,7 @@
                   <gap/>
                </supplied> atque inter se alius alium hortari, ut remigarent, cum mare
           non longe abesset.</p>
-            <p>
+            <p n="39">
                <milestone unit="par" n="86"/>Deinde naves ad ripam applicare iussit et si quis locorum
           peritus esset quaerere iussit. Diu cum quaesissent, quosdam agrestes inventos ad regem
           adduxerunt. Ei interrogati, quam longe navigandum esset <supplied>ad mare, mare</supplied>

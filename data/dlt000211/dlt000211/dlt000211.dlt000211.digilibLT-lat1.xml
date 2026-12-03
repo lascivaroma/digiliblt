@@ -50,10 +50,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, V. Artium Scriptores minores. Cledonius Pompeius Iulianus etc., ex recensione H. Keilii, Hildesheim 1961, 326, 25-30 (reprografischer Nachdruck der Ausgabe, Leipzig 1868).</bibl>
+            <bibl type="edition">Grammatici Latini, V. Artium Scriptores minores. Cledonius Pompeius Iulianus etc., ex recensione H. Keilii, Hildesheim 1961, 326, 25-30 (reprografischer Nachdruck der Ausgabe, Leipzig 1868).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -96,7 +99,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000211.dlt000211.digilibLT-lat1">
          <head>Fragmentum Parisinum de nominibus in ct</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de nomine</head>
             <p>multi dixerunt quod lact dici deberet, ut apud Varronem, ea ratione quia, si lac esset nominatiuus, lacis esset genetiuus, ut alec alecis. sed Caesar dixit rem ualentissimam contra ipsum, id est nullum nomen duabus mutis terminari posse. c et t duae mutae sunt. Plautus namque lacte tulit si melius ait. Virgilius dicit, lac dicendum est. alec autem genus est piscis.</p>
             <milestone unit="page" n="p.327vol.VKeil"/>

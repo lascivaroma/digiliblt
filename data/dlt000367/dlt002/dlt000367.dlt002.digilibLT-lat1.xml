@@ -66,46 +66,58 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Fluminis varatio, Limitis repositio: introduction, text, translation and commentary, ed. by Jelle Wietze Bouma, Studien zur Klassischen Philologie 77, Frankfurt 1993, 45-46.</bibl>
-            <bibl xml:id="BIB003202" type="ED" subtype="_">
-               <title>Gerberti postea Silvestri II papae, Opera Mathematica (972-1003), Accedunt aliorum opera ad Gerberti libellos aestimandos intellegendosque necessaria per septem appendices distributa</title>
-               <author>Bubnov, N.</author>
-               <publisher/>
-               <pubPlace>Berolini</pubPlace>
-               <date>0</date>
-               <series/>
-               <biblScope unit="page" from="0" to="0"> </biblScope>
-            </bibl>
-            <bibl xml:id="BIB003817" type="MO" subtype="_">
-               <title>The Roman Land Surveyors</title>
-               <author>Dilke, O. A. W.</author>
-               <publisher>David &amp; Charles</publisher>
-               <pubPlace/>
-               <date>0</date>
-               <series/>
-               <biblScope unit="page" from="0" to="0"> </biblScope>
-            </bibl>
-            <bibl xml:id="BIB003816" type="MO" subtype="_">
-               <title>Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Eine historisch-mathematische Untersuchung</title>
-               <author>Cantor, M.</author>
-               <publisher>B. G. Teubner</publisher>
-               <pubPlace>Leipzig</pubPlace>
-               <date>0</date>
-               <series/>
-               <biblScope unit="page" from="0" to="0"> </biblScope>
-            </bibl>
-            <bibl xml:id="BIB003815" type="ED" subtype="_">
-               <title>Fluminis varatio, Limitis repositio: introduction, text, translation and commentary</title>
-               <author>Bouma, J. W.</author>
-               <publisher/>
-               <pubPlace>Frankfurt</pubPlace>
-               <date>0</date>
-               <series/>
-               <biblScope unit="page" from="0" to="0"> </biblScope>
-            </bibl>
+            <bibl type="edition">Fluminis varatio, Limitis repositio: introduction, text, translation and commentary, ed. by Jelle Wietze Bouma, Studien zur Klassischen Philologie 77, Frankfurt 1993, 45-46.</bibl>
+            <biblStruct type="edition" xml:id="BIB003202">
+               <monogr>
+                  <author>
+                     <persName>Bubnov, N.</persName>
+                  </author>
+                  <title level="m">Gerberti postea Silvestri II papae, Opera Mathematica (972-1003), Accedunt aliorum opera ad Gerberti libellos aestimandos intellegendosque necessaria per septem appendices distributa</title>
+                  <imprint>
+                     <pubPlace>Berolini</pubPlace>
+                  </imprint>
+               </monogr>
+            </biblStruct>
+            <biblStruct type="monograph" xml:id="BIB003817">
+               <monogr>
+                  <author>
+                     <persName>Dilke, O. A. W.</persName>
+                  </author>
+                  <title level="m">The Roman Land Surveyors</title>
+                  <imprint>
+                     <publisher>David &amp; Charles</publisher>
+                  </imprint>
+               </monogr>
+            </biblStruct>
+            <biblStruct type="monograph" xml:id="BIB003816">
+               <monogr>
+                  <author>
+                     <persName>Cantor, M.</persName>
+                  </author>
+                  <title level="m">Die römischen Agrimensoren und ihre Stellung in der Geschichte der Feldmesskunst. Eine historisch-mathematische Untersuchung</title>
+                  <imprint>
+                     <publisher>B. G. Teubner</publisher>
+                     <pubPlace>Leipzig</pubPlace>
+                  </imprint>
+               </monogr>
+            </biblStruct>
+            <biblStruct type="edition" xml:id="BIB003815">
+               <monogr>
+                  <author>
+                     <persName>Bouma, J. W.</persName>
+                  </author>
+                  <title level="m">Fluminis varatio, Limitis repositio: introduction, text, translation and commentary</title>
+                  <imprint>
+                     <pubPlace>Frankfurt</pubPlace>
+                  </imprint>
+               </monogr>
+            </biblStruct>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -151,7 +163,7 @@
    </teiHeader>
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000367.dlt002.digilibLT-lat1">
-         <div>
+         <div n="1">
             <p>Si in agri quadratura tibi dictanti occurrerit ﬂumen quod necesse sit varari, sic facies. Rigor qui inpegit in ﬂuvium exinde versuram facies. Et in qua parte veneris, tetrantem pones. Deinde transferes ferramentum in eo rigore quem dictaveris et ex eo rigore quem dictaveras, ex eo rigore qui in ﬂumen inpegerat. Deinde transferes ferramentum et conprehenso eo rigore qui in ﬂumen inpegerat. Deinde iterum transferes ferramentum et conprehenso eo rigore quem dictasti, versuram facies in partem dextram. Deinde exiges medium illum rigorem a tetrante ad tetrantem et divides illum in duas partes et signum pones perpensum. Deinde figes ferramentum ad signum quod dividet duas partes quas divisisti. <del>Deinde perpendes.</del> Ex ﬁxo ferramento et perpenso et conprehenso rigore ab umbilico soli emissum perpendiculum cum super signum ceciderit, percutes cromam donec conpraehendes signum quod posueras trans ﬂumen. Cumque diligenter conprehenderis, transies ex alia parte ferramenti et manente croma dictabis rigorem. Vbi se consecuerit norma tua cum eo rigore quem dictaveris, signum pones, et exiges numerum a signo ad tetrantem. Sed quia linea quam secueras media duo trigona ostendit et quia cathetus catheto par est, erit et basis basi par. Quantus ergo numerus basis iuncti trigoni quem exegisti fuerit, tantus rigor alterius trigoni, cuius rigor est factus ante in ﬂuvium numero δ. Ergo de hac base quam exegisti, tolles hunc numerum quem a tetrante ad ﬂuvium exegisti. Reliquum quod superfuerit erit latitudo ﬂuminis.</p>
          </div>
       </body>

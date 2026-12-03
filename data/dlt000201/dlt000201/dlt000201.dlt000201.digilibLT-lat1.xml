@@ -48,10 +48,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">S. Mariotti, Il Fragmentum Bobiense de nomine (Gramm. Lat. VII 540-544 Keil), in Atti del convegno internazionale il libro e il testo, Urbino 20-23 settembre 1982, a cura di Cesare Questa e Renato Raffaelli, Urbino 1984, 59-68.</bibl>
+            <bibl type="edition">S. Mariotti, Il Fragmentum Bobiense de nomine (Gramm. Lat. VII 540-544 Keil), in Atti del convegno internazionale il libro e il testo, Urbino 20-23 settembre 1982, a cura di Cesare Questa e Renato Raffaelli, Urbino 1984, 59-68.</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -94,7 +97,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000201.dlt000201.digilibLT-lat1">
          <head>Fragmentum Bobiense de nomine</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de nomine</head>
             <p>omnis genetiuus is syllaba terminatus accusatiuum pluralem es syllaba terminatum facit.</p>
             <p>omnia nomina a terminata si Latina fuerint, genetiuo ae faciunt, si Graeca, tis.</p>

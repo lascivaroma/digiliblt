@@ -46,10 +46,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 533-536 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
+            <bibl type="edition">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 533-536 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <charDecl>
             <char xml:id="char1">
@@ -339,7 +342,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000212.dlt000212.digilibLT-lat1">
          <head>Parisinus de notis</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de notis</head>
             <p>
                <g ref="#char3"/> obelus. <g ref="#char1"/> asteriscus. <g ref="#char4"/> asteriscus cum obelo. <g ref="#char5"/> simplex ductus. <g ref="#char6"/> diple. <g ref="#char7"/> diple periestigmene.<g ref="#char8"/> antisigma. <g ref="#char9"/> antisigma cum puncto. <g ref="#char10"/> coronis.<g ref="#char11"/> diple obelismene. <g ref="#char12"/> auersa obelismene.<g ref="#char2"/> ceraunion. <milestone unit="page" n="p.534vol.VIIKeil"/>

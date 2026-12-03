@@ -50,10 +50,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 34,5-35 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
+            <bibl type="edition">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 34,5-35 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -96,13 +99,13 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000213.dlt000213.digilibLT-lat1">
          <head>Fragmentum Parisinum de praepositionibus et uerbis</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de praepositione</head>
             <p>praepositiones locorum quattuor uulgo seruantur, ex in ad ab. duae primae quo itur et unde exitur significant, ut in arcem <supplied>et</supplied> ex arce, duae sequentes quo aditur et unde abitur, ut ad simulacrum et ab simulacro.</p>
             <p>antiqui in duabus praepositionibus ex et ab sequentes demebant litteras, si proximum uerbum semiuocalem primam aut mutam habiturum erat, ut e Gallia, e locis, quoniam ex minus leuem conpositionem facit. hoc consuetudo non seruat: dicit enim ex Gallia. illud seruamus, si uocales sequuntur, ut praeponamus ex, <supplied>ex</supplied> Eryco, ex Olympo. si sequitur i aut u, habetur ratio duplex antiquorum. nam si uocalis aliqua iungeretur, demebant x, e Vaticano, e Iudaea: hoc consuetudo non seruat. si per se essent sine aliqua uocali, x adiciebant, ut ex Illirico, ex Vmbria: item si h praeponeretur, ex Himetto. hoc seruamus <unclear/>et quid infra est. in quibus consonantes primae sunt, detrahimus b, ut a Capua, a Dertona. in quibus uocales sequuntur, ab praeponimus, ut ab Ericinis, ab Atheniensibus. si i aut u sequuntur, item ut supra, duo seruantur modi. si per se sunt * ut ab Illirico, ab Vrbiano; si secum alteram uocalem <supplied>habent</supplied>, b amittunt, ut a Venusia, a ianitore.</p>
             <milestone unit="page" n="p.35vol.VIIKeil"/>
          </div>
-         <div type="section">
+         <div n="2" type="section">
             <head>de uerbo</head>
             <p>est enim nunc genus dilatandi uerba, quae io litteris finiuntur, de quo et Aufusti grammatici liber est ad Asinium Pollionem, rectius dici ueniebam audiebam salliebam leniebam molliebam, quam uenibam audibam sallibam lenibam mollibam, tamquam uenio prima correpta ueniebam, rursus ueneo prima producta uenibam, non ueniebam, audio audiebam, audeo audebam.</p>
          </div>

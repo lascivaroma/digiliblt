@@ -58,10 +58,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Caesii Bassi De metris et Atilii Fortunatiani De metris Horatianis a c. di G. Morelli, Hildesheim 2011-2012 (Collectanea Grammatica Latina 11), vol.1, pp. 47-51</bibl>
+            <bibl type="edition">Caesii Bassi De metris et Atilii Fortunatiani De metris Horatianis a c. di G. Morelli, Hildesheim 2011-2012 (Collectanea Grammatica Latina 11), vol.1, pp. 47-51</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -105,13 +108,13 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000221.dlt000221.digilibLT-lat1">
          <head>Fragmentum Vaticanum de positura, de chria, de poemate, de versu, de accentibus</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>
                <hi rend="bold"> De positura</hi>
             </head>
             <p>Distinctio est temporis et sensus finitio; subdistinctio est nec temporis nec sensus finitio; mora est requies animi. Inter distinctionem et subdistinctionem et moram hoc interest, quod distinctio perfectum sensum declarat, subdistinctio inferri aliquid significat, mora reficit lectorem simulque sensibus lumen accommodat.</p>
          </div>
-         <div type="section">
+         <div n="2" type="section">
             <head>
                <hi rend="bold"> De chria</hi>
             </head>
@@ -119,7 +122,7 @@
                <supplied>dicitur</supplied>, Latine demonstratiuum dici potest, ut: «Achilles interrogatus, quem ad modum uicisset Hectorem, arma ostendit» quam quidam in facti speciem redegerunt. <lb/> Est item et coniunctiua, ut: «Diogenes, cynicus philosophus, cum manu haurientem rusticum ad potandum aquam uidisset, poculum, quod in pera gerebat, abiecit et dixit: ‛hoc ego leuior esse iam possum’».</p>
             <milestone unit="page" n="p.274vol.VIKeil"/>
          </div>
-         <div type="section">
+         <div n="3" type="section">
             <head>
                <hi rend="bold"> De poemate</hi>
             </head>
@@ -130,7 +133,7 @@
                </supplied>
                <supplied>epos sive dactylicum, epigramma. iambica</supplied> lyrica, tragoedia, satyrica, praetextata, comoedia, tabernaria, Atellana, R<supplied>h</supplied>int<supplied>h</supplied>onica, mimica.</p>
          </div>
-         <div type="section">
+         <div n="4" type="section">
             <head>
                <hi rend="bold"> De uersu</hi>
             </head>
@@ -138,7 +141,7 @@
                </supplied>
                <foreign xml:lang="grc">σονος </foreign> dicitur, et hoc ad rhythmum tibicinum conuenit; nonum, quod paeonicon appellatur.</p>
          </div>
-         <div type="section">
+         <div n="5" type="section">
             <head>
                <hi rend="bold"> De accentibus</hi>
             </head>

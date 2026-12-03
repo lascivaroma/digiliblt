@@ -50,10 +50,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 629, 9-22 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+            <bibl type="edition">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 629, 9-22 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -96,7 +99,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000200.dlt000200.digilibLT-lat1">
          <head>Fragmentum Bobiense de metris</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de arte metrica</head>
             <p>metrum phalaecium pedibus his constat, spondeo, dactylo et tribus trochaeis.</p>
             <p>metrum asclepiadeum <del>dodecasyllabum</del> his pedibus constat, spondeo, duobus choriambis et pyrrichio siue iambo, quia ultima indifferenter accipitur.</p>

@@ -50,10 +50,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 539,17-540,8 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
+            <bibl type="edition">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 539,17-540,8 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -96,7 +99,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000198.dlt000198.digilibLT-lat1">
          <head>Fragmentum Bobiense de accentibus</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de accentibus</head>
             <p>accentus Graeci prosodian appellant. triplex autem est: aut enim acutus est, quem oxian dicunt, aut grauis, quem barian, aut circumflexus, quem perispomenon. omnia igitur nomina siue uerba siue quae alia pars orationis fuerit, hanc rationem enuntiationis recipient. monosyllaba aliquid significantia, si fuerint natura longa, id est produci potuerint, circumflexa uoce efferuntur, ut spês flôs môs rôs; si positione longa fuerint aut certe breuia, acuta uoce pronuntiabuntur, ut <del>non</del> néc quís quíd híc núx. in disyllabis autem, si prima <del>loco</del> producta fuerit syllaba, habebit in se circumflexum accentum, <supplied>ut</supplied> Rôma rhêtor brûma uîta prîma. si uero prima syllaba positione longa fuerit aut breuis, acutum tonum in prima reperies, ut cánto cóndo cúrro sálto pínna sécta. sed ne opponi nobis a nimium <milestone unit="page" n="p.540vol.VIIKeil"/> diligentioribus illa possint, quae acuta syllaba nouissima efferuntur, ut cochlís Dryás Thyás, illud est respondendum, omnia uerba peregrina secundum suam positionem, quomodo lecta sunt, ita enuntiari debere.</p>
             <p>nam cum in nostram consuetudinem transeunt, rationi nostrae quoque * ceterum nullum est uerbum siue disyllabum siue trium pluriumue syllabarum quod nouissima syllaba acute enuntietur. super istud de trisyllabis dicamus, in quibus haec erit obseruatio: si media syllaba positione longa fuerit, acuto tono enuntiabitur, ut Metéllus cancélli lanístae fenéstrae.</p>

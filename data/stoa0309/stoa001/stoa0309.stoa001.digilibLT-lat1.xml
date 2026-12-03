@@ -32,8 +32,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
          <projectDesc>
@@ -84,7 +84,7 @@
          <div type="pr" n="pr">
             <head>Praefatio</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Caelesti semper instinctu felicis rei publicae uestrae
           commoditas, sacratissimi principes, opportunis est suggerenda temporibus, ut diuina
           consilia diuinis successibus conualescant. <milestone unit="par" n="2"/> Vnde pro ingenii
@@ -106,7 +106,7 @@
           subnixa. <milestone unit="par" n="7"/> Quod quidem sine personarum electione uidemus
           accidere: nam cum barbarae nationes neque facundia polleant aut dignitatibus illustrentur,
           minime tamen a rerum inuentione, natura opitulante, habentur alieni.</p>
-            <p>
+            <p n="2">
                <milestone unit="par" n="8"/> Quamobrem, clementissimi principes, qui gloriam bonae
           opinionis perpetua felicitate diligitis, qui Romano nomini debitos affectus propagatis in
           filios, respicere dignemini quae nostris sensibus commoda prouidentia diuinitatis
@@ -127,7 +127,7 @@
           semetipsum uerberans sine cuiusquam magisterio efficiat magnas hostium strages. <milestone unit="par" n="14"/> In fluuiorum quoque difficultatibus exquisita est noui pontis
           inuentio minime subuectioni onerosa; hunc enim pontem amnibus paludibusque necessarium
           perpauci homines aut quinquaginta fere numero iumenta portabunt.</p>
-            <p>
+            <p n="3">
                <milestone unit="par" n="15"/> Ex his igitur quae rettulimus, iam futuris ut ego arbitror
           designatis, pace uestra dixerim, magnum uobis munus concessu diuinitatis apporto, asserens
           prouidentia pietatis uestrae armorum uigorem et cunctam rem publicam praedictis remediis
@@ -143,7 +143,7 @@
          <div type="cap" n="1">
             <head>I De inhibenda largitate</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Bellicam laudem et gloriam triumphorum utilitas semper
           intueatur aerarii, ne profusa largitio semina magis excitet proeliorum; quae si
           prouidentia maiestatis imperatoriae reprimatur, non amplius bellorum florebit improbitas,
@@ -171,7 +171,7 @@
          <div type="cap" n="2">
             <head>II Ex quibus temporibus profusio uel auaritia coeperit</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Constantini temporibus profusa largitio aurum pro aere,
           quod antea magni pretii habebatur, uilibus commerciis assignauit; sed huius auaritiae
           origo hinc creditur emanasse. <milestone unit="par" n="2"/> Cum enim antiquitus aurum
@@ -196,7 +196,7 @@
          <div type="cap" n="3">
             <head>III De fraude et correctione monetae</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Inter damna rei publicae non ferenda solidorum figura
           aliquantorum fraudibus deprauata diuersa populos ratione sollicitat et regiae maiestatis
           imaginem, dum per monetae culpam refutatur, inminuit; ementis enim eundem solidum
@@ -212,7 +212,7 @@
          <div type="cap" n="4">
             <head>IV De iudicum prauitate</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Ad haec igitur incommoda, quae prouincias auaritiae artibus
           uexant, accedit etiam iudicum execranda cupiditas, collatorum utilitatibus inimica.
             <milestone unit="par" n="2"/> Nam hi, despecta reuerentia dignitatum, uelut mercatores
@@ -228,7 +228,7 @@
 
          <div type="cap" n="5">
             <head>V De releuando militari sumptu</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Relatis, ut uisum est, rei publicae incommodis, augustis
           prouisionibus merito repellendis, ad enormia militum alimenta ratione non incongrua
           prohibenda ueniamus, quorum causa totius tributariae functionis laborat illatio.
@@ -254,7 +254,7 @@
          </div>
          <div type="cap" n="6">
             <head>VI De bellicis machinis</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> In primis sciendum est quod imperium Romanum
           circumlatrantium ubique nationum perstringat insania et omne latus limitum tecta
           naturalibus locis appetat dolosa barbaries. <milestone unit="par" n="2"/> Nam plerumque
@@ -271,7 +271,7 @@
          <div type="cap" n="7">
             <head>VII Expositio ballistae quadrirotis</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Exemplum ballistae, cuius fabricam ante oculos positam
           subtilis pictura testatur. <milestone unit="par" n="2"/> Subiecta namque rotarum quattuor
           facilitas, duobus subiunctis et armatis equis, ad usus hanc bellicos trahit; cuius tanta
@@ -286,7 +286,7 @@
          <div type="cap" n="8">
             <head>VIII Expositio tichodifri</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Tichodifrus quod est genus machinae ex rei suae
           commoditate, Graeca appellatione, uocabuli sumpsit exordium, eo quod per hunc facilior in
           murum paretur ascensus, ante ballistae semper ducendus incessum quo protectior eadem
@@ -302,7 +302,7 @@
 
          <div type="cap" n="9">
             <head>IX Expositio clipeocentri</head>
-            <p>Parma, hoc est modicus clipeus, fixoriis minutis ad soliditatem sui diligenter munitus,
+            <p n="1">Parma, hoc est modicus clipeus, fixoriis minutis ad soliditatem sui diligenter munitus,
           uarie habetur idoneus; interdum enim operit gestientem, nonnumquam in fronte tichodifri
           oppositus uel in temone suspensus munit inferius latitantes ab incursu comminus
           uenientum.</p>
@@ -310,7 +310,7 @@
          <div type="cap" n="10">
             <head>X Expositio plumbatae <del>et</del> tribolatae</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Hoc iaculi genus, quod in modum sagittae pennis uidetur
           instructum, non arcus neque ballistae pulsu consueuit emitti, sed manus impetu et uiribus
           elisum in hostem comminus uadit: quod excipienti gemina ratione uidetur afferre perniciem;
@@ -326,7 +326,7 @@
 
          <div type="cap" n="11">
             <head>XI Expositio plumbatae mamillatae</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Bene extensa et directa uirga accipiet in extremitate sui
           rotundum et in acumen deductum ferrum, similibus locis <supplied>ac</supplied> in
           tribulata plumbo et pennis adhaerentibus, ut plumbi pondere et pennarum celeritate adiuta
@@ -335,7 +335,7 @@
       
          <div type="cap" n="12">
             <head>XII Expositio currodrepani</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Huiusmodi pugnacis uehiculi genus, quod armis praeter morem
           uidetur instructum, repperit Parthicae pugnae necessitas. <milestone unit="par" n="2"/>
           Sed hoc singulis bene munitis inuecti equis duo uiri uestitu et armis
@@ -351,7 +351,7 @@
      
          <div type="cap" n="13">
             <head>XIII Expositio currodrepani singularis</head>
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> In hoc curriculo, quod singularis equi tractu discurrit
           quodque unius hominis arte regitur et uirtute protegitur, eadem est quae in priori curru
           armorum facies et ad repellenda tela et ad inferenda pericula; nec distat a superiore
@@ -361,7 +361,7 @@
          <div type="cap" n="14">
             <head>XIV Expositio currodrepani clipeati </head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Machinae huius admiratio habet nouitatis aliquid; est enim
           a superioribus curribus quadam parte dissimilis, hic enim posterior uehiculi pars
           uerberibus spontaneis ad incitandos equos et clipeis acuto ferro circumdatis uelut in
@@ -381,7 +381,7 @@
          <div type="cap" n="15">
             <head>XV Expositio thoracomachi</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Inter omnia, quae ad usum bellicum prouida posteritatis
           cogitauit antiquitas, thoracomachum quoque mira utilitate ad leuamen corporis armorum
           ponderi et asperitati subiecit. <milestone unit="par" n="2"/> Hoc enim uestimenti genus,
@@ -400,7 +400,7 @@
          <div type="cap" n="16">
             <head>XVI Expositio ascogefyri</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Ne interdum necessario itineri exercitus fluuiorum — quod
           plerumque euenit — occursus impediat, remedium ad hanc rem et compendio facile et usu
           praecipuum repperit ingeniosa necessitas, quod tali ratione componitur. <milestone unit="par" n="2"/> Vitulinis pellibus Arabica arte mollitis — est enim apud eos
@@ -423,7 +423,7 @@
          <div type="cap" n="17">
             <head>XVII Expositio liburnae</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Liburnam naualibus idoneam bellis, quam pro magnitudine sui
           uirorum exerceri manibus quodammodo imbecillitas humana prohibebat, quocumque utilitas
           uocet ad facilitatem cursus ingenii ope subnixa animalium uirtus impellit. <milestone unit="par" n="2"/> In cuius alueo uel capacitate bini boues machinis adiuncti
@@ -438,7 +438,7 @@
          <div type="cap" n="18">
             <head>XVIII Expositio ballistae fulminalis</head>
 
-            <p>A <milestone unit="par" n="1"/> Huiusmodi ballistae genus, murali defensioni necessarium
+            <p n="1">A <milestone unit="par" n="1"/> Huiusmodi ballistae genus, murali defensioni necessarium
           supra ceteras, impetu et uiribus praeualere usu compertum est: arcu etenim ferreo supra
           canalem quo sagitta exprimitur erecto, ualidus nerui funis ferreo unco tractus eandem
           sagittam magnis uiribus in hostem dimissus impellit. <milestone unit="par" n="2"/> Hunc
@@ -453,7 +453,7 @@
           hac igitur ballista tot et tantis ingenii artibus communita expressum telum in tantum
           longius uadit, ut etiam Danubii, famosi pro magnitudine fluminis, latitudinem ualeat
           penetrare. Fulminalis etiam nuncupata, appellatione sua uirium testatur effectum.</p>
-            <p>B <milestone unit="par" n="7"/> His igitur, inuicte imperator, machinarum quoque
+            <p n="2">B <milestone unit="par" n="7"/> His igitur, inuicte imperator, machinarum quoque
           inuentionibus communitam potentiam inuicti duplicabis exercitus, hostium incursibus non ui
           solum et uiribus obuiando, sed etiam artis ingenio, maxime cum animi sagacitate per omnia
           elementa machinas reppereris ualituras. <milestone unit="par" n="8"/> Nam siue terra sint
@@ -473,7 +473,7 @@
          <div type="cap" n="19">
             <head>XIX De bellico apparatu</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Cum bellicus apparatus prouocet certamina, ne turba militum
           confusis ordinibus uirtus compressa minuatur, conueniet ducem spatia ternis agminibus
           ordinare, ita ut singula quaeque agmina duobus tantum uirorum milibus instruantur, ne
@@ -505,7 +505,7 @@
          <div type="cap" n="20">
             <head>XX De limitum munitionibus</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Est praeterea inter commoda rei publicae utilis limitum
           cura ambientium ubique latus imperii; quorum tutelae assidua melius castella prospicient,
           ita ut millenis interiecta passibus stabili muro et firmissimis turribus erigantur.
@@ -517,7 +517,7 @@
          <div type="cap" n="21">
             <head>XXI De legum uel iuris confusione purganda</head>
 
-            <p>
+            <p n="1">
                <milestone unit="par" n="1"/> Diuina prouidentia, sacratissime imperator, domi forisque
           rei publicae praesidiis comparatis, restat unum de tua serenitate remedium ad ciuilium
           curarum medicinam, ut confusas legum contrariasque sententias, improbitatis reiecto

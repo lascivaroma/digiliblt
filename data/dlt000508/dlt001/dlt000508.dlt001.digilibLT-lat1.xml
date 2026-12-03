@@ -62,19 +62,24 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Consentius, Ars de barbarismis et metaplasmis, recensuit M. Niedermann, Neuchatel 1937, 32-37.</bibl>
-            <bibl xml:id="BIB002748" type="ED" subtype="_">
-               <title>Consentius, Ars de barbarismis et metaplasmis</title>
-               <author>Niedermann, C.</author>
-               <publisher/>
-               <pubPlace>Neuchâtel</pubPlace>
-               <date>0</date>
-               <series/>
-               <biblScope unit="page" from="0" to="0"> </biblScope>
-            </bibl>
+            <bibl type="edition">Consentius, Ars de barbarismis et metaplasmis, recensuit M. Niedermann, Neuchatel 1937, 32-37.</bibl>
+            <biblStruct type="edition" xml:id="BIB002748">
+               <monogr>
+                  <author>
+                     <persName>Niedermann, C.</persName>
+                  </author>
+                  <title level="m">Consentius, Ars de barbarismis et metaplasmis</title>
+                  <imprint>
+                     <pubPlace>Neuchâtel</pubPlace>
+                  </imprint>
+               </monogr>
+            </biblStruct>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -117,7 +122,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000508.dlt001.digilibLT-lat1">
          <head>Victorinus (Ps.) de soloecismo et barbarismo</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de vitiis et virtutibus orationis</head>
             <p>
                <hi rend="bold"> de soloecismo</hi>

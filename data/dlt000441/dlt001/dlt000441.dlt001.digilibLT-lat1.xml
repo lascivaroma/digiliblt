@@ -60,19 +60,26 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 33,14-34,4 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
-            <bibl xml:id="BIB000072" type="ED" subtype="_">
-               <title>Grammatici Latini. Vol. 7. Scriptores de orthographia</title>
-               <author>Keil, H.</author>
-               <publisher>Teubner</publisher>
-               <pubPlace>Lipsiae</pubPlace>
-               <date>0</date>
-               <series/>
-               <biblScope unit="page" from="676" to="676"> </biblScope>
-            </bibl>
+            <bibl type="edition">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 33,14-34,4 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
+            <biblStruct type="edition" xml:id="BIB000072">
+               <monogr>
+                  <author>
+                     <persName>Keil, H.</persName>
+                  </author>
+                  <title level="m">Grammatici Latini. Vol. 7. Scriptores de orthographia</title>
+                  <imprint>
+                     <publisher>Teubner</publisher>
+                     <pubPlace>Lipsiae</pubPlace>
+                  </imprint>
+                  <biblScope unit="page">676</biblScope>
+               </monogr>
+            </biblStruct>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -115,7 +122,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000441.dlt001.digilibLT-lat1">
          <head>[Scaurus] de ordinatione partium orationis</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de oratione eiusque partibus</head>
             <p>
                <del>Terentius Scaurus de ordinatione partium orationis. in contextu historiae uel Latinitatis, de quo nobis maxima cura est, primum indicatiui <milestone unit="page" n="p.34vol.VIIKeil"/> modi uerbum ponimus, deinde aduerbium, postea infinitiuum, deinde rectum casum, id est nominatiuum, deinde pronomen, postea participium et postea obliquos casus. siquis recte historiam legat, secundum hunc ordinem omnes partes orationis examinabit</del>.</p>

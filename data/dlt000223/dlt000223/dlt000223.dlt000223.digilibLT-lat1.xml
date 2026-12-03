@@ -50,10 +50,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 645, 25-35 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+            <bibl type="edition">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 645, 25-35 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -96,7 +99,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000223.dlt000223.digilibLT-lat1">
          <head>Fragmentum Weissenburgense de caesuris</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de arte metrica</head>
             <milestone unit="page" n="p.645vol.VIKeil"/>
             <p>caesurae uersuum sunt quattuor, id est penthemimeres, hephthemimeres, tritos, trochaeos, tetarte bucolicon. penthemimeres caesura fit, quotiens post duos pedes syllaba remanens partem terminat orationis.</p>

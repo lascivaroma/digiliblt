@@ -44,10 +44,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, V. Artium Scriptores minores. Cledonius Pompeius Iulianus etc., ex recensione H. Keilii, Hildesheim 1961, 328, 12-20 (reprografischer Nachdruck der Ausgabe, Leipzig 1868)</bibl>
+            <bibl type="edition">Grammatici Latini, V. Artium Scriptores minores. Cledonius Pompeius Iulianus etc., ex recensione H. Keilii, Hildesheim 1961, 328, 12-20 (reprografischer Nachdruck der Ausgabe, Leipzig 1868)</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/p" use="@n" unit="paragraph" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -90,10 +93,10 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000220.dlt000220.digilibLT-lat1">
          <head>Sangermanensis de schematibus</head>
-         <p>
+         <p n="1">
             <milestone unit="row" n="riga12"/> sinecdoche Graece dicitur quasi continua susceptio, ut Porphirius interpretatur, quod dicto nomine totius conexa pars intellegitur, aut dicto nomine partis totum consequenter cognoscitur.</p>
-         <p>isteroproteron quasi isteron proteron, hoc est in extremo primum.</p>
-         <p>unde Castor Graece quasi cacon isteron, id est malum extremum, nuncupatur, ut Fabius ostendit. aliter, ut in Porphirio legimus, isteron Graece post Latine sonat. ergo isterologia appellatur, hoc est post dictio uel sermo, subaudis positus. item isteroproteron post ante. nam proteron ante significat. lege Porphirium. <milestone unit="page" n="p.338"/>
+         <p n="2">isteroproteron quasi isteron proteron, hoc est in extremo primum.</p>
+         <p n="3">unde Castor Graece quasi cacon isteron, id est malum extremum, nuncupatur, ut Fabius ostendit. aliter, ut in Porphirio legimus, isteron Graece post Latine sonat. ergo isterologia appellatur, hoc est post dictio uel sermo, subaudis positus. item isteroproteron post ante. nam proteron ante significat. lege Porphirium. <milestone unit="page" n="p.338"/>
          </p>
       </body>
    </text>

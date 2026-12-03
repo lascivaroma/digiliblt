@@ -50,10 +50,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 646 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+            <bibl type="edition">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 646 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -96,7 +99,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000222.dlt000222.digilibLT-lat1">
          <head>Fragmentum Vindobonense de pedibus</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de arte metrica</head>
             <milestone unit="page" n="p.646vol.VIKeil"/>
             <p>ut fuga pyrrichius constat, spondeus ut aestas, / atque parens iambum designat, meta trochaeum. / tribrachus ut geminus, uelut Aeneasque molossus, / dactylus inde subit hunc Maenalus atque notabit. / huic est oppositus Erato retinens anapaestus, / amphibrachumque carina notat; post amphimacrus stat, / quem retinet longa, breuis hinc et denuo longa. / bacchius inde subest, bene quem designat Achates, / atque palimbacchum tenet hinc natura notatum. / proceleumaticus ex quattuor est breuiatus. / stant oratores dispondeum retinentes; / inde duos iambos in se tenet ipse diambus, / sic ditrochaeum duo; cunctipotens choriambum; / estque Saloninus antispasto decoratus. / hinc ionicus minor est, quem designat Diomedes, / maiorem ionicum Iunonius annotat illum. / tamquam legitimus est inde peon tibi primus, / unde sequens constet, hoc rite colonia monstret, / hinc fiat certus tibi tertius, ut Menedemus, / stat uero quartus per tres primas breuiatus. / stantque sacerdotes epitritum certificantes, / alter correptam monstratur habere secundam, / tertius est curtus in trita, sic epitritus / quartus finalem fert Fescenninus eandem.</p>

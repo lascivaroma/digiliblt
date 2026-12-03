@@ -51,10 +51,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 640,13- 641,6 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+            <bibl type="edition">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 640,13- 641,6 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -97,7 +100,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000216.dlt000216.digilibLT-lat1">
          <head>Fragmentum Sangallense de epodo octosyllabo</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de arte metrica</head>
             <p>duobus ergo metris inminuta syllaba conpositis Archilochus tertium fecit epodon ex iambico <supplied>trimetro</supplied> detracta parte tertia, qualis est <quote type="poetry">«beatus ille qui procul»</quote> et ille par huic apud Horatium, <quote type="poetry">«subire Maecenas tuo»</quote>.</p>
             <p>his enim si adieceris Simonides, erunt trimetri sic, beatus ille qui procul Simonides, beatus ille qui procul negotio, subire Maecenas tuo negotio, subire Maecenas tuo Simonides.</p>

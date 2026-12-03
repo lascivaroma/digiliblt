@@ -39,6 +39,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -82,7 +85,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0228a.stoa002.digilibLT-lat1">
          <head> ps. Phocas De aspiratione</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>De constructione uel syntaxi</head>
             <p>
                <milestone unit="row" n="riga10vol.VKeil"/> Omnia nomina Graeca in capite suo uel in medio

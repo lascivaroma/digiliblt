@@ -31,8 +31,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
       <refsDecl n="page">
@@ -84,13 +84,13 @@
 
 
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0363.stoa002.digilibLT-lat1">
-         <div type="section">
+         <div n="1" type="section">
             <head>De attributis personae</head>
             <milestone unit="page" n="p.305Halm"/>
-            <p>Cum sint undecim attributa personis, quibus adprobatur cuiusque persona, nomen hominis certis
+            <p n="1">Cum sint undecim attributa personis, quibus adprobatur cuiusque persona, nomen hominis certis
      suis designans et sanguinem et hominem nominibus explicatur, cum nullo socium neque nomine
      neque attributo.</p>
-            <p>Natura est attributum extra ipsum hominem <del>praeter</del> in patria, gente, sanguine
+            <p n="2">Natura est attributum extra ipsum hominem <del>praeter</del> in patria, gente, sanguine
      ceterisque (haec enim licet dent homini commodum, non tamen proprium); in ipso uero homine
      circa corpus et animam, quia natura dat plurimas et animo et corpori qualitates. Ergo natura
      accidens res est, quae aptiorem hominem ad unumquidque facit. Itaque non <hi rend="italic">orator</hi> natura est, sed <hi rend="italic">oratorius</hi>, id est qui orator esse possit.
@@ -99,7 +99,7 @@
      qualitates. Ergo adficimur qualitatibus tribus modis: ortu et natali, et est natura; adficimur
      repentinis casibus, et adfectio est; adficimur industria ac constantia et perseueratione, et
      habitus est.</p>
-            <p>At uero ipsum studium, quod esse definiuimus adplicatam in qualitatem aliquam animi
+            <p n="3">At uero ipsum studium, quod esse definiuimus adplicatam in qualitatem aliquam animi
      uoluntatem, hoc, inquam, studium nunc adfectio est, si pro tempore est, nunc, si
      perseuerauerit, habitus <del>ipsum studium</del>; nam iam quasi perceptio quaedam in me est rei
      eius, cui nomen est <hi rend="italic">
@@ -107,13 +107,13 @@
                </hi>, studium si perseuerat.
      Sed ut studium intellegam, illud debeo considerare, quod ipso studio petitur, ut litteratura
      aut geometria; quod si perceptum sit, habitus <del>studio perceptus</del> est.</p>
-            <p>Ergo natura <milestone unit="page" n="p.306Halm"/> accidens qualitas est, ut animae uel
+            <p n="4">Ergo natura <milestone unit="page" n="p.306Halm"/> accidens qualitas est, ut animae uel
      corpori uel extrinsecus, et accidens ab ortu ac natali. Accidit autem mari uel feminae; nam
      marem esse aut feminam non iam inter commoda conputatur.</p>
-            <p>Adfectio est accidens qualitas uel repente uel <del>studio</del> mox desitura (nam si
+            <p n="5">Adfectio est accidens qualitas uel repente uel <del>studio</del> mox desitura (nam si
      permaneat, fit habitus), dicta <hi rend="italic">adfectio</hi>, quod adficiat qualitate. Et
      erit adfectio incipiens habitus uel uictus; non enim omnia ad exitum tendunt.</p>
-            <p>Habitus est perceptio qualitatum; nam haec <hi rend="italic">percepta</hi> philosophi
+            <p n="6">Habitus est perceptio qualitatum; nam haec <hi rend="italic">percepta</hi> philosophi
      dixerunt. Hae qualitates uel commoda sunt uel incommoda; quae quoniam tribus modis
       <del>qualitatis</del> eueniunt <del>multa his</del> (<supplied>non</supplied> enim omnia
      communiter eueniunt, uerum per existentiam ea, quae euenient, secernentur; nam alias uis in eo
@@ -129,9 +129,9 @@
      certe pro commodo suo uel habitum uel adfectionem faciet <del>non ex uero: in rebus enim nomina
       sunt certa, quae alterum significent, ut <hi rend="italic">iracundus</hi> habitus est, <hi rend="italic">iratus</hi> adfectionis</del>. Et haec <foreign xml:lang="grc">ὁρμή</foreign>,
      cum studio et diligentia euenit, habitus est, cum naturaliter, natura.</p>
-            <p>Studium est autem uel adipiscendi aliquid uel retinendi uoluntas, quo uel adipisci aliquid
+            <p n="7">Studium est autem uel adipiscendi aliquid uel retinendi uoluntas, quo uel adipisci aliquid
      uel retinere optamus uel adepta retinemus.</p>
-            <p>Victus est uel quod ipse homo agit uel quod circa ipsum agitur, omniaque habet, quae natura,
+            <p n="8">Victus est uel quod ipse homo agit uel quod circa ipsum agitur, omniaque habet, quae natura,
      habitus, adfectio, studium. Nam oratorem esse, quod est habitus, et uictus est, si in ea
      exercitatione uiuit. Itaque Cicero, quia adsidua <supplied>ac</supplied> perseueranti
      diligentia ita rhetoricam percepit, ut ea in eo perpetua esset, habitum consecutus est; sed
@@ -160,19 +160,19 @@
      et uictus. Singulis enim his res suae in eo, quod sunt, tribuendae sunt: ut item etiam seruus
      circa hoc, quod in hac condicione est, fortunae est; si seruitutem seruiat tota uita, uictus
      est. Sic cetera de fortuna.</p>
-            <p>Facta uero et casus et orationes et consilia ut superuenientia si accipimus erunt suis
+            <p n="9">Facta uero et casus et orationes et consilia ut superuenientia si accipimus erunt suis
      nominibus. Nam uictus non est sine factis, casu, orationibus, consiliis, sed si euenit, ut
      diceret, ut faceret, ut ei aliquid accideret, ut consilio uteretur. Et haec omnia, si sic
      accipiamus ut actiones non ordinatas neque institutas toto uiuendi tempore, erunt suis
      nominibus; sin autem in eo genere uiuendi posita fuerint omnia, <unclear>quae tibi
       constituendi</unclear> ad uitam uniuersam, uictus nominabitur, non suo quidque nomine.</p>
-            <p>Facta autem, casus, orationes, cum ex futuro tempore argumentum dabunt, ex praeteritis
+            <p n="10">Facta autem, casus, orationes, cum ex futuro tempore argumentum dabunt, ex praeteritis
      confirmabuntur: <hi rend="italic">Nam ideo hoc illi accidit, quia hoc fecit, hoc dixit; ideo
       hoc dicturus est, quia hoc illi accidit</hi>.</p>
          </div>
-         <div type="section">
+         <div n="2" type="section">
             <head>De attributis negotio</head>
-            <p>Negotium factum ipsum est, unde iudicium est; in iudicium enim uel in deliberationem uel in
+            <p n="1">Negotium factum ipsum est, unde iudicium est; in iudicium enim uel in deliberationem uel in
      demonstrationem non uenitur, nisi propter factum. Singula igitur quaeque, quae homini aut
      obiciuntur aut de homine quaeruntur, <milestone unit="page" n="p.308Halm"/> facta sunt: ipsa
      igitur singula facta negotium sunt. Sunt alia facta, quae probationem tribuunt ipsi facto, unde
@@ -186,7 +186,7 @@
                </supplied>, ex quibus adsumuntur primum ab oratore ea, quae <hi rend="italic">negotio adiuncta</hi> sunt; quartum autem illud, quod est <hi rend="italic">consecutio</hi>,
      non negotii ipsius gestio est, sed aut extrinsecus uenientia per homines habet aut per naturam
      generaliter, ut post docebimus.</p>
-            <p>Igitur prima de attributis, continentia, habent partes quinque: summam, causam, facta illa,
+            <p n="2">Igitur prima de attributis, continentia, habent partes quinque: summam, causam, facta illa,
      quae probant factum, diuisa per tria tempora. Et omne ipsum, quod diximus negotium esse, factum
      scilicet, continetur ab his: a summa, quae breuem propositionem habet totum claudens, ut <hi rend="italic">patriae</hi>, inquit, <hi rend="italic">proditio</hi> et cetera. Habet et
      causam, quae gemina est: inpulsio et ratiocinatio. Inpulsio est, per quam
@@ -200,10 +200,10 @@
      non causa erit, sed ratio; de cuius tractatu in secundo docuit. Post haec secuntur facta omnia
      ante, in, post, in quibus omnia illa, quae in gestione negotii posita sunt, si tamen prosunt,
      adsumentur; unicuique enim facto inest locus, tempus, modus, occasio, facultates.</p>
-            <p>IN GESTIONE NEGOTII. Locus uel naturalis est uel qualitatiuus. Naturalis locus cum argumentum
+            <p n="3">IN GESTIONE NEGOTII. Locus uel naturalis est uel qualitatiuus. Naturalis locus cum argumentum
      praestat, non erit illud argumentum a loco, sed a facultate. Qualitatiuus autem locus praestat
      argumentum ex opportunitate; quae opportunitas quibus rebus possit intellegi ipse posuit.</p>
-            <p>Tempus quid esset, diu generaliter docuit: <hi rend="italic">pars quaedam</hi>, inquit, <hi rend="italic">aeternitatis</hi>. Hoc quoque in tria tempora diuisit, quae ipsa tempora
+            <p n="4">Tempus quid esset, diu generaliter docuit: <hi rend="italic">pars quaedam</hi>, inquit, <hi rend="italic">aeternitatis</hi>. Hoc quoque in tria tempora diuisit, quae ipsa tempora
       <milestone unit="page" n="p.309Halm"/> partitus est; nam praeteritum tribus modis
      consideratur, consideratur praesens et futurum binis. Verum haec omnia magis ad cognitionem
      temporis dixit, quod quid esset insinuare cupiebat, quam ut apta sint in gestione negotii. Quid
@@ -211,15 +211,15 @@
      conlatio cum gestione, ut id, quod factum dicis, eo tempore, ex quo argumentum sumis, fieri
      potuisse uideatur. Itaque sic ait: <hi rend="italic">Nam saepe oportet commetiri cum tempore
       negotium</hi>.</p>
-            <p>Occasio autem opportunitas est quaedam temporis ad aliquid faciendum; haec opportunitas
+            <p n="5">Occasio autem opportunitas est quaedam temporis ad aliquid faciendum; haec opportunitas
      tribus modis consideratur.</p>
-            <p>Modus autem est, quo non solum factum indicatur, sed quemadmodum factum; qui modus et animum
+            <p n="6">Modus autem est, quo non solum factum indicatur, sed quemadmodum factum; qui modus et animum
      indicat, id est uoluntatem. Quam uoluntatem diuidit aut per prudentiam aut per inprudentiam.
      Prudentia his quaeritur: <hi rend="italic">clam—palam</hi>, <hi rend="italic">ui—persuasione</hi>. Inprudentia purgatur inscientia, casu, necessitudine et adfectione
      animi.</p>
-            <p>Facultates autem duplici modo argumentum praestant; nam eiusmodi sunt, 〈ut〉 per eas aut
+            <p n="7">Facultates autem duplici modo argumentum praestant; nam eiusmodi sunt, 〈ut〉 per eas aut
      facilius aliquid fiat aut sine iis effici non possit.</p>
-            <p>ADIVNCTA NEGOTIO. Factum quod in negotio ponitur, unde iudex laturus sententiam est, ut
+            <p n="8">ADIVNCTA NEGOTIO. Factum quod in negotio ponitur, unde iudex laturus sententiam est, ut
      probari quoquo modo possit per quamlibet constitutionem, sumuntur de his rebus argumenta, quae
      res possunt in ipsum factum adfectione quadam conuenire. Has res <hi rend="italic">adfecta</hi>
      nominamus; uerum adfecta accipimus nunc de ipso negotio, id est de omni causa rebusque in causa
@@ -242,15 +242,15 @@
      omnimodis externa, adfecta tamen aliquo modo adiungi, ut certa, quae supra diximus, nunc aliqua
      ex ipso uel in ipso negotio, alio modo tamen se habentia, quam gesti negotii textus ipse et
      ordo consistit, circa personam certissimae quaestionis.</p>
-            <p>MAIVS ET MINVS ET AEQVE MAGNVM EX VI ET EX NUMERO ET EX FIGVRA NEGOTII CONSIDERATVR] <hi rend="italic">Vis</hi> in eo est, quo ipsa significatione uerborum diuersas res intellegimus.
+            <p n="9">MAIVS ET MINVS ET AEQVE MAGNVM EX VI ET EX NUMERO ET EX FIGVRA NEGOTII CONSIDERATVR] <hi rend="italic">Vis</hi> in eo est, quo ipsa significatione uerborum diuersas res intellegimus.
      Itaque cum prolata uerba distant sensibus nostris significatione ea, qua proferuntur, ui
      distant, id est potentia quadam, qua quid quaeque res possit intellegimus. De <hi rend="italic">numero</hi> perspicuum est; <hi rend="italic">figura</hi> est textus et ordo negotii per
      circumstantias suas.</p>
-            <p>SIMILE AVTEM EX SPECIE CONPARABILI AVT EX CONFERENDA ATQVE ADSIMVLANDA NATVRA IVDICATVR] <hi rend="italic">Simile</hi>, hoc est species conparabilis et simulanda natura, est in illis
+            <p n="10">SIMILE AVTEM EX SPECIE CONPARABILI AVT EX CONFERENDA ATQVE ADSIMVLANDA NATVRA IVDICATVR] <hi rend="italic">Simile</hi>, hoc est species conparabilis et simulanda natura, est in illis
      octo: genere, natura, ui, magnitudine, tempore, loco, persona, opinione. Sed ipsum simile, quod
      per haec supra posita efficitur, illic est in contrariis partibus et quae sub eandem rationem
      cadunt. Hoc distinctius positum in differentiis.</p>
-            <p>DE CONSECVTIONE. In superioribus duobus attributis negotio negotium omne teneri diximus;
+            <p n="11">DE CONSECVTIONE. In superioribus duobus attributis negotio negotium omne teneri diximus;
      tertium, quod est adiunctum negotio, ueluti extra esse praecepimus, sed naturaliter cohaerere
       <del>extra ipsam <foreign xml:lang="grc">ὑπόθεσιν</foreign>
                </del> aut ab oratore adsumi;

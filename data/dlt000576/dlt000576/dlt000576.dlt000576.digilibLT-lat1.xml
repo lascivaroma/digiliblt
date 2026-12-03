@@ -46,10 +46,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 240-242 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+            <bibl type="edition">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 240-242 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -92,11 +95,11 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000576.dlt000576.digilibLT-lat1">
          <head>[Victorinus] de finalibus</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>praefatio</head>
             <p>ultimarum syllabarum naturam, sicut poposceras, breuiter dilucideque digessi. in qua re audacia mea tuo defenditur imperio. nam hoc opus <del>durum</del>, uelut facile ac per se patens dum multi reliquerunt, difficilius reddiderunt.</p>
          </div>
-         <div type="section">
+         <div n="2" type="section">
             <head>de syllabis</head>
             <p>in omnibus partibus orationis syllabae primae uel mediae quales sint exemplis facilius est quam arte colligere. quare nos disputemus de ultimis, quibus poetae licet saepe uel licentia uel necessitate metri <milestone unit="page" n="p.241vol.VIKeil"/> indifferenter utantur, non tamen idcirco qualiter se naturaliter habeant nesciendum est. ergo a nomine sumamus exordium tractantes pariter de Latinis et de his Graecis, quae in nostram orationem uidentur posse transire.</p>
             <p>quamquam de litteris et de syllabis multiplex sit copiosusque tractatus, tamen is magis aperiendus a nobisque susceptus est, qui ad dimensionem pedum metrorumque perducit.</p>
@@ -109,7 +112,7 @@
             <p>haec de positione syllabarum nos dixisse sufficiat. nam quod pertinet ad naturam, primas syllabas, longaene sint an breues, solis confirmamus exemplis; medias uero in Latino sermone accentu dinoscimus.</p>
             <p>ultimas arte colligimus. qualis ultima syllaba uideatur, hoc modo quaeritur; puta amicissimorum, quibus ex syllabis constet. dicimus itaque primam breuem; legimus enim <quote type="poetry">«nimium dilexit amicum»</quote>: secundam longam, quoniam, cum dicimus amicus, paenultima cum accentu probatur, quem, si breuis esset, numquam possideret: tertiam positione longam, quartam breuem; cum enim dicimus amicissimus, antepaenultima in accentu inuenitur, quo non careret, si longa esset: quintam longam, quoniam, cum dicimus amicissimorum, paenultima cum accentu inuenitur. ultima uero per singulas partes orationis rationes subiectae monstrabunt.</p>
          </div>
-         <div type="section">
+         <div n="3" type="section">
             <head>de nomine</head>
             <p>
                <hi rend="bold">de nomine</hi>

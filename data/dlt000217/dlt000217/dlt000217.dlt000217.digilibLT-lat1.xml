@@ -51,10 +51,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 638,23- 639,12 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+            <bibl type="edition">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 638,23- 639,12 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -97,7 +100,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000217.dlt000217.digilibLT-lat1">
          <head>Fragmentum Sangallense de iambico trimetro</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de arte metrica</head>
             <p>recipit iambicus trimeter et tribrachum, sui generis pedem, <supplied>et</supplied> ex dactylico genere dactylum, spondium et anapaestum, qui omnes quaterna occupant tempora. ex quo euenit ut, cum tot pedes admittat, innumerabiles figuras efficiat, quas in heroo uersu monstrauimus, ubi docuimus quam uarietatem efficiat permutatio. illud autem demonstrandum est, quem ad modum hos, quos nominaui, recipiat pedes et quibus eos fere locis sine detrimento suae proprietatis <supplied>admittat</supplied>. spondius, <quote type="poetry">«ibis liburnis inter alta nauium»</quote>.</p>
             <p>dactylus, <milestone unit="page" n="p.639vol.VIKeil"/>

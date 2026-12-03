@@ -41,6 +41,9 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi</p>
             <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
@@ -84,7 +87,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:stoa0109a.stoa001.digilibLT-lat1">
          <head>Donatiani fragmentum</head>
-         <div type="section">
+         <div n="1" type="section">
             <p>
                <milestone unit="row" n="riga11vol.VIKeil"/> Ars grammatica accepta ex auditorio Donatiani.
      Artificialia cum contrariis. </p>

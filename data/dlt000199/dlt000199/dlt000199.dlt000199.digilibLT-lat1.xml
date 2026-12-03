@@ -50,10 +50,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 625,8- 626 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+            <bibl type="edition">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 625,8- 626 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -96,7 +99,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000199.dlt000199.digilibLT-lat1">
          <head>Fragmentum Bobiense de finalibus syllabis</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de nomine</head>
             <p>omnis nominatiuus cuiuslibet generis Latinus syllabas extremas in numero singulari breues habet, exceptis as es os, ut aetas facies custos nepos, et exceptis duabus consonantibus, ut sons, et una duplici x, ut fax, et aliis <supplied>monosyllabis</supplied>, ut lar et lac, et exceptis his quae us terminantur, ut tellus iuuentus senectus palus uirtus tus mus seruitus et similibus, quae in genetiuo singulari crescunt paenultimis manentibus longis. genetiuus, si in uocales exit, longus est, ut huius regni, huius Musae; si in consonantes, breuis, ut huius fortis. nam in quarta declinatione semper producitur, ut huius fluctus. datiuus longus est, ut docto Musae agili. accusatiuus breuis est, ut Musam doctum hostem flumen decus. uocatiuus breuis in omni consonante finitus; in uocali longus sola i, ut o Virgili, in Graecis correptus, ut o Tibri. ablatiuus et septimus in omnibus uocalibus longus, ut ab hac Musa, ab hoc docto, ab hoc agili, ab hoc uersu: e media est, tunc longa, quando uocalis sola in fine est, ut ab hac facie, tum breuis, quando cum consonante est, ut ab hac muliere, exceptis tribus nominibus, quae producuntur, fame re spe. pluralis nominatiuus tam in uocalibus quam in consonantibus excepto neutro genere longus est, ut docti doctae fortes. genetiuus eiusdem numeri semper breuis est, ut doctorum doctarum felicium fructuum. datiuus et ablatiuus, si is terminantur, longi sunt; si bus, breues. accusatiuus et uocatiuus eiusdem numeri regulam nominatiui sui sequuntur.</p>
             <p>pronominum ratio eadem fere est, quamuis articularia quae in c desinunt longa sunt, ut hic haec hoc. et in secunda persona nominatiuus et uocatiuus longi sunt, ut tu, et in illis, quae nominatiuo * nam has, hos <milestone unit="page" n="p.626vol.VIKeil"/> et his semper longae sunt. ipsius, unius et totius et producuntur et corripiuntur, ut <quote type="poetry">«ipsius Anchisae»</quote> et <quote type="poetry">«di capiti ipsius»</quote>, <quote type="poetry">«unius ob iram»</quote> et <quote type="poetry">«unius ob noxam»</quote> * carent accusatiuum et uocatiuum longum habent, te me se; et illorum pronominum datiui contra rationem breues inueniuntur, quos poetae medios habent, mihi tibi sibi.</p>

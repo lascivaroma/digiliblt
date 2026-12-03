@@ -50,10 +50,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 634,11-637,15 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+            <bibl type="edition">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 634,11-637,15 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -96,7 +99,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000197.dlt000197.digilibLT-lat1">
          <head>Berolinensis de speciebus hexametri heroici</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de arte metrica</head>
             <p>hexametrus heroicus constat pedibus dactylicis, spondeo et dactylo, quibus inter se uarie conlocatis efficit duas et triginta species. incipit autem a XII syllabis et peruenit ad XVII syllabas. genus unum est XII syllabarum ex omnibus spondeis, tamquam <quote type="poetry">«introducuntur legati Minturnenses»</quote>.</p>
             <p>uolo tamen uno uersu species tam uarias ostendere, ut sine errore uarietas intellegatur. quotiens autem dactylus accedit, totiens adnascitur syllaba. adiecto dactylo uno fit uersus XIII syllabarum, cuius uersus species sunt quinque: primo loco dactylus, litore ducuntur legati Minturnenses; secundo loco, intro prosiliunt legati Minturnenses; tertio loco, introducuntur trabeati Minturnenses; quarto loco, introducuntur per litora Minturnenses; quinto loco, <milestone unit="page" n="p.635vol.VIKeil"/> introducuntur legati Massilienses.</p>

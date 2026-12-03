@@ -55,10 +55,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 639,14- 640,11 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
+            <bibl type="edition">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 639,14- 640,11 (reprografischer Nachdruck der Ausgabe Leipzig 1874).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -101,7 +104,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000218.dlt000218.digilibLT-lat1">
          <head>Fragmentum Sangallense de pentametro</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de arte metrica</head>
             <p>hic sine ulla dubitatione heroi hexametri suboles est, quem inuenisse dicitur Callinus Ephesius. sed alii, ut Victorinus, putant esse Archilochum, qui cum epodos excogitauerit alios breuiores, alios longiores, ab hoc scilicet coepit detrahens unum pedem, ut illi subiceret hunc, qui nascitur ex heroo hexametro, clausulam habentem semipedem, ueluti, primus inire uiam. in hac particula heroi hexametri dactyli duo sunt et semipes, qui repetiti pentametrum faciunt sic, primus inire uiam <supplied>primus inire uiam</supplied>.</p>
             <p>huius uersus sunt quattuor species: una, cum duo dactyli antecedunt, spondius interuenit, subsecuntur anapaesti duo, ut est hic, scribere uersiculos scribere uersiculos; altera, cum praecedit spondius, iungitur dactylus, interuenit spondius, secuntur anapaesti duo, ut est illud, urbs antiqua fuit, quam tenuere Phryges; tertia, cum tres sunt spondii, anapaesti duo, ut est aut inlaudatos nolit adire focos; <milestone unit="page" n="p.640vol.VIKeil"/> quarta, cum primus est dactylus, secuntur duo spondii, cludunt anapaesti duo, ueluti barbara sacratos nescit adire focos.</p>

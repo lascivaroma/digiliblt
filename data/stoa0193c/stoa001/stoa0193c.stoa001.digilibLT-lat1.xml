@@ -36,8 +36,8 @@
       </fileDesc>
       <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
       <refsDecl n="page">
@@ -111,12 +111,12 @@
     notabuntur similiter. et quoniam in quibusdam istum deficere nouimus, per quoscumque casus
     inueniemus, illa quoque nomina tractare temptabimus. </p>
          <milestone unit="page" n="p.167vol.VIIKeil"/>
-         <div type="section">
+         <div n="1" type="section">
             <head>de nomine</head>
-            <p>
+            <p n="1">
                <hi rend="bold"> de nomine ac de prima nominis syllaba</hi>
             </p>
-            <p> ua syllaba praefulgens in capite nominis per u uocalem loco positam consonantis scribetur,
+            <p n="2"> ua syllaba praefulgens in capite nominis per u uocalem loco positam consonantis scribetur,
      quoniam haec apud Latinos littera plus ualet quam <supplied>b</supplied> muta, eo quod et
      uocalis habetur et consonans, quando usus poposcerit, ut uates uagus uanus ualidus uacuus
      uagina, excepto basio. balineum enim et baculum, a quo etiam bacillum nascitur diminutiuum, ex
@@ -129,7 +129,7 @@
                </del> baca <foreign xml:lang="grc">κόκκος</foreign>, balatro<foreign xml:lang="grc"> ἄσωτος</foreign>,
       balatus<foreign xml:lang="grc"> βληχηθμός</foreign>, barathrum ac talia. </p>
             <milestone unit="page" n="p.168vol.VIIKeil"/>
-            <p> ue correpta nominis principium obsidens u digammon similiter habeat in scriptura, ut Venus
+            <p n="3"> ue correpta nominis principium obsidens u digammon similiter habeat in scriptura, ut Venus
      uenia uerecundus uenerabilis uetus uenenum uehemens uehiculum, ita tamen si non ab aduerbio
      bene compositionem habuerint nomina. haec namque per b mutam notabuntur, eo quod aduerbium bene
      per b mutam scribi ratio regularum compellit hac de causa. quaedam aduerbiorum a nomine uenire
@@ -156,21 +156,21 @@
      scribitur; et dicimus, quod non est primae positionis nomen, sed descendit a mobili genere. est
      enim uerus uera uerum, ex quo nascitur appellatio ueritas, et ideo primiformis sui regulam
      necessario defendit. simili modo et uenatrix masculini sui originem sequitur. </p>
-            <p> ui longa uel breuis nomini praebens initium, si a numero bis, id est secundo, composita
+            <p n="4"> ui longa uel breuis nomini praebens initium, si a numero bis, id est secundo, composita
      fuerit, per b mutam scribetur. discretionis enim gratia bis numerus per hanc litteram
      scribitur, ut separetur a nomine monosyllabo, quod uim et necessitatem significat, ueluti
      biceps bilinguis biformis bipatens biennium bimum biga biduum bicolor bipinnis biiugum ac
      talia. </p>
-            <p> si hoc autem pura remaneat numero, u traducta in consonantium potestatem fuerit posita, ut
+            <p n="5"> si hoc autem pura remaneat numero, u traducta in consonantium potestatem fuerit posita, ut
      uictor uinum uitis uictus uinitor uita uia uidua uipera uiator uitisator, praeter bitumen, quia
      neutri generis consistens numerum disyllaborum excessit; bilem etiam discretionis causa: nam si
      fellem <milestone unit="page" n="p.171vol.VIIKeil"/> significet, per b mutam scribetur; si
      breue aliquod, per u digammon scribetur. </p>
-            <p> bibula enim a bibo uerbo traducitur, cuius postea regulas meditemur. </p>
-            <p> uo breuis uel producta obseruans principium per u litteram uocalis amissa potestate
+            <p n="6"> bibula enim a bibo uerbo traducitur, cuius postea regulas meditemur. </p>
+            <p n="7"> uo breuis uel producta obseruans principium per u litteram uocalis amissa potestate
      scribetur, ut uoluntas uoluptas uorago uocabulum uomis uotum, bono tantummodo regulam
      spernente, eo quod in tria genera dispertitur, cum praedictorum nihil figuram mobilium recipit. </p>
-            <p> bu siue producta seu correpta fuerit praeposita, b mutam habebit in scriptura, ut buxus,
+            <p n="8"> bu siue producta seu correpta fuerit praeposita, b mutam habebit in scriptura, ut buxus,
      bufo <foreign xml:lang="grc">φυσίγναθος</foreign>, bustum, bucina, bucula et huiusce modi
      omnia. nullo enim modo poterat ipsa sibi <supplied>u</supplied> littera praeponi alia etiam
      consonante in prima non coniuncta syllaba. cum tamen dissimilis continuo littera fuerit
@@ -178,7 +178,7 @@
      desinat in consonantem, ex qua etiam secunda incipiat, b mutam repetit in scriptura, ut bucca
      bulla et similia. </p>
             <milestone unit="page" n="p.172vol.VIIKeil"/>
-            <p> bab uel alia intercedente uocali nullam repperi nominis incipientem syllabam. uac syllaba
+            <p n="9"> bab uel alia intercedente uocali nullam repperi nominis incipientem syllabam. uac syllaba
      quotiens praeposita fuerit, u uocalem habeat pro consonante, ut uacca uaccinium. nam Bacchus et
      baccar sibi Graeca uindicauit prudentia. uec uic syllabas inueni deficere. boc unum barbarum
      didici, id est Bocchus, quod b mutam habere cognouimus in scriptura. et sciendum quod nomina
@@ -188,10 +188,10 @@
      primam syllabam in uno repperi solummodo nomine, hoc est bucca, quod per b mutam scribitur, ceu
      paulo ante rationem reddidimus. bad baf bag bak syllabas uel intercedentibus aliis uocalibus
      Latina minus connumerauit facundia. </p>
-            <p> ual prima syllaba, siquidem l fuerit littera subsecuta, per u <milestone unit="page" n="p.173vol.VIIKeil"/> scribetur, ut <del>Valentinianus</del> uallis et uallum. nam
+            <p n="10"> ual prima syllaba, siquidem l fuerit littera subsecuta, per u <milestone unit="page" n="p.173vol.VIIKeil"/> scribetur, ut <del>Valentinianus</del> uallis et uallum. nam
      ballaenam et ballistram a Graeco sermone dici mea putauit sententia, hanc <foreign xml:lang="grc">παρὰ τὸ βάλλειν ἑαυτὴν καὶ ῥίπτειν</foreign>, illam <foreign xml:lang="grc">παρὰ τὸ βάλλειν καὶ στρωννύναι</foreign>,<foreign xml:lang="grc"> τουτέστιν
       ἀναιρεῒν</foreign>. </p>
-            <p> si uero haec non sequetur littera, per b mutam signabitur, ut baluus <foreign xml:lang="grc">ὁ ψελλός</foreign>, balteus et balbae<foreign xml:lang="grc"> θύραι</foreign>, nisi a
+            <p n="11"> si uero haec non sequetur littera, per b mutam signabitur, ut baluus <foreign xml:lang="grc">ὁ ψελλός</foreign>, balteus et balbae<foreign xml:lang="grc"> θύραι</foreign>, nisi a
      uestibulo et albo nomen hoc arbitremur compositum: praeter aduerbium ualde, eo quod per
      detractionem i litterae dictum esse non dubium est. ualide enim integra dictio consistit, ut
      arbitror, et hoc namque uenit de nomine: facit enim ualidus ualidi ualido. ergo ualide
@@ -210,14 +210,14 @@
      libido fuerit adhibere, iuxta rationem uul syllabae necessario scribentur, per u digammon
      scilicet, ut uultus uulgus uulpes uultur Vulcanus; bulla quippe notata solummodo iuxta quam
      superius dedimus rationem. </p>
-            <p> bam et uocalibus aliis interuenientibus in prima syllaba nullius nominis enuntiari cognoui,
+            <p n="12"> bam et uocalibus aliis interuenientibus in prima syllaba nullius nominis enuntiari cognoui,
      nisi in glossematibus bamma<foreign xml:lang="grc"> ὀξύγαρον</foreign> atque bambalo <foreign xml:lang="grc"> ὁ ψελλιστής</foreign>, quae per b mutam scribuntur. uan uen uin syllabae u
      uocalem habebunt pro consonante, ut uannus uentus uindicta. bon bun syllabas non inueni
      praepositas. </p>
-            <p> uap praefinita syllaba u uocalem habebit pro consonante, ut uappa <milestone unit="page" n="p.175vol.VIIKeil"/>
+            <p n="13"> uap praefinita syllaba u uocalem habebit pro consonante, ut uappa <milestone unit="page" n="p.175vol.VIIKeil"/>
                <foreign xml:lang="grc">ὑδαρὴς οἶνος</foreign>. alias uocales inter
      u et p conlocatas inueni deficere. in q syllabam definitam similiter inuenire non potui. </p>
-            <p> bar cum incipit syllaba, b mutam habuerit positam, ut barrus <foreign xml:lang="grc">
+            <p n="14"> bar cum incipit syllaba, b mutam habuerit positam, ut barrus <foreign xml:lang="grc">
       ἐλέφας</foreign>, bardus <foreign xml:lang="grc">ἀναίσθητος</foreign>, bargus <foreign xml:lang="grc">ἀφυής</foreign>, barba et quod in glossematibus inueni bargina<foreign xml:lang="grc"> ἡ προσφώνησις βαρβαρική</foreign>. excipitur nomen proprium Varro tantummodo a
      regula. uer uir syllabae longae uel breues u uocalem loco positam consonantis habebunt, ut
      uertex, uergiliae <foreign xml:lang="grc">πλειάδες</foreign>, uerbum, uir uirga uirgo uirtus
@@ -232,52 +232,52 @@
      et u digammon sicut<foreign xml:lang="grc"> πρωτότυπον</foreign> eius in scriptura tenebit. his
      ita se habentibus possumus etiam intellegere bernam dictum esse eum qui in bonis hereditariis
      natus est: bona uero per hanc litteram scribi supra dicta demonstrant. </p>
-            <p> uor syllabam neque breuem neque longam in Latino sermone ulli inueni praepositam nomini,
+            <p n="15"> uor syllabam neque breuem neque longam in Latino sermone ulli inueni praepositam nomini,
      nisi uortex pro eo quod est uertex, sicuti uolnus pro eo quod dicitur uulnus antiquos figurasse
      meminimus. uur similiter cognoui deficere praeter hoc quod in proprio didicimus nomine, id est
      Burria, quod etiam per b mutam scriptum esse secundum regulam nouimus in supra dictis
      expositam. </p>
-            <p> uas monosyllabum recognoui solum, quod per u litteram loco scribitur consonantis, ut uas.
+            <p n="16"> uas monosyllabum recognoui solum, quod per u litteram loco scribitur consonantis, ut uas.
      bassus etiam, id est grassus, in glossematibus repperi et per b mutam scribi cognoui. </p>
             <milestone unit="page" n="p.177vol.VIIKeil"/>
-            <p> bes longam similiter nomen monosyllabum repperi; significat autem uncias octo, quod
+            <p n="17"> bes longam similiter nomen monosyllabum repperi; significat autem uncias octo, quod
       <del>per</del> b mutam tenere consuetudo tradidit in scriptura. </p>
-            <p> breuem non inuenire potui. nam uesper uestis ac similia, licet per u uocalem pro consonante
+            <p n="18"> breuem non inuenire potui. nam uesper uestis ac similia, licet per u uocalem pro consonante
      scribantur, tamen iuxta rationem supra dictam, ubi fecimus mentionem ue correptam debere per u
      digammon scribi, quoniam s littera sequenti syllabae sine dubio iungitur. uis nomen
      monosyllabum numero non subiacens, sed quod interpretatur uiolentia uel potestas, u digammon
      tenebit in scriptura. nam quod significat numerum propter discretionem per b mutam scribitur,
      ceu superius fecimus mentionem. </p>
-            <p> bissum etiam, quod integrum significat <foreign xml:lang="grc">ἀκέραιον</foreign>, per b
+            <p n="19"> bissum etiam, quod integrum significat <foreign xml:lang="grc">ἀκέραιον</foreign>, per b
      mutam in glossematibus repperi. uos longa, si pronomen fuerit, per u uocalem pro consonante
      positam, si nomen, per b mutam scribetur, aliis scilicet casibus in utroque numero hanc quae
      est in priore syllaba scripturam sequentibus. </p>
-            <p> sed quoniam in genetiuo et in aliis casibus praeter uocatiuum hoc nomen crescere cognouimus
+            <p n="20"> sed quoniam in genetiuo et in aliis casibus praeter uocatiuum hoc nomen crescere cognouimus
      et per u litteram posteriorem quoque syllabam enuntiari (bos enim bouis, licet similem genetiuo
      nominatiuum quidam decernant, et boui datiuo et accusatiuo bouem facit), euenit etiam quibusdam
      nominibus in casu nominatiuo u litteram penitus non habere, in aliis uero <milestone unit="page" n="p.178vol.VIIKeil"/> eandem litteram inueniri, ut Iuppiter Iouis, notandum
      quod etiam illa per u uocalem pro consonante scribentur ultimae uis syllabae seruantia regulam,
      quam paulo post suus locus monstrabit. bus syllabam in capite nominis positam nullo modo
      inuenire potui. </p>
-            <p> bat in uno tantum repperi nomine genere neutro pluraliter enuntiato, id est battualia, quod
+            <p n="21"> bat in uno tantum repperi nomine genere neutro pluraliter enuntiato, id est battualia, quod
      b mutam habere cognouimus. exercitationes autem militum uel gladiatorum significat. inde etiam
      battuatores <foreign xml:lang="grc">τοὺς βασανιστάς </foreign> dici puto. bet deficere comperi.
      uit per u digammon scribitur, ut uitta. bot but syllabas Romanum penitus non admittit eloquium. </p>
-            <p> uix uox monosyllaba didici tantummodo, quae per u litteram uocalem in consonantium
+            <p n="22"> uix uox monosyllaba didici tantummodo, quae per u litteram uocalem in consonantium
      potestatem traductam scribentur. alias uocales x quidem antepositas, b autem litterae
      cohaerentes per articulatas uoces consistere Latina nimium ignorauit facundia. </p>
             <milestone unit="row" n="riga15vol.VIIKeil"/>
-            <p>
+            <p n="23">
                <hi rend="bold"> de mediis</hi>
             </p>
-            <p>
+            <p n="24">
                <hi rend="bold"> syllabis</hi>
             </p>
-            <p> de syllabis in capite nominum positis, quantum potuimus, sine <milestone unit="page" n="p.179vol.VIIKeil"/> praetermissione tractauimus. notum enim omnibus credo consistere
+            <p n="25"> de syllabis in capite nominum positis, quantum potuimus, sine <milestone unit="page" n="p.179vol.VIIKeil"/> praetermissione tractauimus. notum enim omnibus credo consistere
      quod necesse est, litteram nostro labori propositam si consonans fuerit consecuta, in quacumque
      dictione b mutam sine dubio scribi, ut blandus, gibbus <foreign xml:lang="grc">κυρτός</foreign>, bratteum, latebrae, tenebrae atque omnia talia. nunc rationabiliter mediae
      syllabae nostrum sortientur laborem. </p>
-            <p> ua syllaba in medio nominis posita per u digammon scribetur, ut auarus caluaria, praeter
+            <p n="26"> ua syllaba in medio nominis posita per u digammon scribetur, ut auarus caluaria, praeter
      carbasum, quod nomen Graecum magis quam Latinum arbitror. ambages enim per b mutam notatur, aut
      quia praeposita est m littera, aut quod ex duobus corruptis nomen arbitramur compositum, quasi
      ambo actae: unde dicitur et ambire. ergo composita uel appellationes uel traducticia siue
@@ -285,9 +285,9 @@
       πρωτότυπα</foreign>, ut nouus noualis, et deriuatiua, ut Alba Albanus, silua Siluanus, priuo
      priuatum, libo libatum uel inlibatum. </p>
             <milestone unit="page" n="p.180vol.VIIKeil"/>
-            <p> quorum quia alia ex posteritatis syllaba nominum, alia ex uerbis composita uel deriuata
+            <p n="27"> quorum quia alia ex posteritatis syllaba nominum, alia ex uerbis composita uel deriuata
      sunt, suis locis rationem festinabimus reddere. </p>
-            <p> ue correpta siue sola fuerit siue adiecta consonante, per u uocalem loco positam consonantis
+            <p n="28"> ue correpta siue sola fuerit siue adiecta consonante, per u uocalem loco positam consonantis
      notetur, ut iuuenis alueus fouea aduena iuuencus cauerna nouerca et aduersus praepositio,
      praeter trabeam. gubernator enim licet per b mutam scribatur, tamen hoc nomen arbitror a
      guberno uerbo figuratum consistere, cuius regulas postea meditabimur. ita tamen, si non
@@ -299,7 +299,7 @@
      significat tibiam <milestone unit="page" n="p.181vol.VIIKeil"/> uel stipulam, discretionis
      causa. nam seuerus a saeuo ueniens posteritatis uus syllabae consequitur regulam, cuius
      rationem suus locus monstrabit. </p>
-            <p> ui breuis per u uocalem habentem uim consonantis scribetur, ut Fauius auidus Flauius fauilla
+            <p n="29"> ui breuis per u uocalem habentem uim consonantis scribetur, ut Fauius auidus Flauius fauilla
      prouincia exuuiae obliuium diluuium sauium liuidum, simpuuium<foreign xml:lang="grc"> εἶδος
       σκεύους ἱερατικοῦ</foreign>: praeter obitum nomen et subito atque obiter<foreign xml:lang="grc"> κατὰ ταὐτόν</foreign> aduerbia, quia ob et sub utpote praepositiones antiquos
      puto in scriptura seruasse, b litteram non mediae sed primae adiungentes syllabae. Virbius
@@ -312,16 +312,16 @@
      abs quouis quorumuis utrumuis ac talia. obseruandum tamen ne es pura syllaba terminauerit
      nomina: si enim ita fuerint enuntiata, per b mutam sine dubio mediae syllabae scribentur, ut
      abies scabies rabies. </p>
-            <p> atque haec quoque species bipartita consistit. nam si trisyllaborum maiorem habuerint
+            <p n="30"> atque haec quoque species bipartita consistit. nam si trisyllaborum maiorem habuerint
      numerum, per u digammon necessario notentur, ut inluuies. </p>
-            <p> lis etiam syllaba terminata per b mutam scribi compulerit nomina, ut nobilis mobilis
+            <p n="31"> lis etiam syllaba terminata per b mutam scribi compulerit nomina, ut nobilis mobilis
      laudabilis mirabilis, excepto <del>seruili</del> ciuili et ouili, quod a <del>seruo
       seruilis</del> ciue ciuilis atque oue ouilis uis syllaba posteritatis deducunt originem, cuius
      postea regulas meditabimur. licet enim habitus excubiae probitas arbitrium dubium ac talia per
      b mutam scribuntur, tamen hac de <milestone unit="page" n="p.183vol.VIIKeil"/> causa,
      quoniam a uerbis figurata consistunt, et sciendum quod quaecumque nomina cum uerbis habent
      societatem, uerborum regulis, quas postea loco suo dederimus, ipsa quoque necesse subiaceant. </p>
-            <p> bi longa, si paenultima fuerit, per b mutam scribetur, ut libido rubigo tibicen ambitus
+            <p n="32"> bi longa, si paenultima fuerit, per b mutam scribetur, ut libido rubigo tibicen ambitus
      concubina cubile. sed hoc etiam manifestamus, quod horum quaedam in transfiguratione
      corripiuntur, ut tibicen tibia, cubile cubitus uel concubium, quae licet uim longarum
      amiserint, tamen eandem scripturam etiam in remutatione seruare desiderant. sciendum praeterea
@@ -341,17 +341,17 @@
      supra dictae seruiuit regulae, ubi diximus ui breuem in medio nominis positam per u digammon
      notari. ergo regulam absurde esse diuisam non arbitror. </p>
             <milestone unit="page" n="p.185vol.VIIKeil"/>
-            <p> uo syllaba longa uel breuis in medio nominis posita per u digammon scribetur, ut aduocatus
+            <p n="33"> uo syllaba longa uel breuis in medio nominis posita per u digammon scribetur, ut aduocatus
      friuolum diuortium deuotus fauonius, abortu et sobole regulam propter praepositiones, ut puto,
      negantibus. bu syllaba per b mutam notetur certissime, ut tribunal robustus uocabulum ebulum
      cunabulum moribundus furibundus atque omnia talia, auunculo tantum minus regulae connumerato,
      ideo quod formam diminutiui uel deriuatiui seruare minime dubitatur et quasi uenire ab auo
      demonstratur, ut auus auunculus. auum uero per u digammon scribi suus locus monstrabit. <hi rend="bold"> de ultimis</hi>
             </p>
-            <p>
+            <p n="34">
                <milestone unit="row" n="riga11vol.VIIKeil"/> haec de mediis syllabis. reliquum est ultimis
      nominum syllabis imponere studium. </p>
-            <p> ua syllaba nominis terminata, siquidem l antelata littera uel uocalis <milestone unit="page" n="p.186vol.VIIKeil"/> natura longa in paenultima fuerit, per u digammon scribetur, ut
+            <p n="35"> ua syllaba nominis terminata, siquidem l antelata littera uel uocalis <milestone unit="page" n="p.186vol.VIIKeil"/> natura longa in paenultima fuerit, per u digammon scribetur, ut
      silua malua calua uua oliua, praeter balbas, si tamen prior syllaba per b mutam scribetur,
      discretionis gratia, ideo ne non tam fores quam ineffabiles uoces denuntient. nam per b mutam
       enuntiatae<foreign xml:lang="grc"> θύρας ἤγουν πυλῶνα λαμπρόν</foreign>, per u digammon ultima
@@ -361,24 +361,24 @@
      in scriptura tenebit, ita tamen si non a masculino genere nomina fuerint figurata, ut herba
      tuba turba iuba, larba <foreign xml:lang="grc"> δαιμόνιον</foreign>, barba, obba<foreign xml:lang="grc"> ποτήριον</foreign>, glaeba, pronuba. excipiuntur caterua Minerua, quia
      disyllaborum huius regulae superantia numerum habuere longam positione paenultimam. </p>
-            <p> ue syllaba correpta per u digammon sine dubio scribetur, siue a se <milestone unit="page" n="p.187vol.VIIKeil"/> oriantur nomina, siue ab aliis ueniant, ut conclaue suaue siue
+            <p n="36"> ue syllaba correpta per u digammon sine dubio scribetur, siue a se <milestone unit="page" n="p.187vol.VIIKeil"/> oriantur nomina, siue ab aliis ueniant, ut conclaue suaue siue
      quidue atque his similia. ue productam inuenire non potui. bi non inueni terminatam nisi in
      pronominibus datiui casus et in aduerbiis, quae per b mutam omnifariam scribentur, ut tibi sibi
      ubi ibi, et in pluralibus nobis uobis. et semel sciendum quod quaecumque siue nomina siue
      pronomina in datiuo casu singulari uel plurali b litteram habeant in alio casu penitus eadem
      non fulgente littera, per b mutam scribentur, ut omnibus similibus pluribus ac talia. </p>
-            <p> bo syllaba definita per b mutam scribetur, ut turbo bubo et tabo, licet per ablatiuum casum
+            <p n="37"> bo syllaba definita per b mutam scribetur, ut turbo bubo et tabo, licet per ablatiuum casum
      enuntiatur, solummodo excepto pauone. bu syllabam ac mutas omnes atque f semiuocalem ua
      syllabae cohaerentes uel intercedentibus aliis uocalibus cognoui deficere. unde suscepto
      reliquarum semiuocalium numero regulas, quantum uires sufficiunt, meditemur. </p>
-            <p> bal syllaba terminata per b mutam scribetur, quam in barbaris nominibus <del>aut
+            <p n="38"> bal syllaba terminata per b mutam scribetur, quam in barbaris nominibus <del>aut
       Latinis</del> nouimus inuenisse, ut Hannibal Hasdrubal Adherbal. alias uocales inter b et l
      conlocatas reperire non potui. </p>
             <milestone unit="page" n="p.188vol.VIIKeil"/>
-            <p> bam ban syllabas cum aliis uocalibus in nominatiuo casu a Latino sermone abhorrere
+            <p n="39"> bam ban syllabas cum aliis uocalibus in nominatiuo casu a Latino sermone abhorrere
      cognouimus, excepto nouem: significat autem indeclinabilem numerum, qui per u digammon
      scribitur: notatis etiam quibusdam neutralibus, quae postmodo aliis subiciemus generibus. </p>
-            <p> bar ber syllabae terminatae per b mutam scribentur, si disyllaborum non egredierint numerum,
+            <p n="40"> bar ber syllabae terminatae per b mutam scribentur, si disyllaborum non egredierint numerum,
      quorum naturali longa minime carebit paenultima, id est si non fuerint trisyllaba, quae
      naturalem longam non habebunt paenultimam, ut iubar imber faber uber suber coluber Mulciber
      liber et per analogiam uerber. si enim trisyllaba fuerint neutri generis, quae longam
@@ -394,10 +394,10 @@
      pauor ex uerbo figurata uerbi quoque non abnegant regulam. bur syllaba terminata b mutam in
      scriptura tenebit, ut ebur robur. bas syllabam terminari in Latino sermone parum inuenire
      potuimus. </p>
-            <p> ues breuis definita syllaba per u uocalem pro consonante scribetur, ut diues. </p>
-            <p> bes longa cum fuerit terminata, b mutam tenebit in scriptura, ut labes tabes pubes nubes,
+            <p n="41"> ues breuis definita syllaba per u uocalem pro consonante scribetur, ut diues. </p>
+            <p n="42"> bes longa cum fuerit terminata, b mutam tenebit in scriptura, ut labes tabes pubes nubes,
      quamuis nubis quidam nominatiuum enuntiari maluerunt. </p>
-            <p> uis per u uocalem loco positam consonantis, ut ciuis niuis nauis clauis grauis puluis
+            <p n="43"> uis per u uocalem loco positam consonantis, ut ciuis niuis nauis clauis grauis puluis
      suauis. licet enim scrobis et orbis per b mutam scribantur, tamen hac de causa, quoniam quidam
      nominatiuum singularem sine i littera enuntiari uoluerunt. bos per b mutam, ut arbos, ceu
      superius meminisse cognoscimus. bus, siquidem masculini generis tantum nomina fuerint, per b
@@ -409,7 +409,7 @@
      quia Coroebus supergrediens numerum disyllaborum per b mutam notatur, sciendum quod ideo hanc
      litteram tenuit in scriptura, uel quia peregrinum nomen, haut Latinum existit, uel quia
      paenultimam longam non ex una uocali, sed ex diphthongo meruit. </p>
-            <p> si uero mobilia uel ex parte mobilia uel promiscua fuerint, per u uocalem loco positam
+            <p n="44"> si uero mobilia uel ex parte mobilia uel promiscua fuerint, per u uocalem loco positam
      consonantis, ut nouus noua nouum, saeuus saeua saeuum, curuus curua curuum, baluus balua
      baluum, toruus torua toruum et clauus claua clauum, licet aliam per genera significationem
      suscipiunt; auus auia, <milestone unit="page" n="p.191vol.VIIKeil"/> ceruus cerua, fauus
@@ -421,11 +421,11 @@
      superbus superba superbum, acerbus acerba acerbum et palumbus promiscue, licet Vergilius
      feminino genere extulit <quote type="poetry">«nec tamen interea raucae, tua cura,
       palumbes»</quote>. </p>
-            <p> excipitur proteruus: nam lasciuus per u digammon scribitur, quoniam longam <milestone unit="page" n="p.192vol.VIIKeil"/> naturaliter paenultimam tenuit, et sciendum quod, siue
+            <p n="45"> excipitur proteruus: nam lasciuus per u digammon scribitur, quoniam longam <milestone unit="page" n="p.192vol.VIIKeil"/> naturaliter paenultimam tenuit, et sciendum quod, siue
      erunt disyllaba, siue hunc ampliauerint numerum, siue unius seu trium generum fuerint, si
      secundam ab ultima longam habeant, omnia per u uocalem pro consonante scribentur, ut riuus
      cliuus flauus positiuus comparatiuus et talia. </p>
-            <p> meminerimus tamen quod mobilium nominum feminina neutraque genera similem masculinorum
+            <p n="46"> meminerimus tamen quod mobilium nominum feminina neutraque genera similem masculinorum
      suorum scripturam suscipiunt, ut flauus flaua flauum, albus alba album ac talia. sed quia non
      omnia in bus desinentia existunt mobilia, sicut in principio huius regulae genera diuidentes
      disseruisse meminimus (quaedam enim masculini generis inueniuntur solummodo, ut cibus nimbus,
@@ -435,17 +435,17 @@
      mutam scribitur hac de causa, quod a uerbere dictum esse ueteres existimauerunt, cuius rationem
      in ante latis tradidisse cognoscimus. </p>
             <milestone unit="page" n="p.193vol.VIIKeil"/>
-            <p> uax uex uix: unum tantummodo nomen per unam quamque syllabam repperi terminatum, ut uiuax,
+            <p n="47"> uax uex uix: unum tantummodo nomen per unam quamque syllabam repperi terminatum, ut uiuax,
      uibex <foreign xml:lang="grc">ὁ μώλωψ</foreign>, uerbex<foreign xml:lang="grc"> τὸ
       πρόβατον</foreign>, ceruix, quorum media per b mutam, quae utrimque uel extrinsecus sunt per u
      digammon signari cognouimus. reliquas <del>ab</del> his consonantibus insertas uocales Latinum
      minus adsciuit eloquium. </p>
             <milestone unit="row" n="riga8vol.VIIKeil"/>
-            <p> de b littera trifariam in nomine posita, quantum natura ualuit ministrare, sufficienter, ut
+            <p n="48"> de b littera trifariam in nomine posita, quantum natura ualuit ministrare, sufficienter, ut
      puto, tractauimus. ab expositis enim recte iam intellegere possumus, siquid eueniet dictorum
      contrarium. ibi namque considerare debebimus ne aliquid dissimile fuerit uel genere uel numero
      syllabarum, tempore, significatione, uel si ex alia parte orationis descenderit. </p>
-            <p> quae obseruantes minus, ut reor, errabimus. restat nobis de b littera, <milestone unit="page" n="p.194vol.VIIKeil"/> quae similiter in uerbis etiam inuenitur, tractare
+            <p n="49"> quae obseruantes minus, ut reor, errabimus. restat nobis de b littera, <milestone unit="page" n="p.194vol.VIIKeil"/> quae similiter in uerbis etiam inuenitur, tractare
      plenam imponentes, ut puto, labori rationem. nam si ex nomine uerboque oratio perfecta
      componitur, hanc quoque partem et immeditatam relinquere non necessarium et supra eam laborare
      superuacaneum iudico. de hac igitur parte regulas, quantum possumus, breuiter meditemur,
@@ -461,7 +461,7 @@
      regulis in nominibus datis firmis manentibus, etiam si in uerba figurantur. ut enim uerba in
      nomen ducta uerborum regulas non amittunt, ita nomina loco posita uerborum origine regularum
      carere non poterunt. </p>
-            <p> ergo si tempus praeteritum modi indicatiui in ui terminauerit syllaba, media atque ultima
+            <p n="50"> ergo si tempus praeteritum modi indicatiui in ui terminauerit syllaba, media atque ultima
      syllaba personae primae temporis instantis per u uocalem loco positam consonantis scribentur,
      eo quod omne praeteritum perfectum ui syllaba terminatum praeter bibi per u digammon scribitur,
      foueo foui, faueo faui, moueo moui, paueo paui uel expaui, lauo laui, iuuo iuui, <milestone unit="page" n="p.196vol.VIIKeil"/> seruio seruiui; exceptis lambo lambiui ac talibus, quia
@@ -476,14 +476,14 @@
       σωρεύω</foreign> ac talia in nomine datis subseruiunt regulis. et haec quoque species in duas
      partes diuiditur. nam si disyllaba fuerint, scripturam mutabunt, ut leuo leuas leuaui, seruo
      seruas seruaui, curuo curuas curuaui, nouo nouas nouaui, ouo ouas ouaui, excepto orbo. </p>
-            <p> nam turbo a turba nomine descendens ba syllabae posteritatis detinuit <milestone unit="page" n="p.197vol.VIIKeil"/> regulam. probo enim puto dici per detractionem r litterae, cum
+            <p n="51"> nam turbo a turba nomine descendens ba syllabae posteritatis detinuit <milestone unit="page" n="p.197vol.VIIKeil"/> regulam. probo enim puto dici per detractionem r litterae, cum
      contrarium eius exprobro nuncupatur, et ideo b mutam arbitror in scriptura tenere iuxta regulam
      quam in nominibus dedisse meminimus. et libo a Graeco translatum esse confidimus, ut est <quote type="poetry">«<foreign xml:lang="grc">ἐπὶ δ' αἴθοπα οἶνον λεῖβε»</foreign>
                </quote>. </p>
-            <p> praeterea quaerimus, quare uerbum eneruo disyllaborum supergrediens numerum et coniugationis
+            <p n="52"> praeterea quaerimus, quare uerbum eneruo disyllaborum supergrediens numerum et coniugationis
      primae ac primae speciei consistens non per b mutam sed per u digammon scribitur, et dicimus
      quaestionem soluentes, quod e longa praepositio est, et ideo disyllaborum arripuit regulam. </p>
-            <p> sed quia euenit quaedam uerba in ultima quidem aut antecedente syllaba primae personae u
+            <p n="53"> sed quia euenit quaedam uerba in ultima quidem aut antecedente syllaba primae personae u
      litteram non habere, in secunda uero continere persona, ut uolo uis, malo mauis, quaedam in
      praeterito tantum perfecto, non tamen in positione sua, ut gaudeo gauisus sum, et rursus
       <del>in</del> praeterito perfecto u litteram penitus non habente, alias personas in temporibus
@@ -492,7 +492,7 @@
      syllabas desinat, per b mutam sine dubio scribentur, ut praebeo praebui, iubeo iussi, scribo
      scripsi ac talia. </p>
             <milestone unit="page" n="p.198vol.VIIKeil"/>
-            <p> credo etiam de uerbis hanc regulam dedisse plenissimam, cum temporis omnis praeteriti
+            <p n="54"> credo etiam de uerbis hanc regulam dedisse plenissimam, cum temporis omnis praeteriti
      imperfecti ultimam syllabam modi scilicet indicatiui per b mutam <del>scribi</del>, ut amabam
      uoluebam, et praeteriti perfecti eandem ultimam et plusquamperfecti paenultimam per u uocalem
      loco positam consonantis, ut amaui amaueram, uolui uolueram, futuri quoque eiusdem modi

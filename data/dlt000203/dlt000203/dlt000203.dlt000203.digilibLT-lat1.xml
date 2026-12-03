@@ -50,10 +50,13 @@
             </note>
          </notesStmt>
          <sourceDesc>
-            <bibl type="FLAT" subtype="_">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 540 11-19 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
+            <bibl type="edition">Grammatici Latini, VII. Scriptores de orthographia. Terentius Scaurus, Vellius Longus etc., ex recensione H. Keilii, Hildesheim 1961, 540 11-19 (reprografischer Nachdruck der Ausgabe Leipzig 1880).</bibl>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
+         <refsDecl n="default" default="true">
+            <citeStructure match="/TEI/text/body/div" use="@n" unit="section" />
+         </refsDecl>
          
          <projectDesc>
             <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
@@ -96,7 +99,7 @@
    <text>
       <body xml:lang="lat" n="urn:cts:latinLit:dlt000203.dlt000203.digilibLT-lat1">
          <head>Bobiensis de propriis nominibus</head>
-         <div type="section">
+         <div n="1" type="section">
             <head>de nomine</head>
             <p>praenomen quod nomini praeponitur, ut Publius: nomen est commune familiae, ut Cornelius: cognomen est quod est proprium, ut Scipio: agnomen est quod extrinsecus uenit, ut Africanus a uirtute, aut ex uitio, ut Fabius Gurges, Ouidius Naso. praenomen et agnomen ambiguum est: nomen gentis est; idcirco serui non habent nomina. nomina dicuntur quae sunt communia familiae, ut Cornelius a Cornelia familia, quia Cornelii toti appellati; et modo in usu non est, et nomen putamus quod est proprium, quod fuit ante commune familiae, unde Vergilius <quote type="poetry">«nomine auum referens»</quote>. cognomen est quod est proprium unius cuiusque. <milestone unit="page" n="p.59vol.VIIKeil"/>
             </p>

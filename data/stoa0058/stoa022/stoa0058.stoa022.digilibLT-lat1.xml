@@ -34,8 +34,8 @@
         </fileDesc>
         <encodingDesc>
       <refsDecl n="default" default="true">
-        <citeStructure match="/TEI/text/body/div" use="position()" unit="section">
-          <citeStructure match="./p" use="position()" unit="paragraph" delim="."/>
+        <citeStructure match="/TEI/text/body/div" use="@n" unit="section">
+          <citeStructure match="./p" use="@n" unit="paragraph" delim="."/>
         </citeStructure>
       </refsDecl>
             <projectDesc>
@@ -85,7 +85,7 @@
         <body xml:lang="lat" n="urn:cts:latinLit:stoa0058.stoa022.digilibLT-lat1">
 
             <div type="cap" n="1">
-                <p>Primum oportet constituere quid sit nomen et quid verbum, postea quid est negatio
+                <p n="1">Primum oportet constituere quid sit nomen et quid verbum, postea quid est negatio
                     et adfirmatio et enuntiatio et oratio. Sunt ergo ea quae sunt in voce earum quae
                     sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in voce. Et
                     quemadmodum nec litterae omnibus eaedem, sic nec eaedem voces; quorum autem hae
@@ -101,10 +101,10 @@
                     'esse' vel 'non esse' addatur vel simpliciter vel secundum tempus.</p>
             </div>
             <div type="cap" n="2">
-                <p>
+                <p n="1">
                     <hi rend="bold">DE NOMINE.</hi>
                 </p>
-                <p>Nomen ergo est vox significativa secundum placitum sine tempore, cuius nulla pars
+                <p n="2">Nomen ergo est vox significativa secundum placitum sine tempore, cuius nulla pars
                     est significativa separata; in 'equiferus' enim 'ferus' nihil per se significat,
                     quemadmodum in oratione quae est 'equus ferus'. At vero non quemadmodum in
                     simplicibus nominibus, sic se habet et in compositis; in illis enim nullo modo
@@ -112,7 +112,7 @@
                     'equiferus' <supplied>'ferus'</supplied>. "Secundum placitum" vero, quoniam
                     naturaliter nominum nihil est, sed quando fit nota; nam designant et inlitterati
                     soni, ut ferarum, quorum nihil est nomen.</p>
-                <p>'Non homo' vero non est nomen; at vero nec positum est nomen quod illud oporteat
+                <p n="3">'Non homo' vero non est nomen; at vero nec positum est nomen quod illud oporteat
                     appellari ‒ neque enim oratio aut negatio est ‒ sed sit nomen infinitum.
                     'Catonis' autem vel 'Catoni' et quaecumque talia sunt non sunt nomina, sed casus
                     nominis. Ratio autem eius est in aliis quidem eadem, sed differt quoniam, cum
@@ -121,31 +121,31 @@
                     neque mentitur.</p>
             </div>
             <div type="cap" n="3">
-                <p>
+                <p n="1">
                     <hi rend="bold">DE VERBO.</hi>
                 </p>
-                <p>Verbum autem est quod consignificat tempus, cuius pars nihil extra significat; et
+                <p n="2">Verbum autem est quod consignificat tempus, cuius pars nihil extra significat; et
                     est semper eorum quae de altero praedicantur nota. Dico autem quoniam
                     consignificat tempus, ut 'cursus' quidem nomen est, 'currit' vero verbum ‒
                     consignificat enim nunc esse ‒; et semper eorum quae de altero dicuntur nota
                     est, ut eorum quae de subiecto vel in subiecto.</p>
-                <p>'Non currit' vero et 'non laborat' non verbum dico; consignificat quidem tempus
+                <p n="3">'Non currit' vero et 'non laborat' non verbum dico; consignificat quidem tempus
                     et semper de aliquo est, differentiae autem huic nomen non est positum; sed sit
                     infinitum verbum, quoniam similiter in quolibet est vel quod est vel quod non
                     est. Similiter autem vel 'curret' vel 'currebat' non verbum est, sed casus
                     verbi; differt autem a verbo quoniam hoc quidem praesens significat tempus, illa
                     vero quod complectitur.</p>
-                <p>Ipsa quidem secundum se dicta verba nomina sunt et significant aliquid ‒
+                <p n="4">Ipsa quidem secundum se dicta verba nomina sunt et significant aliquid ‒
                     constituit enim qui dicit intellectum, et qui audit quiescit ‒ sed si est vel
                     non est nondum significat. Neque enim 'esse' signum est rei vel 'non esse', nec
                     si hoc ipsum 'est' purum dixeris: ipsum quidem nihil est, consignificat autem
                     quandam compositionem quam sine compositis non est intellegere.</p>
             </div>
             <div type="cap" n="4">
-                <p>
+                <p n="1">
                     <hi rend="bold">DE ORATIONE.</hi>
                 </p>
-                <p>Oratio autem est vox significativa, cuius partium aliquid significativum est
+                <p n="2">Oratio autem est vox significativa, cuius partium aliquid significativum est
                     separatum (ut dictio, non ut adfirmatio); dico autem ut 'homo' significat
                     aliquid (sed non quoniam est aut non est; sed erit adfirmatio vel negatio, si
                     quid addatur), sed non una 'hominis' syllaba; nec in hoc quod est 'sorex' 'rex'
@@ -158,7 +158,7 @@
                     est; enuntiativa vero praesentis considerationis est).</p>
             </div>
             <div type="cap" n="5">
-                <p>Est autem una prima oratio enuntiativa adfirmatio, deinde negatio; aliae vero
+                <p n="1">Est autem una prima oratio enuntiativa adfirmatio, deinde negatio; aliae vero
                     coniunctione unae. Necesse est autem omnem orationem enuntiativam ex verbo esse
                     vel casu; et enim hominis rationi si non aut 'est' aut 'erit' aut 'fuit' aut
                     aliquid huiusmodi addatur, nondum est oratio enuntiativa. Quare autem unum
@@ -170,11 +170,11 @@
                     interrogante vel non, sed ipsum proferentem. Harum autem haec quidem simplex est
                     enuntiatio, ut aliquid de aliquo vel aliquid ab aliquo, haec autem ex his
                     coniuncta, velut oratio quaedam iam composita.</p>
-                <p>Est autem simplex enuntiatio vox significativa de eo quod est aliquid vel non
+                <p n="2">Est autem simplex enuntiatio vox significativa de eo quod est aliquid vel non
                     est, quemadmodum tempora divisa sunt. </p>
             </div>
             <div type="cap" n="6">
-                <p>Adfirmatio vero est enuntiatio alicuius de aliquo, negatio vero enuntiatio
+                <p n="1">Adfirmatio vero est enuntiatio alicuius de aliquo, negatio vero enuntiatio
                     alicuius ab aliquo. Quoniam autem est enuntiare et quod est non esse et quod non
                     est esse et quod est esse et quod non est non esse, et circa ea extrinsecus
                     praesentis temporis similiter omne contingit quod quis adfirmaverit negare et
@@ -185,7 +185,7 @@
                     importunitates.</p>
             </div>
             <div type="cap" n="7">
-                <p>Quoniam autem sunt haec quidem rerum universalia, illa vero singillatim (dico
+                <p n="1">Quoniam autem sunt haec quidem rerum universalia, illa vero singillatim (dico
                     autem universale quod in pluribus natum est praedicari, singulare vero quod non,
                     ut 'homo' quidem universale, 'Plato' vero eorum quae sunt singularia), necesse
                     est autem enuntiare quoniam inest aliquid aut non, aliquotiens quidem eorum
@@ -201,7 +201,7 @@
                     universale praedicare universaliter non est verum; nulla enim adfirmatio erit,
                     in qua de universaliter praedicato universale praedicetur, ut 'omnis homo omne
                     animal'.</p>
-                <p>Opponi autem adfirmationem negationi dico contradictorie quae universale
+                <p n="2">Opponi autem adfirmationem negationi dico contradictorie quae universale
                     significat eidem quoniam non universaliter, ut 'omnis homo albus est', 'non
                     omnis homo albus est', 'nullus homo albus est', 'quidam homo albus est';
                     contrarie vero universalem adfirmationem et universalem negationem, ut 'omnis
@@ -216,7 +216,7 @@
                     aliquid, et non est).Videbitur autem subito inconveniens esse, idcirco quoniam
                     videtur significare 'non est homo albus' simul etiam quoniam nemo homo albus
                     est; hoc autem neque idem significat neque simul necessario.</p>
-                <p>Manifestum est autem quoniam una negatio unius adfirmationis est; hoc enim idem
+                <p n="3">Manifestum est autem quoniam una negatio unius adfirmationis est; hoc enim idem
                     oportet negare negationem quod adfirmavit adfirmatio, et de eodem, vel de aliquo
                     singularium vel de aliquo universalium, vel universaliter vel non universaliter;
                     dico autem ut 'est Socrates albus', 'non est Socrates albus' (si autem aliud
@@ -224,13 +224,13 @@
                     est 'omnis homo albus est' illa quae est 'non omnis homo albus est', illi vero
                     quae est 'aliquis homo albus est' illa quae est 'nullus homo albus est', illi
                     autem quae est 'homo albus est' illa quae est 'non est homo albus'.</p>
-                <p>Quoniam ergo uni negationi una adfirmatio opposita est contradictorie, et quae
+                <p n="4">Quoniam ergo uni negationi una adfirmatio opposita est contradictorie, et quae
                     sint hae, dictum est, et quoniam aliae sunt contrariae et quae sint hae, et
                     quoniam non omnis vera vel falsa contradictio, et quare, et quando vera vel
                     falsa.</p>
             </div>
             <div type="cap" n="8">
-                <p>Vna autem est adfirmatio et negatio quae unum de uno significat, vel cum sit
+                <p n="1">Vna autem est adfirmatio et negatio quae unum de uno significat, vel cum sit
                     universale universaliter vel non similiter, ut 'omnis homo albus est', 'non est
                     omnis homo albus', 'est homo albus', 'non est homo albus', 'nullus homo albus
                     est', 'est quidam homo albus', si 'album' unum significat. Sin vero duobus unum
@@ -244,7 +244,7 @@
                     falsam.</p>
             </div>
             <div type="cap" n="9">
-                <p>In his ergo quae sunt et facta sunt necesse est adfirmationem vel negationem
+                <p n="1">In his ergo quae sunt et facta sunt necesse est adfirmationem vel negationem
                     veram vel falsam esse; in universalibus quidem universaliter semper hanc quidem
                     veram, illam vero falsam, et in his quae sunt singularia, quemadmodum dictum
                     est; in his vero quae in universalibus non universaliter dicuntur, non est
@@ -274,7 +274,7 @@
                     cras; si autem neque erit neque non erit cras, non erit utrumlibet, ut navale
                     bellum; oportebit enim neque fieri navale bellum neque non fieri navale
                     bellum.</p>
-                <p>Quae ergo contingunt inconvenientia haec sunt et huiusmodi alia, si omnis
+                <p n="2">Quae ergo contingunt inconvenientia haec sunt et huiusmodi alia, si omnis
                     adfirmationis et negationis vel in his quae in universalibus dicuntur
                     universaliter vel in his quae sunt singularia, necesse est oppositarum hanc esse
                     veram, illam vero falsam, nihil autem utrumlibet esse in his quae fiunt sed
@@ -290,7 +290,7 @@
                     quae fiunt sic se habere ut ex necessitate fieret. Quando enim vere dicit quis
                     quoniam erit, non potest non fieri; et quod factum est, verum erat dicere semper
                     quoniam erit.</p>
-                <p>Quod si haec non sunt possibilia ‒ videmus enim esse principium futurorum et ab
+                <p n="3">Quod si haec non sunt possibilia ‒ videmus enim esse principium futurorum et ab
                     eo quod consiliamur atque agimus aliquid, et quoniam est omnino in his quae non
                     semper actu sunt esse possibile et non, in quibus utrumque contingit et esse et
                     non esse, quare et fieri et non fieri; et multa nobis manifesta sunt sic se
@@ -301,7 +301,7 @@
                     omnia ex necessitate vel sunt vel fiunt, sed alia quidem utrumlibet et non magis
                     vel adfirmatio vel negatio, alia vero magis quidem in pluribus alterum, sed
                     contingit fieri et alterum, alterum vero minime.</p>
-                <p>Igitur esse quod est quando est, et non esse quod non est quando non est, necesse
+                <p n="4">Igitur esse quod est quando est, et non esse quod non est quando non est, necesse
                     est; sed non quod est omne necesse est esse, nec quod non est necesse est non
                     esse (non enim idem est omne quod est esse necessario quando est, et simpliciter
                     esse ex necessitate); similiter autem et in eo quod non est. Et in
@@ -322,7 +322,7 @@
                     dictum est.</p>
             </div>
             <div type="cap" n="10">
-                <p>Quoniam autem est de aliquo adfirmatio significans aliquid, hoc autem est vel
+                <p n="1">Quoniam autem est de aliquo adfirmatio significans aliquid, hoc autem est vel
                     nomen vel innominabile, unum autem oportet esse et de uno hoc quod est in
                     adfirmatione (nomen autem dictum est et innominabile prius; 'non homo' enim
                     nomen quidem non dico sed infinitum nomen ‒ unum enim significat infinitum ‒
@@ -334,7 +334,7 @@
                     homo ‒ non est non homo', 'est omnis homo ‒ non est omnis homo', 'est omnis non
                     homo ‒ non est omnis non homo'; et in extrinsecus temporibus eadem ratio
                     est.</p>
-                <p>Quando autem 'est' tertium adiacens praedicatur, dupliciter dicuntur
+                <p n="2">Quando autem 'est' tertium adiacens praedicatur, dupliciter dicuntur
                     oppositiones. Dico autem ut 'est iustus homo', 'est' tertium dico adiacere nomen
                     vel verbum in adfirmatione. Quare idcirco quattuor istae erunt, quarum duae
                     quidem ad adfirmationem et negationem sese habebunt secundum consequentiam ut
@@ -351,7 +351,7 @@
                     non est iustus non homo<lb/> est non iustus non homo ‒ non est non iustus non
                     homo.<lb/> Magis plures autem his non erunt oppositiones; hae autem extra illas
                     ipsae secundum se erunt, ut nomine utentes 'non homo'.</p>
-                <p>In his vero in quibus 'est' non convenit, ut in eo quod est 'currere' vel
+                <p n="3">In his vero in quibus 'est' non convenit, ut in eo quod est 'currere' vel
                     'ambulare', idem faciunt sic posita ac si 'est' adderetur, ut est<lb/> currit
                     omnis homo ‒ non currit omnis homo<lb/> currit omnis non homo ‒ non currit omnis
                     non homo; <lb/> non enim dicendum est 'non omnis homo' sed 'non' negationem ad
@@ -361,7 +361,7 @@
                     differunt eo quod non universaliter sunt; quare 'omnis' vel 'nullus' nihil aliud
                     consignificat nisi quoniam universaliter de nomine vel adfirmat vel negat; ergo
                     et cetera eadem oportet adponi.</p>
-                <p>Quoniam vero contraria est negatio ei quae est 'omne est animal iustum' illa quae
+                <p n="4">Quoniam vero contraria est negatio ei quae est 'omne est animal iustum' illa quae
                     significat quoniam 'nullum est animal iustum', hae quidem manifestum est quoniam
                     numquam erunt neque verae simul neque in eodem ipso, his vero oppositae erunt
                     aliquando: 'non omne animal iustum' ‒ <supplied>'est aliquod animal
@@ -375,7 +375,7 @@
                     'putasne omnis homo sapiens?', 'non', 'omnis igitur homo non sapiens'; hoc enim
                     falsum est, sed non 'igitur omnis homo sapiens' vera est; haec autem est
                     opposita, illa vero contraria.</p>
-                <p>Illae vero secundum infinita contraiacentes nomina vel verba, ut in eo quod est
+                <p n="5">Illae vero secundum infinita contraiacentes nomina vel verba, ut in eo quod est
                     'non homo' vel 'non iustus', quasi negationes sine nomine vel verbo esse
                     videbuntur, sed non sunt; semper enim vel veram esse vel falsam necesse est
                     negationem, qui vero dixit 'non homo' nihil magis de homine, sed etiam minus
@@ -383,7 +383,7 @@
                     homo iustus' nulli illarum idem, nec huic opposita ea quae est 'non est omnis
                     non homo iustus'; illa vero quae est 'omnis non iustus non homo' illi quae est
                     'nullus iustus non homo' idem significat.</p>
-                <p>Transposita vero nomina vel verba idem significant, ut 'est homo albus ‒ est
+                <p n="6">Transposita vero nomina vel verba idem significant, ut 'est homo albus ‒ est
                     albus homo'; nam si hoc non est, eiusdem multae erunt negationes, sed ostensum
                     est quoniam una unius est. Eius enim quae est 'est albus homo' negatio est 'non
                     est albus homo'; eius vero quae est 'est homo albus', si non eadem est <del>quae
@@ -394,7 +394,7 @@
                     fit adfirmatio vel negatio manifestum est.</p>
             </div>
             <div type="cap" n="11">
-                <p>At vero unum de pluribus vel plura de uno adfirmare vel negare, si non est unum
+                <p n="1">At vero unum de pluribus vel plura de uno adfirmare vel negare, si non est unum
                     ex pluribus, non est adfirmatio una neque negatio. Dico autem "unum" non, si
                     unum nomen sit positum, non sit autem unum ex illis, ut homo est fortasse et
                     animal et bipes et mansuetum, sed ex his unum fit; ex albo autem et homine et
@@ -408,7 +408,7 @@
                     datum esse ex interrogatione eligere utram velit contradictionis partem
                     enuntiare, quia oportet interrogantem determinare utrum hoc sit homo an non
                     hoc.</p>
-                <p>Quoniam vero haec quidem praedicantur composita, ut unum sit omne praedicamentum
+                <p n="2">Quoniam vero haec quidem praedicantur composita, ut unum sit omne praedicamentum
                     eorum quae extra praedicantur, alia vero non, quae differentia est? De homine
                     enim verum est dicere et extra animal et extra bipes et ut unum, et hominem et
                     album et haec ut unum; sed non, si citharoedus et bonus. Si enim, quoniam
@@ -417,13 +417,13 @@
                     album, et omne, quare erit homo albus <supplied>albus, et</supplied> hoc in
                     infinitum; et rursus musicus albus ambulans, et haec eadem frequenter implicita.
                     Amplius si Socrates Socrates et homo, et bipes, et homo bipes.</p>
-                <p>Quoniam ergo, si quidam simpliciter ponat complexiones fieri, plurima
+                <p n="3">Quoniam ergo, si quidam simpliciter ponat complexiones fieri, plurima
                     inconvenientia contingit dicere, manifestum est; quemadmodum autem ponendum est,
                     nunc dicemus. Eorum igitur quae praedicantur et de quibus praedicantur,
                     quaecumque secundum accidens dicuntur vel de eodem vel alterum de altero, haec
                     non erunt unum; ut homo albus est et musicus, sed non est idem musicus et albus;
                     accidentia enim sunt utraque eidem.</p>
-                <p>Nec si album musicum verum est dicere, tamen non erit album musicum unum aliquid;
+                <p n="4">Nec si album musicum verum est dicere, tamen non erit album musicum unum aliquid;
                     secundum accidens enim musicum album, quare non erit album musicum. Quocirca nec
                     citharoedus bonus simpliciter, sed animal bipes; non enim secundum accidens.
                     Amplius nec quaecumque insunt in alio; quare neque album frequenter neque homo
@@ -442,7 +442,7 @@
                     opinatio enim eius non est quoniam est, sed quoniam non est.</p>
             </div>
             <div type="cap" n="12">
-                <p>His vero determinatis perspiciendum est quemadmodum sese habent negationes et
+                <p n="1">His vero determinatis perspiciendum est quemadmodum sese habent negationes et
                     adfirmationes ad se invicem, hae scilicet quae sunt de 'possibile esse' et 'non
                     possibile' et 'contingere' et 'non contingere' et 'impossibile' et de
                     necessario; habet enim aliquas dubitationes. Nam si eorum quae complectuntur
@@ -473,7 +473,7 @@
                     quoque modo hoc loco 'esse' quidem subiectum fit, 'posse' vero et 'contingere'
                     adpositiones determinantes, quemadmodum in illis 'esse' et 'non esse' veritatem,
                     similiter autem hae etiam in 'esse possibile' et 'esse non possibile'.</p>
-                <p>Eius vero quae est 'possibile est non esse' negatio est 'non possibile est non
+                <p n="2">Eius vero quae est 'possibile est non esse' negatio est 'non possibile est non
                     esse'. Quare et sequi sese invicem videbuntur; idem enim possibile est esse et
                     non esse; non enim contradictiones sibi invicem sunt huiusmodi 'possibile est
                     esse' et 'possibile est non esse'. Sed 'possibile esse' et 'non possibile esse'
@@ -491,7 +491,7 @@
                     necessarium', 'verum ‒ non verum'.</p>
             </div>
             <div type="cap" n="13">
-                <p>Et consequentiae vero secundum ordinem fiunt ita ponentibus: illi enim quae est
+                <p n="1">Et consequentiae vero secundum ordinem fiunt ita ponentibus: illi enim quae est
                     'possibile esse' illa quae est 'contingit esse', et hoc illi convertit, et 'non
                     impossibile esse' et 'non necessarium esse'; illi vero quae est 'possibile non
                     esse' et 'contingere non esse' ea quae est 'non necessarium non esse' et 'non
@@ -505,7 +505,7 @@
                     esse' negatio 'impossibilis', negationem vero adfirmatio; illi enim quod est
                     'non possibile esse' illud quod est 'impossibile esse'; adfirmatio enim est
                     'impossibile esse', 'non impossibile' vero negatio.</p>
-                <p>'Necessarium' vero quemadmodum, considerandum est. Manifestum est quoniam non
+                <p n="2">'Necessarium' vero quemadmodum, considerandum est. Manifestum est quoniam non
                     eodem modo, sed contrariae sequuntur, contradictoriae autem extra. Non enim est
                     negatio eius quod est 'necesse non esse' 'non necesse esse'; contingit enim
                     veras esse in eodem utrasque; quod enim est necessarium non esse, non est
@@ -532,7 +532,7 @@
                     cuius negatio 'non necesse esse non esse'. Sequuntur igitur et hae
                     contradictiones secundum praedictum modum, et nihil impossibile contingit sic
                     positis.</p>
-                <p>Dubitabit autem aliquis si illud quod est 'necessarium esse' 'possibile'
+                <p n="3">Dubitabit autem aliquis si illud quod est 'necessarium esse' 'possibile'
                     sequitur. Nam si non consequitur, contradictio sequitur, 'non possibile esse';
                     et si quis non hanc dicat esse contradictionem, necesse est dicere 'possibile
                     non esse'; sed utraeque falsae sunt de 'necesse esse'. At vero rursus idem
@@ -559,14 +559,14 @@
                     quidem fortasse principium quod necessarium est et quod non necessarium omnium
                     vel 'esse' vel 'non esse', et alia quemadmodum ista consequentia considerare
                     oportet.</p>
-                <p>Manifestum est autem ex his quae dicta sunt quoniam quod ex necessitate est
+                <p n="4">Manifestum est autem ex his quae dicta sunt quoniam quod ex necessitate est
                     secundum actum est, quare, si priora sunt sempiterna, et quae actu sunt
                     potestate priora sunt. Et haec quidem sine potestate actus sunt, ut primae
                     substantiae, alia vero cum possibilitate, quae natura priora sunt, tempore vero
                     posteriora, alia vero numquam sunt actu sed potestate solum.</p>
             </div>
             <div type="cap" n="14">
-                <p>Vtrum autem contraria est adfirmatio negationi et oratio orationi quae dicit
+                <p n="1">Vtrum autem contraria est adfirmatio negationi et oratio orationi quae dicit
                     quoniam 'omnis homo iustus' ei quae est 'nullus homo iustus' aut 'omnis homo
                     iustus' ei quae est 'omnis homo iniustus est', 'Callias iustus est', 'Callias
                     iustus non est', 'Callias iniustus est', quae harum contraria est? Nam si ea
@@ -583,7 +583,7 @@
                     falsum est; boni enim quoniam bonum est et mali quoniam malum eadem fortasse
                     opinio est et vera, sive plures sive una sit; sunt autem ista contraria; sed non
                     eo, quod contrariorum sint, contrariae, sed magis eo quod contrarie).</p>
-                <p>Si ergo est boni quoniam est bonum opinatio, est autem quoniam non bonum, est
+                <p n="2">Si ergo est boni quoniam est bonum opinatio, est autem quoniam non bonum, est
                     vero quoniam aliquid aliud quod non est neque potest esse (aliarum quidem nulla
                     ponenda est, neque quaecumque esse quod non est opinantur neque quaecumque non
                     esse quod est ‒ infinitae enim utraeque sunt, et quae esse opinantur quod non
@@ -601,12 +601,12 @@
                     quoniam haec erit contraria. Illa vero quae est 'quoniam malum est quod est
                     bonum' implicita est; et enim quoniam non bonum est necesse est idem ipsum
                     opinari.</p>
-                <p>Amplius, si etiam in aliis similiter oportet se habere, et hic videtur bene esse
+                <p n="3">Amplius, si etiam in aliis similiter oportet se habere, et hic videtur bene esse
                     dictum; aut enim ubique ea quae est contradictionis aut nusquam; quibus vero non
                     est contraria, de his est quidem falsa ea quae est verae opposita, ut qui
                     hominem non putat hominem falsus est. Si ergo hae contrariae sunt, et aliae
                     contradictionis.</p>
-                <p>Amplius similiter se habet boni quoniam bonum est et non boni quoniam non bonum
+                <p n="4">Amplius similiter se habet boni quoniam bonum est et non boni quoniam non bonum
                     est, et super has boni quoniam non bonum est et non boni quoniam bonum est. Illi
                     ergo quae est non boni quoniam non bonum verae opinioni quae est contraria? Non
                     enim ea quae dicit quoniam malum est; simul enim aliquando erit vera, numquam
@@ -615,13 +615,13 @@
                     haec erunt. Relinquitur ergo ei quae est non boni quoniam non bonum contraria
                     quae est non boni quoniam bonum. Quare et ea quae est boni quoniam non bonum ei
                     quae est boni quoniam bonum.</p>
-                <p>Manifestum ergo est quoniam nihil interest nec si universaliter ponamus
+                <p n="5">Manifestum ergo est quoniam nihil interest nec si universaliter ponamus
                     adfirmationem; huic enim universalis negatio contraria erit, ut opinioni quae
                     opinatur quoniam omne quod est bonum bonum est, vel quoniam nihil eorum quae
                     bona sunt. Nam eius quae est boni quoniam bonum, si universaliter sit bonum, ea
                     est quae opinatur quicquid bonum est quoniam bonum est. Similiter autem et in
                     non bono.</p>
-                <p>Quare si in opinione se sic habet, sunt autem hae quae sunt adfirmationes et
+                <p n="6">Quare si in opinione se sic habet, sunt autem hae quae sunt adfirmationes et
                     negationes notae eorum quae sunt in anima, manifestum est quoniam etiam
                     adfirmationi contraria quidem negatio circa idem universalis, ut ei quae est
                     quoniam omne bonum bonum est vel quoniam omnis homo bonus ea quae est vel
